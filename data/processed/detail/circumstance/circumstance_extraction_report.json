@@ -1,0 +1,706 @@
+{
+  "status": "done",
+  "input_dirs": {
+    "detail_dir": "data\\processed\\detail",
+    "penalty_dir": "data\\processed\\detail\\penalty"
+  },
+  "output_dir": "data\\processed\\detail\\circumstance",
+  "input_files": {
+    "law_articles": "data\\processed\\detail\\law_articles.jsonl",
+    "law_points": "data\\processed\\detail\\law_points.jsonl",
+    "law_clauses_with_penalties": "data\\processed\\detail\\penalty\\law_clauses_with_penalties.jsonl",
+    "penalty_nodes": "data\\processed\\detail\\penalty\\penalty_nodes.jsonl",
+    "penalty_edges_optional": "data\\processed\\detail\\penalty\\penalty_edges.jsonl"
+  },
+  "output_files": {
+    "circumstance_nodes": "data\\processed\\detail\\circumstance\\circumstance_nodes.jsonl",
+    "circumstance_edges": "data\\processed\\detail\\circumstance\\circumstance_edges.jsonl",
+    "clause_circumstance_edges": "data\\processed\\detail\\circumstance\\clause_circumstance_edges.jsonl",
+    "penalty_circumstance_edges": "data\\processed\\detail\\circumstance\\penalty_circumstance_edges.jsonl",
+    "law_points_with_circumstances": "data\\processed\\detail\\circumstance\\law_points_with_circumstances.jsonl",
+    "report": "data\\processed\\detail\\circumstance\\circumstance_extraction_report.json"
+  },
+  "counts": {
+    "total_points": 2920,
+    "unknown_points": 816,
+    "skipped_catalog_penalty_type": 20,
+    "sentencing_circumstances": 37,
+    "sentencing_mitigating": 22,
+    "sentencing_aggravating": 15,
+    "qualifying_circumstances": 2047,
+    "penalty_applies_when_edges": 2475,
+    "circumstance_nodes": 2084,
+    "circumstance_edges": 2084,
+    "clause_circumstance_edges": 2084,
+    "penalty_circumstance_edges": 2475,
+    "clauses_with_penalty_frames": 972,
+    "penalty_frame_nodes_detected": 1503,
+    "penalty_frame_clauses_from_nodes": 0,
+    "penalty_frame_clauses_from_clauses": 972,
+    "penalty_frame_clauses_from_edges": 968,
+    "penalty_edges_loaded": 1960,
+    "articles_by_type": {
+      "general_article": 107,
+      "crime_article": 318
+    }
+  },
+  "samples": {
+    "missing_article_type_samples": [],
+    "unknown_point_samples": [
+      {
+        "point_id": "BLHS_DIEU_3_KHOAN_1_DIEM_A",
+        "article_type": "general_article",
+        "article_no": "3",
+        "clause_no": "1",
+        "point_no": "a",
+        "clause_has_penalty": false,
+        "text": "a) Mọi hành vi phạm tội do người thực hiện phải được phát hiện kịp thời, xử lý nhanh chóng, công minh theo đúng pháp luật;"
+      },
+      {
+        "point_id": "BLHS_DIEU_3_KHOAN_1_DIEM_B",
+        "article_type": "general_article",
+        "article_no": "3",
+        "clause_no": "1",
+        "point_no": "b",
+        "clause_has_penalty": false,
+        "text": "b) Mọi người phạm tội đều bình đẳng trước pháp luật, không phân biệt giới tính, dân tộc, tín ngưỡng, tôn giáo, thành phần, địa vị xã hội;"
+      },
+      {
+        "point_id": "BLHS_DIEU_3_KHOAN_1_DIEM_C",
+        "article_type": "general_article",
+        "article_no": "3",
+        "clause_no": "1",
+        "point_no": "c",
+        "clause_has_penalty": false,
+        "text": "c) Nghiêm trị người chủ mưu, cầm đầu, chỉ huy, ngoan cố chống đối, côn đồ, tái phạm nguy hiểm, lợi dụng chức vụ, quyền hạn để phạm tội;"
+      },
+      {
+        "point_id": "BLHS_DIEU_3_KHOAN_1_DIEM_D",
+        "article_type": "general_article",
+        "article_no": "3",
+        "clause_no": "1",
+        "point_no": "d",
+        "clause_has_penalty": false,
+        "text": "d) Nghiêm trị người phạm tội dùng thủ đoạn xảo quyệt, có tổ chức, có tính chất chuyên nghiệp, cố ý gây hậu quả đặc biệt nghiêm trọng .\nKhoan hồng đối với người tự thú, đầu thú, thành khẩn khai báo, tố giác đồng phạm, lập công chuộc tội, ăn năn, hối cải, tự nguyện sửa chữa hoặc bồi thường thiệt hại gây ra;"
+      },
+      {
+        "point_id": "BLHS_DIEU_3_KHOAN_1_DIEM_Đ",
+        "article_type": "general_article",
+        "article_no": "3",
+        "clause_no": "1",
+        "point_no": "đ",
+        "clause_has_penalty": false,
+        "text": "đ) Đối với người lần đầu phạm tội ít nghiêm trọng, thì có thể áp dụng hình phạt nhẹ hơn hình phạt tù, giao họ cho cơ quan, tổ chức hoặc gia đình giám sát, giáo dục;"
+      },
+      {
+        "point_id": "BLHS_DIEU_3_KHOAN_1_DIEM_E",
+        "article_type": "general_article",
+        "article_no": "3",
+        "clause_no": "1",
+        "point_no": "e",
+        "clause_has_penalty": false,
+        "text": "e) Đối với người bị phạt tù thì buộc họ phải chấp hành hình phạt tại các cơ sở giam giữ, phải lao động, học tập để trở thành người có ích cho xã hội; nếu họ có đủ điều kiện do Bộ luật này quy định, thì có thể được xét giảm thời hạn chấp hành hình phạt, tha tù trước thời hạn có điều kiện;"
+      },
+      {
+        "point_id": "BLHS_DIEU_3_KHOAN_1_DIEM_G",
+        "article_type": "general_article",
+        "article_no": "3",
+        "clause_no": "1",
+        "point_no": "g",
+        "clause_has_penalty": false,
+        "text": "g) Người đã chấp hành xong hình phạt được tạo điều kiện làm ăn, sinh sống lương thiện, hòa nhập với cộng đồng, khi có đủ điều kiện do luật định thì được xóa án tích."
+      },
+      {
+        "point_id": "BLHS_DIEU_3_KHOAN_2_DIEM_A",
+        "article_type": "general_article",
+        "article_no": "3",
+        "clause_no": "2",
+        "point_no": "a",
+        "clause_has_penalty": false,
+        "text": "a) Mọi hành vi phạm tội do pháp nhân thương mại thực hiện phải được phát hiện kịp thời, xử lý nhanh chóng, công minh theo đúng pháp luật;"
+      },
+      {
+        "point_id": "BLHS_DIEU_3_KHOAN_2_DIEM_B",
+        "article_type": "general_article",
+        "article_no": "3",
+        "clause_no": "2",
+        "point_no": "b",
+        "clause_has_penalty": false,
+        "text": "b) Mọi pháp nhân thương mại phạm tội đều bình đẳng trước pháp luật, không phân biệt hình thức sở hữu và thành phần kinh tế;"
+      },
+      {
+        "point_id": "BLHS_DIEU_3_KHOAN_2_DIEM_C",
+        "article_type": "general_article",
+        "article_no": "3",
+        "clause_no": "2",
+        "point_no": "c",
+        "clause_has_penalty": false,
+        "text": "c) Nghiêm trị pháp nhân thương mại phạm tội dùng thủ đoạn tinh vi, có tính chất chuyên nghiệp, cố ý gây hậu quả đặc biệt nghiêm trọng;"
+      },
+      {
+        "point_id": "BLHS_DIEU_3_KHOAN_2_DIEM_D",
+        "article_type": "general_article",
+        "article_no": "3",
+        "clause_no": "2",
+        "point_no": "d",
+        "clause_has_penalty": false,
+        "text": "d) Khoan hồng đối với pháp nhân thương mại tích cực hợp tác với cơ quan tiến hành tố tụng trong quá trình giải quyết vụ án, tự nguyện sửa chữa hoặc bồi thường thiệt hại gây ra, chủ động ngăn chặn hoặc khắc phục hậu quả xảy ra ."
+      },
+      {
+        "point_id": "BLHS_DIEU_12_KHOAN_2_DIEM_A",
+        "article_type": "general_article",
+        "article_no": "12",
+        "clause_no": "2",
+        "point_no": "a",
+        "clause_has_penalty": false,
+        "text": "a) Điều 143 (tội cưỡng dâm); Điều 150 (tội mua bán người); Điều 151 (tội mua bán người dưới 16 tuổi);"
+      },
+      {
+        "point_id": "BLHS_DIEU_12_KHOAN_2_DIEM_B",
+        "article_type": "general_article",
+        "article_no": "12",
+        "clause_no": "2",
+        "point_no": "b",
+        "clause_has_penalty": false,
+        "text": "b) Điều 170 (tội cưỡng đoạt tài sản); Điều 171 (tội cướp giật tài sản); Điều 173 (tội trộm cắp tài sản); Điều 178 (tội hủy hoại hoặc cố ý làm hư hỏng tài sản);"
+      },
+      {
+        "point_id": "BLHS_DIEU_12_KHOAN_2_DIEM_C",
+        "article_type": "general_article",
+        "article_no": "12",
+        "clause_no": "2",
+        "point_no": "c",
+        "clause_has_penalty": false,
+        "text": "c) Điều 248 (tội sản xuất trái phép chất ma túy); Điều 249 (tội tàng trữ trái phép chất ma túy); Điều 250 (tội vận chuyển trái phép chất ma túy); Điều 251 (tội mua bán trái phép chất ma túy); Điều 252 (tội chiếm đoạt chất ma túy);"
+      },
+      {
+        "point_id": "BLHS_DIEU_12_KHOAN_2_DIEM_D",
+        "article_type": "general_article",
+        "article_no": "12",
+        "clause_no": "2",
+        "point_no": "d",
+        "clause_has_penalty": false,
+        "text": "d) Điều 265 (tội tổ chức đua xe trái phép); Điều 266 (tội đua xe trái phép);"
+      },
+      {
+        "point_id": "BLHS_DIEU_12_KHOAN_2_DIEM_Đ",
+        "article_type": "general_article",
+        "article_no": "12",
+        "clause_no": "2",
+        "point_no": "đ",
+        "clause_has_penalty": false,
+        "text": "đ) Điều 285 (tội sản xuất, mua bán, trao đổi hoặc tặng cho công cụ, thiết bị, phần mềm để sử dụng vào mục đích trái pháp luật); Điều 286 (tội phát tán chương trình tin học gây hại cho hoạt động của mạng máy tính, mạng viễn thông, phương tiện điện tử); Điều 287 (tội cản trở hoặc gây rối loạn hoạt động của mạng máy tính, mạng viễn thông, phương tiện điện tử); Điều 289 (tội xâm nhập trái phép vào mạng máy tính, mạng viễn thông hoặc phương tiện điện tử của người khác); Điều 290 (tội sử dụng mạng máy tính, mạng viễn thông, phương tiện điện tử thực hiện hành vi chiếm đoạt tài sản);"
+      },
+      {
+        "point_id": "BLHS_DIEU_12_KHOAN_2_DIEM_E",
+        "article_type": "general_article",
+        "article_no": "12",
+        "clause_no": "2",
+        "point_no": "e",
+        "clause_has_penalty": false,
+        "text": "e) Điều 299 (tội khủng bố); Điều 303 (tội phá hủy công trình, cơ sở, phương tiện quan trọng về an ninh quốc gia); Điều 304 (tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt vũ khí quân dụng, phương tiện kỹ thuật quân sự)."
+      },
+      {
+        "point_id": "BLHS_DIEU_14_KHOAN_2_DIEM_A",
+        "article_type": "general_article",
+        "article_no": "14",
+        "clause_no": "2",
+        "point_no": "a",
+        "clause_has_penalty": false,
+        "text": "a) Điều 108 (tội phản bội Tổ quốc); Điều 110 (tội gián điệp); Điều 111 (tội xâm phạm an ninh lãnh thổ); Điều 112 (tội bạo loạn); Điều 113 (tội khủng bố nhằm chống chính quyền nhân dân); Điều 114 (tội phá hoại cơ sở vật chất - kỹ thuật của nước Cộng hòa xã hội chủ nghĩa Việt Nam); Điều 117 (tội làm, tàng trữ, phát tán hoặc tuyên truyền thông tin, tài liệu, vật phẩm nhằm chống Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam); Điều 118 (tội phá rối an ninh); Điều 119 (tội chống phá cơ sở giam giữ); Điều 120 (tội tổ chức, cưỡng ép, xúi giục người khác trốn đi nước ngoài hoặc trốn ở lại nước ngoài nhằm chống chính quyền nhân dân); Điều 121 (tội trốn đi nước ngoài hoặc trốn ở lại nước ngoài nhằm chống chính quyền nhân dân);"
+      },
+      {
+        "point_id": "BLHS_DIEU_14_KHOAN_2_DIEM_B",
+        "article_type": "general_article",
+        "article_no": "14",
+        "clause_no": "2",
+        "point_no": "b",
+        "clause_has_penalty": false,
+        "text": "b) Điều 123 (tội giết người); Điều 134 (tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác);"
+      },
+      {
+        "point_id": "BLHS_DIEU_14_KHOAN_2_DIEM_C",
+        "article_type": "general_article",
+        "article_no": "14",
+        "clause_no": "2",
+        "point_no": "c",
+        "clause_has_penalty": false,
+        "text": "c) Điều 168 (tội cướp tài sản); Điều 169 (tội bắt cóc nhằm chiếm đoạt tài sản);"
+      },
+      {
+        "point_id": "BLHS_DIEU_14_KHOAN_2_DIEM_D",
+        "article_type": "general_article",
+        "article_no": "14",
+        "clause_no": "2",
+        "point_no": "d",
+        "clause_has_penalty": false,
+        "text": "d) Điều 299 (tội khủng bố); Điều 300 (tội tài trợ khủng bố); Điều 301 (tội bắt cóc con tin); Điều 302 (tội cướp biển); Điều 303 (tội phá hủy công trình, cơ sở, phương tiện quan trọng về an ninh quốc gia); Điều 324 (tội rửa tiền)."
+      },
+      {
+        "point_id": "BLHS_DIEU_27_KHOAN_2_DIEM_A",
+        "article_type": "general_article",
+        "article_no": "27",
+        "clause_no": "2",
+        "point_no": "a",
+        "clause_has_penalty": false,
+        "text": "a) 05 năm đối với tội phạm ít nghiêm trọng;"
+      },
+      {
+        "point_id": "BLHS_DIEU_27_KHOAN_2_DIEM_B",
+        "article_type": "general_article",
+        "article_no": "27",
+        "clause_no": "2",
+        "point_no": "b",
+        "clause_has_penalty": false,
+        "text": "b) 10 năm đối với tội phạm nghiêm trọng;"
+      },
+      {
+        "point_id": "BLHS_DIEU_27_KHOAN_2_DIEM_C",
+        "article_type": "general_article",
+        "article_no": "27",
+        "clause_no": "2",
+        "point_no": "c",
+        "clause_has_penalty": false,
+        "text": "c) 15 năm đối với tội phạm rất nghiêm trọng;"
+      },
+      {
+        "point_id": "BLHS_DIEU_27_KHOAN_2_DIEM_D",
+        "article_type": "general_article",
+        "article_no": "27",
+        "clause_no": "2",
+        "point_no": "d",
+        "clause_has_penalty": false,
+        "text": "d) 20 năm đối với tội phạm đặc biệt nghiêm trọng."
+      },
+      {
+        "point_id": "BLHS_DIEU_29_KHOAN_1_DIEM_A",
+        "article_type": "general_article",
+        "article_no": "29",
+        "clause_no": "1",
+        "point_no": "a",
+        "clause_has_penalty": false,
+        "text": "a) Khi tiến hành điều tra, truy tố hoặc xét xử, do có sự thay đổi chính sách, pháp luật làm cho hành vi phạm tội không còn nguy hiểm cho xã hội nữa;"
+      },
+      {
+        "point_id": "BLHS_DIEU_29_KHOAN_1_DIEM_B",
+        "article_type": "general_article",
+        "article_no": "29",
+        "clause_no": "1",
+        "point_no": "b",
+        "clause_has_penalty": false,
+        "text": "b) Khi có quyết định đại xá."
+      },
+      {
+        "point_id": "BLHS_DIEU_29_KHOAN_2_DIEM_A",
+        "article_type": "general_article",
+        "article_no": "29",
+        "clause_no": "2",
+        "point_no": "a",
+        "clause_has_penalty": false,
+        "text": "a) Khi tiến hành điều tra, truy tố, xét xử do chuyển biến của tình hình mà người phạm tội không còn nguy hiểm cho xã hội nữa;"
+      },
+      {
+        "point_id": "BLHS_DIEU_29_KHOAN_2_DIEM_B",
+        "article_type": "general_article",
+        "article_no": "29",
+        "clause_no": "2",
+        "point_no": "b",
+        "clause_has_penalty": false,
+        "text": "b) Khi tiến hành điều tra, truy tố, xét xử, người phạm tội mắc bệnh hiểm nghèo dẫn đến không còn khả năng gây nguy hiểm cho xã hội nữa;"
+      },
+      {
+        "point_id": "BLHS_DIEU_29_KHOAN_2_DIEM_C",
+        "article_type": "general_article",
+        "article_no": "29",
+        "clause_no": "2",
+        "point_no": "c",
+        "clause_has_penalty": false,
+        "text": "c) Người phạm tội tự thú, khai rõ sự việc, góp phần có hiệu quả vào việc phát hiện và điều tra tội phạm, cố gắng hạn chế đến mức thấp nhất hậu quả của tội phạm và lập công lớn hoặc có cống hiến đặc biệt, được Nhà nước và xã hội thừa nhận ."
+      },
+      {
+        "point_id": "BLHS_DIEU_35_KHOAN_1_DIEM_A",
+        "article_type": "general_article",
+        "article_no": "35",
+        "clause_no": "1",
+        "point_no": "a",
+        "clause_has_penalty": false,
+        "text": "a) Người phạm tội ít nghiêm trọng, phạm tội nghiêm trọng do Bộ luật này quy định;"
+      },
+      {
+        "point_id": "BLHS_DIEU_35_KHOAN_1_DIEM_B",
+        "article_type": "general_article",
+        "article_no": "35",
+        "clause_no": "1",
+        "point_no": "b",
+        "clause_has_penalty": false,
+        "text": "b) Người phạm tội rất nghiêm trọng xâm phạm trật tự quản lý kinh tế, môi trường, trật tự công cộng, an toàn công cộng và một số tội phạm khác do Bộ luật này quy định."
+      },
+      {
+        "point_id": "BLHS_DIEU_40_KHOAN_3_DIEM_A",
+        "article_type": "general_article",
+        "article_no": "40",
+        "clause_no": "3",
+        "point_no": "a",
+        "clause_has_penalty": true,
+        "text": "a) Phụ nữ có thai hoặc phụ nữ đang nuôi con dưới 36 tháng tuổi;"
+      },
+      {
+        "point_id": "BLHS_DIEU_40_KHOAN_3_DIEM_B",
+        "article_type": "general_article",
+        "article_no": "40",
+        "clause_no": "3",
+        "point_no": "b",
+        "clause_has_penalty": true,
+        "text": "b) Người đủ 75 tuổi trở lên;"
+      },
+      {
+        "point_id": "BLHS_DIEU_40_KHOAN_3_DIEM_C",
+        "article_type": "general_article",
+        "article_no": "40",
+        "clause_no": "3",
+        "point_no": "c",
+        "clause_has_penalty": true,
+        "text": "c) Người bị kết án tử hình về tội tham ô tài sản, tội nhận hối lộ mà sau khi bị kết án đã chủ động nộp lại ít nhất ba phần tư tài sản tham ô, nhận hối lộ và hợp tác tích cực với cơ quan chức năng trong việc phát hiện, điều tra, xử lý tội phạm hoặc lập công lớn."
+      },
+      {
+        "point_id": "BLHS_DIEU_44_KHOAN_1_DIEM_A",
+        "article_type": "general_article",
+        "article_no": "44",
+        "clause_no": "1",
+        "point_no": "a",
+        "clause_has_penalty": false,
+        "text": "a) Quyền ứng cử đại biểu cơ quan quyền lực Nhà nước;"
+      },
+      {
+        "point_id": "BLHS_DIEU_44_KHOAN_1_DIEM_B",
+        "article_type": "general_article",
+        "article_no": "44",
+        "clause_no": "1",
+        "point_no": "b",
+        "clause_has_penalty": false,
+        "text": "b) Quyền làm việc trong các cơ quan nhà nước và quyền phục vụ trong lực lượng vũ trang nhân dân."
+      },
+      {
+        "point_id": "BLHS_DIEU_46_KHOAN_1_DIEM_A",
+        "article_type": "general_article",
+        "article_no": "46",
+        "clause_no": "1",
+        "point_no": "a",
+        "clause_has_penalty": false,
+        "text": "a) Tịch thu vật, tiền trực tiếp liên quan đến tội phạm;"
+      },
+      {
+        "point_id": "BLHS_DIEU_46_KHOAN_1_DIEM_B",
+        "article_type": "general_article",
+        "article_no": "46",
+        "clause_no": "1",
+        "point_no": "b",
+        "clause_has_penalty": false,
+        "text": "b) Trả lại tài sản, sửa chữa hoặc bồi thường thiệt hại; buộc công khai xin lỗi;"
+      },
+      {
+        "point_id": "BLHS_DIEU_46_KHOAN_1_DIEM_C",
+        "article_type": "general_article",
+        "article_no": "46",
+        "clause_no": "1",
+        "point_no": "c",
+        "clause_has_penalty": false,
+        "text": "c) Bắt buộc chữa bệnh."
+      },
+      {
+        "point_id": "BLHS_DIEU_46_KHOAN_2_DIEM_A",
+        "article_type": "general_article",
+        "article_no": "46",
+        "clause_no": "2",
+        "point_no": "a",
+        "clause_has_penalty": false,
+        "text": "a) Tịch thu vật, tiền trực tiếp liên quan đến tội phạm;"
+      },
+      {
+        "point_id": "BLHS_DIEU_46_KHOAN_2_DIEM_B",
+        "article_type": "general_article",
+        "article_no": "46",
+        "clause_no": "2",
+        "point_no": "b",
+        "clause_has_penalty": false,
+        "text": "b) Trả lại tài sản, sửa chữa hoặc bồi thường thiệt hại; buộc công khai xin lỗi;"
+      },
+      {
+        "point_id": "BLHS_DIEU_46_KHOAN_2_DIEM_C",
+        "article_type": "general_article",
+        "article_no": "46",
+        "clause_no": "2",
+        "point_no": "c",
+        "clause_has_penalty": false,
+        "text": "c) Khôi phục lại tình trạng ban đầu;"
+      },
+      {
+        "point_id": "BLHS_DIEU_46_KHOAN_2_DIEM_D",
+        "article_type": "general_article",
+        "article_no": "46",
+        "clause_no": "2",
+        "point_no": "d",
+        "clause_has_penalty": false,
+        "text": "d) Thực hiện một số biện pháp nhằm khắc phục, ngăn chặn hậu quả tiếp tục xảy ra."
+      },
+      {
+        "point_id": "BLHS_DIEU_47_KHOAN_1_DIEM_A",
+        "article_type": "general_article",
+        "article_no": "47",
+        "clause_no": "1",
+        "point_no": "a",
+        "clause_has_penalty": false,
+        "text": "a) Công cụ, phương tiện dùng vào việc phạm tội;"
+      },
+      {
+        "point_id": "BLHS_DIEU_47_KHOAN_1_DIEM_B",
+        "article_type": "general_article",
+        "article_no": "47",
+        "clause_no": "1",
+        "point_no": "b",
+        "clause_has_penalty": false,
+        "text": "b) Vật hoặc tiền do phạm tội hoặc do mua bán, đổi chác những thứ ấy mà có; khoản thu lợi bất chính từ việc phạm tội;"
+      },
+      {
+        "point_id": "BLHS_DIEU_47_KHOAN_1_DIEM_C",
+        "article_type": "general_article",
+        "article_no": "47",
+        "clause_no": "1",
+        "point_no": "c",
+        "clause_has_penalty": false,
+        "text": "c) Vật thuộc loại Nhà nước cấm lưu hành ."
+      },
+      {
+        "point_id": "BLHS_DIEU_53_KHOAN_2_DIEM_A",
+        "article_type": "general_article",
+        "article_no": "53",
+        "clause_no": "2",
+        "point_no": "a",
+        "clause_has_penalty": false,
+        "text": "a) Đã bị kết án về tội phạm rất nghiêm trọng, tội phạm đặc biệt nghiêm trọng do cố ý, chưa được xóa án tích mà lại thực hiện hành vi phạm tội về tội phạm rất nghiêm trọng, tội phạm đặc biệt nghiêm trọng do cố ý;"
+      },
+      {
+        "point_id": "BLHS_DIEU_53_KHOAN_2_DIEM_B",
+        "article_type": "general_article",
+        "article_no": "53",
+        "clause_no": "2",
+        "point_no": "b",
+        "clause_has_penalty": false,
+        "text": "b) Đã tái phạm, chưa được xóa án tích mà lại thực hiện hành vi phạm tội do cố ý."
+      },
+      {
+        "point_id": "BLHS_DIEU_55_KHOAN_1_DIEM_A",
+        "article_type": "general_article",
+        "article_no": "55",
+        "clause_no": "1",
+        "point_no": "a",
+        "clause_has_penalty": true,
+        "text": "a) Nếu các hình phạt đã tuyên cùng là cải tạo không giam giữ hoặc cùng là tù có thời hạn, thì các hình phạt đó được cộng lại thành hình phạt chung; hình phạt chung không được vượt quá 03 năm đối với hình phạt cải tạo không giam giữ, 30 năm đối với hình phạt tù có thời hạn;"
+      }
+    ],
+    "qualifying_without_penalty_frame_ids": [],
+    "penalty_frame_index_samples": [
+      {
+        "clause_key": [
+          "9",
+          "4"
+        ],
+        "penalty_frame_ids": [
+          "penalty_675983bf4c6f06a8",
+          "penalty_d8f51077fbd1cb7b"
+        ]
+      },
+      {
+        "clause_key": [
+          "40",
+          "1"
+        ],
+        "penalty_frame_ids": [
+          "penalty_b6ca14103d9d94e3"
+        ]
+      },
+      {
+        "clause_key": [
+          "40",
+          "2"
+        ],
+        "penalty_frame_ids": [
+          "penalty_8bdaa6a3e8c3eaba"
+        ]
+      },
+      {
+        "clause_key": [
+          "40",
+          "3"
+        ],
+        "penalty_frame_ids": [
+          "penalty_a7483f1ca062d527",
+          "penalty_7f744308cb6017bc"
+        ]
+      },
+      {
+        "clause_key": [
+          "40",
+          "4"
+        ],
+        "penalty_frame_ids": [
+          "penalty_21456f06665d13c0",
+          "penalty_271a5285a43168c2",
+          "penalty_f421b58199aa53be"
+        ]
+      },
+      {
+        "clause_key": [
+          "55",
+          "1"
+        ],
+        "penalty_frame_ids": [
+          "penalty_df7ef5794aebc7f4",
+          "penalty_6a987a4d4191c0d8",
+          "penalty_325cbbb26c061d9a",
+          "penalty_b944a6afedb85bc1"
+        ]
+      },
+      {
+        "clause_key": [
+          "57",
+          "3"
+        ],
+        "penalty_frame_ids": [
+          "penalty_f549bf7f27b590c8",
+          "penalty_0252b450e22dec3c"
+        ]
+      },
+      {
+        "clause_key": [
+          "60",
+          "2"
+        ],
+        "penalty_frame_ids": [
+          "penalty_da5343ea95d2654b",
+          "penalty_3e3ac299e292834e"
+        ]
+      },
+      {
+        "clause_key": [
+          "63",
+          "1"
+        ],
+        "penalty_frame_ids": [
+          "penalty_adcf59cd6b94ac87",
+          "penalty_60e55d610cf64b33"
+        ]
+      },
+      {
+        "clause_key": [
+          "63",
+          "2"
+        ],
+        "penalty_frame_ids": [
+          "penalty_fa7b5b9dbd447cc2"
+        ]
+      },
+      {
+        "clause_key": [
+          "63",
+          "3"
+        ],
+        "penalty_frame_ids": [
+          "penalty_9c0d523e6a33908b"
+        ]
+      },
+      {
+        "clause_key": [
+          "63",
+          "5"
+        ],
+        "penalty_frame_ids": [
+          "penalty_f0442ad51c4d7ea8"
+        ]
+      },
+      {
+        "clause_key": [
+          "63",
+          "6"
+        ],
+        "penalty_frame_ids": [
+          "penalty_88df9b9a46cf8fb4",
+          "penalty_f41b2bb7c0871bc0"
+        ]
+      },
+      {
+        "clause_key": [
+          "66",
+          "1"
+        ],
+        "penalty_frame_ids": [
+          "penalty_0bd6c3646de8c417",
+          "penalty_b081a09d6931d5aa"
+        ]
+      },
+      {
+        "clause_key": [
+          "66",
+          "2"
+        ],
+        "penalty_frame_ids": [
+          "penalty_bbb9f8a0335763d4"
+        ]
+      },
+      {
+        "clause_key": [
+          "70",
+          "2"
+        ],
+        "penalty_frame_ids": [
+          "penalty_599f0e45fc2fceba",
+          "penalty_245c9885ae7fa425"
+        ]
+      },
+      {
+        "clause_key": [
+          "71",
+          "2"
+        ],
+        "penalty_frame_ids": [
+          "penalty_6f73b168a6cfc05e",
+          "penalty_897ca054fb2ffae4"
+        ]
+      },
+      {
+        "clause_key": [
+          "78",
+          "2"
+        ],
+        "penalty_frame_ids": [
+          "penalty_f636a0704c3ca1c4"
+        ]
+      },
+      {
+        "clause_key": [
+          "79",
+          "1"
+        ],
+        "penalty_frame_ids": [
+          "penalty_f4eb1f05bce636f8"
+        ]
+      },
+      {
+        "clause_key": [
+          "79",
+          "2"
+        ],
+        "penalty_frame_ids": [
+          "penalty_92e636eff8845386"
+        ]
+      }
+    ]
+  },
+  "validation": {
+    "valid": true,
+    "error_count": 0,
+    "warning_count": 0,
+    "errors": [],
+    "warnings": []
+  }
+}

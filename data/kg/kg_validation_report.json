@@ -1,0 +1,121 @@
+{
+  "status": "done",
+  "base_dir": "data\\processed",
+  "input_dirs": {
+    "structure_dir": "data\\processed\\structure",
+    "detail_dir": "data\\processed\\detail",
+    "crime_dir": "data\\processed\\detail\\crime",
+    "penalty_dir": "data\\processed\\detail\\penalty",
+    "circumstance_dir": "data\\processed\\detail\\circumstance"
+  },
+  "output_files": {
+    "kg_nodes": "data\\kg\\kg_nodes.jsonl",
+    "kg_edges": "data\\kg\\kg_edges.jsonl",
+    "kg_validation_report": "data\\kg\\kg_validation_report.json"
+  },
+  "load_stats": {
+    "structure_nodes": {
+      "LegalCode_nodes": 1,
+      "Part_nodes": 3,
+      "Chapter_nodes": 26,
+      "Section_nodes": 16
+    },
+    "legal_unit_nodes": {
+      "LawArticle_nodes": 425,
+      "Clause_nodes": 1392,
+      "Point_nodes": 2920
+    },
+    "crime_nodes": {
+      "Crime_nodes": 318
+    },
+    "penalty_nodes": {
+      "PenaltyFrame_nodes": 1489,
+      "AdditionalPenalty_nodes": 447,
+      "PenaltyType_nodes": 24
+    },
+    "circumstance_nodes": {
+      "SentencingCircumstance_nodes": 37,
+      "QualifyingCircumstance_nodes": 2047
+    },
+    "structure_edges": {
+      "HAS_PART_edges": 3,
+      "HAS_CHAPTER_edges": 26,
+      "HAS_SECTION_edges": 16,
+      "HAS_ARTICLE_edges": 425,
+      "HAS_CLAUSE_edges": 1392,
+      "HAS_POINT_edges": 2920
+    },
+    "edges::data\\processed\\detail\\crime\\crime_edges.jsonl": {
+      "DEFINED_IN_edges": 318,
+      "BELONGS_TO_CHAPTER_edges": 318
+    },
+    "edges::data\\processed\\detail\\penalty\\penalty_edges.jsonl": {
+      "HAS_PENALTY_FRAME_edges": 1489,
+      "HAS_ADDITIONAL_PENALTY_edges": 447,
+      "DEFINES_PENALTY_TYPE_edges": 24
+    },
+    "edges::data\\processed\\detail\\circumstance\\circumstance_edges.jsonl": {
+      "DESCRIBES_CIRCUMSTANCE_edges": 2084
+    },
+    "edges::data\\processed\\detail\\circumstance\\clause_circumstance_edges.jsonl": {
+      "HAS_SENTENCING_CIRCUMSTANCE_edges": 37,
+      "HAS_QUALIFYING_CIRCUMSTANCE_edges": 2047
+    },
+    "edges::data\\processed\\detail\\circumstance\\penalty_circumstance_edges.jsonl": {
+      "APPLIES_WHEN_edges": 2475
+    }
+  },
+  "dedupe": {
+    "nodes": {
+      "duplicate_node_records_removed": 0,
+      "node_type_conflicts": [],
+      "node_type_conflict_count": 0
+    },
+    "edges": {
+      "duplicate_edge_records_removed": 0
+    }
+  },
+  "validation": {
+    "valid": true,
+    "error_count": 0,
+    "warning_count": 0,
+    "errors": [],
+    "warnings": [],
+    "counts": {
+      "total_nodes": 9145,
+      "total_edges": 14021,
+      "nodes_by_type": {
+        "LegalCode": 1,
+        "Part": 3,
+        "Chapter": 26,
+        "Section": 16,
+        "LawArticle": 425,
+        "Clause": 1392,
+        "Point": 2920,
+        "Crime": 318,
+        "PenaltyFrame": 1489,
+        "AdditionalPenalty": 447,
+        "PenaltyType": 24,
+        "SentencingCircumstance": 37,
+        "QualifyingCircumstance": 2047
+      },
+      "edges_by_relation": {
+        "HAS_PART": 3,
+        "HAS_CHAPTER": 26,
+        "HAS_SECTION": 16,
+        "HAS_ARTICLE": 425,
+        "HAS_CLAUSE": 1392,
+        "HAS_POINT": 2920,
+        "DEFINED_IN": 318,
+        "BELONGS_TO_CHAPTER": 318,
+        "HAS_PENALTY_FRAME": 1489,
+        "HAS_ADDITIONAL_PENALTY": 447,
+        "DEFINES_PENALTY_TYPE": 24,
+        "DESCRIBES_CIRCUMSTANCE": 2084,
+        "HAS_SENTENCING_CIRCUMSTANCE": 37,
+        "HAS_QUALIFYING_CIRCUMSTANCE": 2047,
+        "APPLIES_WHEN": 2475
+      }
+    }
+  }
+}

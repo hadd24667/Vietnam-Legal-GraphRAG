@@ -1,0 +1,358 @@
+ontology_version: "1.0"
+domain: "Vietnamese Criminal Law GraphRAG"
+language: "vi"
+schema_language: "en"
+
+node_types:
+  LegalCode:
+    id_field: code_id
+    properties:
+      - code_id
+      - title
+      - version
+      - jurisdiction
+      - language
+
+  Part:
+    id_field: part_id
+    properties:
+      - part_id
+      - part_no
+      - title
+
+  Chapter:
+    id_field: chapter_id
+    properties:
+      - chapter_id
+      - chapter_no
+      - title
+      - parent_part_id
+
+  Section:
+    id_field: section_id
+    properties:
+      - section_id
+      - section_no
+      - title
+      - parent_chapter_id
+
+  Subsection:
+    id_field: subsection_id
+    properties:
+      - subsection_id
+      - subsection_no
+      - title
+      - parent_section_id
+
+  LawArticle:
+    id_field: article_id
+    properties:
+      - article_id
+      - article_no
+      - title
+      - full_title
+      - article_type
+      - chapter_no
+      - chapter_title
+      - section_no
+      - section_title
+      - subsection_no
+      - subsection_title
+      - citation_label
+
+  Clause:
+    id_field: clause_id
+    properties:
+      - clause_id
+      - article_id
+      - article_no
+      - clause_no
+      - text
+      - clause_role
+      - citation_label
+
+  Point:
+    id_field: point_id
+    properties:
+      - point_id
+      - article_id
+      - clause_id
+      - article_no
+      - clause_no
+      - point_no
+      - text
+      - point_role
+      - citation_label
+
+  Crime:
+    id_field: crime_id
+    properties:
+      - crime_id
+      - name
+      - article_id
+      - article_no
+      - chapter_no
+      - chapter_title
+      - legal_subject
+      - source
+
+  PenaltyType:
+    id_field: penalty_type_id
+    properties:
+      - penalty_type_id
+      - penalty_type
+      - penalty_label
+      - penalty_group
+      - applies_to
+      - defined_in_article_no
+      - defined_in_source_id
+
+  PenaltyFrame:
+    id_field: penalty_id
+    properties:
+      - penalty_id
+      - penalty_type
+      - penalty_label
+      - penalty_text
+      - penalty_min
+      - penalty_max
+      - penalty_min_value
+      - penalty_min_unit
+      - penalty_max_value
+      - penalty_max_unit
+      - money_min_value
+      - money_max_value
+      - is_primary
+      - article_no
+      - clause_no
+      - source_level
+      - confidence
+
+  AdditionalPenalty:
+    id_field: penalty_id
+    properties:
+      - penalty_id
+      - penalty_type
+      - penalty_label
+      - penalty_text
+      - penalty_min
+      - penalty_max
+      - penalty_min_value
+      - penalty_min_unit
+      - penalty_max_value
+      - penalty_max_unit
+      - money_min_value
+      - money_max_value
+      - is_additional
+      - article_no
+      - clause_no
+      - source_level
+      - confidence
+
+  QualifyingCircumstance:
+    id_field: circumstance_id
+    properties:
+      - circumstance_id
+      - canonical_name
+      - normalized_text
+      - article_no
+      - clause_no
+      - point_no
+      - source_point_id
+      - citation_label
+
+  SentencingCircumstance:
+    id_field: circumstance_id
+    properties:
+      - circumstance_id
+      - canonical_name
+      - normalized_text
+      - circumstance_type
+      - article_no
+      - clause_no
+      - point_no
+      - source_point_id
+      - citation_label
+
+  Condition:
+    id_field: condition_id
+    properties:
+      - condition_id
+      - text
+      - normalized_text
+      - condition_type
+      - source_id
+      - citation_label
+
+  LegalRule:
+    id_field: rule_id
+    properties:
+      - rule_id
+      - rule_type
+      - text
+      - article_no
+      - clause_no
+      - citation_label
+
+  JudicialMeasure:
+    id_field: measure_id
+    properties:
+      - measure_id
+      - measure_type
+      - text
+      - source_id
+      - citation_label
+
+  LegalSubject:
+    id_field: subject_id
+    properties:
+      - subject_id
+      - subject_type
+      - label
+
+  Chunk:
+    id_field: chunk_id
+    properties:
+      - chunk_id
+      - chunk_type
+      - text
+      - source_id
+      - article_no
+      - clause_no
+      - point_no
+      - citation_label
+
+relation_types:
+  HAS_PART:
+    from: LegalCode
+    to: Part
+
+  HAS_CHAPTER:
+    from: [LegalCode, Part]
+    to: Chapter
+
+  HAS_SECTION:
+    from: Chapter
+    to: Section
+
+  HAS_SUBSECTION:
+    from: Section
+    to: Subsection
+
+  HAS_ARTICLE:
+    from: [Chapter, Section, Subsection]
+    to: LawArticle
+
+  HAS_CLAUSE:
+    from: LawArticle
+    to: Clause
+
+  HAS_POINT:
+    from: Clause
+    to: Point
+
+  DEFINED_IN:
+    from: Crime
+    to: LawArticle
+
+  BELONGS_TO_CHAPTER:
+    from: Crime
+    to: Chapter
+
+  APPLIES_TO:
+    from: [Crime, LawArticle, PenaltyType, PenaltyFrame, AdditionalPenalty]
+    to: LegalSubject
+
+  DEFINES_PENALTY_TYPE:
+    from: [Clause, Point]
+    to: PenaltyType
+
+  HAS_PENALTY_FRAME:
+    from: Clause
+    to: PenaltyFrame
+
+  HAS_ADDITIONAL_PENALTY:
+    from: Clause
+    to: AdditionalPenalty
+
+  HAS_PENALTY_TYPE:
+    from: [PenaltyFrame, AdditionalPenalty]
+    to: PenaltyType
+
+  DESCRIBES_CIRCUMSTANCE:
+    from: Point
+    to: [QualifyingCircumstance, SentencingCircumstance]
+
+  HAS_QUALIFYING_CIRCUMSTANCE:
+    from: Clause
+    to: QualifyingCircumstance
+
+  HAS_SENTENCING_CIRCUMSTANCE:
+    from: Clause
+    to: SentencingCircumstance
+
+  APPLIES_WHEN:
+    from: PenaltyFrame
+    to: QualifyingCircumstance
+
+  AFFECTS_SENTENCING:
+    from: SentencingCircumstance
+    to: PenaltyFrame
+
+  DESCRIBES_CONDITION:
+    from: Point
+    to: Condition
+
+  DEFINES_LEGAL_RULE:
+    from: Clause
+    to: LegalRule
+
+  HAS_CONDITION:
+    from: LegalRule
+    to: Condition
+
+  DEFINES_JUDICIAL_MEASURE:
+    from: [Clause, Point]
+    to: JudicialMeasure
+
+  REPRESENTS:
+    from: Chunk
+    to: [LawArticle, Clause, Point]
+
+  MENTIONS:
+    from: Chunk
+    to:
+      - Crime
+      - PenaltyType
+      - PenaltyFrame
+      - AdditionalPenalty
+      - QualifyingCircumstance
+      - SentencingCircumstance
+      - Condition
+      - LegalRule
+      - JudicialMeasure
+
+constraints:
+  - name: point_penalty_frame_forbidden
+    rule: "Point outside Article 32, 33, 98 must not create PenaltyFrame."
+
+  - name: penalty_type_catalog_only
+    rule: "PenaltyType should be defined only from catalog articles or manually curated legal ontology."
+
+  - name: crime_article_penalty_from_clause
+    rule: "PenaltyFrame must be extracted from Clause, not from crime-article Point."
+
+  - name: point_qualifying_circumstance_inherits_clause_penalty
+    rule: "Crime-article Point links to QualifyingCircumstance; QualifyingCircumstance reaches PenaltyFrame through parent Clause."
+
+  - name: qualifying_circumstance_applies_to_penalty_frame
+    rule: "PenaltyFrame APPLIES_WHEN only links to QualifyingCircumstance, not directly to Point."
+
+  - name: sentencing_circumstance_affects_sentencing
+    rule: "SentencingCircumstance affects sentencing decision within or around a penalty frame but does not create a new PenaltyFrame."
+
+  - name: sentencing_circumstance_articles
+    rule: "SentencingCircumstance should primarily be extracted from general sentencing articles such as Article 51 and Article 52."
+
+  - name: judicial_measure_not_penalty
+    rule: "JudicialMeasure must not be merged into AdditionalPenalty."

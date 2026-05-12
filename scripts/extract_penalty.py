@@ -853,9 +853,14 @@ def review_reason(record: Dict[str, Any], source_level: str) -> str:
 
 def build_penalty_node(penalty: Penalty) -> Dict[str, Any]:
     data = asdict(penalty)
+    is_catalog_type = data["penalty_node_kind"] == "catalog_type"
+
     return {
         "penalty_id": data["penalty_id"],
+        "penalty_type_id": data["penalty_id"] if is_catalog_type else None,
         "penalty_node_kind": data["penalty_node_kind"],
+        "is_canonical": is_catalog_type,
+
         "penalty_type": data["penalty_type"],
         "penalty_label": data["penalty_label"],
         "penalty_text": data["penalty_text"],

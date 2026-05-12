@@ -653,6 +653,76 @@ def convert_existing_edges(path: Path, node_type_by_id: Dict[str, str], required
     return edges, dict(stats)
 
 
+def build_penalty_type_edges_from_nodes(nodes: List[Dict[str, Any]]) -> Tuple[List[Dict[str, Any]], Dict[str, Any]]:
+    """
+    Build semantic edges:
+      PenaltyFrame      -[:HAS_PENALTY_TYPE]-> PenaltyType
+      AdditionalPenalty -[:HAS_PENALTY_TYPE]-> PenaltyType
+
+    Matching rule:
+      source.properties.penalty_type == target.properties.penalty_type
+
+    Only one canonical PenaltyType per penalty_type should exist after extract_penalty.py fix.
+    """
+    edges: List[Dict[str, Any]] = []
+    stats = Counter()
+
+    penalty_type_id_by_type: Dict[str, str] = {}
+
+    for node in nodes:
+        node_type = as_str(node.get("node_type"))
+        if node_type != "PenaltyType":
+            continue
+
+        props = node.get("properties") or {}
+        penalty_type = as_str(props.get("penalty_type"))
+        node_id = as_str(node.get("id"))
+
+        if not penalty_type or not node_id:
+            continue
+
+        # Keep first canonical node for each penalty_type.
+        if penalty_type not in penalty_type_id_by_type:
+            penalty_type_id_by_type[penalty_type] = node_id
+
+    for node in nodes:
+        source_type = as_str(node.get("node_type"))
+        if source_type not in {"PenaltyFrame", "AdditionalPenalty"}:
+            continue
+
+        props = node.get("properties") or {}
+        penalty_type = as_str(props.get("penalty_type"))
+        source_id = as_str(node.get("id"))
+
+        if not penalty_type or not source_id:
+            stats["missing_penalty_type_on_source"] += 1
+            continue
+
+        target_id = penalty_type_id_by_type.get(penalty_type)
+        if not target_id:
+            stats["missing_catalog_penalty_type"] += 1
+            continue
+
+        edges.append(
+            make_edge(
+                source_id=source_id,
+                source_type=source_type,
+                relation="HAS_PENALTY_TYPE",
+                target_id=target_id,
+                target_type="PenaltyType",
+                properties={
+                    "penalty_type": penalty_type,
+                    "extraction_source": "generated_from_penalty_type_property",
+                },
+                source_file="generated",
+            )
+        )
+        stats["HAS_PENALTY_TYPE_edges"] += 1
+
+    stats["canonical_penalty_types"] = len(penalty_type_id_by_type)
+    return edges, dict(stats)
+
+
 # ============================================================
 # DEDUPE / VALIDATION
 # ============================================================
@@ -853,6 +923,10 @@ def build_full_kg(
         edges, stats = convert_existing_edges(edge_path, node_type_by_id, required=True)
         all_edges.extend(edges)
         load_stats[f"edges::{edge_path}"] = stats
+
+    penalty_type_edges, penalty_type_edge_stats = build_penalty_type_edges_from_nodes(all_nodes)
+    all_edges.extend(penalty_type_edges)
+    load_stats["generated_penalty_type_edges"] = penalty_type_edge_stats
 
     all_edges, edge_dedupe_report = dedupe_edges(all_edges)
     validation = validate_kg(all_nodes, all_edges)

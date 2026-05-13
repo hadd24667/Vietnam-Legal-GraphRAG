@@ -6133,5 +6133,20 @@
       "article_no_from_crime_part",
       "has_penalty_terms"
     ]
+  },
+  "BLHS_DIEU_188": {
+    "article_type": "crime_article",
+    "classification_confidence": "high",
+    "classification_source": "rule",
+    "classification_reason": "title_starts_with_toi, inside_crime_group, has_nguoi_nao_bi_phat_pattern, article_no_from_crime_part, has_penalty_terms",
+    "crime_score": 24,
+    "general_score": 0,
+    "rule_reasons": [
+      "title_starts_with_toi",
+      "inside_crime_group",
+      "has_nguoi_nao_bi_phat_pattern",
+      "article_no_from_crime_part",
+      "has_penalty_terms"
+    ]
   }
 }

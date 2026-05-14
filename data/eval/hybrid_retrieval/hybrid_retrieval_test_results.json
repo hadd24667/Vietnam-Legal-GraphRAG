@@ -1,0 +1,48 @@
+[
+  {
+    "sample": {
+      "id": "Q01",
+      "query": "Trộm cắp tài sản bị phạt bao nhiêu năm?",
+      "intent": "penalty_lookup",
+      "expected_hint": "Điều 173, các khoản hình phạt chính"
+    },
+    "result": {
+      "returncode": 2,
+      "stdout": "",
+      "stderr": "usage: hybrid_retrieve_blhs.py [-h] --query QUERY [--chunks CHUNKS]\n                               [--bm25-index BM25_INDEX]\n                               [--bm25-mapping BM25_MAPPING]\n                               [--faiss-index FAISS_INDEX]\n                               [--faiss-mapping FAISS_MAPPING] [--model MODEL]\n                               [--device DEVICE]\n                               [--max-seq-length MAX_SEQ_LENGTH]\n                               [--bm25-top-n BM25_TOP_N]\n                               [--dense-top-n DENSE_TOP_N] [--rrf-k RRF_K]\n                               [--bm25-weight BM25_WEIGHT]\n                               [--dense-weight DENSE_WEIGHT]\n                               [--final-top-k FINAL_TOP_K]\n                               [--show-intermediate]\n                               [--output-json OUTPUT_JSON]\nhybrid_retrieve_blhs.py: error: unrecognized arguments: --top-k 10",
+      "parsed_json": null,
+      "cmd": [
+        "C:\\Users\\hadd\\miniconda3\\envs\\vku-graphrag-py310\\python.exe",
+        "scripts\\retrieval\\hybrid_retrieve_blhs.py",
+        "--query",
+        "Trộm cắp tài sản bị phạt bao nhiêu năm?",
+        "--top-k",
+        "10"
+      ]
+    },
+    "top_chunks": []
+  },
+  {
+    "sample": {
+      "id": "Q02",
+      "query": "Trộm cắp có tổ chức thì bị xử lý thế nào?",
+      "intent": "qualified_penalty_lookup",
+      "expected_hint": "Điểm a khoản 2 Điều 173, phạt tù 02 đến 07 năm"
+    },
+    "result": {
+      "returncode": 2,
+      "stdout": "",
+      "stderr": "usage: hybrid_retrieve_blhs.py [-h] --query QUERY [--chunks CHUNKS]\n                               [--bm25-index BM25_INDEX]\n                               [--bm25-mapping BM25_MAPPING]\n                               [--faiss-index FAISS_INDEX]\n                               [--faiss-mapping FAISS_MAPPING] [--model MODEL]\n                               [--device DEVICE]\n                               [--max-seq-length MAX_SEQ_LENGTH]\n                               [--bm25-top-n BM25_TOP_N]\n                               [--dense-top-n DENSE_TOP_N] [--rrf-k RRF_K]\n                               [--bm25-weight BM25_WEIGHT]\n                               [--dense-weight DENSE_WEIGHT]\n                               [--final-top-k FINAL_TOP_K]\n                               [--show-intermediate]\n                               [--output-json OUTPUT_JSON]\nhybrid_retrieve_blhs.py: error: unrecognized arguments: --top-k 10",
+      "parsed_json": null,
+      "cmd": [
+        "C:\\Users\\hadd\\miniconda3\\envs\\vku-graphrag-py310\\python.exe",
+        "scripts\\retrieval\\hybrid_retrieve_blhs.py",
+        "--query",
+        "Trộm cắp có tổ chức thì bị xử lý thế nào?",
+        "--top-k",
+        "10"
+      ]
+    },
+    "top_chunks": []
+  }
+]

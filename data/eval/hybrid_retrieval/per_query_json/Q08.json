@@ -1,0 +1,274 @@
+{
+  "query": "Người dưới 18 tuổi phạm tội có được giảm nhẹ hình phạt không?",
+  "config": {
+    "bm25_top_n": 20,
+    "dense_top_n": 20,
+    "rrf_k": 60,
+    "bm25_weight": 1.0,
+    "dense_weight": 1.0,
+    "final_top_k": 10,
+    "model_name": "BAAI/bge-m3"
+  },
+  "results": [
+    {
+      "rank": 1,
+      "chunk_id": "CHUNK_BLHS_105_ARTICLE",
+      "rrf_score": 0.03252247,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 2,
+        "dense": 1
+      },
+      "raw_scores": {
+        "bm25": 28.95306396484375,
+        "dense": 0.7073583602905273
+      },
+      "chunk_type": "article",
+      "source_id": "BLHS_DIEU_105",
+      "represents_type": "LawArticle",
+      "article_no": "105",
+      "clause_no": null,
+      "point_no": null,
+      "title": "Điều 105. Giảm mức hình phạt đã tuyên",
+      "citation_label": "Điều 105 Bộ luật Hình sự 2015",
+      "text_preview": "Điều 105. Giảm mức hình phạt đã tuyên Khoản 1 Điều 105. 1. Người dưới 18 tuổi phạm tội bị phạt cải tạo không giam giữ hoặc phạt tù, nếu có tiến bộ và đã chấp hành được một phần tư thời hạn, thì được Tòa án xét giảm; riêng đối với hình phạt tù, mỗi lần có thể giảm đến 04 năm nhưng"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "CHUNK_BLHS_91_CLAUSE_6",
+      "rrf_score": 0.03154496,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 1,
+        "dense": 6
+      },
+      "raw_scores": {
+        "bm25": 29.832609176635742,
+        "dense": 0.6737228631973267
+      },
+      "chunk_type": "clause",
+      "source_id": "BLHS_DIEU_91_KHOAN_6",
+      "represents_type": "Clause",
+      "article_no": "91",
+      "clause_no": "6",
+      "point_no": null,
+      "title": "Khoản 6 Điều 91",
+      "citation_label": "Khoản 6 Điều 91 Bộ luật Hình sự 2015",
+      "text_preview": "Khoản 6 Điều 91. 6. Tòa án chỉ áp dụng hình phạt tù có thời hạn đối với người dưới 18 tuổi phạm tội khi xét thấy các hình phạt và biện pháp giáo dục khác không có tác dụng răn đe, phòng ngừa. Khi xử phạt tù có thời hạn, Tòa án cho người dưới 18 tuổi phạm tội được hưởng mức án nhẹ"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "CHUNK_BLHS_91_ARTICLE",
+      "rrf_score": 0.03128055,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 6,
+        "dense": 2
+      },
+      "raw_scores": {
+        "bm25": 25.896284103393555,
+        "dense": 0.706786036491394
+      },
+      "chunk_type": "article",
+      "source_id": "BLHS_DIEU_91",
+      "represents_type": "LawArticle",
+      "article_no": "91",
+      "clause_no": null,
+      "point_no": null,
+      "title": "Điều 91. Nguyên tắc xử lý đối với người dưới 18 tuổi phạm tội",
+      "citation_label": "Điều 91 Bộ luật Hình sự 2015",
+      "text_preview": "Điều 91. Nguyên tắc xử lý đối với người dưới 18 tuổi phạm tội Khoản 1 Điều 91. 1. Việc xử lý người dưới 18 tuổi phạm tội phải bảo đảm lợi ích tốt nhất của người dưới 18 tuổi và chủ yếu nhằm mục đích giáo dục, giúp đỡ họ sửa chữa sai lầm, phát triển lành mạnh, trở thành công dân c"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "CHUNK_BLHS_98_ARTICLE",
+      "rrf_score": 0.02932363,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 13,
+        "dense": 4
+      },
+      "raw_scores": {
+        "bm25": 24.651538848876953,
+        "dense": 0.687711238861084
+      },
+      "chunk_type": "article",
+      "source_id": "BLHS_DIEU_98",
+      "represents_type": "LawArticle",
+      "article_no": "98",
+      "clause_no": null,
+      "point_no": null,
+      "title": "Điều 98. Các hình phạt được áp dụng đối với người dưới 18 tuổi phạm tội",
+      "citation_label": "Điều 98 Bộ luật Hình sự 2015",
+      "text_preview": "Điều 98. Các hình phạt được áp dụng đối với người dưới 18 tuổi phạm tội Khoản 1 Điều 98. 1. Cảnh cáo. Khoản 2 Điều 98. 2. Phạt tiền. Khoản 3 Điều 98. 3. Cải tạo không giam giữ. Khoản 4 Điều 98. 4. Tù có thời hạn."
+    },
+    {
+      "rank": 5,
+      "chunk_id": "CHUNK_BLHS_103_CLAUSE_1",
+      "rrf_score": 0.02859477,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 8,
+        "dense": 12
+      },
+      "raw_scores": {
+        "bm25": 25.870655059814453,
+        "dense": 0.6639517545700073
+      },
+      "chunk_type": "clause",
+      "source_id": "BLHS_DIEU_103_KHOAN_1",
+      "represents_type": "Clause",
+      "article_no": "103",
+      "clause_no": "1",
+      "point_no": null,
+      "title": "Khoản 1 Điều 103",
+      "citation_label": "Khoản 1 Điều 103 Bộ luật Hình sự 2015",
+      "text_preview": "Khoản 1 Điều 103. 1. Khi xét xử cùng một lần người dưới 18 tuổi phạm nhiều tội thì Tòa án quyết định hình phạt đối với từng tội và tổng hợp hình phạt chung theo quy định tại Điều 55 của Bộ luật này . Nếu hình phạt chung là cải tạo không giam giữ thì mức hình phạt cao nhất được áp"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "CHUNK_BLHS_105_CLAUSE_1",
+      "rrf_score": 0.02857143,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 10,
+        "dense": 10
+      },
+      "raw_scores": {
+        "bm25": 25.04829216003418,
+        "dense": 0.6660857200622559
+      },
+      "chunk_type": "clause",
+      "source_id": "BLHS_DIEU_105_KHOAN_1",
+      "represents_type": "Clause",
+      "article_no": "105",
+      "clause_no": "1",
+      "point_no": null,
+      "title": "Khoản 1 Điều 105",
+      "citation_label": "Khoản 1 Điều 105 Bộ luật Hình sự 2015",
+      "text_preview": "Khoản 1 Điều 105. 1. Người dưới 18 tuổi phạm tội bị phạt cải tạo không giam giữ hoặc phạt tù, nếu có tiến bộ và đã chấp hành được một phần tư thời hạn, thì được Tòa án xét giảm; riêng đối với hình phạt tù, mỗi lần có thể giảm đến 04 năm nhưng phải bảo đảm đã chấp hành ít nhất là "
+    },
+    {
+      "rank": 7,
+      "chunk_id": "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_51_1_O",
+      "rrf_score": 0.02791239,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 7,
+        "dense": 17
+      },
+      "raw_scores": {
+        "bm25": 25.888826370239258,
+        "dense": 0.6525977849960327
+      },
+      "chunk_type": "semantic_sentencing_circumstance",
+      "source_id": "SENT_CIRC_BLHS_51_1_O",
+      "represents_type": "SentencingCircumstance",
+      "article_no": "51",
+      "clause_no": "1",
+      "point_no": "o",
+      "title": "Tình tiết giảm nhẹ: Người phạm tội là người đủ 70 tuổi trở lên",
+      "citation_label": "Điểm o khoản 1 Điều 51 Bộ luật Hình sự 2015",
+      "text_preview": "Điểm o khoản 1 Điều 51 Bộ luật Hình sự 2015 quy định tình tiết giảm nhẹ: Người phạm tội là người đủ 70 tuổi trở lên."
+    },
+    {
+      "rank": 8,
+      "chunk_id": "CHUNK_BLHS_105_CLAUSE_2",
+      "rrf_score": 0.02731327,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 9,
+        "dense": 18
+      },
+      "raw_scores": {
+        "bm25": 25.6129150390625,
+        "dense": 0.6525623798370361
+      },
+      "chunk_type": "clause",
+      "source_id": "BLHS_DIEU_105_KHOAN_2",
+      "represents_type": "Clause",
+      "article_no": "105",
+      "clause_no": "2",
+      "point_no": null,
+      "title": "Khoản 2 Điều 105",
+      "citation_label": "Khoản 2 Điều 105 Bộ luật Hình sự 2015",
+      "text_preview": "Khoản 2 Điều 105. 2. Người dưới 18 tuổi phạm tội bị phạt cải tạo không giam giữ hoặc phạt tù, nếu lập công hoặc mắc bệnh hiểm nghèo, thì được xét giảm ngay và có thể được miễn chấp hành phần hình phạt còn lại."
+    },
+    {
+      "rank": 9,
+      "chunk_id": "CHUNK_BLHS_93_CLAUSE_1",
+      "rrf_score": 0.02699275,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 20,
+        "dense": 9
+      },
+      "raw_scores": {
+        "bm25": 23.19920539855957,
+        "dense": 0.6676478385925293
+      },
+      "chunk_type": "clause",
+      "source_id": "BLHS_DIEU_93_KHOAN_1",
+      "represents_type": "Clause",
+      "article_no": "93",
+      "clause_no": "1",
+      "point_no": null,
+      "title": "Khoản 1 Điều 93",
+      "citation_label": "Khoản 1 Điều 93 Bộ luật Hình sự 2015",
+      "text_preview": "Khoản 1 Điều 93. 1. Khiển trách được áp dụng đối với người dưới 18 tuổi phạm tội trong những trường hợp sau đây nhằm giúp họ nhận thức rõ hành vi phạm tội và hậu quả gây ra đối với cộng đồng, xã hội và nghĩa vụ của họ : a) Người từ đủ 16 tuổi đến dưới 18 tuổi lần đầu phạm tội ít "
+    },
+    {
+      "rank": 10,
+      "chunk_id": "CHUNK_BLHS_103_CLAUSE_2",
+      "rrf_score": 0.02650053,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 17,
+        "dense": 14
+      },
+      "raw_scores": {
+        "bm25": 24.057846069335938,
+        "dense": 0.6631735563278198
+      },
+      "chunk_type": "clause",
+      "source_id": "BLHS_DIEU_103_KHOAN_2",
+      "represents_type": "Clause",
+      "article_no": "103",
+      "clause_no": "2",
+      "point_no": null,
+      "title": "Khoản 2 Điều 103",
+      "citation_label": "Khoản 2 Điều 103 Bộ luật Hình sự 2015",
+      "text_preview": "Khoản 2 Điều 103. 2. Đối với người dưới 18 tuổi phạm nhiều tội, có tội được thực hiện trước khi đủ 16 tuổi, có tội được thực hiện sau khi đủ 16 tuổi, thì việc tổng hợp hình phạt áp dụng như sau: a) Nếu mức hình phạt đã tuyên đối với tội được thực hiện trước khi người đó đủ 16 tuổ"
+    }
+  ]
+}

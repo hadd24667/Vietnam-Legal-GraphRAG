@@ -1,0 +1,274 @@
+{
+  "query": "Phạm tội nhiều lần có phải tình tiết tăng nặng không?",
+  "config": {
+    "bm25_top_n": 20,
+    "dense_top_n": 20,
+    "rrf_k": 60,
+    "bm25_weight": 1.0,
+    "dense_weight": 1.0,
+    "final_top_k": 10,
+    "model_name": "BAAI/bge-m3"
+  },
+  "results": [
+    {
+      "rank": 1,
+      "chunk_id": "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_52_1_G",
+      "rrf_score": 0.03252247,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 2,
+        "dense": 1
+      },
+      "raw_scores": {
+        "bm25": 25.86178970336914,
+        "dense": 0.7336274981498718
+      },
+      "chunk_type": "semantic_sentencing_circumstance",
+      "source_id": "SENT_CIRC_BLHS_52_1_G",
+      "represents_type": "SentencingCircumstance",
+      "article_no": "52",
+      "clause_no": "1",
+      "point_no": "g",
+      "title": "Tình tiết tăng nặng: Phạm tội 02 lần trở lên",
+      "citation_label": "Điểm g khoản 1 Điều 52 Bộ luật Hình sự 2015",
+      "text_preview": "Điểm g khoản 1 Điều 52 Bộ luật Hình sự 2015 quy định tình tiết tăng nặng: Phạm tội 02 lần trở lên."
+    },
+    {
+      "rank": 2,
+      "chunk_id": "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_52_1_N",
+      "rrf_score": 0.03201844,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 1,
+        "dense": 4
+      },
+      "raw_scores": {
+        "bm25": 27.416399002075195,
+        "dense": 0.6806644797325134
+      },
+      "chunk_type": "semantic_sentencing_circumstance",
+      "source_id": "SENT_CIRC_BLHS_52_1_N",
+      "represents_type": "SentencingCircumstance",
+      "article_no": "52",
+      "clause_no": "1",
+      "point_no": "n",
+      "title": "Tình tiết tăng nặng: Dùng thủ đoạn , phương tiện có khả năng gây nguy hại cho nhiều người để phạm tội",
+      "citation_label": "Điểm n khoản 1 Điều 52 Bộ luật Hình sự 2015",
+      "text_preview": "Điểm n khoản 1 Điều 52 Bộ luật Hình sự 2015 quy định tình tiết tăng nặng: Dùng thủ đoạn , phương tiện có khả năng gây nguy hại cho nhiều người để phạm tội."
+    },
+    {
+      "rank": 3,
+      "chunk_id": "CHUNK_BLHS_52_ARTICLE",
+      "rrf_score": 0.03102453,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 3,
+        "dense": 6
+      },
+      "raw_scores": {
+        "bm25": 24.8808536529541,
+        "dense": 0.6697981357574463
+      },
+      "chunk_type": "article",
+      "source_id": "BLHS_DIEU_52",
+      "represents_type": "LawArticle",
+      "article_no": "52",
+      "clause_no": null,
+      "point_no": null,
+      "title": "Điều 52. Các tình tiết tăng nặng trách nhiệm hình sự",
+      "citation_label": "Điều 52 Bộ luật Hình sự 2015",
+      "text_preview": "Điều 52. Các tình tiết tăng nặng trách nhiệm hình sự Khoản 1 Điều 52. 1. Chỉ các tình tiết sau đây mới là tình tiết tăng nặng trách nhiệm hình sự: a) Phạm tội có tổ chức; b) Phạm tội có tính chất chuyên nghiệp; c) Lợi dụng chức vụ, quyền hạn để phạm tội; d) Phạm tội có tính chất "
+    },
+    {
+      "rank": 4,
+      "chunk_id": "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_52_1_K",
+      "rrf_score": 0.0305789,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 8,
+        "dense": 3
+      },
+      "raw_scores": {
+        "bm25": 21.300559997558594,
+        "dense": 0.6843011379241943
+      },
+      "chunk_type": "semantic_sentencing_circumstance",
+      "source_id": "SENT_CIRC_BLHS_52_1_K",
+      "represents_type": "SentencingCircumstance",
+      "article_no": "52",
+      "clause_no": "1",
+      "point_no": "k",
+      "title": "Tình tiết tăng nặng: Phạm tội đối với người ở trong tình trạng không thể tự vệ được, người khuyết tật nặng hoặc khuyết tật đặc biệt nặng, người bị hạn chế khả năng nhận thức hoặc người lệ thuộc mình về mặt vật chất, tinh thần, công tác hoặc các mặt khác",
+      "citation_label": "Điểm k khoản 1 Điều 52 Bộ luật Hình sự 2015",
+      "text_preview": "Điểm k khoản 1 Điều 52 Bộ luật Hình sự 2015 quy định tình tiết tăng nặng: Phạm tội đối với người ở trong tình trạng không thể tự vệ được, người khuyết tật nặng hoặc khuyết tật đặc biệt nặng, người bị hạn chế khả năng nhận thức hoặc người lệ thuộc mình về mặt vật chất, tinh thần, "
+    },
+    {
+      "rank": 5,
+      "chunk_id": "CHUNK_BLHS_85_ARTICLE",
+      "rrf_score": 0.03033088,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 4,
+        "dense": 8
+      },
+      "raw_scores": {
+        "bm25": 23.743301391601562,
+        "dense": 0.6671500205993652
+      },
+      "chunk_type": "article",
+      "source_id": "BLHS_DIEU_85",
+      "represents_type": "LawArticle",
+      "article_no": "85",
+      "clause_no": null,
+      "point_no": null,
+      "title": "Điều 85. Các tình tiết tăng nặng trách nhiệm hình sự áp dụng đối với pháp nhân thương mại",
+      "citation_label": "Điều 85 Bộ luật Hình sự 2015",
+      "text_preview": "Điều 85. Các tình tiết tăng nặng trách nhiệm hình sự áp dụng đối với pháp nhân thương mại Khoản 1 Điều 85. 1. Chỉ các tình tiết sau đây mới là tình tiết tăng nặng trách nhiệm hình sự: a) Câu kết với pháp nhân thương mại khác để phạm tội; b) Cố ý thực hiện tội phạm đến cùng; c) Ph"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_52_1_A",
+      "rrf_score": 0.02987737,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 5,
+        "dense": 9
+      },
+      "raw_scores": {
+        "bm25": 22.705886840820312,
+        "dense": 0.66612708568573
+      },
+      "chunk_type": "semantic_sentencing_circumstance",
+      "source_id": "SENT_CIRC_BLHS_52_1_A",
+      "represents_type": "SentencingCircumstance",
+      "article_no": "52",
+      "clause_no": "1",
+      "point_no": "a",
+      "title": "Tình tiết tăng nặng: Phạm tội có tổ chức",
+      "citation_label": "Điểm a khoản 1 Điều 52 Bộ luật Hình sự 2015",
+      "text_preview": "Điểm a khoản 1 Điều 52 Bộ luật Hình sự 2015 quy định tình tiết tăng nặng: Phạm tội có tổ chức."
+    },
+    {
+      "rank": 7,
+      "chunk_id": "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_52_1_H",
+      "rrf_score": 0.02928693,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 16,
+        "dense": 2
+      },
+      "raw_scores": {
+        "bm25": 20.039161682128906,
+        "dense": 0.6983989477157593
+      },
+      "chunk_type": "semantic_sentencing_circumstance",
+      "source_id": "SENT_CIRC_BLHS_52_1_H",
+      "represents_type": "SentencingCircumstance",
+      "article_no": "52",
+      "clause_no": "1",
+      "point_no": "h",
+      "title": "Tình tiết tăng nặng: Tái phạm hoặc tái phạm nguy hiểm",
+      "citation_label": "Điểm h khoản 1 Điều 52 Bộ luật Hình sự 2015",
+      "text_preview": "Điểm h khoản 1 Điều 52 Bộ luật Hình sự 2015 quy định tình tiết tăng nặng: Tái phạm hoặc tái phạm nguy hiểm."
+    },
+    {
+      "rank": 8,
+      "chunk_id": "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_52_1_D",
+      "rrf_score": 0.02921109,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 7,
+        "dense": 10
+      },
+      "raw_scores": {
+        "bm25": 22.33243751525879,
+        "dense": 0.6637203693389893
+      },
+      "chunk_type": "semantic_sentencing_circumstance",
+      "source_id": "SENT_CIRC_BLHS_52_1_D",
+      "represents_type": "SentencingCircumstance",
+      "article_no": "52",
+      "clause_no": "1",
+      "point_no": "d",
+      "title": "Tình tiết tăng nặng: Phạm tội có tính chất côn đồ",
+      "citation_label": "Điểm d khoản 1 Điều 52 Bộ luật Hình sự 2015",
+      "text_preview": "Điểm d khoản 1 Điều 52 Bộ luật Hình sự 2015 quy định tình tiết tăng nặng: Phạm tội có tính chất côn đồ."
+    },
+    {
+      "rank": 9,
+      "chunk_id": "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_52_1_B",
+      "rrf_score": 0.02813853,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 6,
+        "dense": 17
+      },
+      "raw_scores": {
+        "bm25": 22.33243751525879,
+        "dense": 0.652560830116272
+      },
+      "chunk_type": "semantic_sentencing_circumstance",
+      "source_id": "SENT_CIRC_BLHS_52_1_B",
+      "represents_type": "SentencingCircumstance",
+      "article_no": "52",
+      "clause_no": "1",
+      "point_no": "b",
+      "title": "Tình tiết tăng nặng: Phạm tội có tính chất chuyên nghiệp",
+      "citation_label": "Điểm b khoản 1 Điều 52 Bộ luật Hình sự 2015",
+      "text_preview": "Điểm b khoản 1 Điều 52 Bộ luật Hình sự 2015 quy định tình tiết tăng nặng: Phạm tội có tính chất chuyên nghiệp."
+    },
+    {
+      "rank": 10,
+      "chunk_id": "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_52_1_C",
+      "rrf_score": 0.02722222,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 12,
+        "dense": 15
+      },
+      "raw_scores": {
+        "bm25": 20.870752334594727,
+        "dense": 0.6574339866638184
+      },
+      "chunk_type": "semantic_sentencing_circumstance",
+      "source_id": "SENT_CIRC_BLHS_52_1_C",
+      "represents_type": "SentencingCircumstance",
+      "article_no": "52",
+      "clause_no": "1",
+      "point_no": "c",
+      "title": "Tình tiết tăng nặng: Lợi dụng chức vụ, quyền hạn để phạm tội",
+      "citation_label": "Điểm c khoản 1 Điều 52 Bộ luật Hình sự 2015",
+      "text_preview": "Điểm c khoản 1 Điều 52 Bộ luật Hình sự 2015 quy định tình tiết tăng nặng: Lợi dụng chức vụ, quyền hạn để phạm tội."
+    }
+  ]
+}

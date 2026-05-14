@@ -1,0 +1,109 @@
+{
+  "query": "Trộm cắp có tổ chức thì bị xử lý thế nào?",
+  "provider": "groq",
+  "model": "llama-3.3-70b-versatile",
+  "answer": "Trộm cắp có tổ chức [1] sẽ bị xử lý theo khung hình phạt từ 02 năm đến 07 năm [2]. Ngoài ra, người phạm tội còn có thể bị phạt tiền từ 5.000.000 đồng đến 50.000.000 đồng [4].",
+  "citation_map": [
+    {
+      "citation_id": "[1]",
+      "chunk_id": "CHUNK_BLHS_173_CLAUSE_2_POINT_A",
+      "role": "qualifying_circumstance",
+      "citation_label": "Điểm a khoản 2 Điều 173 Bộ luật Hình sự 2015",
+      "source_id": "BLHS_DIEU_173_KHOAN_2_DIEM_A",
+      "article_no": "173",
+      "clause_no": "2",
+      "point_no": "a",
+      "text_preview": "Điểm a khoản 2 Điều 173. a) Có tổ chức;"
+    },
+    {
+      "citation_id": "[2]",
+      "chunk_id": "CHUNK_BLHS_173_CLAUSE_2",
+      "role": "penalty_clause",
+      "citation_label": "Khoản 2 Điều 173 Bộ luật Hình sự 2015",
+      "source_id": "BLHS_DIEU_173_KHOAN_2",
+      "article_no": "173",
+      "clause_no": "2",
+      "point_no": null,
+      "text_preview": "Khoản 2 Điều 173. 2. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 02 năm đến 07 năm : a) Có tổ chức; b) Có tính chất chuyên nghiệp; c) Chiếm đoạt tài sản trị giá từ 50.000.000 đồng đến dưới 200.000.000 đồng; d) Dùng thủ đoạn xảo quyệt, nguy hiểm; đ) Hành hung để tẩu thoát ; e) Trộm cắp tài sản trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng nhưng thuộc một trong các trường hợp quy định tại các điểm a, b, c và d khoản 1 Đ…"
+    },
+    {
+      "citation_id": "[3]",
+      "chunk_id": "CHUNK_SEM_PENALTY_FRAME_PENALTY_47817D128C1C3721",
+      "role": "penalty_frame",
+      "citation_label": "Khoản 2 Điều 173 Bộ luật Hình sự 2015",
+      "source_id": "penalty_47817d128c1c3721",
+      "article_no": "173",
+      "clause_no": "2",
+      "point_no": null,
+      "text_preview": "Khoản 2 Điều 173 Bộ luật Hình sự 2015 quy định khung hình phạt: thì bị phạt tù từ 02 năm đến 07 năm. Khung này áp dụng khi có một trong các tình tiết định khung: Có tổ chức; Có tính chất chuyên nghiệp; Chiếm đoạt tài sản trị giá từ 50.000.000 đồng đến dưới 200.000.000 đồng; Dùng thủ đoạn xảo quyệt, nguy hiểm; Trộm cắp tài sản trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng nhưng thuộc một trong các trường hợp quy định tại các điểm a, b, c và…"
+    },
+    {
+      "citation_id": "[4]",
+      "chunk_id": "CHUNK_BLHS_173_CLAUSE_5",
+      "role": "additional_penalty",
+      "citation_label": "Khoản 5 Điều 173 Bộ luật Hình sự 2015",
+      "source_id": "BLHS_DIEU_173_KHOAN_5",
+      "article_no": "173",
+      "clause_no": "5",
+      "point_no": null,
+      "text_preview": "Khoản 5 Điều 173. 5. Người phạm tội còn có thể bị phạt tiền từ 5.000.000 đồng đến 50.000.000 đồng."
+    }
+  ],
+  "focus_summary": {
+    "article_no": "173",
+    "clause_no": "2",
+    "point_no": "a",
+    "circumstance": "Có tổ chức",
+    "circumstance_id": "QUAL_CIRC_BLHS_173_2_A",
+    "circumstance_citation": "Điểm a khoản 2 Điều 173 Bộ luật Hình sự 2015",
+    "legal_focus_label": "Điều 173 khoản 2 điểm a"
+  },
+  "answer_guidelines": {
+    "recommended_answer_format": [
+      "Tóm tắt trả lời",
+      "Căn cứ pháp lý",
+      "Phân tích ngắn",
+      "Hình phạt chính / bổ sung nếu có",
+      "Lưu ý giới hạn"
+    ],
+    "rules": [
+      "Only answer using organized_context and citation_map.",
+      "Every important legal claim should cite evidence with citation_id.",
+      "Do not infer facts not present in the context.",
+      "If evidence is missing, state that the context is insufficient.",
+      "Prefer clause-level evidence over article-level evidence for specific penalty questions."
+    ]
+  },
+  "citation_sanity_check": {
+    "expected_citations": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+    ],
+    "used_citations": [
+      "[1]",
+      "[2]",
+      "[4]"
+    ],
+    "missing_citations": [
+      "[3]"
+    ],
+    "warnings": []
+  },
+  "timing": {
+    "started_at": "2026-05-14T01:22:10",
+    "finished_at": "2026-05-14T01:22:11",
+    "wall_seconds": 0.949
+  },
+  "usage": {
+    "stream": true,
+    "chunk_count": 61,
+    "finish_reason": "stop",
+    "note": "Groq streaming response may not include token usage."
+  },
+  "generation_options": {
+    "temperature": 0.0,
+    "max_tokens": 512
+  }
+}

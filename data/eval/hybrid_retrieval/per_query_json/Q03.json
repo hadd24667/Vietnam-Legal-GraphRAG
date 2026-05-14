@@ -1,0 +1,247 @@
+{
+  "query": "Cướp tài sản bị phạt thế nào theo Bộ luật Hình sự?",
+  "config": {
+    "bm25_top_n": 20,
+    "dense_top_n": 20,
+    "rrf_k": 60,
+    "bm25_weight": 1.0,
+    "dense_weight": 1.0,
+    "final_top_k": 10,
+    "model_name": "BAAI/bge-m3"
+  },
+  "results": [
+    {
+      "rank": 1,
+      "chunk_id": "CHUNK_BLHS_171_CLAUSE_1",
+      "rrf_score": 0.02957165,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 3,
+        "dense": 13
+      },
+      "raw_scores": {
+        "bm25": 23.1268367767334,
+        "dense": 0.7220747470855713
+      },
+      "chunk_type": "clause",
+      "source_id": "BLHS_DIEU_171_KHOAN_1",
+      "represents_type": "Clause",
+      "article_no": "171",
+      "clause_no": "1",
+      "point_no": null,
+      "title": "Khoản 1 Điều 171",
+      "citation_label": "Khoản 1 Điều 171 Bộ luật Hình sự 2015",
+      "text_preview": "Khoản 1 Điều 171. 1. Người nào cướp giật tài sản của người khác, thì bị phạt tù từ 01 năm đến 05 năm."
+    },
+    {
+      "rank": 2,
+      "chunk_id": "CHUNK_BLHS_173_ARTICLE",
+      "rrf_score": 0.01639344,
+      "sources": [
+        "dense"
+      ],
+      "source_ranks": {
+        "dense": 1
+      },
+      "raw_scores": {
+        "dense": 0.7372972965240479
+      },
+      "chunk_type": "article",
+      "source_id": "BLHS_DIEU_173",
+      "represents_type": "LawArticle",
+      "article_no": "173",
+      "clause_no": null,
+      "point_no": null,
+      "title": "Điều 173. Tội trộm cắp tài sản",
+      "citation_label": "Điều 173 Bộ luật Hình sự 2015",
+      "text_preview": "Điều 173. Tội trộm cắp tài sản Khoản 1 Điều 173. 1. Người nào trộm cắp tài sản của người khác trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng hoặc dưới 2.000.000 đồng nhưng thuộc một trong các trường hợp sau đây, thì bị phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù từ 06"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "CHUNK_SEM_CRIME_BLHS_168",
+      "rrf_score": 0.01639344,
+      "sources": [
+        "bm25"
+      ],
+      "source_ranks": {
+        "bm25": 1
+      },
+      "raw_scores": {
+        "bm25": 24.968252182006836
+      },
+      "chunk_type": "semantic_crime",
+      "source_id": "CRIME_BLHS_168",
+      "represents_type": "Crime",
+      "article_no": "168",
+      "clause_no": null,
+      "point_no": null,
+      "title": "Tội cướp tài sản",
+      "citation_label": "Điều 168 Bộ luật Hình sự 2015",
+      "text_preview": "Tội cướp tài sản được quy định tại Điều 168 Bộ luật Hình sự 2015. Điều luật này gồm 6 khoản, có 6 khung hình phạt chính và 15 tình tiết định khung được trích xuất trong KG."
+    },
+    {
+      "rank": 4,
+      "chunk_id": "CHUNK_BLHS_168_ARTICLE",
+      "rrf_score": 0.01612903,
+      "sources": [
+        "dense"
+      ],
+      "source_ranks": {
+        "dense": 2
+      },
+      "raw_scores": {
+        "dense": 0.7366067171096802
+      },
+      "chunk_type": "article",
+      "source_id": "BLHS_DIEU_168",
+      "represents_type": "LawArticle",
+      "article_no": "168",
+      "clause_no": null,
+      "point_no": null,
+      "title": "Điều 168. Tội cướp tài sản",
+      "citation_label": "Điều 168 Bộ luật Hình sự 2015",
+      "text_preview": "Điều 168. Tội cướp tài sản Khoản 1 Điều 168. 1. Người nào dùng vũ lực, đe dọa dùng vũ lực ngay tức khắc hoặc có hành vi khác làm cho người bị tấn công lâm vào tình trạng không thể chống cự được nhằm chiếm đoạt tài sản, thì bị phạt tù từ 03 năm đến 10 năm. Khoản 2 Điều 168. 2. Phạ"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "CHUNK_SEM_CRIME_BLHS_171",
+      "rrf_score": 0.01612903,
+      "sources": [
+        "bm25"
+      ],
+      "source_ranks": {
+        "bm25": 2
+      },
+      "raw_scores": {
+        "bm25": 24.770092010498047
+      },
+      "chunk_type": "semantic_crime",
+      "source_id": "CRIME_BLHS_171",
+      "represents_type": "Crime",
+      "article_no": "171",
+      "clause_no": null,
+      "point_no": null,
+      "title": "Tội cướp giật tài sản",
+      "citation_label": "Điều 171 Bộ luật Hình sự 2015",
+      "text_preview": "Tội cướp giật tài sản được quy định tại Điều 171 Bộ luật Hình sự 2015. Điều luật này gồm 5 khoản, có 5 khung hình phạt chính và 16 tình tiết định khung được trích xuất trong KG."
+    },
+    {
+      "rank": 6,
+      "chunk_id": "CHUNK_BLHS_173_CLAUSE_4",
+      "rrf_score": 0.01587302,
+      "sources": [
+        "dense"
+      ],
+      "source_ranks": {
+        "dense": 3
+      },
+      "raw_scores": {
+        "dense": 0.7361114025115967
+      },
+      "chunk_type": "clause",
+      "source_id": "BLHS_DIEU_173_KHOAN_4",
+      "represents_type": "Clause",
+      "article_no": "173",
+      "clause_no": "4",
+      "point_no": null,
+      "title": "Khoản 4 Điều 173",
+      "citation_label": "Khoản 4 Điều 173 Bộ luật Hình sự 2015",
+      "text_preview": "Khoản 4 Điều 173. 4. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 12 năm đến 20 năm : a) Chiếm đoạt tài sản trị giá 500.000.000 đồng trở lên; b) Trộm cắp tài sản trị giá từ 200.000.000 đồng đến dưới 500.000.000 đồng nhưng thuộc một trong các trường hợp quy đ"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "CHUNK_BLHS_168_CLAUSE_6",
+      "rrf_score": 0.015625,
+      "sources": [
+        "dense"
+      ],
+      "source_ranks": {
+        "dense": 4
+      },
+      "raw_scores": {
+        "dense": 0.7358508110046387
+      },
+      "chunk_type": "clause",
+      "source_id": "BLHS_DIEU_168_KHOAN_6",
+      "represents_type": "Clause",
+      "article_no": "168",
+      "clause_no": "6",
+      "point_no": null,
+      "title": "Khoản 6 Điều 168",
+      "citation_label": "Khoản 6 Điều 168 Bộ luật Hình sự 2015",
+      "text_preview": "Khoản 6 Điều 168. 6. Người phạm tội còn có thể bị phạt tiền từ 10.000.000 đồng đến 100.000.000 đồng, phạt quản chế, cấm cư trú từ 01 năm đến 05 năm hoặc tịch thu một phần hoặc toàn bộ tài sản."
+    },
+    {
+      "rank": 8,
+      "chunk_id": "CHUNK_BLHS_23_ARTICLE",
+      "rrf_score": 0.015625,
+      "sources": [
+        "bm25"
+      ],
+      "source_ranks": {
+        "bm25": 4
+      },
+      "raw_scores": {
+        "bm25": 20.441837310791016
+      },
+      "chunk_type": "article",
+      "source_id": "BLHS_DIEU_23",
+      "represents_type": "LawArticle",
+      "article_no": "23",
+      "clause_no": null,
+      "point_no": null,
+      "title": "Điều 23. Tình thế cấp thiết",
+      "citation_label": "Điều 23 Bộ luật Hình sự 2015",
+      "text_preview": "Điều 23. Tình thế cấp thiết Khoản 1 Điều 23. 1. Tình thế cấp thiết là tình thế của người vì muốn tránh gây thiệt hại cho quyền, lợi ích hợp pháp của mình, của người khác hoặc lợi ích của Nhà nước, của cơ quan, tổ chức mà không còn cách nào khác là phải gây một thiệt hại nhỏ hơn t"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "CHUNK_BLHS_173_CLAUSE_1",
+      "rrf_score": 0.01538462,
+      "sources": [
+        "dense"
+      ],
+      "source_ranks": {
+        "dense": 5
+      },
+      "raw_scores": {
+        "dense": 0.7351926565170288
+      },
+      "chunk_type": "clause",
+      "source_id": "BLHS_DIEU_173_KHOAN_1",
+      "represents_type": "Clause",
+      "article_no": "173",
+      "clause_no": "1",
+      "point_no": null,
+      "title": "Khoản 1 Điều 173",
+      "citation_label": "Khoản 1 Điều 173 Bộ luật Hình sự 2015",
+      "text_preview": "Khoản 1 Điều 173. 1. Người nào trộm cắp tài sản của người khác trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng hoặc dưới 2.000.000 đồng nhưng thuộc một trong các trường hợp sau đây, thì bị phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù từ 06 tháng đến 03 năm : a) Đã bị xử"
+    },
+    {
+      "rank": 10,
+      "chunk_id": "CHUNK_SEM_CRIME_BLHS_302",
+      "rrf_score": 0.01538462,
+      "sources": [
+        "bm25"
+      ],
+      "source_ranks": {
+        "bm25": 5
+      },
+      "raw_scores": {
+        "bm25": 19.84217643737793
+      },
+      "chunk_type": "semantic_crime",
+      "source_id": "CRIME_BLHS_302",
+      "represents_type": "Crime",
+      "article_no": "302",
+      "clause_no": null,
+      "point_no": null,
+      "title": "Tội cướp biển",
+      "citation_label": "Điều 302 Bộ luật Hình sự 2015",
+      "text_preview": "Tội cướp biển được quy định tại Điều 302 Bộ luật Hình sự 2015. Điều luật này gồm 5 khoản, có 5 khung hình phạt chính và 16 tình tiết định khung được trích xuất trong KG."
+    }
+  ]
+}

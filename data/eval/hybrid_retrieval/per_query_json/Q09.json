@@ -1,0 +1,271 @@
+{
+  "query": "Án treo được áp dụng khi nào?",
+  "config": {
+    "bm25_top_n": 20,
+    "dense_top_n": 20,
+    "rrf_k": 60,
+    "bm25_weight": 1.0,
+    "dense_weight": 1.0,
+    "final_top_k": 10,
+    "model_name": "BAAI/bge-m3"
+  },
+  "results": [
+    {
+      "rank": 1,
+      "chunk_id": "CHUNK_BLHS_65_ARTICLE",
+      "rrf_score": 0.03278689,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 1,
+        "dense": 1
+      },
+      "raw_scores": {
+        "bm25": 21.468992233276367,
+        "dense": 0.6135433912277222
+      },
+      "chunk_type": "article",
+      "source_id": "BLHS_DIEU_65",
+      "represents_type": "LawArticle",
+      "article_no": "65",
+      "clause_no": null,
+      "point_no": null,
+      "title": "Điều 65. Án treo",
+      "citation_label": "Điều 65 Bộ luật Hình sự 2015",
+      "text_preview": "Điều 65. Án treo Khoản 1 Điều 65. 1. Khi xử phạt tù không quá 03 năm, căn cứ vào nhân thân của người phạm tội và các tình tiết giảm nhẹ, nếu xét thấy không cần phải bắt chấp hành hình phạt tù, thì Tòa án cho hưởng án treo và ấn định thời gian thử thách từ 01 năm đến 05 năm và thự"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "CHUNK_BLHS_7_ARTICLE",
+      "rrf_score": 0.03011775,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 4,
+        "dense": 9
+      },
+      "raw_scores": {
+        "bm25": 19.650711059570312,
+        "dense": 0.5113496780395508
+      },
+      "chunk_type": "article",
+      "source_id": "BLHS_DIEU_7",
+      "represents_type": "LawArticle",
+      "article_no": "7",
+      "clause_no": null,
+      "point_no": null,
+      "title": "Điều 7. Hiệu lực của Bộ luật hình sự về thời gian",
+      "citation_label": "Điều 7 Bộ luật Hình sự 2015",
+      "text_preview": "Điều 7. Hiệu lực của Bộ luật hình sự về thời gian Khoản 1 Điều 7. 1. Điều luật được áp dụng đối với một hành vi phạm tội là điều luật đang có hiệu lực thi hành tại thời điểm mà hành vi phạm tội được thực hiện. Khoản 2 Điều 7. 2. Điều luật quy định một tội phạm mới, một hình phạt "
+    },
+    {
+      "rank": 3,
+      "chunk_id": "CHUNK_BLHS_65_CLAUSE_5",
+      "rrf_score": 0.02957165,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 13,
+        "dense": 3
+      },
+      "raw_scores": {
+        "bm25": 14.976649284362793,
+        "dense": 0.5444350242614746
+      },
+      "chunk_type": "clause",
+      "source_id": "BLHS_DIEU_65_KHOAN_5",
+      "represents_type": "Clause",
+      "article_no": "65",
+      "clause_no": "5",
+      "point_no": null,
+      "title": "Khoản 5 Điều 65",
+      "citation_label": "Khoản 5 Điều 65 Bộ luật Hình sự 2015",
+      "text_preview": "Khoản 5 Điều 65. 5. Trong thời gian thử thách, nếu người được hưởng án treo cố ý vi phạm nghĩa vụ theo quy định của Luật thi hành án hình sự 02 lần trở lên, thì Tòa án có thể quyết định buộc người đó phải chấp hành hình phạt tù của bản án đã cho hưởng án treo. Trường hợp thực hiệ"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "CHUNK_BLHS_7_CLAUSE_2",
+      "rrf_score": 0.0292735,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 5,
+        "dense": 12
+      },
+      "raw_scores": {
+        "bm25": 18.69571304321289,
+        "dense": 0.49549412727355957
+      },
+      "chunk_type": "clause",
+      "source_id": "BLHS_DIEU_7_KHOAN_2",
+      "represents_type": "Clause",
+      "article_no": "7",
+      "clause_no": "2",
+      "point_no": null,
+      "title": "Khoản 2 Điều 7",
+      "citation_label": "Khoản 2 Điều 7 Bộ luật Hình sự 2015",
+      "text_preview": "Khoản 2 Điều 7. 2. Điều luật quy định một tội phạm mới, một hình phạt nặng hơn, một tình tiết tăng nặng mới hoặc hạn chế phạm vi áp dụng án treo, miễn trách nhiệm hình sự, loại trừ trách nhiệm hình sự, miễn hình phạt, giảm hình phạt, xóa án tích và quy định khác không có lợi cho "
+    },
+    {
+      "rank": 5,
+      "chunk_id": "CHUNK_BLHS_65_CLAUSE_3",
+      "rrf_score": 0.02911605,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 2,
+        "dense": 17
+      },
+      "raw_scores": {
+        "bm25": 20.838468551635742,
+        "dense": 0.4884854257106781
+      },
+      "chunk_type": "clause",
+      "source_id": "BLHS_DIEU_65_KHOAN_3",
+      "represents_type": "Clause",
+      "article_no": "65",
+      "clause_no": "3",
+      "point_no": null,
+      "title": "Khoản 3 Điều 65",
+      "citation_label": "Khoản 3 Điều 65 Bộ luật Hình sự 2015",
+      "text_preview": "Khoản 3 Điều 65. 3. Tòa án có thể quyết định áp dụng đối với người được hưởng án treo hình phạt bổ sung nếu trong điều luật áp dụng có quy định hình phạt này."
+    },
+    {
+      "rank": 6,
+      "chunk_id": "CHUNK_BLHS_65_CLAUSE_4",
+      "rrf_score": 0.02844551,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 18,
+        "dense": 4
+      },
+      "raw_scores": {
+        "bm25": 13.736588478088379,
+        "dense": 0.5368872284889221
+      },
+      "chunk_type": "clause",
+      "source_id": "BLHS_DIEU_65_KHOAN_4",
+      "represents_type": "Clause",
+      "article_no": "65",
+      "clause_no": "4",
+      "point_no": null,
+      "title": "Khoản 4 Điều 65",
+      "citation_label": "Khoản 4 Điều 65 Bộ luật Hình sự 2015",
+      "text_preview": "Khoản 4 Điều 65. 4. Người được hưởng án treo đã chấp hành được một phần hai thời gian thử thách và có nhiều tiến bộ thì theo đề nghị của cơ quan, tổ chức có trách nhiệm giám sát, giáo dục, Tòa án có thể quyết định rút ngắn thời gian thử thách."
+    },
+    {
+      "rank": 7,
+      "chunk_id": "CHUNK_BLHS_70_CLAUSE_2",
+      "rrf_score": 0.02803922,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 15,
+        "dense": 8
+      },
+      "raw_scores": {
+        "bm25": 14.478048324584961,
+        "dense": 0.5174676179885864
+      },
+      "chunk_type": "clause",
+      "source_id": "BLHS_DIEU_70_KHOAN_2",
+      "represents_type": "Clause",
+      "article_no": "70",
+      "clause_no": "2",
+      "point_no": null,
+      "title": "Khoản 2 Điều 70",
+      "citation_label": "Khoản 2 Điều 70 Bộ luật Hình sự 2015",
+      "text_preview": "Khoản 2 Điều 70. 2. Người bị kết án đương nhiên được xóa án tích, nếu từ khi chấp hành xong hình phạt chính hoặc hết thời gian thử thách án treo, người đó đã chấp hành xong hình phạt bổ sung, các quyết định khác của bản án và không thực hiện hành vi phạm tội mới trong thời hạn sa"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "CHUNK_BLHS_7_CLAUSE_3",
+      "rrf_score": 0.02797203,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 6,
+        "dense": 18
+      },
+      "raw_scores": {
+        "bm25": 17.636795043945312,
+        "dense": 0.4847525954246521
+      },
+      "chunk_type": "clause",
+      "source_id": "BLHS_DIEU_7_KHOAN_3",
+      "represents_type": "Clause",
+      "article_no": "7",
+      "clause_no": "3",
+      "point_no": null,
+      "title": "Khoản 3 Điều 7",
+      "citation_label": "Khoản 3 Điều 7 Bộ luật Hình sự 2015",
+      "text_preview": "Khoản 3 Điều 7. 3. Điều luật xóa bỏ một tội phạm, một hình phạt, một tình tiết tăng nặng, quy định một hình phạt nhẹ hơn, một tình tiết giảm nhẹ mới hoặc mở rộng phạm vi áp dụng án treo, miễn trách nhiệm hình sự, loại trừ trách nhiệm hình sự, miễn hình phạt, giảm hình phạt, tha t"
+    },
+    {
+      "rank": 9,
+      "chunk_id": "CHUNK_BLHS_44_CLAUSE_2",
+      "rrf_score": 0.02617174,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 19,
+        "dense": 14
+      },
+      "raw_scores": {
+        "bm25": 13.68416976928711,
+        "dense": 0.4932040274143219
+      },
+      "chunk_type": "clause",
+      "source_id": "BLHS_DIEU_44_KHOAN_2",
+      "represents_type": "Clause",
+      "article_no": "44",
+      "clause_no": "2",
+      "point_no": null,
+      "title": "Khoản 2 Điều 44",
+      "citation_label": "Khoản 2 Điều 44 Bộ luật Hình sự 2015",
+      "text_preview": "Khoản 2 Điều 44. 2. Thời hạn tước một số quyền công dân là từ 01 năm đến 05 năm, kể từ ngày chấp hành xong hình phạt tù hoặc kể từ ngày bản án có hiệu lực pháp luật trong trường hợp người bị kết án được hưởng án treo."
+    },
+    {
+      "rank": 10,
+      "chunk_id": "CHUNK_BLHS_65_CLAUSE_2",
+      "rrf_score": 0.01612903,
+      "sources": [
+        "dense"
+      ],
+      "source_ranks": {
+        "dense": 2
+      },
+      "raw_scores": {
+        "dense": 0.5571643114089966
+      },
+      "chunk_type": "clause",
+      "source_id": "BLHS_DIEU_65_KHOAN_2",
+      "represents_type": "Clause",
+      "article_no": "65",
+      "clause_no": "2",
+      "point_no": null,
+      "title": "Khoản 2 Điều 65",
+      "citation_label": "Khoản 2 Điều 65 Bộ luật Hình sự 2015",
+      "text_preview": "Khoản 2 Điều 65. 2. Trong thời gian thử thách, Tòa án giao người được hưởng án treo cho cơ quan, tổ chức nơi người đó làm việc hoặc chính quyền địa phương nơi người đó cư trú để giám sát, giáo dục. Gia đình người bị kết án có trách nhiệm phối hợp với cơ quan, tổ chức, chính quyền"
+    }
+  ]
+}

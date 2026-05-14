@@ -1,0 +1,256 @@
+{
+  "query": "Trộm cắp có tổ chức thì bị xử lý thế nào?",
+  "source_context_json": "data\\eval\\context\\Q02_context.json",
+  "source_expansion_json": "data\\eval\\graph_expansion\\Q02_expansion.json",
+  "source_chunks_jsonl": "data\\processed\\chunks\\blhs_chunks_all.jsonl",
+  "focus": {
+    "article_no": "173",
+    "clause_no": "2",
+    "point_no": "a",
+    "circumstance": "Có tổ chức",
+    "circumstance_id": "QUAL_CIRC_BLHS_173_2_A",
+    "circumstance_citation": "Điểm a khoản 2 Điều 173 Bộ luật Hình sự 2015",
+    "source": {
+      "explicit_reference": {
+        "article_no": null,
+        "clause_no": null,
+        "point_no": null
+      },
+      "matched_circumstance": {
+        "canonical_id": "QUAL_CIRC_BLHS_173_2_A",
+        "match_score": 160
+      }
+    }
+  },
+  "focus_summary": {
+    "article_no": "173",
+    "clause_no": "2",
+    "point_no": "a",
+    "circumstance": "Có tổ chức",
+    "circumstance_id": "QUAL_CIRC_BLHS_173_2_A",
+    "circumstance_citation": "Điểm a khoản 2 Điều 173 Bộ luật Hình sự 2015",
+    "legal_focus_label": "Điều 173 khoản 2 điểm a"
+  },
+  "organized_context": {
+    "qualifying_circumstance": [
+      {
+        "citation_id": "[1]",
+        "chunk_id": "CHUNK_BLHS_173_CLAUSE_2_POINT_A",
+        "role": "qualifying_circumstance",
+        "chunk_type": "point",
+        "article_no": "173",
+        "clause_no": "2",
+        "point_no": "a",
+        "citation_label": "Điểm a khoản 2 Điều 173 Bộ luật Hình sự 2015",
+        "source_id": "BLHS_DIEU_173_KHOAN_2_DIEM_A",
+        "selection_reason": "exact focused point / qualifying circumstance",
+        "score": 347,
+        "adjusted_score": 452,
+        "relations": [
+          "REPRESENTS",
+          "MENTIONS"
+        ],
+        "target_labels": [
+          "Point",
+          "QualifyingCircumstance"
+        ],
+        "target_canonical_ids": [
+          "BLHS_DIEU_173_KHOAN_2_DIEM_A",
+          "QUAL_CIRC_BLHS_173_2_A"
+        ],
+        "text": "Điểm a khoản 2 Điều 173. a) Có tổ chức;",
+        "text_preview": "Điểm a khoản 2 Điều 173. a) Có tổ chức;"
+      }
+    ],
+    "main_penalty_frame": [
+      {
+        "citation_id": "[2]",
+        "chunk_id": "CHUNK_BLHS_173_CLAUSE_2",
+        "role": "penalty_clause",
+        "chunk_type": "clause",
+        "article_no": "173",
+        "clause_no": "2",
+        "point_no": null,
+        "citation_label": "Khoản 2 Điều 173 Bộ luật Hình sự 2015",
+        "source_id": "BLHS_DIEU_173_KHOAN_2",
+        "selection_reason": "focused penalty clause",
+        "score": 277,
+        "adjusted_score": 382,
+        "relations": [
+          "REPRESENTS",
+          "MENTIONS"
+        ],
+        "target_labels": [
+          "Clause",
+          "PenaltyFrame",
+          "QualifyingCircumstance"
+        ],
+        "target_canonical_ids": [
+          "BLHS_DIEU_173_KHOAN_2",
+          "penalty_47817d128c1c3721",
+          "QUAL_CIRC_BLHS_173_2_A",
+          "QUAL_CIRC_BLHS_173_2_B",
+          "QUAL_CIRC_BLHS_173_2_C",
+          "QUAL_CIRC_BLHS_173_2_D",
+          "QUAL_CIRC_BLHS_173_2_Đ",
+          "QUAL_CIRC_BLHS_173_2_E",
+          "QUAL_CIRC_BLHS_173_2_G"
+        ],
+        "text": "Khoản 2 Điều 173. 2. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 02 năm đến 07 năm : a) Có tổ chức; b) Có tính chất chuyên nghiệp; c) Chiếm đoạt tài sản trị giá từ 50.000.000 đồng đến dưới 200.000.000 đồng; d) Dùng thủ đoạn xảo quyệt, nguy hiểm; đ) Hành hung để tẩu thoát ; e) Trộm cắp tài sản trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng nhưng thuộc một trong các trường hợp quy định tại các điểm a, b, c và d khoản 1 Điều này; g) Tái phạm nguy hiểm.",
+        "text_preview": "Khoản 2 Điều 173. 2. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 02 năm đến 07 năm : a) Có tổ chức; b) Có tính chất chuyên nghiệp; c) Chiếm đoạt tài sản trị giá từ 50.000.000 đồng đến dưới 200.000.000 đồng; d) Dùng thủ đoạn xảo quyệt, nguy hiểm; đ) Hành hung để tẩu thoát ; e) Trộm cắp tài sản trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng nhưng thuộc một trong các trường hợp quy định tại các điểm a, b, c và d khoản 1 Đ…"
+      }
+    ],
+    "semantic_penalty_frame": [
+      {
+        "citation_id": "[3]",
+        "chunk_id": "CHUNK_SEM_PENALTY_FRAME_PENALTY_47817D128C1C3721",
+        "role": "penalty_frame",
+        "chunk_type": "semantic_penalty_frame",
+        "article_no": "173",
+        "clause_no": "2",
+        "point_no": null,
+        "citation_label": "Khoản 2 Điều 173 Bộ luật Hình sự 2015",
+        "source_id": "penalty_47817d128c1c3721",
+        "selection_reason": "focused semantic penalty frame",
+        "score": 275,
+        "adjusted_score": 375,
+        "relations": [
+          "MENTIONS",
+          "REPRESENTS"
+        ],
+        "target_labels": [
+          "Clause",
+          "PenaltyFrame",
+          "QualifyingCircumstance"
+        ],
+        "target_canonical_ids": [
+          "BLHS_DIEU_173_KHOAN_2",
+          "penalty_47817d128c1c3721",
+          "QUAL_CIRC_BLHS_173_2_A",
+          "QUAL_CIRC_BLHS_173_2_B",
+          "QUAL_CIRC_BLHS_173_2_C",
+          "QUAL_CIRC_BLHS_173_2_D",
+          "QUAL_CIRC_BLHS_173_2_Đ",
+          "QUAL_CIRC_BLHS_173_2_E",
+          "QUAL_CIRC_BLHS_173_2_G"
+        ],
+        "text": "Khoản 2 Điều 173 Bộ luật Hình sự 2015 quy định khung hình phạt: thì bị phạt tù từ 02 năm đến 07 năm. Khung này áp dụng khi có một trong các tình tiết định khung: Có tổ chức; Có tính chất chuyên nghiệp; Chiếm đoạt tài sản trị giá từ 50.000.000 đồng đến dưới 200.000.000 đồng; Dùng thủ đoạn xảo quyệt, nguy hiểm; Trộm cắp tài sản trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng nhưng thuộc một trong các trường hợp quy định tại các điểm a, b, c và d khoản 1 Điều này; Tái phạm nguy hiểm; Hành hung để tẩu thoát.",
+        "text_preview": "Khoản 2 Điều 173 Bộ luật Hình sự 2015 quy định khung hình phạt: thì bị phạt tù từ 02 năm đến 07 năm. Khung này áp dụng khi có một trong các tình tiết định khung: Có tổ chức; Có tính chất chuyên nghiệp; Chiếm đoạt tài sản trị giá từ 50.000.000 đồng đến dưới 200.000.000 đồng; Dùng thủ đoạn xảo quyệt, nguy hiểm; Trộm cắp tài sản trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng nhưng thuộc một trong các trường hợp quy định tại các điểm a, b, c và…"
+      }
+    ],
+    "additional_penalty": [
+      {
+        "citation_id": "[4]",
+        "chunk_id": "CHUNK_BLHS_173_CLAUSE_5",
+        "role": "additional_penalty",
+        "chunk_type": "clause",
+        "article_no": "173",
+        "clause_no": "5",
+        "point_no": null,
+        "citation_label": "Khoản 5 Điều 173 Bộ luật Hình sự 2015",
+        "source_id": "BLHS_DIEU_173_KHOAN_5",
+        "selection_reason": "same article additional penalty",
+        "score": 82,
+        "adjusted_score": 217,
+        "relations": [
+          "REPRESENTS"
+        ],
+        "target_labels": [
+          "Clause"
+        ],
+        "target_canonical_ids": [
+          "BLHS_DIEU_173_KHOAN_5"
+        ],
+        "text": "Khoản 5 Điều 173. 5. Người phạm tội còn có thể bị phạt tiền từ 5.000.000 đồng đến 50.000.000 đồng.",
+        "text_preview": "Khoản 5 Điều 173. 5. Người phạm tội còn có thể bị phạt tiền từ 5.000.000 đồng đến 50.000.000 đồng."
+      }
+    ],
+    "primary_article": [],
+    "crime_summary": [],
+    "other_support": []
+  },
+  "citation_map": [
+    {
+      "citation_id": "[1]",
+      "chunk_id": "CHUNK_BLHS_173_CLAUSE_2_POINT_A",
+      "role": "qualifying_circumstance",
+      "citation_label": "Điểm a khoản 2 Điều 173 Bộ luật Hình sự 2015",
+      "source_id": "BLHS_DIEU_173_KHOAN_2_DIEM_A",
+      "article_no": "173",
+      "clause_no": "2",
+      "point_no": "a",
+      "text_preview": "Điểm a khoản 2 Điều 173. a) Có tổ chức;"
+    },
+    {
+      "citation_id": "[2]",
+      "chunk_id": "CHUNK_BLHS_173_CLAUSE_2",
+      "role": "penalty_clause",
+      "citation_label": "Khoản 2 Điều 173 Bộ luật Hình sự 2015",
+      "source_id": "BLHS_DIEU_173_KHOAN_2",
+      "article_no": "173",
+      "clause_no": "2",
+      "point_no": null,
+      "text_preview": "Khoản 2 Điều 173. 2. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 02 năm đến 07 năm : a) Có tổ chức; b) Có tính chất chuyên nghiệp; c) Chiếm đoạt tài sản trị giá từ 50.000.000 đồng đến dưới 200.000.000 đồng; d) Dùng thủ đoạn xảo quyệt, nguy hiểm; đ) Hành hung để tẩu thoát ; e) Trộm cắp tài sản trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng nhưng thuộc một trong các trường hợp quy định tại các điểm a, b, c và d khoản 1 Đ…"
+    },
+    {
+      "citation_id": "[3]",
+      "chunk_id": "CHUNK_SEM_PENALTY_FRAME_PENALTY_47817D128C1C3721",
+      "role": "penalty_frame",
+      "citation_label": "Khoản 2 Điều 173 Bộ luật Hình sự 2015",
+      "source_id": "penalty_47817d128c1c3721",
+      "article_no": "173",
+      "clause_no": "2",
+      "point_no": null,
+      "text_preview": "Khoản 2 Điều 173 Bộ luật Hình sự 2015 quy định khung hình phạt: thì bị phạt tù từ 02 năm đến 07 năm. Khung này áp dụng khi có một trong các tình tiết định khung: Có tổ chức; Có tính chất chuyên nghiệp; Chiếm đoạt tài sản trị giá từ 50.000.000 đồng đến dưới 200.000.000 đồng; Dùng thủ đoạn xảo quyệt, nguy hiểm; Trộm cắp tài sản trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng nhưng thuộc một trong các trường hợp quy định tại các điểm a, b, c và…"
+    },
+    {
+      "citation_id": "[4]",
+      "chunk_id": "CHUNK_BLHS_173_CLAUSE_5",
+      "role": "additional_penalty",
+      "citation_label": "Khoản 5 Điều 173 Bộ luật Hình sự 2015",
+      "source_id": "BLHS_DIEU_173_KHOAN_5",
+      "article_no": "173",
+      "clause_no": "5",
+      "point_no": null,
+      "text_preview": "Khoản 5 Điều 173. 5. Người phạm tội còn có thể bị phạt tiền từ 5.000.000 đồng đến 50.000.000 đồng."
+    }
+  ],
+  "prompt_context": "[Câu hỏi]\nTrộm cắp có tổ chức thì bị xử lý thế nào?\n\n[Trọng tâm pháp lý đã grounding]\n- Trọng tâm điều/khoản/điểm: Điều 173 khoản 2 điểm a\n- Tình tiết/cụm pháp lý trọng tâm: Có tổ chức\n- Citation tình tiết: Điểm a khoản 2 Điều 173 Bộ luật Hình sự 2015\n\n[Tình tiết định khung]\n[1] Điểm a khoản 2 Điều 173 Bộ luật Hình sự 2015 | role=qualifying_circumstance\nNội dung: Điểm a khoản 2 Điều 173. a) Có tổ chức;\n\n[Khung hình phạt chính]\n[2] Khoản 2 Điều 173 Bộ luật Hình sự 2015 | role=penalty_clause\nNội dung: Khoản 2 Điều 173. 2. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 02 năm đến 07 năm : a) Có tổ chức; b) Có tính chất chuyên nghiệp; c) Chiếm đoạt tài sản trị giá từ 50.000.000 đồng đến dưới 200.000.000 đồng; d) Dùng thủ đoạn xảo quyệt, nguy hiểm; đ) Hành hung để tẩu thoát ; e) Trộm cắp tài sản trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng nhưng thuộc một trong các trường hợp quy định tại các điểm a, b, c và d khoản 1 Điều này; g) Tái phạm nguy hiểm.\n\n[Diễn giải KG]\n[3] Khoản 2 Điều 173 Bộ luật Hình sự 2015 | role=penalty_frame\nNội dung: Khoản 2 Điều 173 Bộ luật Hình sự 2015 quy định khung hình phạt: thì bị phạt tù từ 02 năm đến 07 năm. Khung này áp dụng khi có một trong các tình tiết định khung: Có tổ chức; Có tính chất chuyên nghiệp; Chiếm đoạt tài sản trị giá từ 50.000.000 đồng đến dưới 200.000.000 đồng; Dùng thủ đoạn xảo quyệt, nguy hiểm; Trộm cắp tài sản trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng nhưng thuộc một trong các trường hợp quy định tại các điểm a, b, c và d khoản 1 Điều này; Tái phạm nguy hiểm; Hành hung để tẩu thoát.\n\n[Hình phạt bổ sung]\n[4] Khoản 5 Điều 173 Bộ luật Hình sự 2015 | role=additional_penalty\nNội dung: Khoản 5 Điều 173. 5. Người phạm tội còn có thể bị phạt tiền từ 5.000.000 đồng đến 50.000.000 đồng.\n\n[Yêu cầu khi sinh câu trả lời]\n- Chỉ dùng các căn cứ trong context trên.\n- Trả lời ngắn gọn, dễ hiểu bằng tiếng Việt.\n- Nêu rõ căn cứ điều/khoản/điểm nếu có.\n- Mỗi kết luận pháp lý quan trọng phải gắn citation dạng [1], [2], ...\n- Nếu context không đủ dữ kiện để kết luận, phải nói rõ là chưa đủ căn cứ.\n- Không khẳng định thay thế tư vấn chính thức của luật sư/cơ quan có thẩm quyền.\n",
+  "answer_guidelines": {
+    "recommended_answer_format": [
+      "Tóm tắt trả lời",
+      "Căn cứ pháp lý",
+      "Phân tích ngắn",
+      "Hình phạt chính / bổ sung nếu có",
+      "Lưu ý giới hạn"
+    ],
+    "rules": [
+      "Only answer using organized_context and citation_map.",
+      "Every important legal claim should cite evidence with citation_id.",
+      "Do not infer facts not present in the context.",
+      "If evidence is missing, state that the context is insufficient.",
+      "Prefer clause-level evidence over article-level evidence for specific penalty questions."
+    ]
+  },
+  "stats": {
+    "selected_chunk_count": 4,
+    "citation_count": 4,
+    "group_counts": {
+      "qualifying_circumstance": 1,
+      "main_penalty_frame": 1,
+      "semantic_penalty_frame": 1,
+      "additional_penalty": 1,
+      "primary_article": 0,
+      "crime_summary": 0,
+      "other_support": 0
+    },
+    "input_stats": {
+      "supporting_chunk_count": 110,
+      "candidate_count": 40,
+      "selected_count": 4,
+      "rejected_count": 36,
+      "expanded_node_count": 36,
+      "expanded_edge_count": 56
+    }
+  }
+}

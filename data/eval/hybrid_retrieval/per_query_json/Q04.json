@@ -1,0 +1,253 @@
+{
+  "query": "Lừa đảo chiếm đoạt tài sản bị phạt bao nhiêu năm?",
+  "config": {
+    "bm25_top_n": 20,
+    "dense_top_n": 20,
+    "rrf_k": 60,
+    "bm25_weight": 1.0,
+    "dense_weight": 1.0,
+    "final_top_k": 10,
+    "model_name": "BAAI/bge-m3"
+  },
+  "results": [
+    {
+      "rank": 1,
+      "chunk_id": "CHUNK_BLHS_174_ARTICLE",
+      "rrf_score": 0.03076923,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 5,
+        "dense": 5
+      },
+      "raw_scores": {
+        "bm25": 22.995433807373047,
+        "dense": 0.7526357173919678
+      },
+      "chunk_type": "article",
+      "source_id": "BLHS_DIEU_174",
+      "represents_type": "LawArticle",
+      "article_no": "174",
+      "clause_no": null,
+      "point_no": null,
+      "title": "Điều 174. Tội lừa đảo chiếm đoạt tài sản",
+      "citation_label": "Điều 174 Bộ luật Hình sự 2015",
+      "text_preview": "Điều 174. Tội lừa đảo chiếm đoạt tài sản Khoản 1 Điều 174. 1. Người nào bằng thủ đoạn gian dối chiếm đoạt tài sản của người khác trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng hoặc dưới 2.000.000 đồng nhưng thuộc một trong các trường hợp sau đây, thì bị phạt cải tạo không gia"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "CHUNK_BLHS_170_ARTICLE",
+      "rrf_score": 0.02857726,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 9,
+        "dense": 11
+      },
+      "raw_scores": {
+        "bm25": 16.168399810791016,
+        "dense": 0.714327335357666
+      },
+      "chunk_type": "article",
+      "source_id": "BLHS_DIEU_170",
+      "represents_type": "LawArticle",
+      "article_no": "170",
+      "clause_no": null,
+      "point_no": null,
+      "title": "Điều 170. Tội cưỡng đoạt tài sản",
+      "citation_label": "Điều 170 Bộ luật Hình sự 2015",
+      "text_preview": "Điều 170. Tội cưỡng đoạt tài sản Khoản 1 Điều 170. 1. Người nào đe dọa sẽ dùng vũ lực hoặc có thủ đoạn khác uy hiếp tinh thần người khác nhằm chiếm đoạt tài sản, thì bị phạt tù từ 01 năm đến 05 năm. Khoản 2 Điều 170. 2. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "CHUNK_BLHS_355_ARTICLE",
+      "rrf_score": 0.02778314,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 11,
+        "dense": 13
+      },
+      "raw_scores": {
+        "bm25": 16.043092727661133,
+        "dense": 0.7125588655471802
+      },
+      "chunk_type": "article",
+      "source_id": "BLHS_DIEU_355",
+      "represents_type": "LawArticle",
+      "article_no": "355",
+      "clause_no": null,
+      "point_no": null,
+      "title": "Điều 355. Tội lạm dụng chức vụ, quyền hạn chiếm đoạt tài sản",
+      "citation_label": "Điều 355 Bộ luật Hình sự 2015",
+      "text_preview": "Điều 355. Tội lạm dụng chức vụ, quyền hạn chiếm đoạt tài sản Khoản 1 Điều 355. 1. Người nào lạm dụng chức vụ, quyền hạn chiếm đoạt tài sản của người khác trị giá từ 2.000.000 đồng đến dưới 100.000.000 đồng hoặc dưới 2.000.000 đồng nhưng thuộc một trong các trường hợp sau đây, thì"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "CHUNK_BLHS_174_CLAUSE_3",
+      "rrf_score": 0.01639344,
+      "sources": [
+        "dense"
+      ],
+      "source_ranks": {
+        "dense": 1
+      },
+      "raw_scores": {
+        "dense": 0.7781886458396912
+      },
+      "chunk_type": "clause",
+      "source_id": "BLHS_DIEU_174_KHOAN_3",
+      "represents_type": "Clause",
+      "article_no": "174",
+      "clause_no": "3",
+      "point_no": null,
+      "title": "Khoản 3 Điều 174",
+      "citation_label": "Khoản 3 Điều 174 Bộ luật Hình sự 2015",
+      "text_preview": "Khoản 3 Điều 174. 3. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 07 năm đến 15 năm: a) Chiếm đoạt tài sản trị giá từ 200.000.000 đồng đến dưới 500.000.000 đồng; b) Chiếm đoạt tài sản trị giá từ 50.000.000 đồng đến dưới 200.000.000 đồng nhưng thuộc một trong"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "CHUNK_SEM_CRIME_BLHS_174",
+      "rrf_score": 0.01639344,
+      "sources": [
+        "bm25"
+      ],
+      "source_ranks": {
+        "bm25": 1
+      },
+      "raw_scores": {
+        "bm25": 35.829471588134766
+      },
+      "chunk_type": "semantic_crime",
+      "source_id": "CRIME_BLHS_174",
+      "represents_type": "Crime",
+      "article_no": "174",
+      "clause_no": null,
+      "point_no": null,
+      "title": "Tội lừa đảo chiếm đoạt tài sản",
+      "citation_label": "Điều 174 Bộ luật Hình sự 2015",
+      "text_preview": "Tội lừa đảo chiếm đoạt tài sản được quy định tại Điều 174 Bộ luật Hình sự 2015. Điều luật này gồm 5 khoản, có 6 khung hình phạt chính và 13 tình tiết định khung được trích xuất trong KG."
+    },
+    {
+      "rank": 6,
+      "chunk_id": "CHUNK_BLHS_174_CLAUSE_2",
+      "rrf_score": 0.01612903,
+      "sources": [
+        "dense"
+      ],
+      "source_ranks": {
+        "dense": 2
+      },
+      "raw_scores": {
+        "dense": 0.7753562927246094
+      },
+      "chunk_type": "clause",
+      "source_id": "BLHS_DIEU_174_KHOAN_2",
+      "represents_type": "Clause",
+      "article_no": "174",
+      "clause_no": "2",
+      "point_no": null,
+      "title": "Khoản 2 Điều 174",
+      "citation_label": "Khoản 2 Điều 174 Bộ luật Hình sự 2015",
+      "text_preview": "Khoản 2 Điều 174. 2. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 02 năm đến 07 năm: a) Có tổ chức; b) Có tính chất chuyên nghiệp; c) Chiếm đoạt tài sản trị giá từ 50.000.000 đồng đến dưới 200.000.000 đồng; d) Tái phạm nguy hiểm; đ) Lợi dụng chức vụ, quyền h"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "CHUNK_BLHS_389_CLAUSE_1_POINT_D",
+      "rrf_score": 0.01612903,
+      "sources": [
+        "bm25"
+      ],
+      "source_ranks": {
+        "bm25": 2
+      },
+      "raw_scores": {
+        "bm25": 27.06952476501465
+      },
+      "chunk_type": "point",
+      "source_id": "BLHS_DIEU_389_KHOAN_1_DIEM_D",
+      "represents_type": "Point",
+      "article_no": "389",
+      "clause_no": "1",
+      "point_no": "d",
+      "title": "Điểm d khoản 1 Điều 389",
+      "citation_label": "Điểm d khoản 1 Điều 389 Bộ luật Hình sự 2015",
+      "text_preview": "Điểm d khoản 1 Điều 389. d) Điều 168 (tội cướp tài sản); Điều 169 (tội bắt cóc nhằm chiếm đoạt tài sản); Điều 173, các khoản 2, 3 và 4 (tội trộm cắp tài sản); Điều 174, các khoản 2, 3 và 4 (tội lừa đảo chiếm đoạt tài sản); Điều 175, các khoản 2, 3 và 4 (tội lạm dụng tín nhiệm chi"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "CHUNK_BLHS_174_CLAUSE_4",
+      "rrf_score": 0.01587302,
+      "sources": [
+        "dense"
+      ],
+      "source_ranks": {
+        "dense": 3
+      },
+      "raw_scores": {
+        "dense": 0.7711989879608154
+      },
+      "chunk_type": "clause",
+      "source_id": "BLHS_DIEU_174_KHOAN_4",
+      "represents_type": "Clause",
+      "article_no": "174",
+      "clause_no": "4",
+      "point_no": null,
+      "title": "Khoản 4 Điều 174",
+      "citation_label": "Khoản 4 Điều 174 Bộ luật Hình sự 2015",
+      "text_preview": "Khoản 4 Điều 174. 4. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 12 năm đến 20 năm hoặc tù chung thân: a) Chiếm đoạt tài sản trị giá 500.000.000 đồng trở lên; b) Chiếm đoạt tài sản trị giá từ 200.000.000 đồng đến dưới 500.000.000 đồng nhưng thuộc một trong "
+    },
+    {
+      "rank": 9,
+      "chunk_id": "CHUNK_BLHS_290_CLAUSE_1_POINT_D",
+      "rrf_score": 0.01587302,
+      "sources": [
+        "bm25"
+      ],
+      "source_ranks": {
+        "bm25": 3
+      },
+      "raw_scores": {
+        "bm25": 24.241273880004883
+      },
+      "chunk_type": "point",
+      "source_id": "BLHS_DIEU_290_KHOAN_1_DIEM_D",
+      "represents_type": "Point",
+      "article_no": "290",
+      "clause_no": "1",
+      "point_no": "d",
+      "title": "Điểm d khoản 1 Điều 290",
+      "citation_label": "Điểm d khoản 1 Điều 290 Bộ luật Hình sự 2015",
+      "text_preview": "Điểm d khoản 1 Điều 290. d) Lừa đảo trong thương mại điện tử, thanh toán điện tử, kinh doanh tiền tệ, huy động vốn, kinh doanh đa cấp hoặc giao dịch chứng k hoán qua mạng nhằm chiếm đoạt tài sản;"
+    },
+    {
+      "rank": 10,
+      "chunk_id": "CHUNK_BLHS_174_CLAUSE_1",
+      "rrf_score": 0.015625,
+      "sources": [
+        "dense"
+      ],
+      "source_ranks": {
+        "dense": 4
+      },
+      "raw_scores": {
+        "dense": 0.7556070685386658
+      },
+      "chunk_type": "clause",
+      "source_id": "BLHS_DIEU_174_KHOAN_1",
+      "represents_type": "Clause",
+      "article_no": "174",
+      "clause_no": "1",
+      "point_no": null,
+      "title": "Khoản 1 Điều 174",
+      "citation_label": "Khoản 1 Điều 174 Bộ luật Hình sự 2015",
+      "text_preview": "Khoản 1 Điều 174. 1. Người nào bằng thủ đoạn gian dối chiếm đoạt tài sản của người khác trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng hoặc dưới 2.000.000 đồng nhưng thuộc một trong các trường hợp sau đây, thì bị phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù từ 06 tháng"
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "query": "Tình tiết giảm nhẹ trách nhiệm hình sự gồm những gì?",
+  "config": {
+    "bm25_top_n": 20,
+    "dense_top_n": 20,
+    "rrf_k": 60,
+    "bm25_weight": 1.0,
+    "dense_weight": 1.0,
+    "final_top_k": 10,
+    "model_name": "BAAI/bge-m3"
+  },
+  "results": [
+    {
+      "rank": 1,
+      "chunk_id": "CHUNK_BLHS_84_ARTICLE",
+      "rrf_score": 0.03201844,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 1,
+        "dense": 4
+      },
+      "raw_scores": {
+        "bm25": 30.905628204345703,
+        "dense": 0.7276403903961182
+      },
+      "chunk_type": "article",
+      "source_id": "BLHS_DIEU_84",
+      "represents_type": "LawArticle",
+      "article_no": "84",
+      "clause_no": null,
+      "point_no": null,
+      "title": "Điều 84. Các tình tiết giảm nhẹ trách nhiệm hình sự áp dụng đối với pháp nhân thương mại",
+      "citation_label": "Điều 84 Bộ luật Hình sự 2015",
+      "text_preview": "Điều 84. Các tình tiết giảm nhẹ trách nhiệm hình sự áp dụng đối với pháp nhân thương mại Khoản 1 Điều 84. 1. Các tình tiết sau đây là tình tiết giảm nhẹ trách nhiệm hình sự: a) Đã ngăn chặn hoặc làm giảm bớt tác hại của tội phạm; b) Tự nguyện sửa chữa, bồi thường thiệt hại hoặc k"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "CHUNK_BLHS_51_ARTICLE",
+      "rrf_score": 0.03177806,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 5,
+        "dense": 1
+      },
+      "raw_scores": {
+        "bm25": 23.83126449584961,
+        "dense": 0.7760616540908813
+      },
+      "chunk_type": "article",
+      "source_id": "BLHS_DIEU_51",
+      "represents_type": "LawArticle",
+      "article_no": "51",
+      "clause_no": null,
+      "point_no": null,
+      "title": "Điều 51. Các tình tiết giảm nhẹ trách nhiệm hình sự",
+      "citation_label": "Điều 51 Bộ luật Hình sự 2015",
+      "text_preview": "Điều 51. Các tình tiết giảm nhẹ trách nhiệm hình sự Khoản 1 Điều 51. 1. Các tình tiết sau đây là tình tiết giảm nhẹ trách nhiệm hình sự: a) Người phạm tội đã ngăn chặn hoặc làm giảm bớt tác hại của tội phạm; b) Người phạm tội tự nguyện sửa chữa, bồi thường thiệt hại hoặc khắc phụ"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_51_1_T",
+      "rrf_score": 0.03021354,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 2,
+        "dense": 11
+      },
+      "raw_scores": {
+        "bm25": 28.496015548706055,
+        "dense": 0.6835124492645264
+      },
+      "chunk_type": "semantic_sentencing_circumstance",
+      "source_id": "SENT_CIRC_BLHS_51_1_T",
+      "represents_type": "SentencingCircumstance",
+      "article_no": "51",
+      "clause_no": "1",
+      "point_no": "t",
+      "title": "Tình tiết giảm nhẹ: Người phạm tội tích cực giúp đỡ các cơ quan có trách nhiệm phát hiện hoặc điều tra tội phạm",
+      "citation_label": "Điểm t khoản 1 Điều 51 Bộ luật Hình sự 2015",
+      "text_preview": "Điểm t khoản 1 Điều 51 Bộ luật Hình sự 2015 quy định tình tiết giảm nhẹ: Người phạm tội tích cực giúp đỡ các cơ quan có trách nhiệm phát hiện hoặc điều tra tội phạm."
+    },
+    {
+      "rank": 4,
+      "chunk_id": "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_51_1_A",
+      "rrf_score": 0.02987737,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 9,
+        "dense": 5
+      },
+      "raw_scores": {
+        "bm25": 22.54864501953125,
+        "dense": 0.7083431482315063
+      },
+      "chunk_type": "semantic_sentencing_circumstance",
+      "source_id": "SENT_CIRC_BLHS_51_1_A",
+      "represents_type": "SentencingCircumstance",
+      "article_no": "51",
+      "clause_no": "1",
+      "point_no": "a",
+      "title": "Tình tiết giảm nhẹ: Người phạm tội đã ngăn chặn hoặc làm giảm bớt tác hại của tội phạm",
+      "citation_label": "Điểm a khoản 1 Điều 51 Bộ luật Hình sự 2015",
+      "text_preview": "Điểm a khoản 1 Điều 51 Bộ luật Hình sự 2015 quy định tình tiết giảm nhẹ: Người phạm tội đã ngăn chặn hoặc làm giảm bớt tác hại của tội phạm."
+    },
+    {
+      "rank": 5,
+      "chunk_id": "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_51_1_R",
+      "rrf_score": 0.02921109,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 7,
+        "dense": 10
+      },
+      "raw_scores": {
+        "bm25": 22.576311111450195,
+        "dense": 0.6840775012969971
+      },
+      "chunk_type": "semantic_sentencing_circumstance",
+      "source_id": "SENT_CIRC_BLHS_51_1_R",
+      "represents_type": "SentencingCircumstance",
+      "article_no": "51",
+      "clause_no": "1",
+      "point_no": "r",
+      "title": "Tình tiết giảm nhẹ: Người phạm tội tự thú",
+      "citation_label": "Điểm r khoản 1 Điều 51 Bộ luật Hình sự 2015",
+      "text_preview": "Điểm r khoản 1 Điều 51 Bộ luật Hình sự 2015 quy định tình tiết giảm nhẹ: Người phạm tội tự thú."
+    },
+    {
+      "rank": 6,
+      "chunk_id": "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_51_1_U",
+      "rrf_score": 0.02690502,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 11,
+        "dense": 18
+      },
+      "raw_scores": {
+        "bm25": 22.02387809753418,
+        "dense": 0.6589341163635254
+      },
+      "chunk_type": "semantic_sentencing_circumstance",
+      "source_id": "SENT_CIRC_BLHS_51_1_U",
+      "represents_type": "SentencingCircumstance",
+      "article_no": "51",
+      "clause_no": "1",
+      "point_no": "u",
+      "title": "Tình tiết giảm nhẹ: Người phạm tội đã lập công chuộc tội",
+      "citation_label": "Điểm u khoản 1 Điều 51 Bộ luật Hình sự 2015",
+      "text_preview": "Điểm u khoản 1 Điều 51 Bộ luật Hình sự 2015 quy định tình tiết giảm nhẹ: Người phạm tội đã lập công chuộc tội."
+    },
+    {
+      "rank": 7,
+      "chunk_id": "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_51_1_I",
+      "rrf_score": 0.0268759,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 17,
+        "dense": 12
+      },
+      "raw_scores": {
+        "bm25": 21.497833251953125,
+        "dense": 0.6780692338943481
+      },
+      "chunk_type": "semantic_sentencing_circumstance",
+      "source_id": "SENT_CIRC_BLHS_51_1_I",
+      "represents_type": "SentencingCircumstance",
+      "article_no": "51",
+      "clause_no": "1",
+      "point_no": "i",
+      "title": "Tình tiết giảm nhẹ: Phạm tội lần đầu và thuộc trường hợp ít nghiêm trọng",
+      "citation_label": "Điểm i khoản 1 Điều 51 Bộ luật Hình sự 2015",
+      "text_preview": "Điểm i khoản 1 Điều 51 Bộ luật Hình sự 2015 quy định tình tiết giảm nhẹ: Phạm tội lần đầu và thuộc trường hợp ít nghiêm trọng."
+    },
+    {
+      "rank": 8,
+      "chunk_id": "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_51_1_S",
+      "rrf_score": 0.02651914,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 18,
+        "dense": 13
+      },
+      "raw_scores": {
+        "bm25": 21.328025817871094,
+        "dense": 0.6730648875236511
+      },
+      "chunk_type": "semantic_sentencing_circumstance",
+      "source_id": "SENT_CIRC_BLHS_51_1_S",
+      "represents_type": "SentencingCircumstance",
+      "article_no": "51",
+      "clause_no": "1",
+      "point_no": "s",
+      "title": "Tình tiết giảm nhẹ: Người phạm tội thành khẩn khai báo hoặc ăn năn hối cải",
+      "citation_label": "Điểm s khoản 1 Điều 51 Bộ luật Hình sự 2015",
+      "text_preview": "Điểm s khoản 1 Điều 51 Bộ luật Hình sự 2015 quy định tình tiết giảm nhẹ: Người phạm tội thành khẩn khai báo hoặc ăn năn hối cải."
+    },
+    {
+      "rank": 9,
+      "chunk_id": "CHUNK_BLHS_84_CLAUSE_1",
+      "rrf_score": 0.01612903,
+      "sources": [
+        "dense"
+      ],
+      "source_ranks": {
+        "dense": 2
+      },
+      "raw_scores": {
+        "dense": 0.7709594964981079
+      },
+      "chunk_type": "clause",
+      "source_id": "BLHS_DIEU_84_KHOAN_1",
+      "represents_type": "Clause",
+      "article_no": "84",
+      "clause_no": "1",
+      "point_no": null,
+      "title": "Khoản 1 Điều 84",
+      "citation_label": "Khoản 1 Điều 84 Bộ luật Hình sự 2015",
+      "text_preview": "Khoản 1 Điều 84. 1. Các tình tiết sau đây là tình tiết giảm nhẹ trách nhiệm hình sự: a) Đã ngăn chặn hoặc làm giảm bớt tác hại của tội phạm; b) Tự nguyện sửa chữa, bồi thường thiệt hại hoặc khắc phục hậu quả; c) Phạm tội nhưng chưa gây thiệt hại hoặc gây thiệt hại không lớn; d) T"
+    },
+    {
+      "rank": 10,
+      "chunk_id": "CHUNK_BLHS_51_CLAUSE_1",
+      "rrf_score": 0.01587302,
+      "sources": [
+        "dense"
+      ],
+      "source_ranks": {
+        "dense": 3
+      },
+      "raw_scores": {
+        "dense": 0.7671688199043274
+      },
+      "chunk_type": "clause",
+      "source_id": "BLHS_DIEU_51_KHOAN_1",
+      "represents_type": "Clause",
+      "article_no": "51",
+      "clause_no": "1",
+      "point_no": null,
+      "title": "Khoản 1 Điều 51",
+      "citation_label": "Khoản 1 Điều 51 Bộ luật Hình sự 2015",
+      "text_preview": "Khoản 1 Điều 51. 1. Các tình tiết sau đây là tình tiết giảm nhẹ trách nhiệm hình sự: a) Người phạm tội đã ngăn chặn hoặc làm giảm bớt tác hại của tội phạm; b) Người phạm tội tự nguyện sửa chữa, bồi thường thiệt hại hoặc khắc phục hậu quả; c) Phạm tội trong trường hợp vượt quá giớ"
+    }
+  ]
+}

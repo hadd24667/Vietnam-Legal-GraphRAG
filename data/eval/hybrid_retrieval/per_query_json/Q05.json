@@ -1,0 +1,256 @@
+{
+  "query": "Tội lạm dụng tín nhiệm chiếm đoạt tài sản khác gì lừa đảo chiếm đoạt tài sản?",
+  "config": {
+    "bm25_top_n": 20,
+    "dense_top_n": 20,
+    "rrf_k": 60,
+    "bm25_weight": 1.0,
+    "dense_weight": 1.0,
+    "final_top_k": 10,
+    "model_name": "BAAI/bge-m3"
+  },
+  "results": [
+    {
+      "rank": 1,
+      "chunk_id": "CHUNK_SEM_CRIME_BLHS_175",
+      "rrf_score": 0.03105441,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 2,
+        "dense": 7
+      },
+      "raw_scores": {
+        "bm25": 54.37962341308594,
+        "dense": 0.6895720958709717
+      },
+      "chunk_type": "semantic_crime",
+      "source_id": "CRIME_BLHS_175",
+      "represents_type": "Crime",
+      "article_no": "175",
+      "clause_no": null,
+      "point_no": null,
+      "title": "Tội lạm dụng tín nhiệm chiếm đoạt tài sản",
+      "citation_label": "Điều 175 Bộ luật Hình sự 2015",
+      "text_preview": "Tội lạm dụng tín nhiệm chiếm đoạt tài sản được quy định tại Điều 175 Bộ luật Hình sự 2015. Điều luật này gồm 5 khoản, có 5 khung hình phạt chính và 8 tình tiết định khung được trích xuất trong KG."
+    },
+    {
+      "rank": 2,
+      "chunk_id": "CHUNK_BLHS_175_ARTICLE",
+      "rrf_score": 0.03100962,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 5,
+        "dense": 4
+      },
+      "raw_scores": {
+        "bm25": 41.8099250793457,
+        "dense": 0.7078368067741394
+      },
+      "chunk_type": "article",
+      "source_id": "BLHS_DIEU_175",
+      "represents_type": "LawArticle",
+      "article_no": "175",
+      "clause_no": null,
+      "point_no": null,
+      "title": "Điều 175. Tội lạm dụng tín nhiệm chiếm đoạt tài sản",
+      "citation_label": "Điều 175 Bộ luật Hình sự 2015",
+      "text_preview": "Điều 175. Tội lạm dụng tín nhiệm chiếm đoạt tài sản Khoản 1 Điều 175. 1. Người nào thực hiện một trong những hành vi sau đây chiếm đoạt tài sản của người khác trị giá từ 4.000.000 đồng đến dưới 50.000.000 đồng hoặc dưới 4.000.000 đồng nhưng đã bị xử phạt vi phạm hành chính về hàn"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "CHUNK_BLHS_175_CLAUSE_1",
+      "rrf_score": 0.02869353,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 18,
+        "dense": 3
+      },
+      "raw_scores": {
+        "bm25": 30.63856315612793,
+        "dense": 0.7097077369689941
+      },
+      "chunk_type": "clause",
+      "source_id": "BLHS_DIEU_175_KHOAN_1",
+      "represents_type": "Clause",
+      "article_no": "175",
+      "clause_no": "1",
+      "point_no": null,
+      "title": "Khoản 1 Điều 175",
+      "citation_label": "Khoản 1 Điều 175 Bộ luật Hình sự 2015",
+      "text_preview": "Khoản 1 Điều 175. 1. Người nào thực hiện một trong những hành vi sau đây chiếm đoạt tài sản của người khác trị giá từ 4.000.000 đồng đến dưới 50.000.000 đồng hoặc dưới 4.000.000 đồng nhưng đã bị xử phạt vi phạm hành chính về hành vi chiếm đoạt hoặc đã bị kết án về tội này hoặc về"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "CHUNK_BLHS_174_ARTICLE",
+      "rrf_score": 0.02843889,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 7,
+        "dense": 14
+      },
+      "raw_scores": {
+        "bm25": 38.85060119628906,
+        "dense": 0.679912805557251
+      },
+      "chunk_type": "article",
+      "source_id": "BLHS_DIEU_174",
+      "represents_type": "LawArticle",
+      "article_no": "174",
+      "clause_no": null,
+      "point_no": null,
+      "title": "Điều 174. Tội lừa đảo chiếm đoạt tài sản",
+      "citation_label": "Điều 174 Bộ luật Hình sự 2015",
+      "text_preview": "Điều 174. Tội lừa đảo chiếm đoạt tài sản Khoản 1 Điều 174. 1. Người nào bằng thủ đoạn gian dối chiếm đoạt tài sản của người khác trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng hoặc dưới 2.000.000 đồng nhưng thuộc một trong các trường hợp sau đây, thì bị phạt cải tạo không gia"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "CHUNK_BLHS_175_CLAUSE_1_POINT_A",
+      "rrf_score": 0.01639344,
+      "sources": [
+        "dense"
+      ],
+      "source_ranks": {
+        "dense": 1
+      },
+      "raw_scores": {
+        "dense": 0.7338925004005432
+      },
+      "chunk_type": "point",
+      "source_id": "BLHS_DIEU_175_KHOAN_1_DIEM_A",
+      "represents_type": "Point",
+      "article_no": "175",
+      "clause_no": "1",
+      "point_no": "a",
+      "title": "Điểm a khoản 1 Điều 175",
+      "citation_label": "Điểm a khoản 1 Điều 175 Bộ luật Hình sự 2015",
+      "text_preview": "Điểm a khoản 1 Điều 175. a) Vay, mượn, thuê tài sản của người khác hoặc nhận được tài sản của người khác bằng các hình thức hợp đồng rồi dùng thủ đoạn gian dối chiếm đoạt tài sản đó hoặc đến thời hạn trả lại tài sản mặc dù có điều kiện, khả năng nhưng cố tình không trả;"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "CHUNK_BLHS_389_CLAUSE_1_POINT_D",
+      "rrf_score": 0.01639344,
+      "sources": [
+        "bm25"
+      ],
+      "source_ranks": {
+        "bm25": 1
+      },
+      "raw_scores": {
+        "bm25": 57.48141098022461
+      },
+      "chunk_type": "point",
+      "source_id": "BLHS_DIEU_389_KHOAN_1_DIEM_D",
+      "represents_type": "Point",
+      "article_no": "389",
+      "clause_no": "1",
+      "point_no": "d",
+      "title": "Điểm d khoản 1 Điều 389",
+      "citation_label": "Điểm d khoản 1 Điều 389 Bộ luật Hình sự 2015",
+      "text_preview": "Điểm d khoản 1 Điều 389. d) Điều 168 (tội cướp tài sản); Điều 169 (tội bắt cóc nhằm chiếm đoạt tài sản); Điều 173, các khoản 2, 3 và 4 (tội trộm cắp tài sản); Điều 174, các khoản 2, 3 và 4 (tội lừa đảo chiếm đoạt tài sản); Điều 175, các khoản 2, 3 và 4 (tội lạm dụng tín nhiệm chi"
+    },
+    {
+      "rank": 7,
+      "chunk_id": "CHUNK_BLHS_175_CLAUSE_1_POINT_B",
+      "rrf_score": 0.01612903,
+      "sources": [
+        "dense"
+      ],
+      "source_ranks": {
+        "dense": 2
+      },
+      "raw_scores": {
+        "dense": 0.7120309472084045
+      },
+      "chunk_type": "point",
+      "source_id": "BLHS_DIEU_175_KHOAN_1_DIEM_B",
+      "represents_type": "Point",
+      "article_no": "175",
+      "clause_no": "1",
+      "point_no": "b",
+      "title": "Điểm b khoản 1 Điều 175",
+      "citation_label": "Điểm b khoản 1 Điều 175 Bộ luật Hình sự 2015",
+      "text_preview": "Điểm b khoản 1 Điều 175. b) Vay, mượn, thuê tài sản của người khác hoặc nhận được tài sản của người khác bằng các hình thức hợp đồng và đã sử dụng tài sản đó vào mục đích bất hợp pháp dẫn đến không có khả năng trả lại tài sản."
+    },
+    {
+      "rank": 8,
+      "chunk_id": "CHUNK_SEM_CRIME_BLHS_174",
+      "rrf_score": 0.01587302,
+      "sources": [
+        "bm25"
+      ],
+      "source_ranks": {
+        "bm25": 3
+      },
+      "raw_scores": {
+        "bm25": 52.354469299316406
+      },
+      "chunk_type": "semantic_crime",
+      "source_id": "CRIME_BLHS_174",
+      "represents_type": "Crime",
+      "article_no": "174",
+      "clause_no": null,
+      "point_no": null,
+      "title": "Tội lừa đảo chiếm đoạt tài sản",
+      "citation_label": "Điều 174 Bộ luật Hình sự 2015",
+      "text_preview": "Tội lừa đảo chiếm đoạt tài sản được quy định tại Điều 174 Bộ luật Hình sự 2015. Điều luật này gồm 5 khoản, có 6 khung hình phạt chính và 13 tình tiết định khung được trích xuất trong KG."
+    },
+    {
+      "rank": 9,
+      "chunk_id": "CHUNK_SEM_CRIME_BLHS_355",
+      "rrf_score": 0.015625,
+      "sources": [
+        "bm25"
+      ],
+      "source_ranks": {
+        "bm25": 4
+      },
+      "raw_scores": {
+        "bm25": 42.43911361694336
+      },
+      "chunk_type": "semantic_crime",
+      "source_id": "CRIME_BLHS_355",
+      "represents_type": "Crime",
+      "article_no": "355",
+      "clause_no": null,
+      "point_no": null,
+      "title": "Tội lạm dụng chức vụ, quyền hạn chiếm đoạt tài sản",
+      "citation_label": "Điều 355 Bộ luật Hình sự 2015",
+      "text_preview": "Tội lạm dụng chức vụ, quyền hạn chiếm đoạt tài sản được quy định tại Điều 355 Bộ luật Hình sự 2015. Điều luật này gồm 5 khoản, có 5 khung hình phạt chính và 12 tình tiết định khung được trích xuất trong KG."
+    },
+    {
+      "rank": 10,
+      "chunk_id": "CHUNK_BLHS_175_CLAUSE_2_POINT_C",
+      "rrf_score": 0.01538462,
+      "sources": [
+        "dense"
+      ],
+      "source_ranks": {
+        "dense": 5
+      },
+      "raw_scores": {
+        "dense": 0.7046664953231812
+      },
+      "chunk_type": "point",
+      "source_id": "BLHS_DIEU_175_KHOAN_2_DIEM_C",
+      "represents_type": "Point",
+      "article_no": "175",
+      "clause_no": "2",
+      "point_no": "c",
+      "title": "Điểm c khoản 2 Điều 175",
+      "citation_label": "Điểm c khoản 2 Điều 175 Bộ luật Hình sự 2015",
+      "text_preview": "Điểm c khoản 2 Điều 175. c) Chiếm đoạt tài sản trị giá từ 50.000.000 đồng đến dưới 200.000.000 đồng;"
+    }
+  ]
+}

@@ -50,6 +50,7 @@ class SelectedChunk(BaseModel):
 
 class ChatRequest(BaseModel):
     """Chat request."""
+    conversation_id: Optional[str] = Field(default=None, description="Existing conversation id")
     query: str = Field(..., description="Vietnamese legal question")
     provider: str = Field(default="groq", description="LLM provider: groq or ollama")
     model: str = Field(default="llama-3.3-70b-versatile", description="Model name")
@@ -63,9 +64,11 @@ class ChatRequest(BaseModel):
 class ChatResponse(BaseModel):
     """Chat response."""
     success: bool
+    conversation_id: Optional[str] = None
     query: str
     answer: str
     citations: List[Citation] = []
+    citation_map: Optional[List[Citation]] = None
     focus_summary: Optional[FocusSummary] = None
     selected_chunks: Optional[List[SelectedChunk]] = None
     provider: str
@@ -81,6 +84,41 @@ class ChatResponse(BaseModel):
     answer_guidelines: Optional[Union[str, Dict[str, Any]]] = None
     raw_answer_result: Optional[Dict[str, Any]] = None
     raw_context_stats: Optional[Dict[str, Any]] = None
+
+
+class ConversationCreateRequest(BaseModel):
+    """Create conversation request."""
+    title: Optional[str] = None
+
+
+class ConversationSummary(BaseModel):
+    """Conversation list item."""
+    id: str
+    title: str
+    created_at: str
+    updated_at: str
+
+
+class StoredMessage(BaseModel):
+    """Persisted chat message."""
+    id: str
+    conversation_id: str
+    role: str
+    content: str
+    provider: Optional[str] = None
+    model: Optional[str] = None
+    citation_map: Optional[List[Dict[str, Any]]] = None
+    debug: Optional[Dict[str, Any]] = None
+    created_at: str
+
+
+class ConversationDetail(BaseModel):
+    """Conversation with messages."""
+    id: str
+    title: str
+    created_at: str
+    updated_at: str
+    messages: List[StoredMessage] = []
 
 
 class HealthResponse(BaseModel):

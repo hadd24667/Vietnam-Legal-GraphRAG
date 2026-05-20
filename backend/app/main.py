@@ -7,7 +7,9 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from app.config import settings
-from app.routers import chat, health, models
+from app.routers import chat, conversations, health, models
+from app.services.chat_service import close_chat_service, get_chat_service
+from app.services.chat_history_service import get_chat_history_service
 
 app = FastAPI(
     title=settings.API_TITLE,
@@ -28,6 +30,20 @@ app.add_middleware(
 app.include_router(health.router, prefix="/api")
 app.include_router(models.router, prefix="/api")
 app.include_router(chat.router, prefix="/api")
+app.include_router(conversations.router, prefix="/api")
+
+
+@app.on_event("startup")
+async def startup() -> None:
+    """Initialize persistent retrieval and graph services once."""
+    get_chat_history_service()
+    get_chat_service()
+
+
+@app.on_event("shutdown")
+async def shutdown() -> None:
+    """Close persistent external connections."""
+    close_chat_service()
 
 
 @app.get("/")

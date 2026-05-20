@@ -1,0 +1,421 @@
+{
+  "query": "Tự vệ gây chết người có bị truy cứu trách nhiệm hình sự không?",
+  "config": {
+    "bm25_top_n": 20,
+    "dense_top_n": 20,
+    "rrf_k": 60,
+    "bm25_weight": 1.0,
+    "dense_weight": 1.0,
+    "final_top_k": 5,
+    "model_name": "BAAI/bge-m3",
+    "enable_reranker": true,
+    "reranker_model": "BAAI/bge-reranker-v2-m3",
+    "reranker_device": "cpu",
+    "rrf_top_k": 8,
+    "preserve_dense_k": 3,
+    "preserve_bm25_k": 3,
+    "rerank_input_limit": 14,
+    "protected_dense_k": 3,
+    "dense_protection_min_rerank_score": -2.5,
+    "reranker_query": "Tự vệ gây chết người"
+  },
+  "results": [
+    {
+      "rank": 1,
+      "chunk_id": "CHUNK_BLHS_126_CLAUSE_1",
+      "rrf_score": 0.01587302,
+      "sources": [
+        "dense"
+      ],
+      "source_ranks": {
+        "dense": 3
+      },
+      "raw_scores": {
+        "dense": 0.6081911325454712
+      },
+      "chunk_type": "clause",
+      "source_id": "BLHS_DIEU_126_KHOAN_1",
+      "represents_type": "Clause",
+      "article_no": "126",
+      "clause_no": "1",
+      "point_no": null,
+      "title": "Khoản 1 Điều 126",
+      "citation_label": "Khoản 1 Điều 126 Bộ luật Hình sự 2015",
+      "text_preview": "Khoản 1 Điều 126. 1. Người nào giết người trong trường hợp vượt quá giới hạn phòng vệ chính đáng hoặc trong trường hợp vượt quá mức cần thiết khi bắt giữ người phạm tội, thì bị phạt cải tạo không giam giữ đến 02 năm hoặc phạt tù từ 03 tháng đến 02 năm.",
+      "rerank_score": -0.6436467170715332,
+      "protected_dense": false
+    },
+    {
+      "rank": 2,
+      "chunk_id": "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_368_3_D",
+      "rrf_score": 0.03062179,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 2,
+        "dense": 9
+      },
+      "raw_scores": {
+        "bm25": 34.4799919128418,
+        "dense": 0.5826634764671326
+      },
+      "chunk_type": "semantic_qualifying_circumstance",
+      "source_id": "QUAL_CIRC_BLHS_368_3_D",
+      "represents_type": "QualifyingCircumstance",
+      "article_no": "368",
+      "clause_no": "3",
+      "point_no": "d",
+      "title": "Tình tiết định khung Làm người bị truy cứu trách nhiệm hình sự oan tự sát",
+      "citation_label": "Điểm d khoản 3 Điều 368 Bộ luật Hình sự 2015",
+      "text_preview": "Điểm d khoản 3 Điều 368 Bộ luật Hình sự 2015 quy định tình tiết định khung: Làm người bị truy cứu trách nhiệm hình sự oan tự sát.",
+      "rerank_score": -2.236052989959717,
+      "protected_dense": false
+    },
+    {
+      "rank": 3,
+      "chunk_id": "CHUNK_SEM_PENALTY_FRAME_PENALTY_4F9CEDD5272BFC6E",
+      "rrf_score": 0.01587302,
+      "sources": [
+        "bm25"
+      ],
+      "source_ranks": {
+        "bm25": 3
+      },
+      "raw_scores": {
+        "bm25": 34.133750915527344
+      },
+      "chunk_type": "semantic_penalty_frame",
+      "source_id": "penalty_4f9cedd5272bfc6e",
+      "represents_type": "PenaltyFrame",
+      "article_no": "369",
+      "clause_no": "2",
+      "point_no": null,
+      "title": "Khung hình phạt khoản 2 Điều 369",
+      "citation_label": "Khoản 2 Điều 369 Bộ luật Hình sự 2015",
+      "text_preview": "Khoản 2 Điều 369 Bộ luật Hình sự 2015 quy định khung hình phạt: thì bị phạt tù từ 02 năm đến 07 năm. Khung này áp dụng khi có một trong các tình tiết định khung: Không truy cứu trách nhiệm hình sự người thực hiện tội phạm rất nghiêm trọng; Đối với 02 người đến 05 người; Người khô",
+      "rerank_score": -2.2795352935791016,
+      "protected_dense": false
+    },
+    {
+      "rank": 4,
+      "chunk_id": "CHUNK_BLHS_126_ARTICLE",
+      "rrf_score": 0.01612903,
+      "sources": [
+        "dense"
+      ],
+      "source_ranks": {
+        "dense": 2
+      },
+      "raw_scores": {
+        "dense": 0.6094128489494324
+      },
+      "chunk_type": "article",
+      "source_id": "BLHS_DIEU_126",
+      "represents_type": "LawArticle",
+      "article_no": "126",
+      "clause_no": null,
+      "point_no": null,
+      "title": "Điều 126. Tội giết người do vượt quá giới hạn phòng vệ chính đáng hoặc do vượt quá mức cần thiết khi bắt giữ người phạm tội",
+      "citation_label": "Điều 126 Bộ luật Hình sự 2015",
+      "text_preview": "Điều 126. Tội giết người do vượt quá giới hạn phòng vệ chính đáng hoặc do vượt quá mức cần thiết khi bắt giữ người phạm tội Khoản 1 Điều 126. 1. Người nào giết người trong trường hợp vượt quá giới hạn phòng vệ chính đáng hoặc trong trường hợp vượt quá mức cần thiết khi bắt giữ ng",
+      "rerank_score": -2.440375804901123,
+      "protected_dense": false
+    },
+    {
+      "rank": 5,
+      "chunk_id": "CHUNK_BLHS_368_CLAUSE_3_POINT_D",
+      "rrf_score": 0.02938046,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 17,
+        "dense": 1
+      },
+      "raw_scores": {
+        "bm25": 28.31671142578125,
+        "dense": 0.6173584461212158
+      },
+      "chunk_type": "point",
+      "source_id": "BLHS_DIEU_368_KHOAN_3_DIEM_D",
+      "represents_type": "Point",
+      "article_no": "368",
+      "clause_no": "3",
+      "point_no": "d",
+      "title": "Điểm d khoản 3 Điều 368",
+      "citation_label": "Điểm d khoản 3 Điều 368 Bộ luật Hình sự 2015",
+      "text_preview": "Điểm d khoản 3 Điều 368. d) Làm người bị truy cứu trách nhiệm hình sự oan tự sát.",
+      "rerank_score": -2.649022340774536,
+      "protected_dense": false
+    }
+  ],
+  "rerank_input_candidates": [
+    {
+      "rank": 1,
+      "chunk_id": "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_368_3_D",
+      "rrf_score": 0.03062179,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 2,
+        "dense": 9
+      },
+      "raw_scores": {
+        "bm25": 34.4799919128418,
+        "dense": 0.5826634764671326
+      },
+      "chunk_type": "semantic_qualifying_circumstance",
+      "source_id": "QUAL_CIRC_BLHS_368_3_D",
+      "represents_type": "QualifyingCircumstance",
+      "article_no": "368",
+      "clause_no": "3",
+      "point_no": "d",
+      "title": "Tình tiết định khung Làm người bị truy cứu trách nhiệm hình sự oan tự sát",
+      "citation_label": "Điểm d khoản 3 Điều 368 Bộ luật Hình sự 2015",
+      "text_preview": "Điểm d khoản 3 Điều 368 Bộ luật Hình sự 2015 quy định tình tiết định khung: Làm người bị truy cứu trách nhiệm hình sự oan tự sát."
+    },
+    {
+      "rank": 2,
+      "chunk_id": "CHUNK_BLHS_368_CLAUSE_3_POINT_D",
+      "rrf_score": 0.02938046,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 17,
+        "dense": 1
+      },
+      "raw_scores": {
+        "bm25": 28.31671142578125,
+        "dense": 0.6173584461212158
+      },
+      "chunk_type": "point",
+      "source_id": "BLHS_DIEU_368_KHOAN_3_DIEM_D",
+      "represents_type": "Point",
+      "article_no": "368",
+      "clause_no": "3",
+      "point_no": "d",
+      "title": "Điểm d khoản 3 Điều 368",
+      "citation_label": "Điểm d khoản 3 Điều 368 Bộ luật Hình sự 2015",
+      "text_preview": "Điểm d khoản 3 Điều 368. d) Làm người bị truy cứu trách nhiệm hình sự oan tự sát."
+    },
+    {
+      "rank": 3,
+      "chunk_id": "CHUNK_BLHS_369_CLAUSE_3",
+      "rrf_score": 0.02816901,
+      "sources": [
+        "bm25",
+        "dense"
+      ],
+      "source_ranks": {
+        "bm25": 11,
+        "dense": 11
+      },
+      "raw_scores": {
+        "bm25": 31.003812789916992,
+        "dense": 0.5818148851394653
+      },
+      "chunk_type": "clause",
+      "source_id": "BLHS_DIEU_369_KHOAN_3",
+      "represents_type": "Clause",
+      "article_no": "369",
+      "clause_no": "3",
+      "point_no": null,
+      "title": "Khoản 3 Điều 369",
+      "citation_label": "Khoản 3 Điều 369 Bộ luật Hình sự 2015",
+      "text_preview": "Khoản 3 Điều 369. 3. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 07 năm đến 12 năm: a) Đối với 05 người trở lên ; b) Không truy cứu trách nhiệm hình sự người phạm tội xâm phạm an ninh quốc gia hoặc tội phạm đặc biệt nghiêm trọng ; c) Người không bị truy cứu"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "CHUNK_BLHS_369_ARTICLE",
+      "rrf_score": 0.01639344,
+      "sources": [
+        "bm25"
+      ],
+      "source_ranks": {
+        "bm25": 1
+      },
+      "raw_scores": {
+        "bm25": 37.878475189208984
+      },
+      "chunk_type": "article",
+      "source_id": "BLHS_DIEU_369",
+      "represents_type": "LawArticle",
+      "article_no": "369",
+      "clause_no": null,
+      "point_no": null,
+      "title": "Điều 369. Tội không truy cứu trách nhiệm hình sự người có tội",
+      "citation_label": "Điều 369 Bộ luật Hình sự 2015",
+      "text_preview": "Điều 369. Tội không truy cứu trách nhiệm hình sự người có tội Khoản 1 Điều 369. 1. Người nào có thẩm quyền mà không truy cứu trách nhiệm hình sự người mà mình biết rõ là có tội, thì bị phạt tù từ 06 tháng đến 03 năm. Khoản 2 Điều 369. 2. Phạm tội thuộc một trong các trường hợp sa"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "CHUNK_BLHS_126_ARTICLE",
+      "rrf_score": 0.01612903,
+      "sources": [
+        "dense"
+      ],
+      "source_ranks": {
+        "dense": 2
+      },
+      "raw_scores": {
+        "dense": 0.6094128489494324
+      },
+      "chunk_type": "article",
+      "source_id": "BLHS_DIEU_126",
+      "represents_type": "LawArticle",
+      "article_no": "126",
+      "clause_no": null,
+      "point_no": null,
+      "title": "Điều 126. Tội giết người do vượt quá giới hạn phòng vệ chính đáng hoặc do vượt quá mức cần thiết khi bắt giữ người phạm tội",
+      "citation_label": "Điều 126 Bộ luật Hình sự 2015",
+      "text_preview": "Điều 126. Tội giết người do vượt quá giới hạn phòng vệ chính đáng hoặc do vượt quá mức cần thiết khi bắt giữ người phạm tội Khoản 1 Điều 126. 1. Người nào giết người trong trường hợp vượt quá giới hạn phòng vệ chính đáng hoặc trong trường hợp vượt quá mức cần thiết khi bắt giữ ng"
+    },
+    {
+      "rank": 6,
+      "chunk_id": "CHUNK_BLHS_126_CLAUSE_1",
+      "rrf_score": 0.01587302,
+      "sources": [
+        "dense"
+      ],
+      "source_ranks": {
+        "dense": 3
+      },
+      "raw_scores": {
+        "dense": 0.6081911325454712
+      },
+      "chunk_type": "clause",
+      "source_id": "BLHS_DIEU_126_KHOAN_1",
+      "represents_type": "Clause",
+      "article_no": "126",
+      "clause_no": "1",
+      "point_no": null,
+      "title": "Khoản 1 Điều 126",
+      "citation_label": "Khoản 1 Điều 126 Bộ luật Hình sự 2015",
+      "text_preview": "Khoản 1 Điều 126. 1. Người nào giết người trong trường hợp vượt quá giới hạn phòng vệ chính đáng hoặc trong trường hợp vượt quá mức cần thiết khi bắt giữ người phạm tội, thì bị phạt cải tạo không giam giữ đến 02 năm hoặc phạt tù từ 03 tháng đến 02 năm."
+    },
+    {
+      "rank": 7,
+      "chunk_id": "CHUNK_SEM_PENALTY_FRAME_PENALTY_4F9CEDD5272BFC6E",
+      "rrf_score": 0.01587302,
+      "sources": [
+        "bm25"
+      ],
+      "source_ranks": {
+        "bm25": 3
+      },
+      "raw_scores": {
+        "bm25": 34.133750915527344
+      },
+      "chunk_type": "semantic_penalty_frame",
+      "source_id": "penalty_4f9cedd5272bfc6e",
+      "represents_type": "PenaltyFrame",
+      "article_no": "369",
+      "clause_no": "2",
+      "point_no": null,
+      "title": "Khung hình phạt khoản 2 Điều 369",
+      "citation_label": "Khoản 2 Điều 369 Bộ luật Hình sự 2015",
+      "text_preview": "Khoản 2 Điều 369 Bộ luật Hình sự 2015 quy định khung hình phạt: thì bị phạt tù từ 02 năm đến 07 năm. Khung này áp dụng khi có một trong các tình tiết định khung: Không truy cứu trách nhiệm hình sự người thực hiện tội phạm rất nghiêm trọng; Đối với 02 người đến 05 người; Người khô"
+    },
+    {
+      "rank": 8,
+      "chunk_id": "CHUNK_BLHS_369_CLAUSE_2",
+      "rrf_score": 0.015625,
+      "sources": [
+        "bm25"
+      ],
+      "source_ranks": {
+        "bm25": 4
+      },
+      "raw_scores": {
+        "bm25": 33.774208068847656
+      },
+      "chunk_type": "clause",
+      "source_id": "BLHS_DIEU_369_KHOAN_2",
+      "represents_type": "Clause",
+      "article_no": "369",
+      "clause_no": "2",
+      "point_no": null,
+      "title": "Khoản 2 Điều 369",
+      "citation_label": "Khoản 2 Điều 369 Bộ luật Hình sự 2015",
+      "text_preview": "Khoản 2 Điều 369. 2. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 02 năm đến 07 năm: a) Không truy cứu trách nhiệm hình sự người thực hiện tội phạm rất nghiêm trọng; b) Đối với 02 người đến 05 người; c) Người không bị truy cứu trách nhiệm hình sự bỏ trốn hoặ"
+    }
+  ],
+  "protected_dense_candidates": [
+    {
+      "rank": 1,
+      "chunk_id": "CHUNK_BLHS_368_CLAUSE_3_POINT_D",
+      "rrf_score": 0.0,
+      "sources": [
+        "dense"
+      ],
+      "source_ranks": {
+        "dense": 1
+      },
+      "raw_scores": {
+        "dense": 0.6173584461212158
+      },
+      "chunk_type": "point",
+      "source_id": "BLHS_DIEU_368_KHOAN_3_DIEM_D",
+      "represents_type": "Point",
+      "article_no": "368",
+      "clause_no": "3",
+      "point_no": "d",
+      "title": "Điểm d khoản 3 Điều 368",
+      "citation_label": "Điểm d khoản 3 Điều 368 Bộ luật Hình sự 2015",
+      "text_preview": "Điểm d khoản 3 Điều 368. d) Làm người bị truy cứu trách nhiệm hình sự oan tự sát."
+    },
+    {
+      "rank": 2,
+      "chunk_id": "CHUNK_BLHS_126_ARTICLE",
+      "rrf_score": 0.0,
+      "sources": [
+        "dense"
+      ],
+      "source_ranks": {
+        "dense": 2
+      },
+      "raw_scores": {
+        "dense": 0.6094128489494324
+      },
+      "chunk_type": "article",
+      "source_id": "BLHS_DIEU_126",
+      "represents_type": "LawArticle",
+      "article_no": "126",
+      "clause_no": null,
+      "point_no": null,
+      "title": "Điều 126. Tội giết người do vượt quá giới hạn phòng vệ chính đáng hoặc do vượt quá mức cần thiết khi bắt giữ người phạm tội",
+      "citation_label": "Điều 126 Bộ luật Hình sự 2015",
+      "text_preview": "Điều 126. Tội giết người do vượt quá giới hạn phòng vệ chính đáng hoặc do vượt quá mức cần thiết khi bắt giữ người phạm tội Khoản 1 Điều 126. 1. Người nào giết người trong trường hợp vượt quá giới hạn phòng vệ chính đáng hoặc trong trường hợp vượt quá mức cần thiết khi bắt giữ ng"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "CHUNK_BLHS_126_CLAUSE_1",
+      "rrf_score": 0.0,
+      "sources": [
+        "dense"
+      ],
+      "source_ranks": {
+        "dense": 3
+      },
+      "raw_scores": {
+        "dense": 0.6081911325454712
+      },
+      "chunk_type": "clause",
+      "source_id": "BLHS_DIEU_126_KHOAN_1",
+      "represents_type": "Clause",
+      "article_no": "126",
+      "clause_no": "1",
+      "point_no": null,
+      "title": "Khoản 1 Điều 126",
+      "citation_label": "Khoản 1 Điều 126 Bộ luật Hình sự 2015",
+      "text_preview": "Khoản 1 Điều 126. 1. Người nào giết người trong trường hợp vượt quá giới hạn phòng vệ chính đáng hoặc trong trường hợp vượt quá mức cần thiết khi bắt giữ người phạm tội, thì bị phạt cải tạo không giam giữ đến 02 năm hoặc phạt tù từ 03 tháng đến 02 năm."
+    }
+  ]
+}

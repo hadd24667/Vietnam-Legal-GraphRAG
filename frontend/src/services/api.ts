@@ -5,7 +5,13 @@
  * Import path:   @/services/api
  */
 
-import type { ChatRequest, ChatResponse, ModelsResponse } from "@/types/chat";
+import type {
+  ChatRequest,
+  ChatResponse,
+  ConversationDetail,
+  ConversationSummary,
+  ModelsResponse,
+} from "@/types/chat";
 
 const API_BASE_URL = (
   process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000/api"
@@ -95,5 +101,86 @@ export const api = {
     }
 
     return data;
+  },
+
+  async createConversation(title?: string): Promise<ConversationSummary> {
+    const response = await fetch(`${API_BASE_URL}/conversations`, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({ title }),
+      cache: "no-store",
+    });
+
+    const data = await parseJsonSafe<ConversationSummary & { detail?: string; error?: string }>(
+      response
+    );
+
+    if (!response.ok) {
+      throw new APIError(
+        data.detail || data.error || "Failed to create conversation",
+        response.status,
+        data.error
+      );
+    }
+
+    return data;
+  },
+
+  async listConversations(): Promise<ConversationSummary[]> {
+    const response = await fetch(`${API_BASE_URL}/conversations`, {
+      cache: "no-store",
+    });
+
+    const data = await parseJsonSafe<ConversationSummary[] & { detail?: string; error?: string }>(
+      response
+    );
+
+    if (!response.ok) {
+      throw new APIError(
+        data.detail || data.error || "Failed to fetch conversations",
+        response.status,
+        data.error
+      );
+    }
+
+    return data;
+  },
+
+  async getConversation(conversationId: string): Promise<ConversationDetail> {
+    const response = await fetch(`${API_BASE_URL}/conversations/${conversationId}`, {
+      cache: "no-store",
+    });
+
+    const data = await parseJsonSafe<ConversationDetail & { detail?: string; error?: string }>(
+      response
+    );
+
+    if (!response.ok) {
+      throw new APIError(
+        data.detail || data.error || "Failed to fetch conversation",
+        response.status,
+        data.error
+      );
+    }
+
+    return data;
+  },
+
+  async deleteConversation(conversationId: string): Promise<void> {
+    const response = await fetch(`${API_BASE_URL}/conversations/${conversationId}`, {
+      method: "DELETE",
+      cache: "no-store",
+    });
+
+    if (!response.ok) {
+      const data = await parseJsonSafe<{ detail?: string; error?: string }>(response);
+      throw new APIError(
+        data.detail || data.error || "Failed to delete conversation",
+        response.status,
+        data.error
+      );
+    }
   },
 };

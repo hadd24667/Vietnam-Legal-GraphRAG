@@ -10,8 +10,8 @@ interface MainContainerProps {
 
 export function MainContainer({ children }: MainContainerProps) {
   return (
-    <main className="w-full min-h-[calc(100vh-200px)] bg-gradient-to-b from-[#F8FBFF] to-[#FFFFFF]">
-      <div className="max-w-7xl mx-auto px-6 py-8">
+    <main className="w-full min-h-[calc(100vh-200px)] bg-gradient-to-b from-[#EEF7FF] via-[#F8FBFF] to-white">
+      <div className="mx-auto max-w-[1180px] px-4 py-8 sm:px-6 lg:py-10">
         {children}
       </div>
     </main>

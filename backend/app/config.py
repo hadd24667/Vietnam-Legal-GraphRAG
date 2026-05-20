@@ -23,6 +23,7 @@ class Settings:
     ORCHESTRATOR_SCRIPT = "scripts/retrieval/run_online_graphrag_blhs.py"
     
     # Data paths
+    CHAT_HISTORY_DB = Path(os.getenv("CHAT_HISTORY_DB", "data/chat_history.db"))
     CHUNKS_JSONL = Path(os.getenv("BLHS_CHUNKS_JSONL", "data/processed/chunks/blhs_chunks_all.jsonl"))
     BM25_INDEX = Path(os.getenv("BLHS_BM25_INDEX", "data/indexes/bm25/blhs_bm25.pkl"))
     BM25_MAPPING = Path(os.getenv("BLHS_BM25_MAPPING", "data/indexes/bm25/blhs_bm25_mapping.json"))
@@ -42,9 +43,17 @@ class Settings:
     DEFAULT_MAX_CHUNKS = int(os.getenv("DEFAULT_MAX_CHUNKS", "4"))
     DEFAULT_BM25_TOP_N = int(os.getenv("BLHS_BM25_TOP_N", "20"))
     DEFAULT_DENSE_TOP_N = int(os.getenv("BLHS_DENSE_TOP_N", "20"))
-    DEFAULT_FINAL_TOP_K = int(os.getenv("BLHS_FINAL_TOP_K", "10"))
+    DEFAULT_RRF_TOP_K = int(os.getenv("BLHS_RRF_TOP_K", "8"))
+    DEFAULT_PRESERVE_DENSE_K = int(os.getenv("BLHS_PRESERVE_DENSE_K", "3"))
+    DEFAULT_PRESERVE_BM25_K = int(os.getenv("BLHS_PRESERVE_BM25_K", "3"))
+    DEFAULT_RERANK_INPUT_LIMIT = int(os.getenv("BLHS_RERANK_INPUT_LIMIT", "14"))
+    DEFAULT_FINAL_TOP_K = int(os.getenv("BLHS_FINAL_TOP_K", "5"))
     DEFAULT_GROUNDING_TOP_K = int(os.getenv("BLHS_GROUNDING_TOP_K", "10"))
     DEFAULT_MAX_HOPS = int(os.getenv("BLHS_MAX_HOPS", "1"))
+
+    RERANKER_MODEL = os.getenv("BLHS_RERANKER_MODEL", "BAAI/bge-reranker-v2-m3")
+    RERANKER_DEVICE = os.getenv("BLHS_RERANKER_DEVICE", "cpu")
+    ENABLE_RERANKER = os.getenv("BLHS_ENABLE_RERANKER", "True").lower() == "true"
     
     DEFAULT_TEMPERATURE = float(os.getenv("LLM_TEMPERATURE", "0.0"))
     DEFAULT_MAX_TOKENS = int(os.getenv("LLM_MAX_TOKENS", "512"))

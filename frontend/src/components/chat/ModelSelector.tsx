@@ -64,17 +64,20 @@ export function ModelSelector({
     }
   }, [availableModels, model, onModelChange]);
 
+  const selectClassName =
+    "w-full rounded-xl border border-[#CFE0F2] bg-white px-3.5 py-3 text-base text-[#1F2937] transition focus:border-[#2F80D1] focus:outline-none focus:ring-4 focus:ring-[#DCEEFF] disabled:cursor-not-allowed disabled:bg-[#F4F7FB] disabled:text-[#667085]";
+
   return (
-    <div className="flex items-end gap-4">
-      <div className="flex-1">
-        <label className="mb-2 block text-sm font-semibold text-[#1F2937]">
+    <div className="grid gap-4 md:grid-cols-[minmax(180px,0.7fr)_minmax(240px,1.3fr)]">
+      <div>
+        <label className="mb-2 block text-sm font-semibold text-[#334155]">
           Provider
         </label>
         <select
           value={provider}
           onChange={(event) => onProviderChange(event.target.value)}
           disabled={disabled}
-          className="w-full rounded-lg border border-[#D9E6F2] bg-white px-3 py-2 text-[#1F2937] transition focus:border-transparent focus:outline-none focus:ring-2 focus:ring-[#4A90E2] disabled:opacity-50"
+          className={selectClassName}
         >
           {providers.map((item) => (
             <option key={item} value={item}>
@@ -84,15 +87,15 @@ export function ModelSelector({
         </select>
       </div>
 
-      <div className="flex-1">
-        <label className="mb-2 block text-sm font-semibold text-[#1F2937]">
+      <div>
+        <label className="mb-2 block text-sm font-semibold text-[#334155]">
           Model
         </label>
         <select
           value={model}
           onChange={(event) => onModelChange(event.target.value)}
           disabled={disabled || availableModels.length === 0}
-          className="w-full rounded-lg border border-[#D9E6F2] bg-white px-3 py-2 text-[#1F2937] transition focus:border-transparent focus:outline-none focus:ring-2 focus:ring-[#4A90E2] disabled:opacity-50"
+          className={selectClassName}
         >
           {availableModels.map((item) => (
             <option key={item} value={item}>

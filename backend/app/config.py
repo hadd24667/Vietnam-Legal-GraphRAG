@@ -50,6 +50,7 @@ class Settings:
     DEFAULT_FINAL_TOP_K = int(os.getenv("BLHS_FINAL_TOP_K", "5"))
     DEFAULT_GROUNDING_TOP_K = int(os.getenv("BLHS_GROUNDING_TOP_K", "10"))
     DEFAULT_MAX_HOPS = int(os.getenv("BLHS_MAX_HOPS", "1"))
+    DEFAULT_CONTEXT_TEXT_LEN = int(os.getenv("BLHS_CONTEXT_TEXT_LEN", "4000"))
 
     RERANKER_MODEL = os.getenv("BLHS_RERANKER_MODEL", "BAAI/bge-reranker-v2-m3")
     RERANKER_DEVICE = os.getenv("BLHS_RERANKER_DEVICE", "cpu")

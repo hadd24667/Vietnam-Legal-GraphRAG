@@ -486,6 +486,7 @@ def build_citations(answer_data: Dict[str, Any]) -> List[Dict[str, Any]]:
             "article_no": item.get("article_no"),
             "clause_no": item.get("clause_no"),
             "point_no": item.get("point_no"),
+            "text": item.get("text"),
             "text_preview": item.get("text_preview"),
             "used_in_answer": citation_is_used(answer, cid),
         })
@@ -536,6 +537,7 @@ def compact_selected_chunks(selected_chunks: List[Dict[str, Any]], limit: int = 
             "selection_reason": ch.get("selection_reason"),
             "score": ch.get("score"),
             "adjusted_score": ch.get("adjusted_score"),
+            "text": ch.get("text") or "",
             "text_preview": ch.get("text_preview") or compact_text(ch.get("text") or "", 450),
         })
     return output

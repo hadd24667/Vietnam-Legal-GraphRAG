@@ -18,6 +18,7 @@ class Citation(BaseModel):
     article_no: Optional[str] = None
     clause_no: Optional[str] = None
     point_no: Optional[str] = None
+    text: Optional[str] = None
     text_preview: Optional[str] = None
     used_in_answer: Optional[bool] = None
 
@@ -45,6 +46,7 @@ class SelectedChunk(BaseModel):
     selection_reason: Optional[str] = None
     score: Optional[float] = None
     adjusted_score: Optional[float] = None
+    text: Optional[str] = None
     text_preview: Optional[str] = None
 
 

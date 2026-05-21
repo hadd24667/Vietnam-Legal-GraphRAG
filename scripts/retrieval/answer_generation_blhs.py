@@ -123,6 +123,7 @@ def build_system_prompt() -> str:
         "## Kết luận\n"
         "- <trả lời trực tiếp 1-2 câu, có citation>\n\n"
         "## Căn cứ pháp lý\n"
+        "Nếu câu hỏi yêu cầu liệt kê 'những trường hợp nào', 'các tình tiết nào', 'bao gồm những gì', phải liệt kê đầy đủ từng mục có trong context clause-level, point-level. Không được chỉ nêu ví dụ đại diện.\n"
         "- <căn cứ 1, có citation>\n"
         "- <căn cứ 2 nếu có, có citation>\n\n"
         "## Phân tích ngắn gọn\n"

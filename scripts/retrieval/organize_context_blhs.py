@@ -203,6 +203,7 @@ def build_citation_map(normalized_chunks: List[Dict[str, Any]]) -> List[Dict[str
                 "article_no": chunk.get("article_no"),
                 "clause_no": chunk.get("clause_no"),
                 "point_no": chunk.get("point_no"),
+                "text": chunk.get("text"),
                 "text_preview": chunk.get("text_preview"),
             }
         )
@@ -419,7 +420,7 @@ def main() -> None:
     parser.add_argument(
         "--max-text-len",
         type=int,
-        default=1200,
+        default=4000,
         help="Max characters per evidence item in prompt_context.",
     )
     parser.add_argument(

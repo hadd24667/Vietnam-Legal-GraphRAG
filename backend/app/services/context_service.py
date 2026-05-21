@@ -69,13 +69,14 @@ class ContextService:
     def organize_context(
         self,
         context_payload: Dict[str, Any],
-        max_text_len: int = 1200,
+        max_text_len: int | None = None,
         include_generation_instructions: bool = True,
     ) -> Dict[str, Any]:
         selected_chunks = context_payload.get("selected_chunks") or []
         if not selected_chunks:
             raise ValueError("No selected_chunks found in context payload.")
 
+        max_text_len = max_text_len or settings.DEFAULT_CONTEXT_TEXT_LEN
         focus_summary = organize_mod.build_focus_summary(context_payload.get("focus") or {})
         organized_context, normalized_chunks = organize_mod.organize_chunks(
             selected_chunks=selected_chunks,

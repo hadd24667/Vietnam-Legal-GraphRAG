@@ -26,6 +26,7 @@ export interface Citation {
   article_no?: string;
   clause_no?: string;
   point_no?: string;
+  text?: string;
   text_preview?: string;
   used_in_answer?: boolean;
 }

@@ -1,7 +1,5 @@
 # Hướng dẫn chạy project BLHS GraphRAG từ đầu đến cuối
 
-Tài liệu này hướng dẫn chạy lại toàn bộ project từ lúc lấy HTML Bộ luật Hình sự trên Thư Viện Pháp Luật, build dữ liệu offline, build KG/index, đến lúc chạy backend/frontend và hỏi đáp online.
-
 Mặc định hướng dẫn dùng **Windows PowerShell** và chạy từ repo root:
 
 ```powershell

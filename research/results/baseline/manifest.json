@@ -1,0 +1,273 @@
+{
+  "info": {
+    "base": "04c48f055037ed3b5c3c93f8ba0fc94c4c183f19",
+    "neo4j": "neo4j@sha256:0b5d3ab6ec1b866890dbfb53bf4fe1cf039f9e03c96165599a403005b7e7bcc3",
+    "embedding": "5617a9f61b028005a4858fdac845db406aefb181",
+    "python": "3.10.20",
+    "packages": {
+      "neo4j": "6.2.0",
+      "torch": "2.11.0",
+      "transformers": "4.40.2",
+      "numpy": "1.26.4",
+      "sentence-transformers": "2.7.0",
+      "rank-bm25": "0.2.2",
+      "faiss-cpu": "1.13.2",
+      "pydantic": "2.5.0"
+    }
+  },
+  "git_objects": {
+    "backend": "e60343f872612c0950369a687978282d54e24d2c",
+    "scripts": "b031c138d6d5f0d53dd96a6e5caf3dce526a643a",
+    "data/indexes": "5c92d9d622c57789fada74f498dffe72c930b30d",
+    "data/kg": "04ad8d79428b6739eadf7dbfcfbe9f83beb850e1",
+    "data/processed/chunks": "4290e01c3f76e85e1e620845384f98df156e54b0",
+    "data/processed/blhs_full_text.txt": "e6e6d2e7c35df3b0b10ccc6e1cff8c184db2af24",
+    "data/eval/retrieval_questions.jsonl": "215ab38e6c0552c843ccb70d54b0c384c68703f6",
+    "ontology.yaml": "1a1d0a8af6e88834fea2eaa5aebf93f7697894f6"
+  },
+  "database": {
+    "node_count": 9195,
+    "relationship_count": 16074,
+    "nodes_by_label": {
+      "AdditionalPenalty": 453,
+      "Chapter": 26,
+      "Clause": 1398,
+      "Crime": 319,
+      "LawArticle": 426,
+      "LegalCode": 1,
+      "Part": 3,
+      "PenaltyFrame": 1501,
+      "PenaltyType": 12,
+      "Point": 2942,
+      "QualifyingCircumstance": 2061,
+      "Section": 16,
+      "SentencingCircumstance": 37
+    },
+    "relationships_by_type": {
+      "APPLIES_WHEN": 2500,
+      "BELONGS_TO_CHAPTER": 319,
+      "DEFINED_IN": 319,
+      "DEFINES_PENALTY_TYPE": 21,
+      "DESCRIBES_CIRCUMSTANCE": 2098,
+      "HAS_ADDITIONAL_PENALTY": 453,
+      "HAS_ARTICLE": 426,
+      "HAS_CHAPTER": 26,
+      "HAS_CLAUSE": 1398,
+      "HAS_PART": 3,
+      "HAS_PENALTY_FRAME": 1501,
+      "HAS_PENALTY_TYPE": 1954,
+      "HAS_POINT": 2942,
+      "HAS_QUALIFYING_CIRCUMSTANCE": 2061,
+      "HAS_SECTION": 16,
+      "HAS_SENTENCING_CIRCUMSTANCE": 37
+    }
+  },
+  "chunk_metadata": {
+    "chunks_by_type": [
+      {
+        "chunk_type": "point",
+        "total": 2942
+      },
+      {
+        "chunk_type": "semantic_qualifying_circumstance",
+        "total": 2061
+      },
+      {
+        "chunk_type": "semantic_penalty_frame",
+        "total": 1501
+      },
+      {
+        "chunk_type": "clause",
+        "total": 1398
+      },
+      {
+        "chunk_type": "semantic_additional_penalty",
+        "total": 453
+      },
+      {
+        "chunk_type": "article",
+        "total": 426
+      },
+      {
+        "chunk_type": "semantic_crime",
+        "total": 319
+      },
+      {
+        "chunk_type": "semantic_sentencing_circumstance",
+        "total": 37
+      }
+    ],
+    "chunk_edges_by_type": [
+      {
+        "relation_type": "MENTIONS",
+        "total": 17938
+      },
+      {
+        "relation_type": "REPRESENTS",
+        "total": 9137
+      }
+    ],
+    "chunks_missing_citation": 0,
+    "canonical_chunks_without_represents": 0,
+    "all_chunks_without_represents": 0,
+    "clause_chunks_missing_penaltyframe_mentions": 0,
+    "point_chunks_missing_circumstance_mentions": 0
+  },
+  "summary": {
+    "rrf5": {
+      "hits": 24,
+      "mean_recall": 0.332222,
+      "mrr": 0.465556
+    },
+    "rrf4": {
+      "hits": 20,
+      "mean_recall": 0.248889,
+      "mrr": 0.438889
+    },
+    "bm25": {
+      "hits": 11,
+      "mean_recall": 0.194444,
+      "mrr": 0.261667
+    },
+    "dense": {
+      "hits": 26,
+      "mean_recall": 0.382222,
+      "mrr": 0.677778
+    },
+    "weighted": {
+      "hits": 26,
+      "mean_recall": 0.367222,
+      "mrr": 0.511667
+    },
+    "graph4": {
+      "hits": 21,
+      "mean_recall": 0.514444,
+      "mrr": 0.55
+    }
+  },
+  "graph_vs_rrf4": {
+    "gains": [
+      "Q009",
+      "Q014",
+      "Q020",
+      "Q023"
+    ],
+    "losses": [
+      "Q003",
+      "Q008",
+      "Q013"
+    ]
+  },
+  "context_sha256": {
+    "Q001": "b5ddb77df625b4cc6b1ba9e7b403c1ba08cf63f8135239ea911164f9d4c2918a",
+    "Q002": "5fa14cdba6ef20e3335077a7de90d9473a2e9b29584f16c892a25560e7ba3d64",
+    "Q003": "67542def2fbbfbef394bc5549ed850fcd9dd62b8c3307721a5701d3637f49002",
+    "Q004": "439c7a007620f70aa6f09b2c36c210191a51e9d6ac1bd5be71f030d9f25e097a",
+    "Q005": "dd60453b3be701e0c1cdc5673306ef0b8824ab8aa678f1dfb3dbbcca5d6a4bf2",
+    "Q006": "583e5032cd4cb29fc428735509b25ff02cc7f7c13b34de0d5d0893e4dcf5cf4d",
+    "Q007": "a76c0ce8103cc03d0a23f44db310494c079fc04b1579bdc5f2ef365bcb409181",
+    "Q008": "26c1ce47883db478c153134bcc0f265d5512d3ed8f1e71721a557aad5a24e357",
+    "Q009": "810b523197d5c809b489156b7e147db37b0986f5bf362d1c2664a7011e061d18",
+    "Q010": "778bb8a5cd0a370eb1118246aa0b9edae8b2dd54bd27e3b0046e614e73f64c59",
+    "Q011": "a6a1bea5c65587ba3a97840974da216bc1212d7a599010cc14d0718d165250fa",
+    "Q012": "0d9dee498b5ec461c6f772554c053894e676307daff6a17dbdd398cdb9cfb0b2",
+    "Q013": "27b00b7f05daaa0eeb8fc984fd8275daf089f1a268479e89a14493c1a67afcc9",
+    "Q014": "99a260e537af1b9109f713a818f361e008c4b18c5af01e1d69ad6d9b037c4f29",
+    "Q015": "327aa780f73ffb3d9e146000de5f8c85f1b16e185b5750a9a45c86c5e33ff0b7",
+    "Q016": "2f39160b87d675293a70d0184fd20982b19fa382cc14863414c36f686b70220b",
+    "Q017": "3a03d6fc461c78d6b3c45b92fbe19d10663ede66ac189bca05e0ea6f3bedf35c",
+    "Q018": "7bc9ce2966c04a34f4cf34dc9e326ba03898f8799d8cffc98c5dddecd33e8e37",
+    "Q019": "2449be13eb58c5b2d9012c9710cb14abceac3bdba4acdabccb57d75b635266d8",
+    "Q020": "3287069e7eb257979537fd530da9c7407f2c5d0882d8e44ed090a857478e94a1",
+    "Q021": "f106c4e377449082f8cedf4393a6a21dd393b8f496ffdb03d9954457c02459f7",
+    "Q022": "b0cc7f40e207f19e1de69c09460058f2a273e7a460a15bfec161f7b0eee75294",
+    "Q023": "4387443a0211efe0617549f890a4661252cd500fd184726ca8e7315f5c414906",
+    "Q024": "d88ae8b089f09ada1c1712d2ba776ef4c337e48b1c291c7ec524a21f9a8ad31f",
+    "Q025": "e0324d21d17fa3c599f5ae34af382a0208a7cbad3619500d111b41cad08efaa7",
+    "Q026": "8058e8b6286051c85d3e125a42eaf5b6bc989c1c65160857f925a58c74c8c291",
+    "Q027": "9e87ad24dd726f5cb3c03f264eb9e9b900e5d561ede6631fa71a1d7ceabe7e98",
+    "Q028": "f06d30a6b1dc3ad7b7e897f433558efddfcd27da30171c0dad3c1cc31655ad71",
+    "Q029": "83412f7bbb93ebcd578bc44e459303ac8f9f6ecfac65671a513fa0f1a89b6f84",
+    "Q030": "8fa4886fdd7cdd3790a0cde0b40064faeef24d435792a8350ecea55599ac62c5"
+  },
+  "repeat": {
+    "matching_rankings": 30,
+    "matching_contexts": 30
+  },
+  "local_generator": {
+    "model": "qwen2.5:3b",
+    "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "server": {
+      "version": "0.40.11"
+    },
+    "max_tokens": 512,
+    "temperature": 0,
+    "max_chunks": 4,
+    "stream": false
+  },
+  "answers": {
+    "completed": 30,
+    "stop": 30,
+    "missing_marker": [
+      "Q005",
+      "Q010",
+      "Q015",
+      "Q019",
+      "Q027"
+    ],
+    "invalid_marker": [],
+    "differing_citation_order": [],
+    "seconds": {
+      "answer_generation_seconds": {
+        "n": 30,
+        "median": 17.8485,
+        "p95_nearest_rank": 26.9126
+      },
+      "collect_context_seconds": {
+        "n": 30,
+        "median": 0.009,
+        "p95_nearest_rank": 0.0163
+      },
+      "expansion_seconds": {
+        "n": 30,
+        "median": 0.0402,
+        "p95_nearest_rank": 0.0864
+      },
+      "grounding_seconds": {
+        "n": 30,
+        "median": 0.0101,
+        "p95_nearest_rank": 0.0191
+      },
+      "organize_context_seconds": {
+        "n": 30,
+        "median": 0.0002,
+        "p95_nearest_rank": 0.0004
+      },
+      "retrieval_bm25_seconds": {
+        "n": 30,
+        "median": 0.0572,
+        "p95_nearest_rank": 0.0848
+      },
+      "retrieval_dense_seconds": {
+        "n": 30,
+        "median": 0.1689,
+        "p95_nearest_rank": 0.2565
+      },
+      "retrieval_rrf_seconds": {
+        "n": 30,
+        "median": 0.0004,
+        "p95_nearest_rank": 0.0007
+      },
+      "retrieval_seconds": {
+        "n": 30,
+        "median": 0.2228,
+        "p95_nearest_rank": 0.3356
+      },
+      "total_seconds": {
+        "n": 30,
+        "median": 18.1061,
+        "p95_nearest_rank": 27.1559
+      }
+    }
+  }
+}

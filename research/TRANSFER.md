@@ -38,3 +38,36 @@ Freeze [24 additional Vietnamese development prompts](fixtures/dependencies.json
 - For the live diagnostic use the first pair in file order from each of the eight families. Compare the unchanged structured 9Router contract and reranked 512-token text, text-feedback and linked contexts, plus the minimal support set. Reuse identical inputs, rotate arm order and store output hashes. Mask methods for review. Use only the authored prompts and public law text. Score syntax, abstention and coverage of the required cited IDs separately. A full cited set does not establish support for each individual claim. Handle provider and parser failures explicitly.
 - Keep per-claim citation indices. Flag a point marker without its own clause introduction in the same claim as a prompt-contract defect, even if a different claim cites that introduction. This additional structural diagnostic does not determine whether the words are legally correct.
 - Report any change to this design with its reason before interpreting it. Stop short of a legal quality verdict until the questions, source and answers can be independently adjudicated.
+
+## Reproduce the study
+
+Run from a trusted repository root with the [baseline prerequisites](README.md#reproduce-the-baseline) and [both compiled releases](CORPUS.md). For scoring recorded rankings without inference, the consultation loader can fetch just the pinned public development JSON. The full local split stays under the ignored runtime directory. The dependency panel has no external dataset requirement.
+
+```sh
+python -B -c "from research.consultations import load; print(len(load(fetch=True)[0]))"
+python -B -m unittest research.tests.test_published_transfer -v
+```
+
+For fresh rankings build both vector indexes and fetch the reranker using the [pilot instructions](PILOT.md#reproduction). Run each command separately. Use four PyTorch threads and limit BLAS parallelism. On this host `OPENBLAS_NUM_THREADS=1`, `OMP_NUM_THREADS=4` and `MKL_NUM_THREADS=4` were set before starting the Python processes. Cached BGE-M3 and the local Docker image are required for the product replay. The local CPU reranker may take tens of minutes. The two rank jobs checkpoint a JSON row per completed question and can resume under the same name while inputs and code match. Use fresh output names elsewhere.
+
+```sh
+python -B -m research.rank consultations external --fetch
+python -B -m research.rank dependencies matched
+python -B -m research.legacy_transfer product
+python -B -m research.compare consultations external public-run
+python -B -m research.compare dependencies matched paired-run
+python -B -m research.transfer_scores data/runtime/research/comparisons/public-run --product data/runtime/research/rankings/product
+python -B -m research.transfer_scores data/runtime/research/comparisons/paired-run
+python -B -m research.diagnose data/runtime/research/comparisons/paired-run
+```
+
+Replaying candidate selection requires the tokenizer and embedding receipt, with no model inference. The local `events.jsonl` has every attempted addition and second-query ranking. Compact receipts retain the admitted units, the three promotions per arm where available, actual evidence costs, the primary ranking and stage times. The diagnostic assigns one reason to each failed dependency case for inspection. A different first unit is recorded first, then first-unit overflow, complete-clause overflow, absent edge, promotion cap and displacement. A reason can hide another cause. Compare against the supplied-source diagnostic before drawing conclusions. The short version of each support set is an oracle assembled from the annotation. It is never passed to the retriever.
+
+For the optional live calls follow the [gateway setup](LIVE.md#prerequisites). Only the authored dependencies panel is eligible. This stage is separate from the offline commands.
+
+```sh
+python -B -m research.router dependencies data/runtime/research/comparisons/paired-run paired-live
+python -B -m research.review_packet data/runtime/research/router/vn-live data/runtime/research/router/snapshot-live data/runtime/research/review-all --dependencies data/runtime/research/router/paired-live
+```
+
+The last command also includes the earlier pilot and snapshot probes from the [live instructions](LIVE.md#controlled-prompts). Keep the shuffled worksheet and its answer key separate.

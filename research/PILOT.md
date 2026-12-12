@@ -24,24 +24,24 @@ The initial lexical check at 512 tokens found complete evidence for 20/26 answer
 
 ## Reproduction
 
-Build both [source releases](CORPUS.md) first. Use the same environment as the [baseline](README.md). The embedding cache must have the recorded BGE-M3 revision. The optional cross-encoder fetch downloads roughly 2.3 GB into the isolated runtime folder and checks the pinned file hashes. Omit the fetch and the two \`--cross\` flags to run just T0–T2.
+Build both [source releases](CORPUS.md) first. Use the same environment as the [baseline](README.md). The embedding cache must have the recorded BGE-M3 revision. The optional cross-encoder fetch downloads roughly 2.3 GB into the isolated runtime folder and checks the pinned file hashes. Omit the fetch and the two `--cross` flags to run just T0–T2.
 
-\`\`\`sh
+```sh
 python -B -m research.index vbhn-135-2025
 python -B -m research.index repo-04c48f0
 python -B -m research.reranker --fetch
 python -B -m research.pilot pilot demo-vn --cross
 python -B -m research.pilot legacy demo-legacy --cross
-\`\`\`
+```
 
-Choose fresh run names. The ignored \`data/runtime/research/pilots/<run>\` folder holds rankings, citation paths, context hashes, token counts, admitted and skipped passages, edge offsets and measurements. Rebuilds verify the source release before loading the index. Keyword-only runs can use \`--lexical\` without computing embeddings, with the same cached BGE tokenizer.
+Choose fresh run names. The ignored `data/runtime/research/pilots/<run>` folder holds rankings, citation paths, context hashes, token counts, admitted and skipped passages, edge offsets and measurements. Rebuilds verify the source release before loading the index. Keyword-only runs can use `--lexical` without computing embeddings, with the same cached BGE tokenizer.
 
 The CLI and the HTTP endpoint share a named-edition extractor. They return source excerpts and mechanically verifiable markers. They display the seed and retained reference targets only. Extra ranking candidates stay in the experimental trace. The serving adapter is separate from the baseline backend. It persists no conversation and does not decide what law applies.
 
-\`\`\`sh
+```sh
 python -B -m research.query vbhn-135-2025 "Điểm đ khoản 2 Điều 174 ghi gì?"
 python -B -m research.query vbhn-135-2025 "Điều 59 và hai khoản được dẫn chiếu" --arm links
 python -B -m research.query vbhn-135-2025 --serve 8107
-\`\`\`
+```
 
-The last command serves an optional local endpoint at \`POST /research/evidence\` on loopback. Send JSON such as \`{"query":"Còn khoản 2?","previous":"Cho tôi xem khoản 1 Điều 22."}\`. The previous turn must already belong to the same release. Only lexical search is enabled unless started with \`--dense\`. Other channels are \`dense\`, \`rrf\`, \`weighted\` and \`cross\`. Only \`text\` and \`links\` are exposed for quotations. Numeric markers identify displayed source spans. Candidate inclusion can be broader than displayed excerpts and remains a separate metric.
+The last command serves an optional local endpoint at `POST /research/evidence` on loopback. Send JSON such as `{"query":"Còn khoản 2?","previous":"Cho tôi xem khoản 1 Điều 22."}`. The previous turn must already belong to the same release. Only lexical search is enabled unless started with `--dense`. Other channels are `dense`, `rrf`, `weighted` and `cross`. Only `text` and `links` are exposed for quotations. Numeric markers identify displayed source spans. Candidate inclusion can be broader than displayed excerpts and remains a separate metric.

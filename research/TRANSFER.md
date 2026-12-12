@@ -63,6 +63,8 @@ python -B -m research.compare dependencies matched paired-run
 python -B -m research.transfer_scores data/runtime/research/comparisons/public-run --product data/runtime/research/rankings/product
 python -B -m research.transfer_scores data/runtime/research/comparisons/paired-run
 python -B -m research.diagnose data/runtime/research/comparisons/paired-run
+python -B -m research.shortlist data/runtime/research/comparisons/paired-run
+python -B -m research.shortlist data/runtime/research/comparisons/public-run
 ```
 
 Replaying candidate selection requires the tokenizer and embedding receipt, with no model inference. The local `events.jsonl` has every attempted addition and second-query ranking. Compact receipts retain the admitted units, the three promotions per arm where available, actual evidence costs, the primary ranking and stage times. The diagnostic assigns one reason to each failed dependency case for inspection. A different first unit is recorded first, then first-unit overflow, complete-clause overflow, absent edge, promotion cap and displacement. A reason can hide another cause. Compare against the supplied-source diagnostic before drawing conclusions. The short version of each support set is an oracle assembled from the annotation. It is never passed to the retriever.

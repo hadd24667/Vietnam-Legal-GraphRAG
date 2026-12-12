@@ -3,7 +3,7 @@ from collections import Counter
 
 from research.baseline import QUESTIONS, read_rows
 from research.corpus import publish
-from research.release import REPO, VN, Release
+from research.release import REPO, VN, Release, pin
 from research.rubric import load_cases, score, validate_cases
 from research.sources import AMENDMENT, CODE, ROOT, SOURCE
 
@@ -11,7 +11,7 @@ from research.sources import AMENDMENT, CODE, ROOT, SOURCE
 class RubricTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        if not (ROOT / "corpora" / REPO).is_dir():
+        if not (ROOT / "corpora" / REPO / pin(REPO)).is_dir():
             publish(REPO)
         cls.repo = Release(REPO)
         cls.legacy = load_cases("legacy")
@@ -64,7 +64,7 @@ class RubricTests(unittest.TestCase):
         "Pinned PDFs required",
     )
     def test_pilot_and_cross_edition(self):
-        if not (ROOT / "corpora" / VN).is_dir():
+        if not (ROOT / "corpora" / VN / pin(VN)).is_dir():
             publish(VN)
         r = Release(VN)
         cases = load_cases("pilot")

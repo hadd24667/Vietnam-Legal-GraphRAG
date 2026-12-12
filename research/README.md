@@ -1,5 +1,7 @@
 # Vietnamese Legal GraphRAG experiment
 
+**[Read the findings](RESULTS.md)** · [Live 9Router tests](LIVE.md) · [Source checks](CORPUS.md) · [Comparison design](PILOT.md)
+
 This is the isolated research branch. The unchanged application and its tracked data at `04c48f0` supply the baseline. The central comparison is a strong text retriever versus the same retriever with explicit cross-provision links. See the [evaluation protocol](PROTOCOL.md) for the hypotheses, labeling rubric, decision rule and limitations. Results here describe development data.
 
 ## Source releases and fixtures
@@ -29,7 +31,7 @@ To repeat the local answer probe, serve the exact [recorded model digest](result
 ```sh
 python -B -m research.baseline answers01 --answers
 python -B -m research.receipt answers01 data/runtime/research/answers-receipt01 --compare replay01
-python -B -m unittest discover -s research/tests -v
+python -B -m unittest research.tests.test_baseline -v
 ```
 
 Generated outputs, prompts, import reports, full contexts and timings stay under ignored `data/runtime/research/<run_id>`. The portable [baseline receipt](results/baseline/manifest.json) includes Git input identifiers, model and environment versions, counts and summaries. [Rankings](results/baseline/rankings.jsonl) and [answer diagnostics](results/baseline/answer-diagnostics.jsonl) expose per-case evidence without publishing generated legal claims. Use the original [questions](../data/eval/retrieval_questions.jsonl) for queries and labels.

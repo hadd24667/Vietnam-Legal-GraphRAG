@@ -1,0 +1,39 @@
+{
+  "repo-04c48f0": {
+    "release": "76250d3aac19f21657b2243e8e3efedd9634fa10d814a99455d7627faf4c7f61",
+    "units": 1442,
+    "units_with_recognized_links": 24,
+    "searchable_body_spans": 4399,
+    "recognised_source_spans": 25,
+    "distinct_direct_edges": 34,
+    "broader_clause_article_patterns": 36,
+    "gap_by_source": {
+      "14/1": 1,
+      "26": 1
+    },
+    "relative_clause_pattern_spans": 144,
+    "article_number_pattern_spans": 130
+  },
+  "vbhn-135-2025": {
+    "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+    "units": 1364,
+    "units_with_recognized_links": 19,
+    "searchable_body_spans": 4202,
+    "recognised_source_spans": 20,
+    "distinct_direct_edges": 34,
+    "broader_clause_article_patterns": 139,
+    "gap_by_source": {
+      "14/1": 1,
+      "389/1/b": 8,
+      "389/1/c": 12,
+      "389/1/d": 37,
+      "389/1/e": 2,
+      "389/1/g": 14,
+      "389/1/h": 26,
+      "389/1/i": 4,
+      "389/1/đ": 1
+    },
+    "relative_clause_pattern_spans": 145,
+    "article_number_pattern_spans": 111
+  }
+}

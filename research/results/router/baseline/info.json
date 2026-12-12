@@ -1,0 +1,11 @@
+{
+  "provider": "9router",
+  "requested_model": "cx/gpt-6.1-terra(medium)",
+  "mode": "baseline",
+  "temperature": 0,
+  "max_tokens": 512,
+  "stream": false,
+  "trials": 3,
+  "selection": "A0",
+  "at_utc": "2026-12-12T18:10:39Z"
+}

@@ -17,3 +17,4 @@ faiss-cpu==1.13.2
 PyMuPDF==1.27.2.3
 PyYAML==6.0.2
 uvicorn==0.24.0
+python-dotenv==1.0.0

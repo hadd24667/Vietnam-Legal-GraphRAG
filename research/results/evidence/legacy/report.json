@@ -1,0 +1,996 @@
+{
+  "code": "87d296c9bd2c891b4d77a2c3df2fc30758bab2ef",
+  "worktree_changes": false,
+  "panel": "legacy",
+  "edition": "repo-04c48f0",
+  "release": "76250d3aac19f21657b2243e8e3efedd9634fa10d814a99455d7627faf4c7f61",
+  "cases_sha256": "3584dba68fdde6f4b44c806f97bcd6627fa700dfd26b1bcbf51176363f055055",
+  "initial_settings": "286051c",
+  "python": "3.10.20",
+  "packages": {
+    "numpy": "1.26.4",
+    "torch": "2.11.0",
+    "transformers": "4.40.2",
+    "sentence-transformers": "2.7.0",
+    "rank-bm25": "0.2.2"
+  },
+  "index": {
+    "input": {
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "release": "76250d3aac19f21657b2243e8e3efedd9634fa10d814a99455d7627faf4c7f61",
+      "inputs": "9ff418372677ecd47063afb633fb4a9d064a4cedb212bd7a99cde07150244169",
+      "max_tokens": 2048,
+      "documents": 1442,
+      "model": "BAAI/bge-m3"
+    },
+    "max_observed": 1686,
+    "device": "cpu",
+    "threads": 6,
+    "seconds": 450.754,
+    "sha256": "4ce1bf4dbbd9b32e7fa51f5fcba7035952ecb9fe1e9a66b06098799b1b1cf9cd"
+  },
+  "reranker": {
+    "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+    "times": [
+      {
+        "id": "Q003",
+        "pairs": 20,
+        "seconds": 14.9923
+      },
+      {
+        "id": "Q013",
+        "pairs": 20,
+        "seconds": 12.2373
+      },
+      {
+        "id": "Q030",
+        "pairs": 20,
+        "seconds": 9.3951
+      }
+    ]
+  },
+  "comparisons": 135,
+  "links": 34,
+  "unresolved": 0,
+  "evidence_results_sha256": "d20c6fc94afdfc35b880b60537455c1bdd082d1e01a1731e40b9320a2f3bd7e5",
+  "seconds": 54.855,
+  "results": {
+    "bm25-256": {
+      "text": {
+        "answers": 3,
+        "complete": 1,
+        "misses": [
+          "Q013",
+          "Q030"
+        ],
+        "mean_tokens": 242,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            1,
+            3
+          ]
+        }
+      },
+      "links": {
+        "answers": 3,
+        "complete": 1,
+        "misses": [
+          "Q013",
+          "Q030"
+        ],
+        "mean_tokens": 242,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            1,
+            3
+          ]
+        }
+      },
+      "unrelated": {
+        "answers": 3,
+        "complete": 1,
+        "misses": [
+          "Q013",
+          "Q030"
+        ],
+        "mean_tokens": 242,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            1,
+            3
+          ]
+        }
+      }
+    },
+    "bm25-512": {
+      "text": {
+        "answers": 3,
+        "complete": 2,
+        "misses": [
+          "Q030"
+        ],
+        "mean_tokens": 497,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            2,
+            3
+          ]
+        }
+      },
+      "links": {
+        "answers": 3,
+        "complete": 2,
+        "misses": [
+          "Q030"
+        ],
+        "mean_tokens": 497,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            2,
+            3
+          ]
+        }
+      },
+      "unrelated": {
+        "answers": 3,
+        "complete": 2,
+        "misses": [
+          "Q030"
+        ],
+        "mean_tokens": 497,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            2,
+            3
+          ]
+        }
+      }
+    },
+    "bm25-1024": {
+      "text": {
+        "answers": 3,
+        "complete": 3,
+        "misses": [],
+        "mean_tokens": 1010,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            3,
+            3
+          ]
+        }
+      },
+      "links": {
+        "answers": 3,
+        "complete": 3,
+        "misses": [],
+        "mean_tokens": 1010,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            3,
+            3
+          ]
+        }
+      },
+      "unrelated": {
+        "answers": 3,
+        "complete": 3,
+        "misses": [],
+        "mean_tokens": 1010,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            3,
+            3
+          ]
+        }
+      }
+    },
+    "dense-256": {
+      "text": {
+        "answers": 3,
+        "complete": 0,
+        "misses": [
+          "Q003",
+          "Q013",
+          "Q030"
+        ],
+        "mean_tokens": 220.33,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            0,
+            3
+          ]
+        }
+      },
+      "links": {
+        "answers": 3,
+        "complete": 0,
+        "misses": [
+          "Q003",
+          "Q013",
+          "Q030"
+        ],
+        "mean_tokens": 220.33,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            0,
+            3
+          ]
+        }
+      },
+      "unrelated": {
+        "answers": 3,
+        "complete": 0,
+        "misses": [
+          "Q003",
+          "Q013",
+          "Q030"
+        ],
+        "mean_tokens": 220.33,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            0,
+            3
+          ]
+        }
+      }
+    },
+    "dense-512": {
+      "text": {
+        "answers": 3,
+        "complete": 2,
+        "misses": [
+          "Q030"
+        ],
+        "mean_tokens": 492,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            2,
+            3
+          ]
+        }
+      },
+      "links": {
+        "answers": 3,
+        "complete": 2,
+        "misses": [
+          "Q030"
+        ],
+        "mean_tokens": 492,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            2,
+            3
+          ]
+        }
+      },
+      "unrelated": {
+        "answers": 3,
+        "complete": 2,
+        "misses": [
+          "Q030"
+        ],
+        "mean_tokens": 492,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            2,
+            3
+          ]
+        }
+      }
+    },
+    "dense-1024": {
+      "text": {
+        "answers": 3,
+        "complete": 2,
+        "misses": [
+          "Q030"
+        ],
+        "mean_tokens": 1008.33,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            2,
+            3
+          ]
+        }
+      },
+      "links": {
+        "answers": 3,
+        "complete": 2,
+        "misses": [
+          "Q030"
+        ],
+        "mean_tokens": 1008.33,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            2,
+            3
+          ]
+        }
+      },
+      "unrelated": {
+        "answers": 3,
+        "complete": 2,
+        "misses": [
+          "Q030"
+        ],
+        "mean_tokens": 1008.33,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            2,
+            3
+          ]
+        }
+      }
+    },
+    "rrf-256": {
+      "text": {
+        "answers": 3,
+        "complete": 2,
+        "misses": [
+          "Q030"
+        ],
+        "mean_tokens": 233.33,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            2,
+            3
+          ]
+        }
+      },
+      "links": {
+        "answers": 3,
+        "complete": 3,
+        "misses": [],
+        "mean_tokens": 229.33,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [
+          "Q030"
+        ],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            3,
+            3
+          ]
+        }
+      },
+      "unrelated": {
+        "answers": 3,
+        "complete": 2,
+        "misses": [
+          "Q030"
+        ],
+        "mean_tokens": 237.67,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            2,
+            3
+          ]
+        }
+      }
+    },
+    "rrf-512": {
+      "text": {
+        "answers": 3,
+        "complete": 2,
+        "misses": [
+          "Q030"
+        ],
+        "mean_tokens": 491.67,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            2,
+            3
+          ]
+        }
+      },
+      "links": {
+        "answers": 3,
+        "complete": 3,
+        "misses": [],
+        "mean_tokens": 498.33,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [
+          "Q030"
+        ],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            3,
+            3
+          ]
+        }
+      },
+      "unrelated": {
+        "answers": 3,
+        "complete": 2,
+        "misses": [
+          "Q030"
+        ],
+        "mean_tokens": 498,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            2,
+            3
+          ]
+        }
+      }
+    },
+    "rrf-1024": {
+      "text": {
+        "answers": 3,
+        "complete": 2,
+        "misses": [
+          "Q030"
+        ],
+        "mean_tokens": 1000.67,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            2,
+            3
+          ]
+        }
+      },
+      "links": {
+        "answers": 3,
+        "complete": 3,
+        "misses": [],
+        "mean_tokens": 1009,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [
+          "Q030"
+        ],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            3,
+            3
+          ]
+        }
+      },
+      "unrelated": {
+        "answers": 3,
+        "complete": 2,
+        "misses": [
+          "Q030"
+        ],
+        "mean_tokens": 1008,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            2,
+            3
+          ]
+        }
+      }
+    },
+    "weighted-256": {
+      "text": {
+        "answers": 3,
+        "complete": 2,
+        "misses": [
+          "Q030"
+        ],
+        "mean_tokens": 233.67,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            2,
+            3
+          ]
+        }
+      },
+      "links": {
+        "answers": 3,
+        "complete": 3,
+        "misses": [],
+        "mean_tokens": 229.67,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [
+          "Q030"
+        ],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            3,
+            3
+          ]
+        }
+      },
+      "unrelated": {
+        "answers": 3,
+        "complete": 2,
+        "misses": [
+          "Q030"
+        ],
+        "mean_tokens": 238,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            2,
+            3
+          ]
+        }
+      }
+    },
+    "weighted-512": {
+      "text": {
+        "answers": 3,
+        "complete": 2,
+        "misses": [
+          "Q030"
+        ],
+        "mean_tokens": 497.67,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            2,
+            3
+          ]
+        }
+      },
+      "links": {
+        "answers": 3,
+        "complete": 3,
+        "misses": [],
+        "mean_tokens": 495.33,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [
+          "Q030"
+        ],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            3,
+            3
+          ]
+        }
+      },
+      "unrelated": {
+        "answers": 3,
+        "complete": 2,
+        "misses": [
+          "Q030"
+        ],
+        "mean_tokens": 495.33,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            2,
+            3
+          ]
+        }
+      }
+    },
+    "weighted-1024": {
+      "text": {
+        "answers": 3,
+        "complete": 2,
+        "misses": [
+          "Q030"
+        ],
+        "mean_tokens": 1015.67,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            2,
+            3
+          ]
+        }
+      },
+      "links": {
+        "answers": 3,
+        "complete": 3,
+        "misses": [],
+        "mean_tokens": 1012.33,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [
+          "Q030"
+        ],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            3,
+            3
+          ]
+        }
+      },
+      "unrelated": {
+        "answers": 3,
+        "complete": 2,
+        "misses": [
+          "Q030"
+        ],
+        "mean_tokens": 1012,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            2,
+            3
+          ]
+        }
+      }
+    },
+    "cross-256": {
+      "text": {
+        "answers": 3,
+        "complete": 1,
+        "misses": [
+          "Q003",
+          "Q030"
+        ],
+        "mean_tokens": 240.33,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            1,
+            3
+          ]
+        }
+      },
+      "links": {
+        "answers": 3,
+        "complete": 2,
+        "misses": [
+          "Q003"
+        ],
+        "mean_tokens": 233,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [
+          "Q030"
+        ],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            2,
+            3
+          ]
+        }
+      },
+      "unrelated": {
+        "answers": 3,
+        "complete": 1,
+        "misses": [
+          "Q003",
+          "Q030"
+        ],
+        "mean_tokens": 241.33,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            1,
+            3
+          ]
+        }
+      }
+    },
+    "cross-512": {
+      "text": {
+        "answers": 3,
+        "complete": 2,
+        "misses": [
+          "Q030"
+        ],
+        "mean_tokens": 490,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            2,
+            3
+          ]
+        }
+      },
+      "links": {
+        "answers": 3,
+        "complete": 3,
+        "misses": [],
+        "mean_tokens": 485.67,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [
+          "Q030"
+        ],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            3,
+            3
+          ]
+        }
+      },
+      "unrelated": {
+        "answers": 3,
+        "complete": 2,
+        "misses": [
+          "Q030"
+        ],
+        "mean_tokens": 494.33,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            2,
+            3
+          ]
+        }
+      }
+    },
+    "cross-1024": {
+      "text": {
+        "answers": 3,
+        "complete": 2,
+        "misses": [
+          "Q030"
+        ],
+        "mean_tokens": 1009.33,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            2,
+            3
+          ]
+        }
+      },
+      "links": {
+        "answers": 3,
+        "complete": 3,
+        "misses": [],
+        "mean_tokens": 1010.67,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [
+          "Q030"
+        ],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            3,
+            3
+          ]
+        }
+      },
+      "unrelated": {
+        "answers": 3,
+        "complete": 2,
+        "misses": [
+          "Q030"
+        ],
+        "mean_tokens": 1014.67,
+        "right_nonanswer": 0,
+        "nonanswer": 0,
+        "repeal_with_correct_notice": 0,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "legacy": [
+            2,
+            3
+          ]
+        }
+      }
+    }
+  }
+}

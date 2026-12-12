@@ -1,0 +1,2233 @@
+{
+  "code": "87d296c9bd2c891b4d77a2c3df2fc30758bab2ef",
+  "worktree_changes": false,
+  "panel": "pilot",
+  "edition": "vbhn-135-2025",
+  "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+  "cases_sha256": "a87c767fbe570e3a4b7ff705a631e3a576f5fe9033f1efd77584c3a4d161faf9",
+  "initial_settings": "286051c",
+  "python": "3.10.20",
+  "packages": {
+    "numpy": "1.26.4",
+    "torch": "2.11.0",
+    "transformers": "4.40.2",
+    "sentence-transformers": "2.7.0",
+    "rank-bm25": "0.2.2"
+  },
+  "index": {
+    "input": {
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "inputs": "850e71470024f198c061c7be1152cf5d85dda5b44cb1788b68df089eb96f2529",
+      "max_tokens": 2048,
+      "documents": 1364,
+      "model": "BAAI/bge-m3"
+    },
+    "max_observed": 1043,
+    "device": "cpu",
+    "threads": 6,
+    "seconds": 516.262,
+    "sha256": "d2c2c7a4e1ab44788dfbb6bdd51918b5ee15c52b4ac4f45faa12b65727ff6546"
+  },
+  "reranker": {
+    "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+    "times": [
+      {
+        "id": "D001",
+        "pairs": 20,
+        "seconds": 24.964
+      },
+      {
+        "id": "D002",
+        "pairs": 20,
+        "seconds": 21.7937
+      },
+      {
+        "id": "D003",
+        "pairs": 20,
+        "seconds": 24.7715
+      },
+      {
+        "id": "D004",
+        "pairs": 20,
+        "seconds": 20.6529
+      },
+      {
+        "id": "D005",
+        "pairs": 20,
+        "seconds": 24.5081
+      },
+      {
+        "id": "D006",
+        "pairs": 20,
+        "seconds": 22.3768
+      },
+      {
+        "id": "D007",
+        "pairs": 20,
+        "seconds": 11.0047
+      },
+      {
+        "id": "D008",
+        "pairs": 20,
+        "seconds": 11.8549
+      },
+      {
+        "id": "D009",
+        "pairs": 20,
+        "seconds": 9.3864
+      },
+      {
+        "id": "D010",
+        "pairs": 20,
+        "seconds": 14.7334
+      },
+      {
+        "id": "D011",
+        "pairs": 20,
+        "seconds": 8.6054
+      },
+      {
+        "id": "D012",
+        "pairs": 20,
+        "seconds": 10.4954
+      },
+      {
+        "id": "D013",
+        "pairs": 20,
+        "seconds": 10.7058
+      },
+      {
+        "id": "D014",
+        "pairs": 20,
+        "seconds": 21.3517
+      },
+      {
+        "id": "D015",
+        "pairs": 21,
+        "seconds": 20.6666
+      },
+      {
+        "id": "D016",
+        "pairs": 20,
+        "seconds": 21.955
+      },
+      {
+        "id": "D017",
+        "pairs": 21,
+        "seconds": 17.5695
+      },
+      {
+        "id": "D018",
+        "pairs": 20,
+        "seconds": 8.6446
+      },
+      {
+        "id": "D019",
+        "pairs": 20,
+        "seconds": 8.3611
+      },
+      {
+        "id": "D020",
+        "pairs": 20,
+        "seconds": 9.8113
+      },
+      {
+        "id": "D021",
+        "pairs": 20,
+        "seconds": 13.9911
+      },
+      {
+        "id": "D022",
+        "pairs": 20,
+        "seconds": 16.8116
+      },
+      {
+        "id": "D023",
+        "pairs": 20,
+        "seconds": 13.4815
+      },
+      {
+        "id": "D024",
+        "pairs": 20,
+        "seconds": 9.1678
+      },
+      {
+        "id": "D029",
+        "pairs": 20,
+        "seconds": 12.6835
+      },
+      {
+        "id": "D032",
+        "pairs": 20,
+        "seconds": 13.205
+      }
+    ]
+  },
+  "comparisons": 1620,
+  "links": 34,
+  "unresolved": 0,
+  "evidence_results_sha256": "72303d7c57b15f010f97a45601ad2f44395655117ca33f112fdfdb9cb9b8fb66",
+  "seconds": 436.59,
+  "results": {
+    "bm25-256": {
+      "text": {
+        "answers": 26,
+        "complete": 20,
+        "misses": [
+          "D012",
+          "D014",
+          "D019",
+          "D020",
+          "D021",
+          "D022"
+        ],
+        "mean_tokens": 238.38,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            5,
+            6
+          ],
+          "boundary": [
+            5,
+            6
+          ],
+          "dependency": [
+            2,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      },
+      "links": {
+        "answers": 26,
+        "complete": 22,
+        "misses": [
+          "D012",
+          "D014",
+          "D020",
+          "D021"
+        ],
+        "mean_tokens": 239.46,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [
+          "D019",
+          "D022"
+        ],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            5,
+            6
+          ],
+          "boundary": [
+            5,
+            6
+          ],
+          "dependency": [
+            4,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      },
+      "unrelated": {
+        "answers": 26,
+        "complete": 20,
+        "misses": [
+          "D012",
+          "D014",
+          "D019",
+          "D020",
+          "D021",
+          "D022"
+        ],
+        "mean_tokens": 240.31,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            5,
+            6
+          ],
+          "boundary": [
+            5,
+            6
+          ],
+          "dependency": [
+            2,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "bm25-512": {
+      "text": {
+        "answers": 26,
+        "complete": 20,
+        "misses": [
+          "D014",
+          "D017",
+          "D019",
+          "D020",
+          "D021",
+          "D022"
+        ],
+        "mean_tokens": 491.31,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            4,
+            6
+          ],
+          "dependency": [
+            2,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      },
+      "links": {
+        "answers": 26,
+        "complete": 24,
+        "misses": [
+          "D014",
+          "D017"
+        ],
+        "mean_tokens": 493.08,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [
+          "D019",
+          "D020",
+          "D021",
+          "D022"
+        ],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            4,
+            6
+          ],
+          "dependency": [
+            6,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      },
+      "unrelated": {
+        "answers": 26,
+        "complete": 20,
+        "misses": [
+          "D014",
+          "D017",
+          "D019",
+          "D020",
+          "D021",
+          "D022"
+        ],
+        "mean_tokens": 492.58,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            4,
+            6
+          ],
+          "dependency": [
+            2,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "bm25-1024": {
+      "text": {
+        "answers": 26,
+        "complete": 21,
+        "misses": [
+          "D014",
+          "D019",
+          "D020",
+          "D021",
+          "D022"
+        ],
+        "mean_tokens": 994.73,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            5,
+            6
+          ],
+          "dependency": [
+            2,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      },
+      "links": {
+        "answers": 26,
+        "complete": 25,
+        "misses": [
+          "D014"
+        ],
+        "mean_tokens": 994.35,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [
+          "D019",
+          "D020",
+          "D021",
+          "D022"
+        ],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            5,
+            6
+          ],
+          "dependency": [
+            6,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      },
+      "unrelated": {
+        "answers": 26,
+        "complete": 21,
+        "misses": [
+          "D014",
+          "D019",
+          "D020",
+          "D021",
+          "D022"
+        ],
+        "mean_tokens": 996,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            5,
+            6
+          ],
+          "dependency": [
+            2,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "dense-256": {
+      "text": {
+        "answers": 26,
+        "complete": 17,
+        "misses": [
+          "D013",
+          "D014",
+          "D015",
+          "D016",
+          "D017",
+          "D019",
+          "D020",
+          "D021",
+          "D022"
+        ],
+        "mean_tokens": 237.42,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            1,
+            6
+          ],
+          "dependency": [
+            2,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      },
+      "links": {
+        "answers": 26,
+        "complete": 19,
+        "misses": [
+          "D013",
+          "D014",
+          "D015",
+          "D016",
+          "D017",
+          "D020",
+          "D021"
+        ],
+        "mean_tokens": 236.96,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [
+          "D019",
+          "D022"
+        ],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            1,
+            6
+          ],
+          "dependency": [
+            4,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      },
+      "unrelated": {
+        "answers": 26,
+        "complete": 17,
+        "misses": [
+          "D013",
+          "D014",
+          "D015",
+          "D016",
+          "D017",
+          "D019",
+          "D020",
+          "D021",
+          "D022"
+        ],
+        "mean_tokens": 237.81,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            1,
+            6
+          ],
+          "dependency": [
+            2,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "dense-512": {
+      "text": {
+        "answers": 26,
+        "complete": 18,
+        "misses": [
+          "D013",
+          "D014",
+          "D015",
+          "D016",
+          "D017",
+          "D019",
+          "D020",
+          "D022"
+        ],
+        "mean_tokens": 499.35,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            1,
+            6
+          ],
+          "dependency": [
+            3,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      },
+      "links": {
+        "answers": 26,
+        "complete": 21,
+        "misses": [
+          "D013",
+          "D014",
+          "D015",
+          "D016",
+          "D017"
+        ],
+        "mean_tokens": 498.5,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [
+          "D019",
+          "D020",
+          "D022"
+        ],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            1,
+            6
+          ],
+          "dependency": [
+            6,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      },
+      "unrelated": {
+        "answers": 26,
+        "complete": 17,
+        "misses": [
+          "D013",
+          "D014",
+          "D015",
+          "D016",
+          "D017",
+          "D019",
+          "D020",
+          "D021",
+          "D022"
+        ],
+        "mean_tokens": 497.92,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [],
+        "losses": [
+          "D021"
+        ],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            1,
+            6
+          ],
+          "dependency": [
+            2,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "dense-1024": {
+      "text": {
+        "answers": 26,
+        "complete": 18,
+        "misses": [
+          "D013",
+          "D014",
+          "D015",
+          "D016",
+          "D017",
+          "D019",
+          "D020",
+          "D022"
+        ],
+        "mean_tokens": 1004.35,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            1,
+            6
+          ],
+          "dependency": [
+            3,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      },
+      "links": {
+        "answers": 26,
+        "complete": 21,
+        "misses": [
+          "D013",
+          "D014",
+          "D015",
+          "D016",
+          "D017"
+        ],
+        "mean_tokens": 1005.77,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [
+          "D019",
+          "D020",
+          "D022"
+        ],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            1,
+            6
+          ],
+          "dependency": [
+            6,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      },
+      "unrelated": {
+        "answers": 26,
+        "complete": 18,
+        "misses": [
+          "D013",
+          "D014",
+          "D015",
+          "D016",
+          "D017",
+          "D019",
+          "D020",
+          "D022"
+        ],
+        "mean_tokens": 1005.73,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            1,
+            6
+          ],
+          "dependency": [
+            3,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "rrf-256": {
+      "text": {
+        "answers": 26,
+        "complete": 20,
+        "misses": [
+          "D013",
+          "D014",
+          "D019",
+          "D020",
+          "D021",
+          "D022"
+        ],
+        "mean_tokens": 236.04,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            4,
+            6
+          ],
+          "dependency": [
+            2,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      },
+      "links": {
+        "answers": 26,
+        "complete": 22,
+        "misses": [
+          "D013",
+          "D014",
+          "D020",
+          "D021"
+        ],
+        "mean_tokens": 236.62,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [
+          "D019",
+          "D022"
+        ],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            4,
+            6
+          ],
+          "dependency": [
+            4,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      },
+      "unrelated": {
+        "answers": 26,
+        "complete": 20,
+        "misses": [
+          "D013",
+          "D014",
+          "D019",
+          "D020",
+          "D021",
+          "D022"
+        ],
+        "mean_tokens": 237.46,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            4,
+            6
+          ],
+          "dependency": [
+            2,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "rrf-512": {
+      "text": {
+        "answers": 26,
+        "complete": 21,
+        "misses": [
+          "D014",
+          "D019",
+          "D020",
+          "D021",
+          "D022"
+        ],
+        "mean_tokens": 493.42,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            5,
+            6
+          ],
+          "dependency": [
+            2,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      },
+      "links": {
+        "answers": 26,
+        "complete": 25,
+        "misses": [
+          "D014"
+        ],
+        "mean_tokens": 495.73,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [
+          "D019",
+          "D020",
+          "D021",
+          "D022"
+        ],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            5,
+            6
+          ],
+          "dependency": [
+            6,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      },
+      "unrelated": {
+        "answers": 26,
+        "complete": 21,
+        "misses": [
+          "D014",
+          "D019",
+          "D020",
+          "D021",
+          "D022"
+        ],
+        "mean_tokens": 494.69,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            5,
+            6
+          ],
+          "dependency": [
+            2,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "rrf-1024": {
+      "text": {
+        "answers": 26,
+        "complete": 22,
+        "misses": [
+          "D014",
+          "D019",
+          "D020",
+          "D022"
+        ],
+        "mean_tokens": 1002.38,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            5,
+            6
+          ],
+          "dependency": [
+            3,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      },
+      "links": {
+        "answers": 26,
+        "complete": 25,
+        "misses": [
+          "D014"
+        ],
+        "mean_tokens": 1001.19,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [
+          "D019",
+          "D020",
+          "D022"
+        ],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            5,
+            6
+          ],
+          "dependency": [
+            6,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      },
+      "unrelated": {
+        "answers": 26,
+        "complete": 22,
+        "misses": [
+          "D014",
+          "D019",
+          "D020",
+          "D022"
+        ],
+        "mean_tokens": 1002.62,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            5,
+            6
+          ],
+          "dependency": [
+            3,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "weighted-256": {
+      "text": {
+        "answers": 26,
+        "complete": 21,
+        "misses": [
+          "D014",
+          "D019",
+          "D020",
+          "D021",
+          "D022"
+        ],
+        "mean_tokens": 236.08,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            5,
+            6
+          ],
+          "dependency": [
+            2,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      },
+      "links": {
+        "answers": 26,
+        "complete": 23,
+        "misses": [
+          "D014",
+          "D020",
+          "D021"
+        ],
+        "mean_tokens": 236.65,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [
+          "D019",
+          "D022"
+        ],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            5,
+            6
+          ],
+          "dependency": [
+            4,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      },
+      "unrelated": {
+        "answers": 26,
+        "complete": 21,
+        "misses": [
+          "D014",
+          "D019",
+          "D020",
+          "D021",
+          "D022"
+        ],
+        "mean_tokens": 237.5,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            5,
+            6
+          ],
+          "dependency": [
+            2,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "weighted-512": {
+      "text": {
+        "answers": 26,
+        "complete": 21,
+        "misses": [
+          "D014",
+          "D019",
+          "D020",
+          "D021",
+          "D022"
+        ],
+        "mean_tokens": 492.04,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            5,
+            6
+          ],
+          "dependency": [
+            2,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      },
+      "links": {
+        "answers": 26,
+        "complete": 25,
+        "misses": [
+          "D014"
+        ],
+        "mean_tokens": 490.31,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [
+          "D019",
+          "D020",
+          "D021",
+          "D022"
+        ],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            5,
+            6
+          ],
+          "dependency": [
+            6,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      },
+      "unrelated": {
+        "answers": 26,
+        "complete": 21,
+        "misses": [
+          "D014",
+          "D019",
+          "D020",
+          "D021",
+          "D022"
+        ],
+        "mean_tokens": 491.96,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            5,
+            6
+          ],
+          "dependency": [
+            2,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "weighted-1024": {
+      "text": {
+        "answers": 26,
+        "complete": 22,
+        "misses": [
+          "D014",
+          "D019",
+          "D020",
+          "D022"
+        ],
+        "mean_tokens": 1007.31,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            5,
+            6
+          ],
+          "dependency": [
+            3,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      },
+      "links": {
+        "answers": 26,
+        "complete": 25,
+        "misses": [
+          "D014"
+        ],
+        "mean_tokens": 1006.58,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [
+          "D019",
+          "D020",
+          "D022"
+        ],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            5,
+            6
+          ],
+          "dependency": [
+            6,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      },
+      "unrelated": {
+        "answers": 26,
+        "complete": 21,
+        "misses": [
+          "D014",
+          "D019",
+          "D020",
+          "D021",
+          "D022"
+        ],
+        "mean_tokens": 1008.92,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [],
+        "losses": [
+          "D021"
+        ],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            5,
+            6
+          ],
+          "dependency": [
+            2,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "cross-256": {
+      "text": {
+        "answers": 26,
+        "complete": 19,
+        "misses": [
+          "D014",
+          "D016",
+          "D017",
+          "D019",
+          "D020",
+          "D021",
+          "D022"
+        ],
+        "mean_tokens": 242.46,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            3,
+            6
+          ],
+          "dependency": [
+            2,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      },
+      "links": {
+        "answers": 26,
+        "complete": 21,
+        "misses": [
+          "D014",
+          "D016",
+          "D017",
+          "D020",
+          "D021"
+        ],
+        "mean_tokens": 241.38,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [
+          "D019",
+          "D022"
+        ],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            3,
+            6
+          ],
+          "dependency": [
+            4,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      },
+      "unrelated": {
+        "answers": 26,
+        "complete": 19,
+        "misses": [
+          "D014",
+          "D016",
+          "D017",
+          "D019",
+          "D020",
+          "D021",
+          "D022"
+        ],
+        "mean_tokens": 242.04,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            3,
+            6
+          ],
+          "dependency": [
+            2,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "cross-512": {
+      "text": {
+        "answers": 26,
+        "complete": 23,
+        "misses": [
+          "D019",
+          "D020",
+          "D022"
+        ],
+        "mean_tokens": 499.23,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            6,
+            6
+          ],
+          "dependency": [
+            3,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      },
+      "links": {
+        "answers": 26,
+        "complete": 26,
+        "misses": [],
+        "mean_tokens": 497.88,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [
+          "D019",
+          "D020",
+          "D022"
+        ],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            6,
+            6
+          ],
+          "dependency": [
+            6,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      },
+      "unrelated": {
+        "answers": 26,
+        "complete": 22,
+        "misses": [
+          "D019",
+          "D020",
+          "D021",
+          "D022"
+        ],
+        "mean_tokens": 499.23,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [],
+        "losses": [
+          "D021"
+        ],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            6,
+            6
+          ],
+          "dependency": [
+            2,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "cross-1024": {
+      "text": {
+        "answers": 26,
+        "complete": 23,
+        "misses": [
+          "D019",
+          "D020",
+          "D022"
+        ],
+        "mean_tokens": 1005.15,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            6,
+            6
+          ],
+          "dependency": [
+            3,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      },
+      "links": {
+        "answers": 26,
+        "complete": 26,
+        "misses": [],
+        "mean_tokens": 1005.08,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [
+          "D019",
+          "D020",
+          "D022"
+        ],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            6,
+            6
+          ],
+          "dependency": [
+            6,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      },
+      "unrelated": {
+        "answers": 26,
+        "complete": 23,
+        "misses": [
+          "D019",
+          "D020",
+          "D022"
+        ],
+        "mean_tokens": 1004.46,
+        "right_nonanswer": 10,
+        "nonanswer": 10,
+        "repeal_with_correct_notice": 2,
+        "gains": [],
+        "losses": [],
+        "insufficient_budget": [],
+        "by_stratum": {
+          "lookup": [
+            6,
+            6
+          ],
+          "everyday": [
+            6,
+            6
+          ],
+          "boundary": [
+            6,
+            6
+          ],
+          "dependency": [
+            3,
+            6
+          ],
+          "version": [
+            1,
+            1
+          ],
+          "insufficient": [
+            1,
+            1
+          ]
+        }
+      }
+    }
+  }
+}

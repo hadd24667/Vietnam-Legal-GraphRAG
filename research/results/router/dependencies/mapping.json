@@ -1,0 +1,76 @@
+{
+  "assignments": 64,
+  "status": {
+    "answer": 52,
+    "insufficient": 12
+  },
+  "mapped": {
+    "responses": 64,
+    "citations": 170,
+    "markers": 183
+  },
+  "excerpt_checks": {
+    "M004": {
+      "gold": "not_literal",
+      "text": "not_literal",
+      "feedback": "not_literal",
+      "links": "not_literal"
+    },
+    "M006": {
+      "feedback": "not_literal",
+      "links": "not_literal",
+      "gold": "not_literal",
+      "text": "not_literal"
+    },
+    "M008": {
+      "gold": "literal",
+      "text": "literal",
+      "feedback": "literal",
+      "links": "literal"
+    },
+    "M010": {
+      "feedback": "not_literal",
+      "links": "not_literal",
+      "gold": "literal",
+      "text": "not_literal"
+    },
+    "M011": {
+      "links": "not_literal",
+      "gold": "not_literal",
+      "text": "insufficient",
+      "feedback": "insufficient"
+    },
+    "M015": {
+      "text": "insufficient",
+      "feedback": "insufficient",
+      "links": "insufficient",
+      "gold": "literal"
+    },
+    "M016": {
+      "feedback": "literal",
+      "links": "literal",
+      "gold": "not_literal",
+      "text": "not_literal"
+    },
+    "M019": {
+      "links": "insufficient",
+      "gold": "not_literal",
+      "text": "insufficient",
+      "feedback": "insufficient"
+    },
+    "M020": {
+      "gold": "literal",
+      "text": "literal",
+      "feedback": "literal",
+      "links": "literal"
+    }
+  },
+  "excerpt_view": {
+    "responses": 28,
+    "citations": 98,
+    "markers": 98,
+    "literal": 28
+  },
+  "code": "96bf0c93fef15f398a083a219882b28833160485",
+  "node": "v22.23.1"
+}

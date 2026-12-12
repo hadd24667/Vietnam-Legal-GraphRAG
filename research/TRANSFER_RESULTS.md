@@ -94,7 +94,7 @@ I sent the first pair from each of the eight families, using natural reranked co
 
 The additional complete cited sets were again M003 and M011. The model abstained for all linked contexts missing mandatory evidence, M015 and M019. Among the 55 distinct requests, 45 returned answers with 92 claims. Every marker pointed to a supplied span. No claim cited a point without citing its governing clause in that claim. All 64 assigned responses were valid JSON. Identical inputs share a result and provide no independent replication.
 
-These are **structural checks**. A model can quote a correct number with the wrong conditions, paraphrase a request for a literal quotation, omit an exception or cite an irrelevant sentence. The generated claims have not been graded by independent legal reviewers. [Run configuration](results/router/dependencies/info.json) · [Prompt and output hashes, per-claim indices and status](results/router/dependencies/diagnostics.jsonl) · [Reproduction and masking](TRANSFER.md#reproduce-the-study).
+These are **structural checks**. A model can quote a correct number with the wrong conditions, paraphrase a request for a literal quotation, omit an exception or cite an irrelevant sentence. The generated claims have not been graded by independent legal reviewers. The [post-hoc excerpt audit](LIVE.md#literal-excerpts) found that 16 of 28 non-abstaining responses to excerpt requests omitted or reworded some annotated text despite complete citation sets. [Run configuration](results/router/dependencies/info.json) · [Prompt and output hashes, per-claim indices and status](results/router/dependencies/diagnostics.jsonl) · [Reproduction and masking](TRANSFER.md#reproduce-the-study).
 
 ## 4. Cost and reproducibility
 

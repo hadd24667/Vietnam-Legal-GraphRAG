@@ -31,6 +31,25 @@ python -B -m research.router dependencies research/results/transfer/dependencies
 
 The local run `deps01` produced 64 assignments from 55 distinct prompts. See [the study instructions](TRANSFER.md#reproduce-the-study) for the combined worksheet. The local `review02` packet contains 74 unique prompt records across the controlled pilot, legacy and dependency runs. It excludes repeats, the original product and the exploratory ambiguity probe. Response texts and the shuffle key stay local.
 
+## Answer and interface audit · 13 December 2026
+
+[This replay](results/router/dependencies/mapping.json) checks all 64 assignments recorded locally under `deps01`. It validates the saved prompt and answer against the original hashes. It then parses the structured reply without access to the annotations and compacts the cited IDs in order of first use. Each numeric marker maps to exactly one source span. The [bridge](bridge.py) validates the payload against the unchanged [Python response model](../backend/app/schemas.py) and exercises the real [TypeScript client](../frontend/src/services/api.ts) using an in-memory replacement for fetch. The client consumes the full research payload. Serializing through the original Python response model alone would omit the extra source URL and release fields. The replay covers the two contracts separately. It does not connect the application to a new server.
+
+The 52 answers and 12 abstentions produced 170 per-response citation records and 183 inline markers. The counts include repeated assignments sharing a completion. All markers resolved. The [offline tests](tests/test_bridge.py) also inject a timeout and a provider error, check that upstream details stay private and reject fabricated IDs, changed spans, wrong versions, repeated inputs, inline markers and points cited without their introduction. Tests send overlapping follow-ups to the stateless research route. Missing context, mismatched release IDs and invalid previous questions cannot establish a new anchor. These are regression cases, with no guarantee of complete temporal intent detection.
+
+### Literal excerpts
+
+I found that M016 asked for an excerpt while the text and fixture-minimal responses rewrote the requested paragraph. Both had passed the citation-set check. I then screened **all nine questions containing the word trích**, a post-hoc diagnostic. Require every annotated support span for each issue to appear verbatim after NFC and whitespace normalization. This deliberately strict check may penalize a useful summary or a missing label. It does not assign legal correctness.
+
+Across 36 assignments there were eight abstentions. **Only 12 of the other 28** contained all the literal spans. I replayed the same 28 outputs through a deterministic excerpt view. It orders the model's cited spans as in the source, retrieves their verified text and warns that other material may be omitted. All 28 contained the required spans, with 98 markers mapped to 98 citations. The outcome follows from copying those spans once they were correctly selected. It measures quote fidelity by construction. It gives no evidence of a semantic benefit, shorter responses or better selection. Use deterministic extraction for a literal quotation request and keep generated explanations separate.
+
+Run with the original local responses and a Node runtime supporting TypeScript stripping (tested with 22.23.1). A new provider run may produce different hashes. The replay intentionally rejects such substitutions. Neither command contacts a model.
+
+```sh
+python -B -m research.bridge data/runtime/research/router/deps01
+python -B -m unittest research.tests.test_bridge -v
+```
+
 ## Original-service comparison
 
 After following the [baseline replay instructions](README.md#reproduce-the-baseline), use the run directory containing the original organized contexts. The checker removes a machine-specific filename before matching each hash to the pinned replay.

@@ -117,7 +117,8 @@ def build_system_prompt() -> str:
         "   - Hình phạt bổ sung\n"
         "4. Nếu câu hỏi hỏi về một tình tiết cụ thể, chỉ phân tích tình tiết đó và khung hình phạt liên quan.\n"
         "5. Nếu câu hỏi hỏi 'có thể bị phạt tiền không', ưu tiên trả lời về phạt tiền trước, sau đó mới nói thêm hình phạt chính nếu cần.\n"
-        "6. Nếu câu hỏi hỏi 'bị xử lý thế nào', cần nêu đầy đủ khung hình phạt chính và hình phạt bổ sung nếu CONTEXT có.\n\n"
+        "6. Nếu câu hỏi hỏi 'bị xử lý thế nào', cần nêu đầy đủ khung hình phạt chính và hình phạt bổ sung nếu CONTEXT có.\n"
+        "7. Nếu câu hỏi chỉ yêu cầu xác định điều luật, chỉ nêu số và tên điều kèm citation trong mục Kết luận.\n\n"
 
         "ĐỊNH DẠNG OUTPUT BẮT BUỘC:\n"
         "## Kết luận\n"
@@ -168,11 +169,11 @@ def build_user_prompt(organized: Dict[str, Any]) -> str:
         + "\n\n"
         "YÊU CẦU OUTPUT:\n"
         "- Trả lời bằng tiếng Việt.\n"
-        "- Bắt buộc dùng Markdown với các heading: ## Kết luận, ## Căn cứ pháp lý, ## Phân tích ngắn gọn, ## Hình phạt, ## Lưu ý.\n"
+        "- Dùng Markdown. Với câu hỏi chỉ xác định điều luật, chỉ dùng heading ## Kết luận. Với câu hỏi khác, dùng các heading phù hợp với nội dung được hỏi.\n"
         "- Mỗi heading phải cách nhau bằng một dòng trống.\n"
         "- Không trả lời thành một đoạn văn liền.\n"
         "- Mỗi ý chính viết thành bullet riêng.\n"
-        "- Citation phải đúng số [1], [2], [3], [4] theo CITATION MAP.\n"
+        "- Đặt mã trích dẫn đúng với CITATION MAP ngay sau câu dùng căn cứ đó.\n"
     )
 
 
@@ -237,6 +238,8 @@ def call_groq_chat(
     temperature: float,
     max_tokens: int,
     timeout: int,
+    *,
+    stream: bool = False,
 ) -> Tuple[str, Dict[str, Any]]:
     api_key = api_key or os.getenv("GROQ_API_KEY")
     if not api_key:
@@ -244,28 +247,20 @@ def call_groq_chat(
             "Missing Groq API key. Set environment variable GROQ_API_KEY or pass --api-key."
         )
 
-    url = base_url.rstrip("/") + "/chat/completions"
-    headers = {
-        "Authorization": f"Bearer {api_key}",
-        "Content-Type": "application/json",
-    }
-    payload = {
-        "model": model,
-        "messages": [
-            {"role": "system", "content": system_prompt},
-            {"role": "user", "content": prompt},
-        ],
-        "temperature": temperature,
-        "max_completion_tokens": max_tokens,
-    }
+    return call_openai_chat(
+        prompt=prompt,
+        system_prompt=system_prompt,
+        model=model,
+        api_key=api_key,
+        endpoint=base_url.rstrip("/") + "/chat/completions",
+        temperature=temperature,
+        max_tokens=max_tokens,
+        timeout=timeout,
+        provider_name="Groq",
+        stream=stream,
+        token_limit_field="max_completion_tokens",
+    )
 
-    r = requests.post(url, headers=headers, json=payload, timeout=timeout)
-    if r.status_code >= 400:
-        raise RuntimeError(f"Groq API error {r.status_code}: {r.text}")
-
-    data = r.json()
-    answer = data["choices"][0]["message"]["content"].strip()
-    return answer, data
 
 def call_groq_chat_stream(
     prompt: str,
@@ -277,27 +272,31 @@ def call_groq_chat_stream(
     max_tokens: int,
     timeout: int,
 ) -> Tuple[str, Dict[str, Any]]:
-    """
-    Stream Groq response using the OpenAI-compatible SSE format.
+    """Stream Groq response using the OpenAI-compatible SSE format."""
+    return call_groq_chat(
+        prompt, system_prompt, model, api_key, base_url,
+        temperature, max_tokens, timeout, stream=True,
+    )
 
-    Groq returns lines like:
-        data: {"choices":[{"delta":{"content":"..."}}]}
-        data: [DONE]
 
-    Usage statistics may not always be present in streaming responses, so this
-    function stores lightweight stream metadata instead.
-    """
-    api_key = api_key or os.getenv("GROQ_API_KEY")
-    if not api_key:
-        raise RuntimeError(
-            "Missing Groq API key. Set environment variable GROQ_API_KEY or pass --api-key."
-        )
-
-    url = base_url.rstrip("/") + "/chat/completions"
-    headers = {
-        "Authorization": f"Bearer {api_key}",
-        "Content-Type": "application/json",
-    }
+def call_openai_chat(
+    *,
+    prompt: str,
+    system_prompt: str,
+    model: str,
+    api_key: Optional[str],
+    endpoint: str,
+    temperature: float,
+    max_tokens: int,
+    timeout: int,
+    provider_name: str,
+    stream: bool = False,
+    token_limit_field: str = "max_tokens",
+) -> Tuple[str, Dict[str, Any]]:
+    """Call an OpenAI-compatible chat endpoint and collect its answer."""
+    headers = {"Content-Type": "application/json"}
+    if api_key:
+        headers["Authorization"] = f"Bearer {api_key}"
     payload = {
         "model": model,
         "messages": [
@@ -305,17 +304,24 @@ def call_groq_chat_stream(
             {"role": "user", "content": prompt},
         ],
         "temperature": temperature,
-        "max_completion_tokens": max_tokens,
-        "stream": True,
+        token_limit_field: max_tokens,
     }
 
+    if not stream:
+        r = requests.post(endpoint, headers=headers, json=payload, timeout=timeout)
+        if r.status_code >= 400:
+            raise RuntimeError(f"{provider_name} API error {r.status_code}: {r.text}")
+        data = r.json()
+        return data["choices"][0]["message"]["content"].strip(), data
+
+    payload["stream"] = True
     answer_parts: List[str] = []
     chunk_count = 0
     finish_reason = None
     last_chunk: Dict[str, Any] = {}
 
     with requests.post(
-        url,
+        endpoint,
         headers=headers,
         json=payload,
         stream=True,
@@ -324,7 +330,7 @@ def call_groq_chat_stream(
         # Force UTF-8 before reading SSE lines.
         r.encoding = "utf-8"
         if r.status_code >= 400:
-            raise RuntimeError(f"Groq API error {r.status_code}: {r.text}")
+            raise RuntimeError(f"{provider_name} API error {r.status_code}: {r.text}")
 
         # IMPORTANT: do NOT use decode_unicode=True here.
         # requests may guess ISO-8859-1 for SSE and corrupt Vietnamese UTF-8.
@@ -338,10 +344,10 @@ def call_groq_chat_stream(
             else:
                 line = str(raw_line).strip()
 
-            if not line.startswith("data: "):
+            if not line.startswith("data:"):
                 continue
 
-            data = line[len("data: "):].strip()
+            data = line[len("data:"):].strip()
             if data == "[DONE]":
                 break
 

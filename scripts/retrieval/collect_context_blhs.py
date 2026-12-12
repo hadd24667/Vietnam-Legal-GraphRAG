@@ -393,17 +393,33 @@ def find_matching_circumstance_focus(query: str, nodes: List[Dict[str, Any]]) ->
     return None
 
 
+def find_article_title_match(
+    query: str, chunk_store: Dict[str, Dict[str, Any]]
+) -> Optional[Dict[str, Any]]:
+    normalized_query = f" {normalize_text(query)} "
+    matches = []
+    for chunk in chunk_store.values():
+        if chunk.get("chunk_type") != "article" or not chunk.get("article_no"):
+            continue
+        title = re.sub(r"^dieu \d+[a-z]? ", "", normalize_text(chunk.get("title")))
+        if title and f" {title} " in normalized_query:
+            matches.append(chunk)
+    return matches[0] if len(matches) == 1 else None
+
+
 def infer_focus(
     query: str,
     expansion: Dict[str, Any],
     candidates: Dict[str, Dict[str, Any]],
+    chunk_store: Optional[Dict[str, Dict[str, Any]]] = None,
 ) -> Dict[str, Any]:
     seed_nodes = expansion.get("seed_nodes", []) or []
     expanded_nodes = expansion.get("expanded_nodes", []) or []
     all_nodes = seed_nodes + expanded_nodes
 
     explicit = extract_explicit_article_clause_point(query)
-    circumstance_focus = find_matching_circumstance_focus(query, all_nodes)
+    article_lookup = query_intent(query)["article_lookup"]
+    circumstance_focus = None if article_lookup else find_matching_circumstance_focus(query, all_nodes)
 
     article_counter: Counter[str] = Counter()
     clause_counter: Counter[str] = Counter()
@@ -430,6 +446,11 @@ def infer_focus(
     article_no = explicit.get("article_no")
     clause_no = explicit.get("clause_no")
     point_no = explicit.get("point_no")
+    article_match = None
+    if article_lookup and not article_no and chunk_store:
+        article_match = find_article_title_match(query, chunk_store)
+        if article_match:
+            article_no = str(article_match["article_no"])
 
     if circumstance_focus:
         article_no = article_no or circumstance_focus.get("article_no")
@@ -439,7 +460,7 @@ def infer_focus(
     if not article_no and article_counter:
         article_no = article_counter.most_common(1)[0][0]
 
-    if not clause_no:
+    if not clause_no and not article_lookup:
         # Prefer clause under focused article.
         if article_no:
             filtered = Counter(
@@ -456,6 +477,7 @@ def infer_focus(
 
     focus = {
         "article_no": article_no,
+        "article_lookup": article_lookup,
         "clause_no": clause_no,
         "point_no": point_no,
         "circumstance": None,
@@ -463,6 +485,7 @@ def infer_focus(
         "circumstance_citation": None,
         "source": {
             "explicit_reference": explicit,
+            "matched_article_chunk_id": article_match["chunk_id"] if article_match else None,
             "matched_circumstance": None,
         },
     }
@@ -787,6 +810,11 @@ def query_intent(query: str) -> Dict[str, bool]:
         "asks_penalty": asks_penalty,
         "asks_additional": asks_additional,
         "asks_circumstance": asks_circumstance,
+        "article_lookup": (
+            bool(re.search(r"\bdieu (?:luat )?(?:nao|may|bao nhieu)\b", q))
+            and not re.search(r"\b(?:khoan|diem)\b", q)
+            and not (asks_penalty or asks_additional or asks_circumstance)
+        ),
     }
 
 
@@ -921,6 +949,9 @@ def build_candidate_records(
     query: str,
 ) -> List[Dict[str, Any]]:
     records: List[Dict[str, Any]] = []
+    article_chunk_id = (focus.get("source") or {}).get("matched_article_chunk_id")
+    if article_chunk_id and article_chunk_id not in candidates:
+        candidates = {**candidates, article_chunk_id: {"chunk_id": article_chunk_id}}
 
     for chunk_id, candidate in candidates.items():
         chunk = merge_chunk_metadata(chunk_id, candidate, chunk_store)
@@ -1071,8 +1102,10 @@ def select_context_chunks(
     focus_point = str(focus.get("point_no") or "").lower()
 
     intent = detect_query_intent(query)
+    article_lookup = focus.get("article_lookup", False)
     should_include_additional_penalty = (
         include_additional_penalty
+        and not article_lookup
         and bool(focus_article)
         and (intent.get("penalty_lookup") or not intent.get("overview"))
     )
@@ -1143,6 +1176,8 @@ def select_context_chunks(
 
     # 6. Fill by adjusted score, but avoid low-quality unrelated chunks.
     for rec in records:
+        if article_lookup and selected:
+            break
         if len(selected) >= max_chunks:
             break
         if rec["chunk_id"] in selected_ids:
@@ -1338,6 +1373,7 @@ def main() -> None:
         query=args.query,
         expansion=expansion,
         candidates=candidates,
+        chunk_store=chunk_store,
     )
 
     candidate_records = build_candidate_records(

@@ -1,0 +1,1609 @@
+{
+  "config": {
+    "chunks": "data\\processed\\chunks\\blhs_chunks_all.jsonl",
+    "questions": "data\\eval\\retrieval_questions.jsonl",
+    "bm25_index": "data\\indexes\\bm25\\blhs_bm25.pkl",
+    "bm25_mapping": "data\\indexes\\bm25\\blhs_bm25_mapping.json",
+    "faiss_index": "data\\indexes\\faiss\\blhs_faiss.index",
+    "faiss_mapping": "data\\indexes\\faiss\\blhs_faiss_mapping.json",
+    "embedding_model": "BAAI/bge-m3",
+    "device": "cpu",
+    "bm25_top_n": 50,
+    "dense_top_n": 50,
+    "final_top_k": 10,
+    "alpha": 0.5,
+    "beta": 0.5,
+    "rrf_k": 60
+  },
+  "summary": {
+    "Weighted Sum": {
+      "recall@5": 0.4044444444444444,
+      "precision@5": 0.26000000000000006,
+      "hit@5": 0.9,
+      "recall@10": 0.5138888888888888,
+      "precision@10": 0.1633333333333334,
+      "hit@10": 0.9666666666666667,
+      "mrr@10": 0.4939285714285714
+    },
+    "RRF": {
+      "recall@5": 0.2561111111111111,
+      "precision@5": 0.16666666666666669,
+      "hit@5": 0.6333333333333333,
+      "recall@10": 0.385,
+      "precision@10": 0.12333333333333335,
+      "hit@10": 0.7666666666666667,
+      "mrr@10": 0.41277777777777774
+    }
+  },
+  "per_query": [
+    {
+      "id": "Q001",
+      "query": "Trộm cắp có tổ chức thì bị xử lý thế nào?",
+      "query_type": "qualifying_circumstance_penalty",
+      "gold": [
+        "CHUNK_BLHS_173_CLAUSE_2",
+        "CHUNK_BLHS_173_CLAUSE_2_POINT_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_173_2_A",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_47817D128C1C3721"
+      ],
+      "Weighted Sum_top10": [
+        "CHUNK_BLHS_173_ARTICLE",
+        "CHUNK_SEM_CRIME_BLHS_173",
+        "CHUNK_BLHS_173_CLAUSE_2",
+        "CHUNK_BLHS_173_CLAUSE_2_POINT_A",
+        "CHUNK_BLHS_173_CLAUSE_1",
+        "CHUNK_BLHS_173_CLAUSE_4",
+        "CHUNK_BLHS_23_ARTICLE",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_47817D128C1C3721",
+        "CHUNK_BLHS_173_CLAUSE_3",
+        "CHUNK_BLHS_364_CLAUSE_6"
+      ],
+      "Weighted Sum_metrics": {
+        "recall@5": 0.5,
+        "precision@5": 0.4,
+        "hit@5": 1.0,
+        "recall@10": 0.75,
+        "precision@10": 0.3,
+        "hit@10": 1.0,
+        "mrr@10": 0.3333333333333333
+      },
+      "RRF_top10": [
+        "CHUNK_BLHS_173_ARTICLE",
+        "CHUNK_SEM_CRIME_BLHS_173",
+        "CHUNK_BLHS_173_CLAUSE_2",
+        "CHUNK_BLHS_173_CLAUSE_1",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_47817D128C1C3721",
+        "CHUNK_BLHS_173_CLAUSE_4",
+        "CHUNK_BLHS_173_CLAUSE_3",
+        "CHUNK_BLHS_173_CLAUSE_3_POINT_B",
+        "CHUNK_BLHS_173_CLAUSE_2_POINT_E",
+        "CHUNK_BLHS_173_CLAUSE_4_POINT_B"
+      ],
+      "RRF_metrics": {
+        "recall@5": 0.5,
+        "precision@5": 0.4,
+        "hit@5": 1.0,
+        "recall@10": 0.5,
+        "precision@10": 0.2,
+        "hit@10": 1.0,
+        "mrr@10": 0.3333333333333333
+      }
+    },
+    {
+      "id": "Q002",
+      "query": "Tội trộm cắp tài sản cơ bản bị phạt bao nhiêu năm tù?",
+      "query_type": "crime_penalty",
+      "gold": [
+        "CHUNK_BLHS_173_CLAUSE_1",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_C4F6B3C083F7E4B6",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_4A6D62F71B9105C7"
+      ],
+      "Weighted Sum_top10": [
+        "CHUNK_BLHS_173_ARTICLE",
+        "CHUNK_BLHS_173_CLAUSE_4",
+        "CHUNK_BLHS_173_CLAUSE_3",
+        "CHUNK_BLHS_173_CLAUSE_2",
+        "CHUNK_BLHS_173_CLAUSE_1",
+        "CHUNK_SEM_CRIME_BLHS_173",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_5CB9B4EC703EC92D",
+        "CHUNK_BLHS_171_ARTICLE",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_095343CBF560BEFB",
+        "CHUNK_BLHS_171_CLAUSE_2"
+      ],
+      "Weighted Sum_metrics": {
+        "recall@5": 0.3333333333333333,
+        "precision@5": 0.2,
+        "hit@5": 1.0,
+        "recall@10": 0.3333333333333333,
+        "precision@10": 0.1,
+        "hit@10": 1.0,
+        "mrr@10": 0.2
+      },
+      "RRF_top10": [
+        "CHUNK_BLHS_173_CLAUSE_4",
+        "CHUNK_BLHS_173_ARTICLE",
+        "CHUNK_BLHS_173_CLAUSE_3",
+        "CHUNK_BLHS_173_CLAUSE_2",
+        "CHUNK_BLHS_173_CLAUSE_1",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_5CB9B4EC703EC92D",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_095343CBF560BEFB",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_47817D128C1C3721",
+        "CHUNK_BLHS_171_ARTICLE",
+        "CHUNK_BLHS_168_ARTICLE"
+      ],
+      "RRF_metrics": {
+        "recall@5": 0.3333333333333333,
+        "precision@5": 0.2,
+        "hit@5": 1.0,
+        "recall@10": 0.3333333333333333,
+        "precision@10": 0.1,
+        "hit@10": 1.0,
+        "mrr@10": 0.2
+      }
+    },
+    {
+      "id": "Q003",
+      "query": "Trộm cắp tài sản trị giá từ 200 triệu đến dưới 500 triệu thuộc khoản nào?",
+      "query_type": "qualifying_circumstance",
+      "gold": [
+        "CHUNK_BLHS_173_CLAUSE_3",
+        "CHUNK_BLHS_173_CLAUSE_3_POINT_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_173_3_A",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_095343CBF560BEFB"
+      ],
+      "Weighted Sum_top10": [
+        "CHUNK_BLHS_173_CLAUSE_4_POINT_B",
+        "CHUNK_BLHS_173_ARTICLE",
+        "CHUNK_BLHS_173_CLAUSE_3_POINT_B",
+        "CHUNK_BLHS_173_CLAUSE_3",
+        "CHUNK_BLHS_173_CLAUSE_4",
+        "CHUNK_BLHS_173_CLAUSE_2_POINT_E",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_173_4_B",
+        "CHUNK_BLHS_173_CLAUSE_2",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_095343CBF560BEFB",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_173_3_B"
+      ],
+      "Weighted Sum_metrics": {
+        "recall@5": 0.25,
+        "precision@5": 0.2,
+        "hit@5": 1.0,
+        "recall@10": 0.5,
+        "precision@10": 0.2,
+        "hit@10": 1.0,
+        "mrr@10": 0.25
+      },
+      "RRF_top10": [
+        "CHUNK_BLHS_173_CLAUSE_4_POINT_B",
+        "CHUNK_BLHS_173_CLAUSE_3",
+        "CHUNK_BLHS_173_ARTICLE",
+        "CHUNK_BLHS_173_CLAUSE_3_POINT_B",
+        "CHUNK_BLHS_173_CLAUSE_4",
+        "CHUNK_BLHS_173_CLAUSE_2_POINT_E",
+        "CHUNK_BLHS_173_CLAUSE_2",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_173_4_B",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_095343CBF560BEFB",
+        "CHUNK_BLHS_173_CLAUSE_1"
+      ],
+      "RRF_metrics": {
+        "recall@5": 0.25,
+        "precision@5": 0.2,
+        "hit@5": 1.0,
+        "recall@10": 0.5,
+        "precision@10": 0.2,
+        "hit@10": 1.0,
+        "mrr@10": 0.5
+      }
+    },
+    {
+      "id": "Q004",
+      "query": "Hình phạt bổ sung đối với tội trộm cắp tài sản là gì?",
+      "query_type": "additional_penalty",
+      "gold": [
+        "CHUNK_BLHS_173_CLAUSE_5",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_62E62B5252BBDC33"
+      ],
+      "Weighted Sum_top10": [
+        "CHUNK_BLHS_173_ARTICLE",
+        "CHUNK_BLHS_173_CLAUSE_1",
+        "CHUNK_BLHS_173_CLAUSE_5",
+        "CHUNK_SEM_CRIME_BLHS_173",
+        "CHUNK_BLHS_168_CLAUSE_6",
+        "CHUNK_BLHS_12_CLAUSE_2_POINT_B",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_D7FE7D6ADDA3ACDD",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_AC98090B004D8241",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_65F71F87DE4A4A53",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_ADC673CDB5FB5271"
+      ],
+      "Weighted Sum_metrics": {
+        "recall@5": 0.5,
+        "precision@5": 0.2,
+        "hit@5": 1.0,
+        "recall@10": 0.5,
+        "precision@10": 0.1,
+        "hit@10": 1.0,
+        "mrr@10": 0.3333333333333333
+      },
+      "RRF_top10": [
+        "CHUNK_BLHS_173_ARTICLE",
+        "CHUNK_BLHS_173_CLAUSE_1",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_65F71F87DE4A4A53",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_1EAF45B5EF9388A7",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_6C5B081F2BA77C44",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_4C49F1AC41A39EDF",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_841C3A071DF31268",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_2CE345ED2FC8C603",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_575E512A2EE817C1",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_8AB5593130A97ED7"
+      ],
+      "RRF_metrics": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0.0,
+        "recall@10": 0.0,
+        "precision@10": 0.0,
+        "hit@10": 0.0,
+        "mrr@10": 0.0
+      }
+    },
+    {
+      "id": "Q005",
+      "query": "Điểm d khoản 2 Điều 173 quy định tình tiết nào?",
+      "query_type": "specific_point_clause_article",
+      "gold": [
+        "CHUNK_BLHS_173_CLAUSE_2_POINT_D",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_173_2_D"
+      ],
+      "Weighted Sum_top10": [
+        "CHUNK_BLHS_173_CLAUSE_2_POINT_D",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_173_2_D",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_173_2_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_173_2_E",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_173_2_G",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_173_3_B",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_173_4_B",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_173_2",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_173_2_B",
+        "CHUNK_BLHS_173_CLAUSE_2_POINT_E"
+      ],
+      "Weighted Sum_metrics": {
+        "recall@5": 1.0,
+        "precision@5": 0.4,
+        "hit@5": 1.0,
+        "recall@10": 1.0,
+        "precision@10": 0.2,
+        "hit@10": 1.0,
+        "mrr@10": 1.0
+      },
+      "RRF_top10": [
+        "CHUNK_BLHS_173_CLAUSE_2_POINT_D",
+        "CHUNK_BLHS_173_CLAUSE_2_POINT_A",
+        "CHUNK_BLHS_173_CLAUSE_2_POINT_NA",
+        "CHUNK_BLHS_173_CLAUSE_1_POINT_D",
+        "CHUNK_BLHS_173_CLAUSE_2_POINT_G",
+        "CHUNK_BLHS_173_CLAUSE_2_POINT_B",
+        "CHUNK_BLHS_173_CLAUSE_2_POINT_E",
+        "CHUNK_BLHS_173_CLAUSE_2_POINT_C",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_173_2_D",
+        "CHUNK_BLHS_177_CLAUSE_2_POINT_D"
+      ],
+      "RRF_metrics": {
+        "recall@5": 0.5,
+        "precision@5": 0.2,
+        "hit@5": 1.0,
+        "recall@10": 1.0,
+        "precision@10": 0.2,
+        "hit@10": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "id": "Q006",
+      "query": "Lừa đảo chiếm đoạt tài sản có tổ chức bị xử lý theo khoản nào?",
+      "query_type": "qualifying_circumstance_penalty",
+      "gold": [
+        "CHUNK_BLHS_174_CLAUSE_2",
+        "CHUNK_BLHS_174_CLAUSE_2_POINT_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_174_2_A",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_0AD523319471E957"
+      ],
+      "Weighted Sum_top10": [
+        "CHUNK_SEM_CRIME_BLHS_174",
+        "CHUNK_BLHS_174_ARTICLE",
+        "CHUNK_BLHS_174_CLAUSE_3_POINT_A",
+        "CHUNK_BLHS_174_CLAUSE_3_POINT_B",
+        "CHUNK_BLHS_174_CLAUSE_2_POINT_A",
+        "CHUNK_BLHS_174_CLAUSE_2",
+        "CHUNK_BLHS_290_CLAUSE_1_POINT_D",
+        "CHUNK_BLHS_174_CLAUSE_4_POINT_A",
+        "CHUNK_BLHS_174_CLAUSE_4_POINT_B",
+        "CHUNK_BLHS_174_CLAUSE_2_POINT_C"
+      ],
+      "Weighted Sum_metrics": {
+        "recall@5": 0.25,
+        "precision@5": 0.2,
+        "hit@5": 1.0,
+        "recall@10": 0.5,
+        "precision@10": 0.2,
+        "hit@10": 1.0,
+        "mrr@10": 0.2
+      },
+      "RRF_top10": [
+        "CHUNK_SEM_CRIME_BLHS_174",
+        "CHUNK_BLHS_174_ARTICLE",
+        "CHUNK_BLHS_290_CLAUSE_1_POINT_D",
+        "CHUNK_BLHS_174_CLAUSE_2",
+        "CHUNK_BLHS_353_ARTICLE",
+        "CHUNK_BLHS_389_CLAUSE_1_POINT_D",
+        "CHUNK_BLHS_174_CLAUSE_1_POINT_A",
+        "CHUNK_BLHS_353_CLAUSE_6",
+        "CHUNK_BLHS_353_CLAUSE_1",
+        "CHUNK_BLHS_174_CLAUSE_1"
+      ],
+      "RRF_metrics": {
+        "recall@5": 0.25,
+        "precision@5": 0.2,
+        "hit@5": 1.0,
+        "recall@10": 0.25,
+        "precision@10": 0.1,
+        "hit@10": 1.0,
+        "mrr@10": 0.25
+      }
+    },
+    {
+      "id": "Q007",
+      "query": "Tội lừa đảo chiếm đoạt tài sản khung cơ bản bị phạt thế nào?",
+      "query_type": "crime_penalty",
+      "gold": [
+        "CHUNK_BLHS_174_CLAUSE_1",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_F8386021C39AC2DB",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_8760876EA19F89BB"
+      ],
+      "Weighted Sum_top10": [
+        "CHUNK_SEM_CRIME_BLHS_174",
+        "CHUNK_BLHS_174_ARTICLE",
+        "CHUNK_BLHS_174_CLAUSE_4",
+        "CHUNK_BLHS_174_CLAUSE_1",
+        "CHUNK_BLHS_174_CLAUSE_3",
+        "CHUNK_BLHS_174_CLAUSE_2",
+        "CHUNK_BLHS_389_CLAUSE_1_POINT_D",
+        "CHUNK_BLHS_174_CLAUSE_5",
+        "CHUNK_BLHS_174_CLAUSE_3_POINT_A",
+        "CHUNK_BLHS_290_CLAUSE_1"
+      ],
+      "Weighted Sum_metrics": {
+        "recall@5": 0.3333333333333333,
+        "precision@5": 0.2,
+        "hit@5": 1.0,
+        "recall@10": 0.3333333333333333,
+        "precision@10": 0.1,
+        "hit@10": 1.0,
+        "mrr@10": 0.25
+      },
+      "RRF_top10": [
+        "CHUNK_SEM_CRIME_BLHS_174",
+        "CHUNK_BLHS_174_ARTICLE",
+        "CHUNK_BLHS_174_CLAUSE_1",
+        "CHUNK_BLHS_175_CLAUSE_1",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_CC8AE438C4170E49",
+        "CHUNK_BLHS_174_CLAUSE_4",
+        "CHUNK_BLHS_389_CLAUSE_1_POINT_D",
+        "CHUNK_BLHS_290_CLAUSE_1",
+        "CHUNK_BLHS_174_CLAUSE_3",
+        "CHUNK_BLHS_174_CLAUSE_2"
+      ],
+      "RRF_metrics": {
+        "recall@5": 0.3333333333333333,
+        "precision@5": 0.2,
+        "hit@5": 1.0,
+        "recall@10": 0.3333333333333333,
+        "precision@10": 0.1,
+        "hit@10": 1.0,
+        "mrr@10": 0.3333333333333333
+      }
+    },
+    {
+      "id": "Q008",
+      "query": "Lừa đảo chiếm đoạt 500 triệu đồng trở lên thuộc tình tiết định khung nào?",
+      "query_type": "qualifying_circumstance",
+      "gold": [
+        "CHUNK_BLHS_174_CLAUSE_4",
+        "CHUNK_BLHS_174_CLAUSE_4_POINT_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_174_4_A",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_4EB354DBD28EE632",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_24CC6FA447CAAE2D"
+      ],
+      "Weighted Sum_top10": [
+        "CHUNK_SEM_CRIME_BLHS_174",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_213_3_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_290_4_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_169_4_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_174_4_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_168_4_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_171_4_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_172_4_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_173_4_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_170_4_A"
+      ],
+      "Weighted Sum_metrics": {
+        "recall@5": 0.2,
+        "precision@5": 0.2,
+        "hit@5": 1.0,
+        "recall@10": 0.2,
+        "precision@10": 0.1,
+        "hit@10": 1.0,
+        "mrr@10": 0.2
+      },
+      "RRF_top10": [
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_169_4_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_168_4_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_213_3_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_290_4_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_171_4_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_174_4_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_170_4_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_172_4_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_173_4_A",
+        "CHUNK_SEM_CRIME_BLHS_174"
+      ],
+      "RRF_metrics": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0.0,
+        "recall@10": 0.2,
+        "precision@10": 0.1,
+        "hit@10": 1.0,
+        "mrr@10": 0.16666666666666666
+      }
+    },
+    {
+      "id": "Q009",
+      "query": "Hình phạt bổ sung của tội lừa đảo chiếm đoạt tài sản gồm những gì?",
+      "query_type": "additional_penalty",
+      "gold": [
+        "CHUNK_BLHS_174_CLAUSE_5",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_EB52D7DC35971782",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_43E9ACB37CCBD6E6",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_2728F8EA587CD547"
+      ],
+      "Weighted Sum_top10": [
+        "CHUNK_SEM_CRIME_BLHS_174",
+        "CHUNK_BLHS_174_ARTICLE",
+        "CHUNK_BLHS_174_CLAUSE_5",
+        "CHUNK_BLHS_174_CLAUSE_1",
+        "CHUNK_BLHS_174_CLAUSE_4",
+        "CHUNK_BLHS_174_CLAUSE_2",
+        "CHUNK_BLHS_174_CLAUSE_3",
+        "CHUNK_BLHS_389_CLAUSE_1_POINT_D",
+        "CHUNK_BLHS_175_CLAUSE_1",
+        "CHUNK_BLHS_174_CLAUSE_3_POINT_B"
+      ],
+      "Weighted Sum_metrics": {
+        "recall@5": 0.25,
+        "precision@5": 0.2,
+        "hit@5": 1.0,
+        "recall@10": 0.25,
+        "precision@10": 0.1,
+        "hit@10": 1.0,
+        "mrr@10": 0.3333333333333333
+      },
+      "RRF_top10": [
+        "CHUNK_SEM_CRIME_BLHS_174",
+        "CHUNK_BLHS_174_ARTICLE",
+        "CHUNK_BLHS_175_CLAUSE_1",
+        "CHUNK_BLHS_389_CLAUSE_1_POINT_D",
+        "CHUNK_BLHS_175_ARTICLE",
+        "CHUNK_SEM_CRIME_BLHS_175",
+        "CHUNK_BLHS_355_ARTICLE",
+        "CHUNK_BLHS_174_CLAUSE_5",
+        "CHUNK_BLHS_174_CLAUSE_1",
+        "CHUNK_BLHS_290_CLAUSE_1"
+      ],
+      "RRF_metrics": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0.0,
+        "recall@10": 0.25,
+        "precision@10": 0.1,
+        "hit@10": 1.0,
+        "mrr@10": 0.125
+      }
+    },
+    {
+      "id": "Q010",
+      "query": "Điểm đ khoản 2 Điều 174 nói về tình tiết gì?",
+      "query_type": "specific_point_clause_article",
+      "gold": [
+        "CHUNK_BLHS_174_CLAUSE_2_POINT_NA",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_174_2"
+      ],
+      "Weighted Sum_top10": [
+        "CHUNK_BLHS_174_CLAUSE_2_POINT_NA",
+        "CHUNK_BLHS_174_CLAUSE_2_POINT_E",
+        "CHUNK_BLHS_174_CLAUSE_2_POINT_D",
+        "CHUNK_BLHS_174_CLAUSE_2_POINT_A",
+        "CHUNK_BLHS_174_CLAUSE_2_POINT_B",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_174_2",
+        "CHUNK_BLHS_174_CLAUSE_2_POINT_G",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_174_2_D",
+        "CHUNK_BLHS_174_CLAUSE_2_POINT_C",
+        "CHUNK_BLHS_177_CLAUSE_2_POINT_NA"
+      ],
+      "Weighted Sum_metrics": {
+        "recall@5": 0.5,
+        "precision@5": 0.2,
+        "hit@5": 1.0,
+        "recall@10": 1.0,
+        "precision@10": 0.2,
+        "hit@10": 1.0,
+        "mrr@10": 1.0
+      },
+      "RRF_top10": [
+        "CHUNK_BLHS_174_CLAUSE_2_POINT_NA",
+        "CHUNK_BLHS_174_CLAUSE_2_POINT_D",
+        "CHUNK_BLHS_174_CLAUSE_2_POINT_A",
+        "CHUNK_BLHS_174_CLAUSE_2_POINT_E",
+        "CHUNK_BLHS_174_CLAUSE_2_POINT_B",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_174_2_D",
+        "CHUNK_BLHS_174_CLAUSE_2_POINT_G",
+        "CHUNK_BLHS_174_CLAUSE_2_POINT_C",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_174_2_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_174_2"
+      ],
+      "RRF_metrics": {
+        "recall@5": 0.5,
+        "precision@5": 0.2,
+        "hit@5": 1.0,
+        "recall@10": 1.0,
+        "precision@10": 0.2,
+        "hit@10": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "id": "Q011",
+      "query": "Cướp tài sản theo khoản 1 Điều 168 bị phạt tù bao lâu?",
+      "query_type": "crime_penalty",
+      "gold": [
+        "CHUNK_BLHS_168_CLAUSE_1",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_B946E325DAD9D4E2"
+      ],
+      "Weighted Sum_top10": [
+        "CHUNK_BLHS_168_ARTICLE",
+        "CHUNK_BLHS_168_CLAUSE_1",
+        "CHUNK_BLHS_168_CLAUSE_3",
+        "CHUNK_SEM_CRIME_BLHS_168",
+        "CHUNK_BLHS_168_CLAUSE_4",
+        "CHUNK_BLHS_168_CLAUSE_5",
+        "CHUNK_BLHS_168_CLAUSE_2",
+        "CHUNK_BLHS_168_CLAUSE_6",
+        "CHUNK_BLHS_14_CLAUSE_2_POINT_C",
+        "CHUNK_BLHS_171_CLAUSE_1"
+      ],
+      "Weighted Sum_metrics": {
+        "recall@5": 0.5,
+        "precision@5": 0.2,
+        "hit@5": 1.0,
+        "recall@10": 0.5,
+        "precision@10": 0.1,
+        "hit@10": 1.0,
+        "mrr@10": 0.5
+      },
+      "RRF_top10": [
+        "CHUNK_BLHS_168_ARTICLE",
+        "CHUNK_BLHS_168_CLAUSE_1",
+        "CHUNK_BLHS_168_CLAUSE_3",
+        "CHUNK_BLHS_168_CLAUSE_6",
+        "CHUNK_BLHS_168_CLAUSE_5",
+        "CHUNK_BLHS_168_CLAUSE_4",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_A121304CBA6DBC8A",
+        "CHUNK_BLHS_171_CLAUSE_1",
+        "CHUNK_BLHS_168_CLAUSE_2_POINT_NA",
+        "CHUNK_BLHS_168_CLAUSE_2"
+      ],
+      "RRF_metrics": {
+        "recall@5": 0.5,
+        "precision@5": 0.2,
+        "hit@5": 1.0,
+        "recall@10": 0.5,
+        "precision@10": 0.1,
+        "hit@10": 1.0,
+        "mrr@10": 0.5
+      }
+    },
+    {
+      "id": "Q012",
+      "query": "Cướp tài sản sử dụng vũ khí hoặc thủ đoạn nguy hiểm thuộc điểm nào?",
+      "query_type": "qualifying_circumstance",
+      "gold": [
+        "CHUNK_BLHS_168_CLAUSE_2",
+        "CHUNK_BLHS_168_CLAUSE_2_POINT_D",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_168_2_D",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_5EF8605625C1466B"
+      ],
+      "Weighted Sum_top10": [
+        "CHUNK_BLHS_168_CLAUSE_2_POINT_D",
+        "CHUNK_BLHS_171_CLAUSE_2_POINT_D",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_168_2_D",
+        "CHUNK_BLHS_169_CLAUSE_2_POINT_C",
+        "CHUNK_BLHS_173_CLAUSE_2_POINT_D",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_169_2_C",
+        "CHUNK_BLHS_306_CLAUSE_2_POINT_H",
+        "CHUNK_BLHS_306_CLAUSE_2_POINT_G",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_282_2_B",
+        "CHUNK_BLHS_282_CLAUSE_2_POINT_B"
+      ],
+      "Weighted Sum_metrics": {
+        "recall@5": 0.5,
+        "precision@5": 0.4,
+        "hit@5": 1.0,
+        "recall@10": 0.5,
+        "precision@10": 0.2,
+        "hit@10": 1.0,
+        "mrr@10": 1.0
+      },
+      "RRF_top10": [
+        "CHUNK_BLHS_168_CLAUSE_2_POINT_D",
+        "CHUNK_BLHS_169_CLAUSE_2_POINT_C",
+        "CHUNK_BLHS_282_CLAUSE_2_POINT_B",
+        "CHUNK_BLHS_306_CLAUSE_2_POINT_B",
+        "CHUNK_BLHS_168_ARTICLE",
+        "CHUNK_BLHS_171_CLAUSE_2_POINT_D",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_168_2_D",
+        "CHUNK_BLHS_173_CLAUSE_2_POINT_D",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_169_2_C",
+        "CHUNK_BLHS_306_CLAUSE_2_POINT_H"
+      ],
+      "RRF_metrics": {
+        "recall@5": 0.25,
+        "precision@5": 0.2,
+        "hit@5": 1.0,
+        "recall@10": 0.5,
+        "precision@10": 0.2,
+        "hit@10": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "id": "Q013",
+      "query": "Cướp tài sản làm chết người bị xử lý theo quy định nào?",
+      "query_type": "qualifying_circumstance_penalty",
+      "gold": [
+        "CHUNK_BLHS_168_CLAUSE_4",
+        "CHUNK_BLHS_168_CLAUSE_4_POINT_C",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_168_4_C",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_03F17033AC7C8266",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_A6A36CDE1D390278"
+      ],
+      "Weighted Sum_top10": [
+        "CHUNK_BLHS_168_CLAUSE_4_POINT_C",
+        "CHUNK_BLHS_353_CLAUSE_6",
+        "CHUNK_BLHS_365_CLAUSE_7",
+        "CHUNK_BLHS_171_CLAUSE_4_POINT_C",
+        "CHUNK_BLHS_171_CLAUSE_4",
+        "CHUNK_BLHS_168_ARTICLE",
+        "CHUNK_BLHS_171_ARTICLE",
+        "CHUNK_BLHS_168_CLAUSE_4",
+        "CHUNK_SEM_CRIME_BLHS_168",
+        "CHUNK_BLHS_282_CLAUSE_2_POINT_C"
+      ],
+      "Weighted Sum_metrics": {
+        "recall@5": 0.2,
+        "precision@5": 0.2,
+        "hit@5": 1.0,
+        "recall@10": 0.4,
+        "precision@10": 0.2,
+        "hit@10": 1.0,
+        "mrr@10": 1.0
+      },
+      "RRF_top10": [
+        "CHUNK_BLHS_302_ARTICLE",
+        "CHUNK_BLHS_171_CLAUSE_1",
+        "CHUNK_BLHS_176_CLAUSE_1",
+        "CHUNK_BLHS_168_CLAUSE_4_POINT_C",
+        "CHUNK_BLHS_353_CLAUSE_6",
+        "CHUNK_BLHS_171_CLAUSE_4_POINT_C",
+        "CHUNK_BLHS_365_CLAUSE_7",
+        "CHUNK_BLHS_171_CLAUSE_4",
+        "CHUNK_SEM_CRIME_BLHS_168",
+        "CHUNK_BLHS_168_ARTICLE"
+      ],
+      "RRF_metrics": {
+        "recall@5": 0.2,
+        "precision@5": 0.2,
+        "hit@5": 1.0,
+        "recall@10": 0.2,
+        "precision@10": 0.1,
+        "hit@10": 1.0,
+        "mrr@10": 0.25
+      }
+    },
+    {
+      "id": "Q014",
+      "query": "Hình phạt bổ sung của tội cướp tài sản quy định ở đâu?",
+      "query_type": "additional_penalty",
+      "gold": [
+        "CHUNK_BLHS_168_CLAUSE_6",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_B09958F29C470674",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_0D59E11FBDAB0284",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_F7BBEF9103009B4E"
+      ],
+      "Weighted Sum_top10": [
+        "CHUNK_SEM_CRIME_BLHS_168",
+        "CHUNK_SEM_CRIME_BLHS_171",
+        "CHUNK_BLHS_168_CLAUSE_6",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_6C5B081F2BA77C44",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_D7FE7D6ADDA3ACDD",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_5C4A39666A3B3F69",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_8AB5593130A97ED7",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_AC98090B004D8241",
+        "CHUNK_BLHS_171_CLAUSE_5",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_C48CF2D2E917A0FA"
+      ],
+      "Weighted Sum_metrics": {
+        "recall@5": 0.25,
+        "precision@5": 0.2,
+        "hit@5": 1.0,
+        "recall@10": 0.25,
+        "precision@10": 0.1,
+        "hit@10": 1.0,
+        "mrr@10": 0.3333333333333333
+      },
+      "RRF_top10": [
+        "CHUNK_SEM_CRIME_BLHS_168",
+        "CHUNK_SEM_CRIME_BLHS_171",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_6C5B081F2BA77C44",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_2AD67FDB141838AB",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_5C4A39666A3B3F69",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_2527B3122B4FC8C6",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_8AB5593130A97ED7",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_0F30C7E2069BCCF4",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_841C3A071DF31268",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_1EAF45B5EF9388A7"
+      ],
+      "RRF_metrics": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0.0,
+        "recall@10": 0.0,
+        "precision@10": 0.0,
+        "hit@10": 0.0,
+        "mrr@10": 0.0
+      }
+    },
+    {
+      "id": "Q015",
+      "query": "Tội cưỡng đoạt tài sản có tổ chức thì thuộc khoản mấy?",
+      "query_type": "qualifying_circumstance_penalty",
+      "gold": [
+        "CHUNK_BLHS_170_CLAUSE_2",
+        "CHUNK_BLHS_170_CLAUSE_2_POINT_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_170_2_A",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_0BA213F37F67BD16"
+      ],
+      "Weighted Sum_top10": [
+        "CHUNK_BLHS_170_ARTICLE",
+        "CHUNK_SEM_CRIME_BLHS_170",
+        "CHUNK_BLHS_170_CLAUSE_2_POINT_A",
+        "CHUNK_BLHS_170_CLAUSE_3_POINT_A",
+        "CHUNK_BLHS_170_CLAUSE_2",
+        "CHUNK_BLHS_170_CLAUSE_2_POINT_D",
+        "CHUNK_BLHS_170_CLAUSE_4_POINT_A",
+        "CHUNK_BLHS_170_CLAUSE_2_POINT_C",
+        "CHUNK_BLHS_170_CLAUSE_2_POINT_NA",
+        "CHUNK_BLHS_170_CLAUSE_5"
+      ],
+      "Weighted Sum_metrics": {
+        "recall@5": 0.5,
+        "precision@5": 0.4,
+        "hit@5": 1.0,
+        "recall@10": 0.5,
+        "precision@10": 0.2,
+        "hit@10": 1.0,
+        "mrr@10": 0.3333333333333333
+      },
+      "RRF_top10": [
+        "CHUNK_SEM_CRIME_BLHS_170",
+        "CHUNK_BLHS_170_ARTICLE",
+        "CHUNK_BLHS_170_CLAUSE_2",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_AE79B04A6F869815",
+        "CHUNK_BLHS_172_CLAUSE_2",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_3648BB7735DB9AD7",
+        "CHUNK_BLHS_172_CLAUSE_4",
+        "CHUNK_BLHS_170_CLAUSE_2_POINT_A",
+        "CHUNK_BLHS_170_CLAUSE_3_POINT_A",
+        "CHUNK_BLHS_170_CLAUSE_2_POINT_D"
+      ],
+      "RRF_metrics": {
+        "recall@5": 0.25,
+        "precision@5": 0.2,
+        "hit@5": 1.0,
+        "recall@10": 0.5,
+        "precision@10": 0.2,
+        "hit@10": 1.0,
+        "mrr@10": 0.3333333333333333
+      }
+    },
+    {
+      "id": "Q016",
+      "query": "Cưỡng đoạt tài sản trị giá 500 triệu đồng trở lên bị xử lý theo khoản nào?",
+      "query_type": "qualifying_circumstance",
+      "gold": [
+        "CHUNK_BLHS_170_CLAUSE_4",
+        "CHUNK_BLHS_170_CLAUSE_4_POINT_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_170_4_A",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_630562E70ADC5DA2"
+      ],
+      "Weighted Sum_top10": [
+        "CHUNK_BLHS_170_ARTICLE",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_290_4_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_169_4_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_172_4_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_173_4_A",
+        "CHUNK_BLHS_170_CLAUSE_5",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_168_4_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_170_4_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_171_4_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_174_4_A"
+      ],
+      "Weighted Sum_metrics": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0.0,
+        "recall@10": 0.25,
+        "precision@10": 0.1,
+        "hit@10": 1.0,
+        "mrr@10": 0.125
+      },
+      "RRF_top10": [
+        "CHUNK_BLHS_170_ARTICLE",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_169_4_A",
+        "CHUNK_BLHS_170_CLAUSE_4_POINT_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_172_4_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_290_4_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_173_4_A",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_24CC6FA447CAAE2D",
+        "CHUNK_BLHS_169_CLAUSE_4_POINT_A",
+        "CHUNK_BLHS_175_ARTICLE",
+        "CHUNK_BLHS_177_CLAUSE_1"
+      ],
+      "RRF_metrics": {
+        "recall@5": 0.25,
+        "precision@5": 0.2,
+        "hit@5": 1.0,
+        "recall@10": 0.25,
+        "precision@10": 0.1,
+        "hit@10": 1.0,
+        "mrr@10": 0.3333333333333333
+      }
+    },
+    {
+      "id": "Q017",
+      "query": "Hình phạt bổ sung đối với tội cưỡng đoạt tài sản là gì?",
+      "query_type": "additional_penalty",
+      "gold": [
+        "CHUNK_BLHS_170_CLAUSE_5",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_6AAA81DA4BE0F37D",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_A4CDFD1288D9F2FD"
+      ],
+      "Weighted Sum_top10": [
+        "CHUNK_SEM_CRIME_BLHS_170",
+        "CHUNK_BLHS_170_CLAUSE_5",
+        "CHUNK_BLHS_170_ARTICLE",
+        "CHUNK_BLHS_32_ARTICLE",
+        "CHUNK_BLHS_77_CLAUSE_1",
+        "CHUNK_BLHS_170_CLAUSE_2",
+        "CHUNK_BLHS_33_ARTICLE",
+        "CHUNK_BLHS_35_CLAUSE_2",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_1610AF579BCDC727",
+        "CHUNK_BLHS_55_CLAUSE_2"
+      ],
+      "Weighted Sum_metrics": {
+        "recall@5": 0.3333333333333333,
+        "precision@5": 0.2,
+        "hit@5": 1.0,
+        "recall@10": 0.3333333333333333,
+        "precision@10": 0.1,
+        "hit@10": 1.0,
+        "mrr@10": 0.5
+      },
+      "RRF_top10": [
+        "CHUNK_BLHS_170_ARTICLE",
+        "CHUNK_SEM_CRIME_BLHS_170",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_5C4A39666A3B3F69",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_9DE9DA6070093D11",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_6C5B081F2BA77C44",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_65F71F87DE4A4A53",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_C30B00E508EF749D",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_AC98090B004D8241",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_8AB5593130A97ED7",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_797EBD4207A41643"
+      ],
+      "RRF_metrics": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0.0,
+        "recall@10": 0.0,
+        "precision@10": 0.0,
+        "hit@10": 0.0,
+        "mrr@10": 0.0
+      }
+    },
+    {
+      "id": "Q018",
+      "query": "Cướp giật tài sản có tính chất chuyên nghiệp thuộc điểm nào?",
+      "query_type": "qualifying_circumstance",
+      "gold": [
+        "CHUNK_BLHS_171_CLAUSE_2",
+        "CHUNK_BLHS_171_CLAUSE_2_POINT_B",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_171_2_B",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_8FD388CA6CB87F6C"
+      ],
+      "Weighted Sum_top10": [
+        "CHUNK_SEM_CRIME_BLHS_171",
+        "CHUNK_BLHS_171_CLAUSE_2_POINT_B",
+        "CHUNK_BLHS_168_CLAUSE_2_POINT_B",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_150_3_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_151_3_B",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_152_3_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_153_3_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_154_3_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_168_2_B",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_169_2_B"
+      ],
+      "Weighted Sum_metrics": {
+        "recall@5": 0.25,
+        "precision@5": 0.2,
+        "hit@5": 1.0,
+        "recall@10": 0.25,
+        "precision@10": 0.1,
+        "hit@10": 1.0,
+        "mrr@10": 0.5
+      },
+      "RRF_top10": [
+        "CHUNK_SEM_CRIME_BLHS_171",
+        "CHUNK_BLHS_168_CLAUSE_2_POINT_B",
+        "CHUNK_BLHS_169_CLAUSE_2_POINT_B",
+        "CHUNK_BLHS_170_CLAUSE_2_POINT_B",
+        "CHUNK_BLHS_153_CLAUSE_3_POINT_A",
+        "CHUNK_BLHS_154_CLAUSE_3_POINT_A",
+        "CHUNK_BLHS_171_CLAUSE_1",
+        "CHUNK_BLHS_171_ARTICLE",
+        "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_52_1_B",
+        "CHUNK_BLHS_171_CLAUSE_2_POINT_B"
+      ],
+      "RRF_metrics": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0.0,
+        "recall@10": 0.25,
+        "precision@10": 0.1,
+        "hit@10": 1.0,
+        "mrr@10": 0.1
+      }
+    },
+    {
+      "id": "Q019",
+      "query": "Cướp giật tài sản làm chết người thuộc khoản mấy Điều 171?",
+      "query_type": "qualifying_circumstance_penalty",
+      "gold": [
+        "CHUNK_BLHS_171_CLAUSE_4",
+        "CHUNK_BLHS_171_CLAUSE_4_POINT_C",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_171_4_C",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_E5F22E6733E4F9F2",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_A4BC48DBE3EE0CEF"
+      ],
+      "Weighted Sum_top10": [
+        "CHUNK_BLHS_171_ARTICLE",
+        "CHUNK_BLHS_171_CLAUSE_1",
+        "CHUNK_SEM_CRIME_BLHS_171",
+        "CHUNK_BLHS_171_CLAUSE_4_POINT_C",
+        "CHUNK_BLHS_171_CLAUSE_4",
+        "CHUNK_BLHS_12_CLAUSE_2_POINT_B",
+        "CHUNK_BLHS_171_CLAUSE_3_POINT_A",
+        "CHUNK_BLHS_171_CLAUSE_2_POINT_C",
+        "CHUNK_BLHS_171_CLAUSE_3",
+        "CHUNK_BLHS_171_CLAUSE_4_POINT_A"
+      ],
+      "Weighted Sum_metrics": {
+        "recall@5": 0.4,
+        "precision@5": 0.4,
+        "hit@5": 1.0,
+        "recall@10": 0.4,
+        "precision@10": 0.2,
+        "hit@10": 1.0,
+        "mrr@10": 0.25
+      },
+      "RRF_top10": [
+        "CHUNK_BLHS_171_ARTICLE",
+        "CHUNK_BLHS_171_CLAUSE_4_POINT_C",
+        "CHUNK_BLHS_171_CLAUSE_4",
+        "CHUNK_BLHS_171_CLAUSE_1",
+        "CHUNK_BLHS_171_CLAUSE_3_POINT_A",
+        "CHUNK_BLHS_171_CLAUSE_2_POINT_C",
+        "CHUNK_BLHS_171_CLAUSE_4_POINT_A",
+        "CHUNK_SEM_CRIME_BLHS_171",
+        "CHUNK_BLHS_171_CLAUSE_3",
+        "CHUNK_BLHS_12_CLAUSE_2_POINT_B"
+      ],
+      "RRF_metrics": {
+        "recall@5": 0.4,
+        "precision@5": 0.4,
+        "hit@5": 1.0,
+        "recall@10": 0.4,
+        "precision@10": 0.2,
+        "hit@10": 1.0,
+        "mrr@10": 0.5
+      }
+    },
+    {
+      "id": "Q020",
+      "query": "Hình phạt bổ sung của tội cướp giật tài sản nằm ở khoản nào?",
+      "query_type": "additional_penalty",
+      "gold": [
+        "CHUNK_BLHS_171_CLAUSE_5",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_47EC84ED3B952025"
+      ],
+      "Weighted Sum_top10": [
+        "CHUNK_SEM_CRIME_BLHS_171",
+        "CHUNK_BLHS_171_CLAUSE_1",
+        "CHUNK_BLHS_171_CLAUSE_5",
+        "CHUNK_BLHS_171_ARTICLE",
+        "CHUNK_BLHS_171_CLAUSE_2",
+        "CHUNK_BLHS_171_CLAUSE_4",
+        "CHUNK_BLHS_171_CLAUSE_3",
+        "CHUNK_BLHS_12_CLAUSE_2_POINT_B",
+        "CHUNK_SEM_CRIME_BLHS_168",
+        "CHUNK_BLHS_168_CLAUSE_6"
+      ],
+      "Weighted Sum_metrics": {
+        "recall@5": 0.5,
+        "precision@5": 0.2,
+        "hit@5": 1.0,
+        "recall@10": 0.5,
+        "precision@10": 0.1,
+        "hit@10": 1.0,
+        "mrr@10": 0.3333333333333333
+      },
+      "RRF_top10": [
+        "CHUNK_SEM_CRIME_BLHS_171",
+        "CHUNK_BLHS_171_CLAUSE_1",
+        "CHUNK_BLHS_171_ARTICLE",
+        "CHUNK_SEM_CRIME_BLHS_168",
+        "CHUNK_BLHS_12_CLAUSE_2_POINT_B",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_6C5B081F2BA77C44",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_5C4A39666A3B3F69",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_2527B3122B4FC8C6",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_65F71F87DE4A4A53",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_D7FE7D6ADDA3ACDD"
+      ],
+      "RRF_metrics": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0.0,
+        "recall@10": 0.0,
+        "precision@10": 0.0,
+        "hit@10": 0.0,
+        "mrr@10": 0.0
+      }
+    },
+    {
+      "id": "Q021",
+      "query": "Công nhiên chiếm đoạt tài sản khung cơ bản bị phạt thế nào?",
+      "query_type": "crime_penalty",
+      "gold": [
+        "CHUNK_BLHS_172_CLAUSE_1",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_37F9E66BAAC8CB11",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_09133C333DB9F4AA"
+      ],
+      "Weighted Sum_top10": [
+        "CHUNK_SEM_CRIME_BLHS_172",
+        "CHUNK_BLHS_172_ARTICLE",
+        "CHUNK_BLHS_172_CLAUSE_4",
+        "CHUNK_BLHS_172_CLAUSE_2",
+        "CHUNK_BLHS_172_CLAUSE_1",
+        "CHUNK_BLHS_172_CLAUSE_3",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_172_2",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_172_3_B",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_172_4_B",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_222499CCB6D3F9A4"
+      ],
+      "Weighted Sum_metrics": {
+        "recall@5": 0.3333333333333333,
+        "precision@5": 0.2,
+        "hit@5": 1.0,
+        "recall@10": 0.3333333333333333,
+        "precision@10": 0.1,
+        "hit@10": 1.0,
+        "mrr@10": 0.2
+      },
+      "RRF_top10": [
+        "CHUNK_BLHS_172_ARTICLE",
+        "CHUNK_SEM_CRIME_BLHS_172",
+        "CHUNK_BLHS_172_CLAUSE_4",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_172_3_B",
+        "CHUNK_BLHS_172_CLAUSE_2",
+        "CHUNK_BLHS_172_CLAUSE_3",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_172_2",
+        "CHUNK_BLHS_172_CLAUSE_1",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_172_4_B",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_222499CCB6D3F9A4"
+      ],
+      "RRF_metrics": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0.0,
+        "recall@10": 0.3333333333333333,
+        "precision@10": 0.1,
+        "hit@10": 1.0,
+        "mrr@10": 0.125
+      }
+    },
+    {
+      "id": "Q022",
+      "query": "Công nhiên chiếm đoạt tài sản là hàng cứu trợ thuộc điểm nào?",
+      "query_type": "qualifying_circumstance",
+      "gold": [
+        "CHUNK_BLHS_172_CLAUSE_2",
+        "CHUNK_BLHS_172_CLAUSE_2_POINT_D",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_172_2_D",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_CC8AE438C4170E49"
+      ],
+      "Weighted Sum_top10": [
+        "CHUNK_BLHS_172_CLAUSE_2_POINT_D",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_172_2_D",
+        "CHUNK_BLHS_172_CLAUSE_2",
+        "CHUNK_BLHS_172_ARTICLE",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_CC8AE438C4170E49",
+        "CHUNK_SEM_CRIME_BLHS_172",
+        "CHUNK_BLHS_172_CLAUSE_3_POINT_B",
+        "CHUNK_BLHS_355_CLAUSE_2_POINT_E",
+        "CHUNK_BLHS_172_CLAUSE_2_POINT_NA",
+        "CHUNK_BLHS_353_CLAUSE_2_POINT_NA"
+      ],
+      "Weighted Sum_metrics": {
+        "recall@5": 1.0,
+        "precision@5": 0.8,
+        "hit@5": 1.0,
+        "recall@10": 1.0,
+        "precision@10": 0.4,
+        "hit@10": 1.0,
+        "mrr@10": 1.0
+      },
+      "RRF_top10": [
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_172_2_D",
+        "CHUNK_BLHS_172_CLAUSE_2_POINT_D",
+        "CHUNK_BLHS_172_CLAUSE_2",
+        "CHUNK_BLHS_172_ARTICLE",
+        "CHUNK_BLHS_172_CLAUSE_3_POINT_B",
+        "CHUNK_SEM_CRIME_BLHS_172",
+        "CHUNK_BLHS_355_CLAUSE_2_POINT_E",
+        "CHUNK_BLHS_172_CLAUSE_2_POINT_NA",
+        "CHUNK_BLHS_172_CLAUSE_4_POINT_B",
+        "CHUNK_BLHS_353_CLAUSE_2_POINT_NA"
+      ],
+      "RRF_metrics": {
+        "recall@5": 0.75,
+        "precision@5": 0.6,
+        "hit@5": 1.0,
+        "recall@10": 0.75,
+        "precision@10": 0.3,
+        "hit@10": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "id": "Q023",
+      "query": "Hình phạt bổ sung của tội công nhiên chiếm đoạt tài sản là gì?",
+      "query_type": "additional_penalty",
+      "gold": [
+        "CHUNK_BLHS_172_CLAUSE_5",
+        "CHUNK_SEM_ADDITIONAL_PENALTY_PENALTY_E86E94E87A924A74"
+      ],
+      "Weighted Sum_top10": [
+        "CHUNK_BLHS_172_ARTICLE",
+        "CHUNK_SEM_CRIME_BLHS_172",
+        "CHUNK_BLHS_172_CLAUSE_2",
+        "CHUNK_BLHS_172_CLAUSE_1",
+        "CHUNK_BLHS_172_CLAUSE_3",
+        "CHUNK_BLHS_172_CLAUSE_4",
+        "CHUNK_BLHS_172_CLAUSE_5",
+        "CHUNK_BLHS_172_CLAUSE_2_POINT_NA",
+        "CHUNK_BLHS_172_CLAUSE_3_POINT_B",
+        "CHUNK_BLHS_172_CLAUSE_4_POINT_B"
+      ],
+      "Weighted Sum_metrics": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0.0,
+        "recall@10": 0.5,
+        "precision@10": 0.1,
+        "hit@10": 1.0,
+        "mrr@10": 0.14285714285714285
+      },
+      "RRF_top10": [
+        "CHUNK_BLHS_172_ARTICLE",
+        "CHUNK_BLHS_172_CLAUSE_2",
+        "CHUNK_SEM_CRIME_BLHS_172",
+        "CHUNK_BLHS_172_CLAUSE_1",
+        "CHUNK_BLHS_172_CLAUSE_3",
+        "CHUNK_BLHS_172_CLAUSE_4",
+        "CHUNK_BLHS_172_CLAUSE_3_POINT_B",
+        "CHUNK_BLHS_172_CLAUSE_2_POINT_NA",
+        "CHUNK_BLHS_172_CLAUSE_4_POINT_B",
+        "CHUNK_BLHS_175_CLAUSE_1"
+      ],
+      "RRF_metrics": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0.0,
+        "recall@10": 0.0,
+        "precision@10": 0.0,
+        "hit@10": 0.0,
+        "mrr@10": 0.0
+      }
+    },
+    {
+      "id": "Q024",
+      "query": "Lạm dụng tín nhiệm chiếm đoạt tài sản có tổ chức thuộc khoản nào?",
+      "query_type": "qualifying_circumstance_penalty",
+      "gold": [
+        "CHUNK_BLHS_175_CLAUSE_2",
+        "CHUNK_BLHS_175_CLAUSE_2_POINT_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_175_2_A",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_90021D7FA3A98CA3"
+      ],
+      "Weighted Sum_top10": [
+        "CHUNK_SEM_CRIME_BLHS_175",
+        "CHUNK_BLHS_175_ARTICLE",
+        "CHUNK_BLHS_175_CLAUSE_1_POINT_A",
+        "CHUNK_BLHS_175_CLAUSE_2_POINT_A",
+        "CHUNK_BLHS_175_CLAUSE_1_POINT_B",
+        "CHUNK_BLHS_175_CLAUSE_3_POINT_A",
+        "CHUNK_BLHS_175_CLAUSE_2_POINT_D",
+        "CHUNK_BLHS_175_CLAUSE_2_POINT_C",
+        "CHUNK_BLHS_175_CLAUSE_1",
+        "CHUNK_BLHS_175_CLAUSE_2"
+      ],
+      "Weighted Sum_metrics": {
+        "recall@5": 0.25,
+        "precision@5": 0.2,
+        "hit@5": 1.0,
+        "recall@10": 0.5,
+        "precision@10": 0.2,
+        "hit@10": 1.0,
+        "mrr@10": 0.25
+      },
+      "RRF_top10": [
+        "CHUNK_SEM_CRIME_BLHS_175",
+        "CHUNK_BLHS_175_ARTICLE",
+        "CHUNK_BLHS_175_CLAUSE_2",
+        "CHUNK_SEM_CRIME_BLHS_355",
+        "CHUNK_BLHS_290_CLAUSE_1_POINT_A",
+        "CHUNK_BLHS_290_CLAUSE_1_POINT_C",
+        "CHUNK_BLHS_355_CLAUSE_2",
+        "CHUNK_BLHS_175_CLAUSE_1_POINT_A",
+        "CHUNK_BLHS_175_CLAUSE_2_POINT_A",
+        "CHUNK_BLHS_389_CLAUSE_1_POINT_D"
+      ],
+      "RRF_metrics": {
+        "recall@5": 0.25,
+        "precision@5": 0.2,
+        "hit@5": 1.0,
+        "recall@10": 0.5,
+        "precision@10": 0.2,
+        "hit@10": 1.0,
+        "mrr@10": 0.3333333333333333
+      }
+    },
+    {
+      "id": "Q025",
+      "query": "Lạm dụng tín nhiệm chiếm đoạt tài sản trị giá 200 triệu đến dưới 500 triệu xử lý ra sao?",
+      "query_type": "qualifying_circumstance_penalty",
+      "gold": [
+        "CHUNK_BLHS_175_CLAUSE_3",
+        "CHUNK_BLHS_175_CLAUSE_3_POINT_A",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_175_3_A",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_EDADB4F2175B77BE"
+      ],
+      "Weighted Sum_top10": [
+        "CHUNK_BLHS_175_ARTICLE",
+        "CHUNK_SEM_CRIME_BLHS_175",
+        "CHUNK_BLHS_175_CLAUSE_1",
+        "CHUNK_BLHS_175_CLAUSE_3_POINT_A",
+        "CHUNK_BLHS_175_CLAUSE_3",
+        "CHUNK_BLHS_355_ARTICLE",
+        "CHUNK_BLHS_175_CLAUSE_2_POINT_C",
+        "CHUNK_BLHS_175_CLAUSE_2",
+        "CHUNK_BLHS_175_CLAUSE_4",
+        "CHUNK_BLHS_175_CLAUSE_5"
+      ],
+      "Weighted Sum_metrics": {
+        "recall@5": 0.5,
+        "precision@5": 0.4,
+        "hit@5": 1.0,
+        "recall@10": 0.5,
+        "precision@10": 0.2,
+        "hit@10": 1.0,
+        "mrr@10": 0.25
+      },
+      "RRF_top10": [
+        "CHUNK_BLHS_175_ARTICLE",
+        "CHUNK_SEM_CRIME_BLHS_175",
+        "CHUNK_BLHS_355_ARTICLE",
+        "CHUNK_BLHS_174_ARTICLE",
+        "CHUNK_BLHS_174_CLAUSE_3",
+        "CHUNK_BLHS_172_CLAUSE_3",
+        "CHUNK_BLHS_355_CLAUSE_1",
+        "CHUNK_SEM_PENALTY_FRAME_PENALTY_F1F1459A5B170E1D",
+        "CHUNK_BLHS_353_CLAUSE_1",
+        "CHUNK_BLHS_172_CLAUSE_2"
+      ],
+      "RRF_metrics": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0.0,
+        "recall@10": 0.0,
+        "precision@10": 0.0,
+        "hit@10": 0.0,
+        "mrr@10": 0.0
+      }
+    },
+    {
+      "id": "Q026",
+      "query": "Người phạm tội tự nguyện bồi thường thiệt hại có phải tình tiết giảm nhẹ không?",
+      "query_type": "mitigating_circumstance",
+      "gold": [
+        "CHUNK_BLHS_51_CLAUSE_1",
+        "CHUNK_BLHS_51_CLAUSE_1_POINT_B",
+        "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_51_1_B"
+      ],
+      "Weighted Sum_top10": [
+        "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_51_1_B",
+        "CHUNK_BLHS_84_CLAUSE_1",
+        "CHUNK_BLHS_84_ARTICLE",
+        "CHUNK_BLHS_51_ARTICLE",
+        "CHUNK_BLHS_51_CLAUSE_1_POINT_B",
+        "CHUNK_BLHS_51_CLAUSE_1",
+        "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_51_1_H",
+        "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_51_1_G",
+        "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_51_1_R",
+        "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_51_1_L"
+      ],
+      "Weighted Sum_metrics": {
+        "recall@5": 0.6666666666666666,
+        "precision@5": 0.4,
+        "hit@5": 1.0,
+        "recall@10": 1.0,
+        "precision@10": 0.3,
+        "hit@10": 1.0,
+        "mrr@10": 1.0
+      },
+      "RRF_top10": [
+        "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_51_1_B",
+        "CHUNK_BLHS_84_CLAUSE_1",
+        "CHUNK_BLHS_51_CLAUSE_1_POINT_B",
+        "CHUNK_BLHS_51_ARTICLE",
+        "CHUNK_BLHS_51_CLAUSE_1",
+        "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_51_1_G",
+        "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_51_1_H",
+        "CHUNK_BLHS_84_ARTICLE",
+        "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_51_1_R",
+        "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_51_1_L"
+      ],
+      "RRF_metrics": {
+        "recall@5": 1.0,
+        "precision@5": 0.6,
+        "hit@5": 1.0,
+        "recall@10": 1.0,
+        "precision@10": 0.3,
+        "hit@10": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "id": "Q027",
+      "query": "Phạm tội có tổ chức là tình tiết tăng nặng theo điều khoản nào?",
+      "query_type": "aggravating_circumstance",
+      "gold": [
+        "CHUNK_BLHS_52_CLAUSE_1",
+        "CHUNK_BLHS_52_CLAUSE_1_POINT_A",
+        "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_52_1_A"
+      ],
+      "Weighted Sum_top10": [
+        "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_52_1_A",
+        "CHUNK_BLHS_52_ARTICLE",
+        "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_52_1_D",
+        "CHUNK_BLHS_52_CLAUSE_1",
+        "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_52_1_B",
+        "CHUNK_BLHS_85_ARTICLE",
+        "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_52_1_C",
+        "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_52_1_K",
+        "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_52_1_N",
+        "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_52_1_G"
+      ],
+      "Weighted Sum_metrics": {
+        "recall@5": 0.6666666666666666,
+        "precision@5": 0.4,
+        "hit@5": 1.0,
+        "recall@10": 0.6666666666666666,
+        "precision@10": 0.2,
+        "hit@10": 1.0,
+        "mrr@10": 1.0
+      },
+      "RRF_top10": [
+        "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_52_1_A",
+        "CHUNK_BLHS_52_ARTICLE",
+        "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_52_1_D",
+        "CHUNK_BLHS_85_ARTICLE",
+        "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_52_1_B",
+        "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_52_1_C",
+        "CHUNK_BLHS_52_CLAUSE_1",
+        "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_52_1_K",
+        "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_52_1_G",
+        "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_52_1_N"
+      ],
+      "RRF_metrics": {
+        "recall@5": 0.3333333333333333,
+        "precision@5": 0.2,
+        "hit@5": 1.0,
+        "recall@10": 0.6666666666666666,
+        "precision@10": 0.2,
+        "hit@10": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "id": "Q028",
+      "query": "Tái phạm hoặc tái phạm nguy hiểm là tình tiết tăng nặng ở điểm nào?",
+      "query_type": "aggravating_circumstance",
+      "gold": [
+        "CHUNK_BLHS_52_CLAUSE_1",
+        "CHUNK_BLHS_52_CLAUSE_1_POINT_H",
+        "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_52_1_H"
+      ],
+      "Weighted Sum_top10": [
+        "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_52_1_H",
+        "CHUNK_BLHS_85_ARTICLE",
+        "CHUNK_BLHS_52_ARTICLE",
+        "CHUNK_BLHS_52_CLAUSE_1_POINT_H",
+        "CHUNK_BLHS_53_ARTICLE",
+        "CHUNK_BLHS_85_CLAUSE_1",
+        "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_52_1_K",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_341_2_E",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_248_2_I",
+        "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_52_1_N"
+      ],
+      "Weighted Sum_metrics": {
+        "recall@5": 0.6666666666666666,
+        "precision@5": 0.4,
+        "hit@5": 1.0,
+        "recall@10": 0.6666666666666666,
+        "precision@10": 0.2,
+        "hit@10": 1.0,
+        "mrr@10": 1.0
+      },
+      "RRF_top10": [
+        "CHUNK_SEM_SENT_CIRC_SENT_CIRC_BLHS_52_1_H",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_143_2_H",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_141_2_K",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_142_2_H",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_144_2_G",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_210_2_D",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_146_2_E",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_147_2_G",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_214_2_E",
+        "CHUNK_SEM_QUAL_CIRC_QUAL_CIRC_BLHS_211_2_D"
+      ],
+      "RRF_metrics": {
+        "recall@5": 0.3333333333333333,
+        "precision@5": 0.2,
+        "hit@5": 1.0,
+        "recall@10": 0.3333333333333333,
+        "precision@10": 0.1,
+        "hit@10": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "id": "Q029",
+      "query": "Điều kiện để được hưởng án treo được quy định thế nào?",
+      "query_type": "general_rule_suspended_sentence",
+      "gold": [
+        "CHUNK_BLHS_65_ARTICLE",
+        "CHUNK_BLHS_65_CLAUSE_1"
+      ],
+      "Weighted Sum_top10": [
+        "CHUNK_BLHS_65_ARTICLE",
+        "CHUNK_BLHS_65_CLAUSE_5",
+        "CHUNK_BLHS_65_CLAUSE_4",
+        "CHUNK_BLHS_70_CLAUSE_1",
+        "CHUNK_BLHS_70_CLAUSE_2",
+        "CHUNK_BLHS_70_CLAUSE_2_POINT_A",
+        "CHUNK_BLHS_65_CLAUSE_2",
+        "CHUNK_BLHS_65_CLAUSE_1",
+        "CHUNK_BLHS_65_CLAUSE_3",
+        "CHUNK_BLHS_70_ARTICLE"
+      ],
+      "Weighted Sum_metrics": {
+        "recall@5": 0.5,
+        "precision@5": 0.2,
+        "hit@5": 1.0,
+        "recall@10": 1.0,
+        "precision@10": 0.2,
+        "hit@10": 1.0,
+        "mrr@10": 1.0
+      },
+      "RRF_top10": [
+        "CHUNK_BLHS_65_ARTICLE",
+        "CHUNK_BLHS_65_CLAUSE_5",
+        "CHUNK_BLHS_65_CLAUSE_4",
+        "CHUNK_BLHS_65_CLAUSE_2",
+        "CHUNK_BLHS_70_CLAUSE_1",
+        "CHUNK_BLHS_70_CLAUSE_2",
+        "CHUNK_BLHS_70_CLAUSE_2_POINT_A",
+        "CHUNK_BLHS_65_CLAUSE_1",
+        "CHUNK_BLHS_106_ARTICLE",
+        "CHUNK_BLHS_66_ARTICLE"
+      ],
+      "RRF_metrics": {
+        "recall@5": 0.5,
+        "precision@5": 0.2,
+        "hit@5": 1.0,
+        "recall@10": 1.0,
+        "precision@10": 0.2,
+        "hit@10": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "id": "Q030",
+      "query": "Khi nào Tòa án có thể miễn hình phạt cho người phạm tội?",
+      "query_type": "general_rule_penalty_exemption",
+      "gold": [
+        "CHUNK_BLHS_59_ARTICLE"
+      ],
+      "Weighted Sum_top10": [
+        "CHUNK_BLHS_62_ARTICLE",
+        "CHUNK_BLHS_29_ARTICLE",
+        "CHUNK_BLHS_62_CLAUSE_2",
+        "CHUNK_BLHS_29_CLAUSE_1",
+        "CHUNK_BLHS_105_ARTICLE",
+        "CHUNK_BLHS_66_CLAUSE_1",
+        "CHUNK_BLHS_63_ARTICLE",
+        "CHUNK_BLHS_29_CLAUSE_2",
+        "CHUNK_BLHS_62_CLAUSE_3",
+        "CHUNK_BLHS_70_CLAUSE_2"
+      ],
+      "Weighted Sum_metrics": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0.0,
+        "recall@10": 0.0,
+        "precision@10": 0.0,
+        "hit@10": 0.0,
+        "mrr@10": 0.0
+      },
+      "RRF_top10": [
+        "CHUNK_BLHS_62_ARTICLE",
+        "CHUNK_BLHS_29_ARTICLE",
+        "CHUNK_BLHS_62_CLAUSE_2",
+        "CHUNK_BLHS_105_ARTICLE",
+        "CHUNK_BLHS_62_CLAUSE_3",
+        "CHUNK_BLHS_29_CLAUSE_1",
+        "CHUNK_BLHS_91_CLAUSE_6",
+        "CHUNK_BLHS_63_ARTICLE",
+        "CHUNK_BLHS_7_CLAUSE_3",
+        "CHUNK_BLHS_65_ARTICLE"
+      ],
+      "RRF_metrics": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0.0,
+        "recall@10": 0.0,
+        "precision@10": 0.0,
+        "hit@10": 0.0,
+        "mrr@10": 0.0
+      }
+    }
+  ]
+}

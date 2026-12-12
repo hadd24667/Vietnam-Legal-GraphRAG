@@ -1,98 +1,125 @@
-/**
- * ChatGPT-like conversation history sidebar.
- */
-
 "use client";
 
+import { LoaderCircle, Plus, Search, Trash2, X } from "lucide-react";
+import { useId, useRef } from "react";
 import type { ConversationSummary } from "@/types/chat";
 
 interface ConversationSidebarProps {
   conversations: ConversationSummary[];
-  activeConversationId: string | null;
-  isLoading: boolean;
-  onNewChat: () => void;
-  onSelectConversation: (conversationId: string) => void;
-  onDeleteConversation: (conversationId: string) => void;
+  activeId: string | null;
+  status: "loading" | "ready" | "error";
+  feedback: string;
+  locked: boolean;
+  filter: string;
+  onFilter: (value: string) => void;
+  onNew: () => void;
+  onSelect: (item: ConversationSummary) => void;
+  onDelete: (item: ConversationSummary, opener: HTMLButtonElement) => void;
+  onRetry: () => void;
 }
 
-function formatDate(value: string) {
-  const date = new Date(value);
-  if (Number.isNaN(date.getTime())) return "";
-  return date.toLocaleDateString("vi-VN", {
-    day: "2-digit",
-    month: "2-digit",
-  });
+const dateFormat = new Intl.DateTimeFormat("vi-VN", {
+  day: "2-digit", month: "2-digit", year: "numeric",
+});
+
+function searchable(text: string) {
+  return text.toLocaleLowerCase("vi").normalize("NFD").replace(/\p{M}/gu, "").replace(/đ/g, "d");
 }
 
 export function ConversationSidebar({
-  conversations,
-  activeConversationId,
-  isLoading,
-  onNewChat,
-  onSelectConversation,
-  onDeleteConversation,
+  conversations, activeId, status, feedback, locked, filter, onFilter, onNew, onSelect, onDelete, onRetry,
 }: ConversationSidebarProps) {
-  return (
-    <aside className="rounded-2xl border border-[#CFE0F2] bg-white/95 p-4 shadow-[0_16px_45px_rgba(42,93,143,0.08)] lg:sticky lg:top-6 lg:max-h-[calc(100vh-48px)] lg:overflow-hidden">
-      <button
-        onClick={onNewChat}
-        disabled={isLoading}
-        className="mb-4 w-full rounded-xl bg-[#1E6FB8] px-4 py-3 text-left text-sm font-bold text-white shadow-[0_10px_24px_rgba(30,111,184,0.18)] transition hover:bg-[#155D9E] focus:outline-none focus:ring-4 focus:ring-[#B9D9F4] disabled:cursor-not-allowed disabled:bg-[#9DB9D2]"
-      >
-        + New Chat
-      </button>
+  const filterId = useId();
+  const search = useRef<HTMLInputElement>(null);
+  const normalizedFilter = searchable(filter.trim());
+  const visible = conversations.filter(({ title }) => searchable(title).includes(normalizedFilter));
 
-      <div className="mb-3 flex items-center justify-between">
-        <h2 className="text-sm font-semibold uppercase tracking-[0.08em] text-[#667085]">
-          Lịch sử
-        </h2>
-        <span className="rounded-full bg-[#EEF7FF] px-2 py-0.5 text-xs font-semibold text-[#2F80D1]">
-          {conversations.length}
-        </span>
+  return (
+    <div className="history-content">
+      <div className="history-tools">
+        <button type="button" className="button new-button" onClick={onNew} disabled={locked}>
+          <Plus aria-hidden="true" />
+          Cuộc trò chuyện mới
+        </button>
+
+        <label className="sr-only" htmlFor={filterId}>Tìm trong lịch sử</label>
+        <div className="history-search">
+          <Search className="search-icon" aria-hidden="true" />
+          <input
+            id={filterId}
+            ref={search}
+            type="search"
+            placeholder="Tìm trong lịch sử"
+            value={filter}
+            onChange={(event) => onFilter(event.currentTarget.value)}
+          />
+          {filter && (
+            <button
+              type="button"
+              className="button icon-button clear-filter"
+              aria-label="Xóa bộ lọc lịch sử"
+              onClick={() => {
+                onFilter("");
+                search.current?.focus();
+              }}
+            >
+              <X aria-hidden="true" />
+            </button>
+          )}
+        </div>
       </div>
 
-      <div className="space-y-2 overflow-y-auto pr-1 lg:max-h-[calc(100vh-180px)]">
-        {conversations.length === 0 && (
-          <p className="rounded-xl border border-dashed border-[#D8E5F2] bg-[#F8FBFF] p-4 text-sm leading-6 text-[#667085]">
-            Chưa có cuộc trò chuyện nào.
+      <div className="history-scroll">
+        <p className={feedback ? "history-status" : "sr-only"} role="status">{feedback}</p>
+        {status === "loading" && (
+          <p className="status-line history-status" role="status">
+            <LoaderCircle className="spinner" aria-hidden="true" />
+            Đang tải lịch sử…
           </p>
         )}
-
-        {conversations.map((conversation) => {
-          const isActive = conversation.id === activeConversationId;
-          return (
-            <div
-              key={conversation.id}
-              className={`group flex items-start gap-2 rounded-xl border p-2 transition ${
-                isActive
-                  ? "border-[#9FC9EE] bg-[#EEF7FF]"
-                  : "border-transparent bg-white hover:border-[#D8E5F2] hover:bg-[#F8FBFF]"
-              }`}
-            >
-              <button
-                onClick={() => onSelectConversation(conversation.id)}
-                disabled={isLoading}
-                className="min-w-0 flex-1 text-left disabled:cursor-not-allowed"
-              >
-                <p className="truncate text-sm font-semibold text-[#12324D]">
-                  {conversation.title}
-                </p>
-                <p className="mt-1 text-xs text-[#667085]">
-                  {formatDate(conversation.updated_at)}
-                </p>
-              </button>
-              <button
-                onClick={() => onDeleteConversation(conversation.id)}
-                disabled={isLoading}
-                aria-label="Delete conversation"
-                className="rounded-lg px-2 py-1 text-xs font-bold text-[#8A95A3] opacity-100 transition hover:bg-[#FFEDEA] hover:text-[#B42318] disabled:cursor-not-allowed sm:opacity-0 sm:group-hover:opacity-100"
-              >
-                ×
-              </button>
-            </div>
-          );
-        })}
+        {status === "error" && (
+          <div className="history-status">
+            <p role="alert">Không tải được lịch sử.</p>
+            <button type="button" className="button button-quiet" onClick={onRetry}>Tải lại lịch sử</button>
+          </div>
+        )}
+        {status === "ready" && visible.length === 0 && (
+          <p className="history-status" role="status">
+            {normalizedFilter ? "Không có cuộc trò chuyện phù hợp." : "Các cuộc trò chuyện đã lưu sẽ xuất hiện ở đây."}
+          </p>
+        )}
+        <ul className="history-list" aria-label="Cuộc trò chuyện đã lưu">
+          {visible.map((item) => {
+            const date = new Date(item.updatedAt);
+            const validDate = !Number.isNaN(date.getTime());
+            return (
+              <li className="history-row" data-current={item.id === activeId} key={item.id}>
+                <button
+                  type="button"
+                  className="history-item"
+                  aria-current={item.id === activeId ? "true" : undefined}
+                  title={item.title}
+                  disabled={locked}
+                  onClick={() => onSelect(item)}
+                >
+                  <span>{item.title}</span>
+                  {validDate && <time dateTime={date.toISOString()}>{dateFormat.format(date)}</time>}
+                </button>
+                <button
+                  type="button"
+                  className="button icon-button delete-item"
+                  aria-label={`Xóa cuộc trò chuyện ${item.title}`}
+                  title="Xóa cuộc trò chuyện"
+                  disabled={locked}
+                  onClick={(event) => onDelete(item, event.currentTarget)}
+                >
+                  <Trash2 aria-hidden="true" />
+                </button>
+              </li>
+            );
+          })}
+        </ul>
       </div>
-    </aside>
+    </div>
   );
 }

@@ -1,266 +1,340 @@
-/**
- * Main page for BLHS GraphRAG frontend.
- */
-
 "use client";
 
-import { useEffect, useState } from "react";
-import { api } from "@/services/api";
-import type {
-  ChatRequest,
-  ChatResponse,
-  ConversationSummary,
-  StoredMessage,
-} from "@/types/chat";
-import { AppHeader } from "@/components/layout/AppHeader";
-import { MainContainer } from "@/components/layout/MainContainer";
-import { ChatInput } from "@/components/chat/ChatInput";
+import { ArrowUpRight, BookOpenText, LoaderCircle, X } from "lucide-react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { AnswerPanel } from "@/components/chat/AnswerPanel";
+import { ChatInput } from "@/components/chat/ChatInput";
 import { CitationPanel } from "@/components/chat/CitationPanel";
 import { ConversationSidebar } from "@/components/chat/ConversationSidebar";
-import { DebugPanel } from "@/components/chat/DebugPanel";
 import { ModelSelector } from "@/components/chat/ModelSelector";
+import { AppHeader } from "@/components/layout/AppHeader";
+import { MainContainer } from "@/components/layout/MainContainer";
+import { WorkspaceDialog } from "@/components/layout/WorkspaceDialog";
+import { useResearchWorkspace } from "@/hooks/useResearchWorkspace";
+import type { ConversationSummary, EvidenceSelection } from "@/types/chat";
 
-function debugToResponse(message: StoredMessage): ChatResponse | null {
-  if (!message.debug) return null;
-  const debug = message.debug as Record<string, unknown>;
-  return {
-    success: true,
-    conversation_id: message.conversation_id,
-    request_id: message.id,
-    provider: message.provider || undefined,
-    model: message.model || undefined,
-    query: "",
-    answer: message.content,
-    citations: message.citation_map || [],
-    focus_summary: (debug.focus_summary as ChatResponse["focus_summary"]) || null,
-    selected_chunks: debug.selected_chunks as ChatResponse["selected_chunks"],
-    timing: debug.timing as ChatResponse["timing"],
-    organized_context: debug.organized_context as ChatResponse["organized_context"],
-    prompt_context: debug.prompt_context as ChatResponse["prompt_context"],
-    answer_guidelines: debug.answer_guidelines as ChatResponse["answer_guidelines"],
-    raw_context_stats: debug.raw_context_stats as ChatResponse["raw_context_stats"],
-    error: debug.error as string | undefined,
-  };
-}
+const suggestions = [
+  "Trộm cắp có tổ chức thì bị xử lý thế nào?",
+  "Hình phạt bổ sung của tội lừa đảo chiếm đoạt tài sản gồm những gì?",
+  "Cướp tài sản theo khoản 1 Điều 168 bị phạt tù bao lâu?",
+];
 
-function makeOptimisticUserMessage(content: string, conversationId: string | null): StoredMessage {
-  return {
-    id: `local-${Date.now()}`,
-    conversation_id: conversationId || "pending",
-    role: "user",
-    content,
-    created_at: new Date().toISOString(),
-  };
+type Drawer = { name: "history" | "evidence"; opener: HTMLElement };
+
+function Question({ text }: { text: string }) {
+  return (
+    <section className="question-entry" aria-label="Câu hỏi">
+      <p className="question-label">Câu hỏi</p>
+      <p className="question-text">{text}</p>
+    </section>
+  );
 }
 
 export default function Home() {
-  const [provider, setProvider] = useState<string>("groq");
-  const [model, setModel] = useState<string>("llama-3.3-70b-versatile");
-  const [debug, setDebug] = useState<boolean>(true);
-  const [isLoading, setIsLoading] = useState<boolean>(false);
-  const [conversations, setConversations] = useState<ConversationSummary[]>([]);
-  const [activeConversationId, setActiveConversationId] = useState<string | null>(null);
-  const [messages, setMessages] = useState<StoredMessage[]>([]);
-  const [error, setError] = useState<string | null>(null);
+  const work = useResearchWorkspace();
+  const [desktop, setDesktop] = useState(false);
+  const [drawer, setDrawer] = useState<Drawer | null>(null);
+  const [settingsOpener, setSettingsOpener] = useState<HTMLElement | null>(null);
+  const [selection, setSelection] = useState<EvidenceSelection | null>(null);
+  const [filter, setFilter] = useState("");
+  const [deletion, setDeletion] = useState<{
+    item: ConversationSummary; opener: HTMLElement; fallback: HTMLElement | null;
+  } | null>(null);
+  const [deleteFailed, setDeleteFailed] = useState(false);
 
-  const refreshConversations = async () => {
-    const result = await api.listConversations();
-    setConversations(result);
-  };
+  const shell = useRef<HTMLDivElement>(null);
+  const textarea = useRef<HTMLTextAreaElement>(null);
+  const composer = useRef<HTMLDivElement>(null);
+  const latest = useRef<HTMLDivElement>(null);
+  const evidenceHeading = useRef<HTMLHeadingElement>(null);
+  const evidenceBody = useRef<HTMLDivElement>(null);
+  const citationOpener = useRef<HTMLElement | null>(null);
+
+  const sending = Boolean(work.pendingQuestion);
+  const locked = sending || work.opening || work.deleting;
+  const welcome = work.messages.length === 0 && !sending;
+  const evidenceVisible = desktop || drawer?.name === "evidence";
+  const message = work.messages.find(({ id }) => id === selection?.messageId);
+  const citation = message?.role === "assistant"
+    ? message.citations.find(({ id }) => id === selection?.citationId)
+    : undefined;
 
   useEffect(() => {
-    refreshConversations().catch((err) => {
-      console.error("Failed to load conversations:", err);
-      setError(err instanceof Error ? err.message : "Failed to load conversations");
-    });
+    const query = window.matchMedia("(min-width: 70rem)");
+    function updateLayout() {
+      setDesktop(query.matches);
+      if (query.matches) setDrawer(null);
+    }
+    updateLayout();
+    query.addEventListener("change", updateLayout);
+    return () => query.removeEventListener("change", updateLayout);
   }, []);
 
-  const loadConversation = async (conversationId: string) => {
-    setIsLoading(true);
-    setError(null);
-    try {
-      const conversation = await api.getConversation(conversationId);
-      setActiveConversationId(conversation.id);
-      setMessages(conversation.messages);
-    } catch (err) {
-      setError(err instanceof Error ? err.message : "Failed to load conversation");
-    } finally {
-      setIsLoading(false);
-    }
-  };
+  useEffect(() => {
+    const viewport = window.visualViewport;
+    const element = shell.current;
+    if (!viewport || !element) return;
 
-  const handleNewChat = () => {
-    setActiveConversationId(null);
-    setMessages([]);
-    setError(null);
-  };
-
-  const handleDeleteConversation = async (conversationId: string) => {
-    setError(null);
-    try {
-      await api.deleteConversation(conversationId);
-      if (activeConversationId === conversationId) {
-        handleNewChat();
+    function updateViewport() {
+      if (!viewport || !element) return;
+      // Some mobile browsers shrink only the visual viewport when the keyboard opens.
+      if (viewport.scale === 1 && viewport.height < window.innerHeight - 1) {
+        element.style.setProperty("--visible-height", `${viewport.height}px`);
+      } else {
+        element.style.removeProperty("--visible-height");
       }
-      await refreshConversations();
-    } catch (err) {
-      setError(err instanceof Error ? err.message : "Failed to delete conversation");
     }
-  };
+    updateViewport();
+    viewport.addEventListener("resize", updateViewport);
+    return () => viewport.removeEventListener("resize", updateViewport);
+  }, []);
 
-  const handleChat = async (query: string) => {
-    const normalizedQuery = query.trim();
+  useEffect(() => {
+    if (!latest.current) return;
+    const focusAnswer = work.hasLocalAnswer && !sending && (
+      document.activeElement === document.body || composer.current?.contains(document.activeElement)
+    );
+    latest.current.scrollIntoView({ block: "start" });
+    if (focusAnswer) latest.current.querySelector("article")?.focus({ preventScroll: true });
+  }, [work.messages, work.pendingQuestion, work.hasLocalAnswer, sending]);
 
-    if (!normalizedQuery) {
-      setError("Vui lòng nhập câu hỏi trước khi gửi.");
-      return;
+  useEffect(() => {
+    if (!desktop || !selection) return;
+    if (evidenceBody.current) evidenceBody.current.scrollTop = 0;
+    evidenceHeading.current?.focus({ preventScroll: true });
+  }, [desktop, selection]);
+
+  const openEvidence = useCallback((messageId: string, citationId: string, opener: HTMLButtonElement) => {
+    citationOpener.current = opener;
+    setSelection({ messageId, citationId });
+    if (!desktop) setDrawer({ name: "evidence", opener });
+  }, [desktop]);
+
+  function closeEvidence() {
+    setSelection(null);
+    citationOpener.current?.focus({ preventScroll: true });
+  }
+
+  function fillDraft(question: string) {
+    work.setDraft(question);
+    textarea.current?.focus();
+  }
+
+  function startConversation() {
+    if (!work.newConversation()) return;
+    setSelection(null);
+    setDrawer(null);
+    requestAnimationFrame(() => textarea.current?.focus());
+  }
+
+  async function openConversation(item: ConversationSummary) {
+    setDrawer(null);
+    if (await work.openConversation(item)) setSelection(null);
+  }
+
+  async function confirmDelete() {
+    if (!deletion || work.deleting) return;
+    setDeleteFailed(false);
+    if (await work.removeConversation(deletion.item)) {
+      if (work.conversationId === deletion.item.id) setSelection(null);
+      setDeletion(null);
+    } else {
+      setDeleteFailed(true);
     }
+  }
 
-    setIsLoading(true);
-    setError(null);
-    setMessages((current) => [
-      ...current,
-      makeOptimisticUserMessage(normalizedQuery, activeConversationId),
-    ]);
+  function renderHistory() {
+    return (
+      <ConversationSidebar
+        conversations={work.history.items}
+        activeId={work.conversationId}
+        status={work.history.status}
+        feedback={work.historyFeedback}
+        locked={locked}
+        filter={filter}
+        onFilter={setFilter}
+        onNew={startConversation}
+        onSelect={(item) => void openConversation(item)}
+        onDelete={(item, opener) => {
+          setDeleteFailed(false);
+          setDeletion({ item, opener, fallback: opener.closest(".history-content")?.querySelector("input") ?? null });
+        }}
+        onRetry={() => void work.refreshHistory()}
+      />
+    );
+  }
 
-    try {
-      const chatRequest: ChatRequest = {
-        conversation_id: activeConversationId,
-        query: normalizedQuery,
-        provider,
-        model,
-        max_chunks: 4,
-        stream: false,
-        debug,
-        temperature: 0.0,
-        max_tokens: 512,
-      };
-
-      const result = await api.chat(chatRequest);
-      const conversationId = result.conversation_id || activeConversationId;
-
-      if (!result.success) {
-        setError(result.error || result.detail || "Unknown error occurred");
-      }
-
-      if (conversationId) {
-        setActiveConversationId(conversationId);
-        const conversation = await api.getConversation(conversationId);
-        setMessages(conversation.messages);
-      }
-      await refreshConversations();
-    } catch (err) {
-      const errorMessage =
-        err instanceof Error ? err.message : "Failed to process query";
-      setError(errorMessage);
-      console.error("Chat error:", err);
-    } finally {
-      setIsLoading(false);
-    }
-  };
+  const evidence = <CitationPanel citationId={selection?.citationId} citation={citation} />;
 
   return (
-    <div className="min-h-screen bg-[#F8FBFF] text-base">
-      <AppHeader />
+    <div className="research-app" ref={shell}>
+      <AppHeader
+        onHistory={(opener) => setDrawer({ name: "history", opener })}
+        onEvidence={(opener) => setDrawer({ name: "evidence", opener })}
+        onSettings={setSettingsOpener}
+      />
+      <p className="sr-only" role="status">{work.announcement}</p>
+
       <MainContainer>
-        <div className="grid gap-6 lg:grid-cols-[300px_minmax(0,1fr)]">
-          <ConversationSidebar
-            conversations={conversations}
-            activeConversationId={activeConversationId}
-            isLoading={isLoading}
-            onNewChat={handleNewChat}
-            onSelectConversation={loadConversation}
-            onDeleteConversation={handleDeleteConversation}
-          />
+        <aside className="history-rail desktop-panel" aria-labelledby="history-title">
+          <div className="rail-heading"><h2 id="history-title">Lịch sử</h2></div>
+          {renderHistory()}
+        </aside>
 
-          <div className="min-w-0">
-            <div className="mb-8 rounded-2xl border border-[#CFE0F2] bg-white/95 p-5 shadow-[0_16px_45px_rgba(42,93,143,0.08)] sm:p-6">
-              <div className="space-y-5">
-                <div>
-                  <h2 className="text-base font-semibold text-[#12324D]">
-                    Thiết lập truy vấn
-                  </h2>
-                  <p className="mt-1 text-sm leading-6 text-[#667085]">
-                    Chọn mô hình, bật debug khi cần kiểm tra retrieval và context.
-                  </p>
-                </div>
-
-                <ModelSelector
-                  provider={provider}
-                  model={model}
-                  onProviderChange={setProvider}
-                  onModelChange={setModel}
-                  disabled={isLoading}
-                />
-
-                <div className="flex items-center gap-3 rounded-xl border border-[#E0EBF6] bg-[#F8FBFF] px-4 py-3">
-                  <input
-                    type="checkbox"
-                    id="debug"
-                    checked={debug}
-                    onChange={(event) => setDebug(event.target.checked)}
-                    disabled={isLoading}
-                    className="h-4 w-4 cursor-pointer rounded border-[#CFE0F2] accent-[#2F80D1]"
-                  />
-                  <label
-                    htmlFor="debug"
-                    className="cursor-pointer text-sm font-medium text-[#334155]"
-                  >
-                    Hiển thị Debug Info
-                  </label>
-                </div>
-              </div>
+        <main id="research" className={`reading-area${welcome ? " reading-welcome" : ""}`} tabIndex={-1}>
+          {welcome && (
+            <div className="reading-width welcome-heading">
+              <h1>Tra cứu <span>Bộ luật Hình sự</span></h1>
+              <p>Đặt câu hỏi và đối chiếu câu trả lời với điều luật được trích dẫn.</p>
             </div>
+          )}
 
-            {error && (
-              <div className="mb-6 rounded-2xl border border-[#FFD1C2] bg-[#FFF1EA] p-4 text-sm leading-6 text-[#9B3A1A] shadow-sm">
-                <p className="font-semibold">Error</p>
-                <p className="mt-1">{error}</p>
-              </div>
-            )}
-
-            <div className="mb-8 space-y-7">
-              {messages.length === 0 && !isLoading && (
-                <AnswerPanel answer="" isLoading={false} />
-              )}
-
-              {messages.map((message) => {
-                if (message.role === "user") {
-                  return (
-                    <div key={message.id} className="flex justify-end">
-                      <div className="max-w-[820px] rounded-2xl bg-[#1E6FB8] px-5 py-4 text-base leading-7 text-white shadow-[0_12px_28px_rgba(30,111,184,0.16)]">
-                        {message.content}
-                      </div>
-                    </div>
-                  );
-                }
-
-                const debugResponse = debugToResponse(message);
-                return (
-                  <div key={message.id} className="space-y-4">
-                    <AnswerPanel answer={message.content} isLoading={false} />
-                    {message.citation_map && message.citation_map.length > 0 && (
-                      <CitationPanel citations={message.citation_map} />
+          {!welcome && (
+            <div className="thread-scroll">
+              <div className="reading-width thread">
+                <h1 className="sr-only">Cuộc trò chuyện tra cứu</h1>
+                {work.messages.map((item, index) => (
+                  <div className="thread-entry" key={item.id} ref={index === work.messages.length - 1 && !sending ? latest : undefined}>
+                    {item.role === "user" ? <Question text={item.content} /> : (
+                      <AnswerPanel
+                        message={item}
+                        activeCitationId={evidenceVisible && selection?.messageId === item.id ? selection.citationId : undefined}
+                        onCitation={openEvidence}
+                      />
                     )}
-                    {debug && debugResponse && <DebugPanel response={debugResponse} />}
                   </div>
-                );
-              })}
-
-              {isLoading && <AnswerPanel answer="" isLoading={true} />}
+                ))}
+                {sending && (
+                  <div className="thread-entry" ref={latest}>
+                    <Question text={work.pendingQuestion} />
+                    <p className="status-line generation-progress">
+                      <LoaderCircle className="spinner" aria-hidden="true" />
+                      Đang tra cứu điều luật và soạn câu trả lời…
+                    </p>
+                  </div>
+                )}
+              </div>
             </div>
+          )}
 
-            <div className="mb-8">
-              <ChatInput onSubmit={handleChat} disabled={isLoading} />
+          <div className="composer-dock" ref={composer}>
+            <div className="reading-width">
+              {work.opening && (
+                <p className="status-line composer-notice"><LoaderCircle className="spinner" aria-hidden="true" /> Đang mở cuộc trò chuyện…</p>
+              )}
+              {work.openFailure && (
+                <div className="composer-notice notice-error">
+                  <p role="alert">Không mở được cuộc trò chuyện “{work.openFailure.title}”.</p>
+                  <button type="button" className="button button-quiet" onClick={() => work.openFailure && void openConversation(work.openFailure)}>Thử mở lại</button>
+                </div>
+              )}
+              {work.sendFailed && (
+                <p className="composer-notice notice-error" role="alert">Chưa nhận được câu trả lời. Bản nháp vẫn còn, bạn có thể gửi lại.</p>
+              )}
+              {work.hasLocalAnswer && work.history.status === "error" && (
+                <div className="composer-notice notice-error">
+                  <p role="alert">Câu trả lời đã có. Chưa cập nhật được danh sách lịch sử.</p>
+                  <button type="button" className="button button-quiet" onClick={() => void work.refreshHistory()}>Tải lại lịch sử</button>
+                </div>
+              )}
+              {(work.models.status === "ready" && !work.modelReady) || work.models.status === "error" ? (
+                <div className="composer-notice notice-error">
+                  <p role="alert">{work.models.status === "error" ? "Chưa tải được mô hình trả lời." : "Chưa có mô hình khả dụng."}</p>
+                  <button type="button" className="button button-quiet" onClick={work.retryModels}>Tải lại mô hình</button>
+                </div>
+              ) : work.models.status === "loading" && work.draft.trim() ? (
+                <p className="status-line composer-notice" role="status"><LoaderCircle className="spinner" aria-hidden="true" /> Đang tải mô hình…</p>
+              ) : null}
+              <ChatInput
+                inputRef={textarea}
+                value={work.draft}
+                onChange={work.setDraft}
+                onSubmit={() => void work.sendQuestion()}
+                sending={sending}
+                sendDisabled={!work.modelReady || locked}
+              />
+              <p id="question-context" className="question-context">Mỗi câu hỏi được tra cứu riêng. Hãy nêu đủ bối cảnh.</p>
             </div>
           </div>
-        </div>
+
+          {welcome && (
+            <section className="reading-width suggestions" aria-labelledby="suggestions-title">
+              <h2 id="suggestions-title">Câu hỏi gợi ý</h2>
+              <ul>
+                {suggestions.map((question) => (
+                  <li key={question}>
+                    <button type="button" onClick={() => fillDraft(question)}>
+                      <span>{question}</span>
+                      <ArrowUpRight aria-hidden="true" />
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+        </main>
+
+        <aside
+          className="evidence-rail desktop-panel"
+          aria-labelledby="evidence-title"
+          onKeyDown={(event) => {
+            if (event.key === "Escape" && selection) closeEvidence();
+          }}
+        >
+          <div className="rail-heading">
+            <h2 id="evidence-title" tabIndex={-1} ref={evidenceHeading}>Căn cứ</h2>
+            {selection && (
+              <button type="button" className="button icon-button" aria-label="Đóng căn cứ" onClick={closeEvidence}>
+                <X aria-hidden="true" />
+              </button>
+            )}
+          </div>
+          <div className="evidence-scroll" ref={evidenceBody} tabIndex={selection ? 0 : undefined}>{evidence}</div>
+        </aside>
       </MainContainer>
 
-      <footer className="border-t border-[#D9E6F2] bg-white/80 py-5 text-center text-xs text-[#5B6472]">
-        <p>BLHS Legal GraphRAG © 2026 · Vietnamese Criminal Law QA System</p>
-      </footer>
+      {drawer && (
+        <WorkspaceDialog
+          title={drawer.name === "history" ? "Lịch sử" : "Căn cứ"}
+          variant={drawer.name}
+          opener={drawer.opener}
+          onDismiss={() => setDrawer(null)}
+        >
+          {drawer.name === "history" ? renderHistory() : evidence}
+        </WorkspaceDialog>
+      )}
+
+      {settingsOpener && (
+        <WorkspaceDialog title="Cài đặt mô hình" variant="settings" opener={settingsOpener} onDismiss={() => setSettingsOpener(null)}>
+          <ModelSelector
+            {...work.models}
+            disabled={sending}
+            onProviderChange={work.selectProvider}
+            onModelChange={work.selectModel}
+            onRetry={work.retryModels}
+          />
+        </WorkspaceDialog>
+      )}
+
+      {deletion && (
+        <WorkspaceDialog
+          title="Xóa cuộc trò chuyện?"
+          variant="confirm"
+          opener={deletion.opener}
+          fallbackFocus={deletion.fallback}
+          description={`“${deletion.item.title}” sẽ bị xóa khỏi lịch sử.`}
+          locked={work.deleting}
+          onDismiss={() => setDeletion(null)}
+        >
+          {deleteFailed && <p className="notice-error" role="alert">Chưa xóa được cuộc trò chuyện. Hãy thử lại.</p>}
+          <div className="dialog-actions">
+            <button type="button" className="button button-quiet" disabled={work.deleting} onClick={() => setDeletion(null)}>Hủy</button>
+            <button type="button" className="button button-danger" disabled={work.deleting} onClick={() => void confirmDelete()}>
+              {work.deleting ? "Đang xóa…" : "Xóa cuộc trò chuyện"}
+            </button>
+          </div>
+        </WorkspaceDialog>
+      )}
     </div>
   );
 }

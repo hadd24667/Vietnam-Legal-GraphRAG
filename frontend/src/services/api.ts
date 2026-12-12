@@ -1,186 +1,139 @@
-/**
- * API service for BLHS GraphRAG.
- *
- * Expected path: src/services/api.ts
- * Import path:   @/services/api
- */
-
 import type {
   ChatRequest,
-  ChatResponse,
-  ConversationDetail,
+  ChatResult,
+  Citation,
+  Conversation,
   ConversationSummary,
-  ModelsResponse,
+  ModelProvider,
 } from "@/types/chat";
 
 const API_BASE_URL = (
   process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000/api"
 ).replace(/\/$/, "");
 
-export class APIError extends Error {
-  status: number;
-  details?: string;
+interface CitationPayload {
+  citation_id?: string | number;
+  citation_label?: string;
+  source_label?: string;
+  source_title?: string;
+  article_no?: string | number;
+  clause_no?: string | number;
+  point_no?: string;
+  text?: string | null;
+  text_preview?: string | null;
+  source_url?: string;
+  url?: string;
+}
 
-  constructor(message: string, status: number, details?: string) {
-    super(message);
-    this.name = "APIError";
-    this.status = status;
-    this.details = details;
+interface ConversationPayload {
+  id: string;
+  title: string;
+  updated_at: string;
+}
+
+interface MessagePayload {
+  id: string;
+  role: "user" | "assistant";
+  content: string;
+  citation_map?: CitationPayload[] | null;
+}
+
+function nonEmpty(value: unknown): string | undefined {
+  if (typeof value === "number") return String(value);
+  return typeof value === "string" ? value.trim() || undefined : undefined;
+}
+
+function safeSourceUrl(value: string | undefined) {
+  if (!value) return;
+  try {
+    const url = new URL(value);
+    if (url.protocol === "https:" || url.protocol === "http:") return url.href;
+  } catch {
+    return;
   }
 }
 
-async function parseJsonSafe<T>(response: Response): Promise<T> {
-  const text = await response.text();
+function mapCitations(payload: CitationPayload[] | null | undefined): Citation[] {
+  return (payload ?? []).flatMap((item) => {
+    const marker = nonEmpty(item?.citation_id)?.match(/^(?:\[(\d+)\]|(\d+))$/);
+    if (!marker) return [];
+    return [{
+      id: marker[1] ?? marker[2],
+      label: nonEmpty(item.citation_label),
+      sourceLabel: nonEmpty(item.source_label) ?? nonEmpty(item.source_title),
+      article: nonEmpty(item.article_no),
+      clause: nonEmpty(item.clause_no),
+      point: nonEmpty(item.point_no),
+      passage: nonEmpty(item.text),
+      preview: nonEmpty(item.text_preview),
+      sourceUrl: safeSourceUrl(item.source_url) ?? safeSourceUrl(item.url),
+    }];
+  });
+}
 
-  if (!text) {
-    return {} as T;
-  }
+function mapSummary(payload: ConversationPayload): ConversationSummary {
+  return {
+    id: payload.id,
+    title: nonEmpty(payload.title) ?? "Cuộc trò chuyện mới",
+    updatedAt: payload.updated_at,
+  };
+}
 
-  try {
-    return JSON.parse(text) as T;
-  } catch {
-    throw new APIError("Invalid JSON response from backend", response.status, text);
-  }
+async function request(path: string, options?: RequestInit) {
+  const response = await fetch(`${API_BASE_URL}${path}`, { cache: "no-store", ...options });
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  return response;
 }
 
 export const api = {
-  async health(): Promise<{ status: string }> {
-    const response = await fetch(`${API_BASE_URL}/health`, {
-      cache: "no-store",
+  async getModels(signal: AbortSignal): Promise<ModelProvider[]> {
+    const response = await request("/models", { signal });
+    const data: { providers: Record<string, string[]> } = await response.json();
+    return Object.entries(data.providers).flatMap(([id, supplied]) => {
+      const models = supplied.filter((name) => typeof name === "string" && name.trim());
+      return models.length ? [{ id, models }] : [];
     });
-
-    if (!response.ok) {
-      throw new APIError("Health check failed", response.status);
-    }
-
-    return parseJsonSafe<{ status: string }>(response);
   },
 
-  async getModels(): Promise<ModelsResponse> {
-    const response = await fetch(`${API_BASE_URL}/models`, {
-      cache: "no-store",
+  async chat(payload: ChatRequest): Promise<ChatResult> {
+    const response = await request("/chat", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload),
     });
-
-    const data = await parseJsonSafe<Partial<ModelsResponse> & { detail?: string; error?: string }>(
-      response
-    );
-
-    if (!response.ok) {
-      throw new APIError(
-        data.detail || data.error || "Failed to fetch models",
-        response.status,
-        data.error
-      );
-    }
-
+    const data: {
+      success: boolean;
+      conversation_id?: string | null;
+      answer?: string;
+      citation_map?: CitationPayload[] | null;
+      citations?: CitationPayload[];
+    } = await response.json();
+    const answer = data.success === true ? nonEmpty(data.answer) ?? null : null;
     return {
-      providers: data.providers || {},
+      conversationId: nonEmpty(data.conversation_id) ?? null,
+      answer,
+      citations: answer ? mapCitations(data.citation_map?.length ? data.citation_map : data.citations) : [],
     };
   },
 
-  async chat(request: ChatRequest): Promise<ChatResponse> {
-    const response = await fetch(`${API_BASE_URL}/chat`, {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify(request),
-      cache: "no-store",
-    });
-
-    const data = await parseJsonSafe<ChatResponse & { detail?: string; error?: string }>(
-      response
-    );
-
-    if (!response.ok) {
-      throw new APIError(
-        data.detail || data.error || "Chat request failed",
-        response.status,
-        data.error
-      );
-    }
-
-    return data;
+  async listConversations(signal: AbortSignal): Promise<ConversationSummary[]> {
+    const response = await request("/conversations", { signal });
+    const data: ConversationPayload[] = await response.json();
+    return data.map(mapSummary);
   },
 
-  async createConversation(title?: string): Promise<ConversationSummary> {
-    const response = await fetch(`${API_BASE_URL}/conversations`, {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify({ title }),
-      cache: "no-store",
-    });
-
-    const data = await parseJsonSafe<ConversationSummary & { detail?: string; error?: string }>(
-      response
-    );
-
-    if (!response.ok) {
-      throw new APIError(
-        data.detail || data.error || "Failed to create conversation",
-        response.status,
-        data.error
-      );
-    }
-
-    return data;
+  async getConversation(id: string): Promise<Conversation> {
+    const response = await request(`/conversations/${encodeURIComponent(id)}`);
+    const data: ConversationPayload & { messages: MessagePayload[] } = await response.json();
+    return {
+      ...mapSummary(data),
+      messages: data.messages.map(({ id, role, content, citation_map }) =>
+        role === "user" ? { id, role, content } : { id, role, content, citations: mapCitations(citation_map) }
+      ),
+    };
   },
 
-  async listConversations(): Promise<ConversationSummary[]> {
-    const response = await fetch(`${API_BASE_URL}/conversations`, {
-      cache: "no-store",
-    });
-
-    const data = await parseJsonSafe<ConversationSummary[] & { detail?: string; error?: string }>(
-      response
-    );
-
-    if (!response.ok) {
-      throw new APIError(
-        data.detail || data.error || "Failed to fetch conversations",
-        response.status,
-        data.error
-      );
-    }
-
-    return data;
-  },
-
-  async getConversation(conversationId: string): Promise<ConversationDetail> {
-    const response = await fetch(`${API_BASE_URL}/conversations/${conversationId}`, {
-      cache: "no-store",
-    });
-
-    const data = await parseJsonSafe<ConversationDetail & { detail?: string; error?: string }>(
-      response
-    );
-
-    if (!response.ok) {
-      throw new APIError(
-        data.detail || data.error || "Failed to fetch conversation",
-        response.status,
-        data.error
-      );
-    }
-
-    return data;
-  },
-
-  async deleteConversation(conversationId: string): Promise<void> {
-    const response = await fetch(`${API_BASE_URL}/conversations/${conversationId}`, {
-      method: "DELETE",
-      cache: "no-store",
-    });
-
-    if (!response.ok) {
-      const data = await parseJsonSafe<{ detail?: string; error?: string }>(response);
-      throw new APIError(
-        data.detail || data.error || "Failed to delete conversation",
-        response.status,
-        data.error
-      );
-    }
+  async deleteConversation(id: string): Promise<void> {
+    await request(`/conversations/${encodeURIComponent(id)}`, { method: "DELETE" });
   },
 };

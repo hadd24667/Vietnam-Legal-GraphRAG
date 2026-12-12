@@ -38,7 +38,12 @@ class Settings:
     
     # Defaults
     DEFAULT_PROVIDER = os.getenv("DEFAULT_PROVIDER", "groq")
-    DEFAULT_MODEL = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
+    GROQ_MODEL = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
+    OLLAMA_MODEL = os.getenv("OLLAMA_MODEL", "qwen2.5:7b")
+    OLLAMA_URL = os.getenv("OLLAMA_URL", "http://localhost:11434").rstrip("/")
+    NINE_ROUTER_ENDPOINT = os.getenv("NINE_ROUTER_ENDPOINT", "").strip().rstrip("/")
+    NINE_ROUTER_MODEL = os.getenv("NINE_ROUTER_MODEL", "").strip()
+    NINE_ROUTER_API_KEY = os.getenv("NINE_ROUTER_API_KEY", "").strip()
     
     DEFAULT_MAX_CHUNKS = int(os.getenv("DEFAULT_MAX_CHUNKS", "4"))
     DEFAULT_BM25_TOP_N = int(os.getenv("BLHS_BM25_TOP_N", "20"))

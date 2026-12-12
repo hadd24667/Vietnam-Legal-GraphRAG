@@ -1,109 +1,76 @@
-/**
- * Model and provider selector component.
- */
-
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
-import { api } from "@/services/api";
-import type { ModelsResponse } from "@/types/chat";
+import { ChevronDown, LoaderCircle } from "lucide-react";
+import type { ModelProvider } from "@/types/chat";
 
 interface ModelSelectorProps {
+  providers: ModelProvider[];
   provider: string;
   model: string;
+  status: "loading" | "ready" | "error";
   onProviderChange: (provider: string) => void;
   onModelChange: (model: string) => void;
+  onRetry: () => void;
   disabled: boolean;
 }
 
-const FALLBACK_MODELS: ModelsResponse = {
-  providers: {
-    groq: ["llama-3.3-70b-versatile"],
-    ollama: ["qwen2.5:7b"],
-  },
-};
+function providerLabel(id: string) {
+  switch (id.toLowerCase()) {
+    case "9router": return "9Router";
+    case "groq": return "Groq";
+    case "ollama": return "Ollama";
+    default: return id;
+  }
+}
 
 export function ModelSelector({
-  provider,
-  model,
-  onProviderChange,
-  onModelChange,
-  disabled,
+  providers, provider, model, status, onProviderChange, onModelChange, onRetry, disabled,
 }: ModelSelectorProps) {
-  const [models, setModels] = useState<ModelsResponse>(FALLBACK_MODELS);
+  if (status === "loading") {
+    return <p className="status-line" role="status"><LoaderCircle className="spinner" aria-hidden="true" /> Đang tải mô hình…</p>;
+  }
 
-  useEffect(() => {
-    let mounted = true;
+  if (status === "error" || !providers.length) {
+    return (
+      <div className="model-empty">
+        <p role="alert">
+          {status === "error"
+            ? "Không tải được danh sách mô hình. Hãy kiểm tra kết nối rồi tải lại."
+            : "Chưa có mô hình khả dụng. Hãy kiểm tra cấu hình dịch vụ mô hình rồi tải lại."}
+        </p>
+        <button type="button" className="button button-quiet" onClick={onRetry}>Tải lại mô hình</button>
+      </div>
+    );
+  }
 
-    api
-      .getModels()
-      .then((result) => {
-        if (mounted && result.providers && Object.keys(result.providers).length > 0) {
-          setModels(result);
-        }
-      })
-      .catch((error) => {
-        console.error("Failed to load models:", error);
-      });
-
-    return () => {
-      mounted = false;
-    };
-  }, []);
-
-  const providers = useMemo(() => Object.keys(models.providers), [models]);
-
-  const availableModels = useMemo(
-    () => models.providers[provider] || [],
-    [models, provider]
-  );
-
-  useEffect(() => {
-    if (availableModels.length > 0 && !availableModels.includes(model)) {
-      onModelChange(availableModels[0]);
-    }
-  }, [availableModels, model, onModelChange]);
-
-  const selectClassName =
-    "w-full rounded-xl border border-[#CFE0F2] bg-white px-3.5 py-3 text-base text-[#1F2937] transition focus:border-[#2F80D1] focus:outline-none focus:ring-4 focus:ring-[#DCEEFF] disabled:cursor-not-allowed disabled:bg-[#F4F7FB] disabled:text-[#667085]";
-
+  const available = providers.find(({ id }) => id === provider)?.models ?? [];
   return (
-    <div className="grid gap-4 md:grid-cols-[minmax(180px,0.7fr)_minmax(240px,1.3fr)]">
+    <div className="model-options">
       <div>
-        <label className="mb-2 block text-sm font-semibold text-[#334155]">
-          Provider
-        </label>
-        <select
-          value={provider}
-          onChange={(event) => onProviderChange(event.target.value)}
-          disabled={disabled}
-          className={selectClassName}
-        >
-          {providers.map((item) => (
-            <option key={item} value={item}>
-              {item}
-            </option>
-          ))}
-        </select>
+        <label className="field-label" htmlFor="llm-provider">Nhà cung cấp</label>
+        <div className="select-field">
+          <select
+            id="llm-provider"
+            value={provider}
+            disabled={disabled}
+            onChange={(event) => onProviderChange(event.target.value)}
+          >
+            {providers.map(({ id }) => <option key={id} value={id}>{providerLabel(id)}</option>)}
+          </select>
+          <ChevronDown aria-hidden="true" />
+        </div>
       </div>
-
-      <div>
-        <label className="mb-2 block text-sm font-semibold text-[#334155]">
-          Model
-        </label>
-        <select
-          value={model}
-          onChange={(event) => onModelChange(event.target.value)}
-          disabled={disabled || availableModels.length === 0}
-          className={selectClassName}
-        >
-          {availableModels.map((item) => (
-            <option key={item} value={item}>
-              {item}
-            </option>
+      <fieldset className="model-field" disabled={disabled}>
+        <legend className="field-label">Mô hình trả lời</legend>
+        <div className="model-list">
+          {available.map((name) => (
+            <label className="model-option" key={name}>
+              <input type="radio" name="llm-model" value={name} checked={name === model} onChange={() => onModelChange(name)} />
+              <span>{name}</span>
+            </label>
           ))}
-        </select>
-      </div>
+        </div>
+      </fieldset>
     </div>
   );
 }

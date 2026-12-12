@@ -1,25 +1,35 @@
-/**
- * App header component.
- */
-
 "use client";
 
-export function AppHeader() {
+import { BookOpen, LibraryBig, PanelLeft, SlidersHorizontal } from "lucide-react";
+
+interface AppHeaderProps {
+  onHistory: (opener: HTMLButtonElement) => void;
+  onEvidence: (opener: HTMLButtonElement) => void;
+  onSettings: (opener: HTMLButtonElement) => void;
+}
+
+export function AppHeader({ onHistory, onEvidence, onSettings }: AppHeaderProps) {
   return (
-    <header className="w-full border-b border-[#CFE0F2] bg-white/85 backdrop-blur">
-      <div className="mx-auto max-w-[1180px] px-4 py-5 sm:px-6">
-        <div className="flex items-center justify-between gap-4">
-          <div>
-            <h1 className="text-2xl font-bold tracking-tight text-[#12324D] sm:text-3xl">
-              BLHS Legal GraphRAG
-            </h1>
-            <p className="mt-1 text-sm leading-6 text-[#5B6472]">
-              Vietnamese Criminal Law QA with grounded citations
-            </p>
-          </div>
-          <div className="rounded-full border border-[#CFE0F2] bg-[#F8FBFF] px-3 py-1 text-right">
-            <p className="text-xs font-medium text-[#5B6472]">v1.0.0</p>
-          </div>
+    <header className="topbar">
+      <a className="skip-link" href="#research">Đến nội dung tra cứu</a>
+      <div className="topbar-inner">
+        <div className="brand">
+          <BookOpen aria-hidden="true" className="brand-mark" />
+          <span>BLHS<span className="brand-full"> Legal GraphRAG</span></span>
+        </div>
+        <div className="topbar-actions">
+          <button type="button" className="button header-button compact-nav" aria-haspopup="dialog" onClick={(event) => onHistory(event.currentTarget)}>
+            <PanelLeft aria-hidden="true" />
+            Lịch sử
+          </button>
+          <button type="button" className="button header-button compact-nav" aria-haspopup="dialog" onClick={(event) => onEvidence(event.currentTarget)}>
+            <LibraryBig aria-hidden="true" />
+            Căn cứ
+          </button>
+          <button type="button" className="button header-button settings-button" aria-haspopup="dialog" aria-label="Cài đặt mô hình" title="Cài đặt mô hình" onClick={(event) => onSettings(event.currentTarget)}>
+            <SlidersHorizontal aria-hidden="true" />
+            <span>Cài đặt</span>
+          </button>
         </div>
       </div>
     </header>

@@ -63,4 +63,7 @@ class Release:
 
     def verify(self, citation):
         path = citation.get("id", "").partition(":")[2]
-        return path in self.spans and self.citation(path) == citation
+        if path not in self.spans:
+            return False
+        expected = self.citation(path)
+        return all(citation.get(k) == v for k, v in expected.items())

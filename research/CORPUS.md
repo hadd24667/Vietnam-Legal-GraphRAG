@@ -27,6 +27,7 @@ Each command prints its content-addressed release directory under `data/runtime/
 
 ```python
 from research.release import Release, VN
+
 edition = Release(VN)
 citation = edition.citation("174/2/đ")
 assert edition.verify(citation)

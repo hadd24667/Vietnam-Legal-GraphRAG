@@ -16,3 +16,4 @@ rank-bm25==0.2.2
 faiss-cpu==1.13.2
 PyMuPDF==1.27.2.3
 PyYAML==6.0.2
+uvicorn==0.24.0

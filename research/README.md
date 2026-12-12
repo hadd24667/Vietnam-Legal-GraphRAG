@@ -6,6 +6,10 @@ This is the isolated research branch. The unchanged application and its tracked 
 
 The [corpus audit](CORPUS.md) documents the two rebuild commands, coverage, source exceptions, amendment cross-checks and 39 development fixtures. Neither release establishes legal applicability.
 
+## Controlled development runs
+
+The [pilot design and commands](PILOT.md) cover retrieval, reference traversal, the unrelated control, and the extractive CLI and HTTP interface.
+
 ## Reproduce the baseline
 
 Use a trusted checkout at the repository root. The original retriever loads a pickled BM25 index. The direct package versions in [requirements.txt](requirements.txt) describe the tested Python 3.10.20 CPU environment. The runner checks the original Git paths, uses local model files and rejects a different cached revision. Use an isolated dependency environment.

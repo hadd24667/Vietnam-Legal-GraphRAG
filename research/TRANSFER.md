@@ -39,6 +39,10 @@ Freeze [24 additional Vietnamese development prompts](fixtures/dependencies.json
 - Keep per-claim citation indices. Flag a point marker without its own clause introduction in the same claim as a prompt-contract defect, even if a different claim cites that introduction. This additional structural diagnostic does not determine whether the words are legally correct.
 - Report any change to this design with its reason before interpreting it. Stop short of a legal quality verdict until the questions, source and answers can be independently adjudicated.
 
+## Exploratory shortlist test
+
+After seeing the two primary dependency gains on the same questions, I checked where the evidence came from. Both targets were in the original top 20. To distinguish candidate discovery from reordering, run one additional diagnostic on all five channels and both panels at 512 tokens. Begin with the same natural first unit. Apply the original three-target cap, then discard any promotion outside the channel's first 20. Do not replenish those promotions. Refill in ordinary rank order. Record new units admitted by the unrestricted policy, ordered contexts changed by the restriction, complete cases and the number of gains over plain text restored or lost. The restricted arm still reads citations. This analysis is post hoc and cannot qualify any method for promotion.
+
 ## Reproduce the study
 
 Run from a trusted repository root with the [baseline prerequisites](README.md#reproduce-the-baseline) and [both compiled releases](CORPUS.md). For scoring recorded rankings without inference, the consultation loader can fetch just the pinned public development JSON. The full local split stays under the ignored runtime directory. The dependency panel has no external dataset requirement.

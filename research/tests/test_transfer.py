@@ -13,9 +13,10 @@ from research.consultations import Label, Question, select
 from research.controls import Controls, expand_units, locator
 from research.coverage import audited_references
 from research.dependencies import links
+from research.diagnose import outcomes
 from research.index import documents
 from research.rank import plan_for
-from research.router import dependency_trials, family_first
+from research.router import dependency_trials, family_first, missing_parents
 from research.rubric import load_cases
 from research.search import CHANNELS, Search, unit_of
 from research.sources import REPO, VN, digest
@@ -61,6 +62,11 @@ class Transfer(unittest.TestCase):
             self.assertRaisesRegex(ValueError, "authored"),
         ):
             list(dependency_trials(Path(".")))
+
+    def test_point_support_is_checked_in_each_claim(self):
+        paths = ["59", "54/1", "54/1/a", "54/2"]
+        self.assertEqual(missing_parents(paths, [[2], [3], [4, 3]]), [2, 3])
+        self.assertFalse(missing_parents(paths, [[2, 3], [4, 1]]))
 
     def test_family_first(self):
         cases = load_cases("dependencies")
@@ -123,6 +129,19 @@ class Transfer(unittest.TestCase):
         self.assertEqual(effect["family_interval_pp"], [-100.0, 100.0])
         with self.assertRaises(ValueError):
             paired([0], [], ["a"])
+
+    def test_attribution_uses_one_miss_reason(self):
+        case = {"source": "1/2/a"}
+        bounds = {"required": ["1/2", "2/3"], "clause_tokens": 520}
+        row = {"units": {"links": ["1/2"]}, "cap": 512, "seed": "1/2", "links": []}
+        self.assertEqual(outcomes(row, case, bounds, set()), "support_too_long")
+        row["cap"] = 1024
+        self.assertEqual(outcomes(row, case, bounds, set()), "outside_graph")
+        self.assertEqual(outcomes(row, case, bounds, {"2/3"}), "promotion_limit")
+        row["seed"] = "3"
+        self.assertEqual(outcomes(row, case, bounds, set()), "other_first")
+        row["units"]["links"].extend(["3", "2/3"])
+        self.assertEqual(outcomes(row, case, bounds, set()), "complete")
 
     def test_tampered_selections(self):
         with tempfile.TemporaryDirectory() as d:

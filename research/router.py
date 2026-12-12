@@ -105,6 +105,7 @@ def evaluate(answer, case, r, paths):
     if parsed["status"] != "answer" or not parsed["claims"]:
         return {"status": "invalid_shape"}
     used = set()
+    groups = []
     for claim in parsed["claims"]:
         if (
             not isinstance(claim, dict)
@@ -121,14 +122,27 @@ def evaluate(answer, case, r, paths):
         ):
             return {"status": "invalid_citation"}
         used.update(indices)
+        groups.append(indices)
     chosen = [paths[i - 1] for i in sorted(used)]
     result = score(case, r, [r.citation(p) for p in chosen], "answer")
     return {
         "status": "answer",
         "claims": len(parsed["claims"]),
         "cited_paths": chosen,
+        "claim_citations": groups,
+        "missing_parent_claims": missing_parents(paths, groups),
         "complete_cited_set": result["complete_evidence"],
     }
+
+
+def missing_parents(paths, groups):
+    """Find point markers missing their clause lead in the same claim."""
+    missing = []
+    for i, indices in enumerate(groups, 1):
+        cited = {paths[j - 1] for j in indices}
+        if any(p.count("/") == 2 and p.rsplit("/", 1)[0] not in cited for p in cited):
+            missing.append(i)
+    return missing
 
 
 def call(model, system, prompt, legacy=None):

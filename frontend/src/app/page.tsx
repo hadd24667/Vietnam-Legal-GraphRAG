@@ -1,7 +1,7 @@
 "use client";
 
-import { ArrowUpRight, BookOpen, LoaderCircle, X, CornerDownLeft, Shuffle } from "lucide-react";
-import { CorpusSphere } from "@/components/chat/CorpusSphere";
+import { ArrowUpRight, BookOpen, LoaderCircle, X, Shuffle } from "lucide-react";
+import { Codebook } from "@/components/chat/Codebook";
 import data from "@/components/chat/references.json";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { AnswerPanel } from "@/components/chat/AnswerPanel";
@@ -273,7 +273,9 @@ export default function Home() {
                   <i />
                   Tra cứu pháp luật
                 </div>
-                <h1>Bộ luật Hình sự</h1>
+                <h1>
+                  Bộ luật <em>Hình sự</em>
+                </h1>
                 <a className="edition" href={data.spans["59"].url.split("#")[0]} target="_blank" rel="noreferrer">
                   <BookOpen />
                   Bản hợp nhất 135/VBHN-VPQH · 2025 <ArrowUpRight />
@@ -408,18 +410,18 @@ export default function Home() {
                     </button>
                   </div>
                   <ul key={group}>
-                    {suggestions.slice(group * 3, group * 3 + 3).map((question) => (
+                    {suggestions.slice(group * 3, group * 3 + 3).map((question, i) => (
                       <li key={question}>
                         <button type="button" onClick={() => fillDraft(question)}>
-                          <ArrowUpRight aria-hidden="true" />
+                          <i>0{i + 1}</i>
                           <span>{question}</span>
-                          <CornerDownLeft aria-hidden="true" />
+                          <ArrowUpRight aria-hidden="true" />
                         </button>
                       </li>
                     ))}
                   </ul>
                 </section>
-                <CorpusSphere open={setAtlas} draft={work.draft} compose={fillDraft} disabled={locked} />
+                <Codebook open={setAtlas} draft={work.draft} compose={fillDraft} disabled={locked} />
                 <footer className="data-line">
                   <span>
                     <i />
@@ -432,7 +434,7 @@ export default function Home() {
                     <i />
                     {linkCount} dẫn chiếu
                   </button>
-                  <span>Kéo để xoay · Chọn nút để xem điều luật</span>
+                  <span>Kéo để xoay sách · Chọn trang để đọc</span>
                 </footer>
               </>
             )}

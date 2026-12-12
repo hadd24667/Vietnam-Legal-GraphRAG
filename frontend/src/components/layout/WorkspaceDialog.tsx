@@ -5,7 +5,7 @@ import { useEffect, useId, useRef, type ReactNode } from "react";
 
 interface WorkspaceDialogProps {
   title: string;
-  variant: "history" | "evidence" | "settings" | "confirm" | "atlas" | "index";
+  variant: "history" | "evidence" | "settings" | "confirm" | "atlas" | "index" | "reading";
   opener: HTMLElement;
   fallbackFocus?: HTMLElement | null;
   description?: string;

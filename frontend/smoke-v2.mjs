@@ -40,7 +40,16 @@ try {
   await page.goto(url);
   await page.locator(".suggestions").waitFor();
   await checkWidth();
-  await page.locator(".orb[data-ready=true]").waitFor();
+  await page.locator(".spread[data-ready=true]").waitFor();
+  await page.locator(".open-leaf").click();
+  assert.equal(await page.locator(".dialog-reading h2").textContent(), "Điều 59");
+  assert.match(await page.locator(".text-leaf").textContent(), /Điều 54/);
+  await page.keyboard.press("Escape");
+  await button("Điều tiếp theo").click();
+  assert.equal(await page.locator(".open-leaf").textContent(), "Điều 60");
+  assert.equal(await page.locator(".folio-node").count(), 0);
+  await button("Điều trước").click();
+  assert.deepEqual(await page.locator(".folio-node b").allTextContents(), ["59","54","51"]);
   await page.locator(".index-open").click();
   const lookup=page.locator(".lookup input");
   assert.equal(await page.locator(".index-rows button").count(),410);

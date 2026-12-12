@@ -97,11 +97,8 @@
 }
 .atlas-preview,
 .atlas-board {
-  background:
-    radial-gradient(ellipse at 23% 55%, var(--haze), var(--canvas) 58%),
-    radial-gradient(var(--gridline) 0.8px, var(--canvas) 0.95px) 0 0/16px 16px,
-    var(--navy);
-  border-radius: 18px;
+  background: #f1ece2;
+  border-radius: 10px;
   color: var(--color-ink);
 }
 .atlas-preview {
@@ -115,7 +112,7 @@
 .atlas-go {
   height: 44px;
   width: 44px;
-  border: 1px solid var(--gridline);
+  border: 1px solid var(--color-field);
   border-radius: 50%;
   display: grid;
   place-items: center;
@@ -153,47 +150,27 @@
   width: 60px;
   aspect-ratio: 1;
   border-radius: 50%;
-  background: var(--navy);
+  background: var(--color-surface);
   border: 1px solid var(--faded);
   color: var(--color-ink);
   font-weight: 500;
-  box-shadow: 0 0 0 5px var(--haze);
-  transition: box-shadow 0.2s;
+
+  transition: background-color 0.2s;
 }
 .vertex.seed {
   left: 22%;
   width: 88px;
 }
-.vertex[aria-pressed="true"] {
-  color: var(--navy);
-  background: var(--color-ink);
-  box-shadow:
-    0 0 0 6px var(--haze),
-    0 0 0 12px var(--haze);
-}
-.vertex.seed:before,
-.vertex.seed:after {
-  content: "";
-  position: absolute;
-  inset: -16px;
-  border-radius: 50%;
-  border: 1px solid var(--gridline);
-  pointer-events: none;
-}
-.vertex.seed:after {
-  inset: -30px;
-  border-style: dashed;
-}
 .vertex:hover {
-  border-color: var(--color-ink);
-  box-shadow: 0 0 0 8px var(--haze);
+  border-color: var(--color-accent);
+  color: var(--color-accent);
 }
 .vertex:focus-visible,
 .atlas-go:focus-visible {
-  outline-color: var(--color-ink);
+  outline-color: var(--color-focus);
 }
 .atlas-go:hover {
-  background: var(--blue);
+  background: var(--color-accent-muted);
 }
 .dialog-atlas {
   inline-size: 65rem;
@@ -512,7 +489,7 @@
     width: 24px;
   }
   .reading-welcome {
-    padding-inline:0;
+    padding-inline: 0;
   }
   .topbar-actions .button {
     width: 42px;

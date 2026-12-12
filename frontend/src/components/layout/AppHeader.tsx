@@ -40,12 +40,8 @@ export function AppHeader({
           onClick={onHome}
           disabled={locked}
         >
-          <svg className="seal" viewBox="0 0 44 44" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="3.2">
-            <g transform="rotate(35 22 22)">
-              <ellipse cx="22" cy="22" rx="18.5" ry="12"/>
-              <ellipse cx="22" cy="22" rx="10" ry="19.5"/>
-              <path d="M22 2.5v39"/>
-            </g>
+          <svg className="seal" viewBox="0 0 44 44" aria-hidden="true" fill="currentColor">
+            <path d="M21 7 10 2v25l11 6zm2 0 11-5v25l-11 6zM7 9 2 7v26l20 10 20-10V7l-5 2v20l-15 8-15-8Z" />
           </svg>
           <span>
             BLHS <span className="brand-full">GraphRAG</span>

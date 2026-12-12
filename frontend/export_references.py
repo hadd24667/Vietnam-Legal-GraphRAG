@@ -24,9 +24,10 @@ def export():
             "url": citation["source"],
         }
 
-    # Keep the browser index small. Each row carries a verified heading and its
-    # PDF page, plus the number of indexed text spans under that heading.
+    # Keep body text in a separate, lazy-loaded resource. Preserve the release
+    # ordering and text of each span, without PDF headers or editorial additions.
     articles = []
+    readings = {}
     chapter = ""
     for key, span in release.spans.items():
         if span["kind"] == "structure":
@@ -47,9 +48,13 @@ def export():
         else:
             assert key.split("/")[0].split("#")[0] == articles[-1]["number"]
             articles[-1]["count"] += 1
+            readings.setdefault(number, []).append(release.citation(key)["text"])
 
     data = {"articles": articles, "release": release.release, "edges": adjacency, "spans": spans}
     target = Path(__file__).parent / "src/components/chat/references.json"
+    target.with_name("readings.json").write_bytes(
+        (json.dumps(readings, ensure_ascii=False, indent=2) + "\n").encode()
+    )
     target.write_bytes((json.dumps(data, ensure_ascii=False, indent=2) + "\n").encode())
 
 

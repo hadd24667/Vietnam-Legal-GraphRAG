@@ -15,20 +15,22 @@ See [verification and limitations](../v2/README.md#verification-on-13-december-2
 
 ## Interactive Criminal Code index
 
-**Mục lục** searches 410 headings from the pinned release by article or accent-insensitive title. Choosing an entry rotates the index and exposes its PDF page. Typing an explicit article number such as `Điều 173` in the composer focuses it after a short pause. The index works without a model call and does not send the draft. Select a node, drag to rotate, or use the zoom and reset buttons. The brand returns to the search workspace and keeps the draft.
+**Mục lục** searches all 410 headings in the pinned corpus by article number or accent-insensitive title. Entering an explicit number such as `Điều 173` in a draft also selects the article locally. Use the previous and next buttons to browse in order. Drag to tilt, zoom with the controls or reset to Điều 59. Click a page to read the indexed text and open its source PDF. The centered article button provides keyboard access to the reader. The brand returns home and keeps the draft.
 
-Each point represents an article. Size reflects the number of indexed text spans under that heading. The flowing strands and positions provide spatial orientation only. Distance has no semantic or legal meaning. Paths between articles are derived from resolved references. Orange highlights outgoing references. The opening view follows Điều 59 to khoản 1 and khoản 2 Điều 54, then khoản 1 Điều 54 to khoản 1 Điều 51. Open **Bản đồ dẫn chiếu** to inspect the exact paths, read a provision, or draft a question.
+The left page previews the selected article. The right previews its first linked article, or a neighboring article when there are no indexed outgoing links. The diagram groups direct targets by article and can follow a second step from a linked clause. For example, Điều 59 cites khoản 1 and khoản 2 Điều 54, and khoản 1 Điều 54 cites khoản 1 Điều 51. Select a node to inspect the reference in **Bản đồ dẫn chiếu**. Use the map's source selector to explore individual paths.
 
-The map is an index of 34 direct references from 20 source locations, independent of the retrieval mode and any given query. It does not establish completeness or indicate that retrieval used a particular link. The answer view groups returned citation IDs by article. A numbered marker opens the exact passage and its PDF link. **Lịch sử** opens saved conversations. Retrieval mode and provider remain available in the composer and settings.
+The map contains 34 resolved references from 20 source locations. It is a static corpus index, independent of retrieval mode. Absence of an arrow does not establish absence of a legal relationship. The diagram does not show which links a particular answer used. The reader displays indexed text in document order, not a facsimile. Điều 292 has only a heading in this index. Check the linked PDF for the original wording and layout.
 
-The snapshot includes the release fingerprint. After changing the corpus, run the following from the repository root, inspect the diff, check the introductory example, then rebuild and restart V2.
+In an answer, numbered markers open the exact returned passages and PDF links. **Lịch sử** opens saved conversations. Retrieval mode and provider remain available in the composer and settings.
+
+The snapshot includes the release fingerprint. After changing the corpus, run the following from the repository root, review the diff and diagram layouts, check the introductory example, then rebuild and restart V2.
 
 ```powershell
 python -m frontend.export_references
-git diff -- frontend/src/components/chat/references.json
+git diff -- frontend/src/components/chat/references.json frontend/src/components/chat/readings.json
 ```
 
-Three.js loads separately from the search interface. A single WebGL point cloud draws on interaction, resize and short GSAP transitions. Browsers without WebGL 2 use a lighter Canvas 2D projection. The searchable list and original PDF links stay available independently. Reduced motion skips animated flights and drawing. Manrope and Be Vietnam Pro are bundled locally.
+The book and article text load separately from search. Three.js projects curved pages onto Canvas 2D without a WebGL dependency. Drawing runs on changes, drag, resize and short GSAP transitions. Reduced motion skips page turns and animated path drawing. The searchable list and original PDF links stay available independently. Source Serif 4 and Be Vietnam Pro are bundled locally.
 
 For a Chrome check using local excerpt mode, start a test instance with a separate history database. In a second terminal inside `frontend`, set the port to match that instance. The test creates temporary conversations and deletes only the IDs it owns.
 

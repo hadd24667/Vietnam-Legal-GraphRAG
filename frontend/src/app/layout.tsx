@@ -6,10 +6,11 @@ import "@fontsource/be-vietnam-pro/latin-500.css";
 import "@fontsource/be-vietnam-pro/vietnamese-500.css";
 import "@fontsource/be-vietnam-pro/latin-600.css";
 import "@fontsource/be-vietnam-pro/vietnamese-600.css";
-import "@fontsource-variable/manrope";
+import "@fontsource-variable/source-serif-4";
+import "@fontsource-variable/source-serif-4/wght-italic.css";
 import "./globals.css";
 import "./atlas.css";
-import "./orbit.css";
+import "./edition.css";
 
 export const metadata: Metadata = {
   title: "Tra cứu Bộ luật Hình sự | BLHS Legal GraphRAG",

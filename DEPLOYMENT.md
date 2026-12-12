@@ -1,3 +1,5 @@
+> **Legacy documentation.** This describes the baseline at `04c48f0`. See the [V2 setup](README.md) and [milestone record](v2/MILESTONE.md) for the integrated workspace.
+
 # BLHS Legal GraphRAG - Backend + Frontend Deployment Guide
 
 Complete setup guide for the Vietnamese Criminal Law GraphRAG system with Backend (FastAPI) and Frontend (React/Next.js).

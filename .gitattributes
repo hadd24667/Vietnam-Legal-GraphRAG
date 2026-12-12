@@ -1,0 +1,4 @@
+# Keep reproducibility receipts byte-stable on Windows and Unix.
+research/** text eol=lf
+v2/** text eol=lf
+frontend/package-lock.json text eol=lf

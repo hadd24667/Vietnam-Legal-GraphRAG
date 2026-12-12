@@ -1,7 +1,12 @@
 # Environment Variables
 .env
-.env.local
-.env.*.local
+.env.*
+!.env.example
+.envrc
+.npmrc
+.netrc
+*.p12
+*.pfx
 *.pem
 *.key
 
@@ -132,6 +137,9 @@ data/runtime/
 *.db
 *.sqlite
 *.sqlite3
+*.db-*
+*.sqlite-*
+*.sqlite3-*
 
 # Logs and temp
 *.log

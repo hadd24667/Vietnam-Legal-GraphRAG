@@ -1,56 +1,14 @@
-# BLHS Legal GraphRAG Frontend
+# Vietnamese legal research workspace
 
-Modern React/Next.js frontend for Vietnamese Criminal Law GraphRAG system.
+[Install V2 from the repository root](../README.md). The tested frontend uses Node 22.23.1 and npm 10.9.8. With the V2 data prepared, run these commands inside `frontend`.
 
-## Features
-
-- Vietnamese research workspace with a first-screen question composer
-- Conclusion-first answers with clickable citations and a passage reader
-- Searchable conversation history with deletion confirmation
-- Model selection using the providers and models reported by the backend
-
-## Setup
-
-```bash
-npm install
+```powershell
+npm.cmd ci
+npm.cmd run build:v2
 ```
 
-## Development
+The build copies source and configuration into an isolated folder under `.cache`, exports the Next.js application and writes the selected folder name to `.cache/workspace.txt` on success. Restart `python -m v2` from the repository root in the prepared environment. FastAPI serves the workspace and its relative `/api` routes at [127.0.0.1:8102](http://127.0.0.1:8102). No frontend secrets or environment file are required.
 
-```bash
-npm run dev
-```
+Rebuild after changing `src/`. The standalone Next.js commands and `.env.example` target the legacy backend on port 8000. V2 expects the UI and API to share an origin. `python -m v2 --api-only` is intended for direct API clients.
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
-
-## Build for Production
-
-```bash
-npm run build
-npm start
-```
-
-## Environment Variables
-
-Create `.env.local`:
-
-```
-NEXT_PUBLIC_API_URL=http://localhost:8000/api
-NEXT_DIST_DIR=.cache/next
-```
-
-`NEXT_DIST_DIR` keeps local Next.js output in an ignored directory. The model selector lists models reported by the backend.
-
-## Architecture
-
-- `src/app/` - Next.js App Router pages
-- `src/components/` - React components
-  - `chat/` - Chat-related components
-  - `layout/` - Layout components
-- `src/services/` - API service layer
-- `src/hooks/` - Workspace state and request handling
-- `src/types/` - TypeScript type definitions
-
-## Styling
-
-- Tailwind CSS and shared workspace design tokens in `src/app/tokens.css`
+See [verification and limitations](../v2/README.md#verification-on-13-december-2026) before running the optional live browser test. It uses Chrome, an active service, a configured 9Router provider and a test database. The normal build makes no model calls.

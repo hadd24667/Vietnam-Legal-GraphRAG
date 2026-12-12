@@ -4,11 +4,11 @@
 
 **[Read the transfer study](TRANSFER_RESULTS.md)** · [Packing experiment](PACKING.md) · [Initial pilot](RESULTS.md) · [Live 9Router tests](LIVE.md) · [Source checks](CORPUS.md) · [Comparison design](PILOT.md)
 
-This is the isolated research branch. The unchanged application and its tracked data at `04c48f0` supply the baseline. The central comparison is a strong text retriever versus the same retriever with explicit cross-provision links. See the [evaluation protocol](PROTOCOL.md) for the hypotheses, labeling rubric, decision rule and limitations. Results here describe development data.
+The original application and tracked data at `04c48f0` supply the baseline. For the current application, see the [V2 milestone and dependency lock](../v2/MILESTONE.md). The central comparison is a strong text retriever versus the same retriever with explicit cross-provision links. See the [evaluation protocol](PROTOCOL.md) for the hypotheses, labeling rubric, decision rule and limitations. Results here describe development data.
 
 ## Decision · 13 December 2026
 
-**Use text retrieval by default. Keep direct legal citations as an optional way to reorder evidence.** This branch preserves the application, frontend, history, original data and graph imports at `04c48f0`. All new tracked work lives in `research/`. The reviewer-led sealed evaluation was removed from this run by request. All reported results are development observations. Nothing has been deployed or promoted as a legally validated answer system.
+**Use text retrieval by default. Keep direct legal citations as an optional way to reorder evidence.** At the research checkpoint `a6a91a4`, changes were confined to `research/`. V2 later integrated the pipeline into the frontend while retaining the baseline backend, scripts, data and ontology. The reviewer-led sealed evaluation was removed from this run by request. All reported results are development observations. Nothing has been deployed or promoted as a legally validated answer system.
 
 | Matched comparison at 512 tokens | Reranked text | Same ranking with direct links | What was counted |
 |---|---:|---:|---|
@@ -21,7 +21,7 @@ The live subset is drawn from the 24 paired prompts. Do not pool the rows. On th
 
 **Architecture.** Bind citations to one immutable release. Resolve exact locations and requests needing clarification before ranking. For open questions, compare Vietnamese BM25, BGE-M3, RRF and equal-weight fusion. Keep the multilingual cross-encoder as the strongest offline control on the external article metric. It added a median 11.5 seconds per question on the tested CPU. Equal-weight fusion is the practical dense alternative here. Neither needs a graph database. The optional one-hop rule can parse a source span on demand or read its saved targets. Both produced identical ordered contexts in all 1,500 matched selections. The [scope audit](CORPUS.md#direct-reference-audit) documents the parser's narrow coverage.
 
-**Answer policy.** Render literal quotations from verified spans. The [live replay](LIVE.md#literal-excerpts) found full literal text in only 12 of 28 non-abstaining assignments requesting excerpts despite complete citation sets. The research interface shows numbered source passages. Free-form generation stays in the controlled 9Router experiment. The system does not determine which edition applies to a particular case. The [point fallback](PACKING.md) remains experimental because it sometimes displaced a necessary clause.
+**Answer policy.** Render literal quotations from verified spans. The [live replay](LIVE.md#literal-excerpts) found full literal text in only 12 of 28 non-abstaining assignments requesting excerpts despite complete citation sets. The research interface shows numbered source passages. At the research checkpoint, free-form generation ran only in the controlled 9Router experiment. The integrated application also supports optional generation. The system does not determine which edition applies to a particular case. The [point fallback](PACKING.md) remains experimental because it sometimes displaced a necessary clause.
 
 ## Run or inspect the experiment
 

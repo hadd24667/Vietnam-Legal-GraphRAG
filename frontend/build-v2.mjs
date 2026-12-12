@@ -1,4 +1,4 @@
-// Keep Next's tracked legacy build completely separate from the V2 export.
+// Keep local Next development files separate from each static V2 export.
 import { cpSync, mkdirSync, mkdtempSync, writeFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import path from "node:path";

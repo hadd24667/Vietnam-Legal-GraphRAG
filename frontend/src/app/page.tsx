@@ -1,15 +1,8 @@
 "use client";
 
-import {
-  ArrowUpRight,
-  BookOpenText,
-  LoaderCircle,
-  X,
-  Scale,
-  Landmark,
-  ScrollText,
-  BookMarked,
-} from "lucide-react";
+import { ArrowUpRight, BookOpen, LoaderCircle, X, CornerDownLeft, Shuffle } from "lucide-react";
+import { CorpusSphere } from "@/components/chat/CorpusSphere";
+import data from "@/components/chat/references.json";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { AnswerPanel } from "@/components/chat/AnswerPanel";
 import { ChatInput } from "@/components/chat/ChatInput";
@@ -26,11 +19,14 @@ import { AtlasPreview, ReferenceAtlas, referenceFor, type AtlasState } from "@/c
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 
-const symbols = [Scale, ScrollText, Landmark];
+const linkCount = Object.values(data.edges).flat().length;
 const suggestions = [
   "Trộm cắp có tổ chức thì bị xử lý thế nào?",
   "Hình phạt bổ sung của tội lừa đảo chiếm đoạt tài sản gồm những gì?",
   "Cướp tài sản theo khoản 1 Điều 168 bị phạt tù bao lâu?",
+  "Điều 59 dẫn chiếu đến những khoản nào của Điều 54?",
+  "Thế nào là phòng vệ chính đáng?",
+  "Điều 51 quy định những tình tiết giảm nhẹ nào?",
 ];
 
 type Drawer = { name: "history" | "evidence"; opener: HTMLElement };
@@ -46,6 +42,7 @@ function Question({ text }: { text: string }) {
 
 export default function Home() {
   const work = useResearchWorkspace();
+  const [group, setGroup] = useState(0);
   const [atlas, setAtlas] = useState<AtlasState | null>(null);
   const [pinned, setPinned] = useState(false);
   const [desktop, setDesktop] = useState(false);
@@ -269,152 +266,177 @@ export default function Home() {
         </aside>
 
         <main id="research" className={`reading-area${welcome ? " reading-welcome" : ""}`} tabIndex={-1}>
-          {welcome && (
-            <div className="court">
-              <div className="reading-width welcome-heading">
-                <h1>
-                  Tra cứu <span>Bộ luật Hình sự</span>
-                </h1>
-                <p>
-                  Bản hợp nhất 135/VBHN-VPQH năm 2025<span>. Đối chiếu từng trích dẫn với văn bản gốc.</span>
-                </p>
+          <div className={welcome ? "landing" : "conversation-layout"}>
+            {welcome && (
+              <div className="intro">
+                <div className="kicker">
+                  <i />
+                  Tra cứu pháp luật
+                </div>
+                <h1>Bộ luật Hình sự</h1>
+                <a className="edition" href={data.spans["59"].url.split("#")[0]} target="_blank" rel="noreferrer">
+                  <BookOpen />
+                  Bản hợp nhất 135/VBHN-VPQH · 2025 <ArrowUpRight />
+                </a>
               </div>
-            </div>
-          )}
+            )}
 
-          {!welcome && (
-            <div className="thread-scroll">
-              <div className="reading-width thread">
-                <h1 className="sr-only">Cuộc trò chuyện tra cứu</h1>
-                {work.messages.map((item, index) => (
-                  <div
-                    className="thread-entry"
-                    key={item.id}
-                    ref={index === work.messages.length - 1 && !sending ? latest : undefined}
-                  >
-                    {item.role === "user" ? (
-                      <Question text={item.content} />
-                    ) : (
-                      <AnswerPanel
-                        message={item}
-                        activeCitationId={
-                          evidenceVisible && selection?.messageId === item.id ? selection.citationId : undefined
-                        }
-                        onCitation={openEvidence}
-                      />
-                    )}
-                  </div>
-                ))}
-                {sending && (
-                  <div className="thread-entry" ref={latest}>
-                    <Question text={work.pendingQuestion} />
-                    <p className="status-line generation-progress">
-                      <LoaderCircle className="spinner" aria-hidden="true" />
-                      Đang tra cứu điều luật và soạn câu trả lời…
-                    </p>
+            {!welcome && (
+              <div className="thread-scroll">
+                <div className="reading-width thread">
+                  <h1 className="sr-only">Cuộc trò chuyện tra cứu</h1>
+                  {work.messages.map((item, index) => (
+                    <div
+                      className="thread-entry"
+                      key={item.id}
+                      ref={index === work.messages.length - 1 && !sending ? latest : undefined}
+                    >
+                      {item.role === "user" ? (
+                        <Question text={item.content} />
+                      ) : (
+                        <AnswerPanel
+                          message={item}
+                          activeCitationId={
+                            evidenceVisible && selection?.messageId === item.id ? selection.citationId : undefined
+                          }
+                          onCitation={openEvidence}
+                        />
+                      )}
+                    </div>
+                  ))}
+                  {sending && (
+                    <div className="thread-entry" ref={latest}>
+                      <Question text={work.pendingQuestion} />
+                      <p className="status-line generation-progress">
+                        <LoaderCircle className="spinner" aria-hidden="true" />
+                        Đang tra cứu điều luật và soạn câu trả lời…
+                      </p>
+                    </div>
+                  )}
+                </div>
+              </div>
+            )}
+
+            <div className="composer-dock" ref={composer}>
+              <div className="reading-width">
+                {work.opening && (
+                  <p className="status-line composer-notice">
+                    <LoaderCircle className="spinner" aria-hidden="true" /> Đang mở cuộc trò chuyện…
+                  </p>
+                )}
+                {work.openFailure && (
+                  <div className="composer-notice notice-error">
+                    <p role="alert">Không mở được cuộc trò chuyện “{work.openFailure.title}”.</p>
+                    <button
+                      type="button"
+                      className="button button-quiet"
+                      onClick={() => work.openFailure && void openConversation(work.openFailure)}
+                    >
+                      Thử mở lại
+                    </button>
                   </div>
                 )}
+                {work.sendFailed && (
+                  <p className="composer-notice notice-error" role="alert">
+                    Chưa nhận được câu trả lời. Bản nháp vẫn còn, bạn có thể gửi lại.
+                  </p>
+                )}
+                {work.hasLocalAnswer && work.history.status === "error" && (
+                  <div className="composer-notice notice-error">
+                    <p role="alert">Câu trả lời đã có. Chưa cập nhật được danh sách lịch sử.</p>
+                    <button
+                      type="button"
+                      className="button button-quiet"
+                      onClick={() => void work.refreshHistory()}
+                    >
+                      Tải lại lịch sử
+                    </button>
+                  </div>
+                )}
+                {(work.models.status === "ready" && !work.modelReady) || work.models.status === "error" ? (
+                  <div className="composer-notice notice-error">
+                    <p role="alert">
+                      {work.models.status === "error"
+                        ? "Chưa tải được mô hình trả lời."
+                        : "Chưa có mô hình khả dụng."}
+                    </p>
+                    <button type="button" className="button button-quiet" onClick={work.retryModels}>
+                      Tải lại mô hình
+                    </button>
+                  </div>
+                ) : work.models.status === "loading" && work.draft.trim() ? (
+                  <p className="status-line composer-notice" role="status">
+                    <LoaderCircle className="spinner" aria-hidden="true" /> Đang tải mô hình…
+                  </p>
+                ) : null}
+                <ChatInput
+                  retrieval={work.retrieval}
+                  onRetrieval={work.setRetrieval}
+                  openSettings={setSettingsOpener}
+                  provider={work.models.provider}
+                  model={work.models.model}
+                  inputRef={textarea}
+                  value={work.draft}
+                  onChange={work.setDraft}
+                  onSubmit={() => {
+                    setSelection(null);
+                    void work.sendQuestion();
+                  }}
+                  sending={sending}
+                  sendDisabled={!work.modelReady || locked}
+                />
+                <p id="question-context" className="question-context">
+                  {work.models.provider === "local"
+                    ? "Tra cứu tại máy · Chỉ hiển thị trích đoạn"
+                    : "Hãy đối chiếu câu trả lời với văn bản gốc trước khi áp dụng."}
+                </p>
               </div>
             </div>
-          )}
 
-          <div className="composer-dock" ref={composer}>
-            <div className="reading-width">
-              {work.opening && (
-                <p className="status-line composer-notice">
-                  <LoaderCircle className="spinner" aria-hidden="true" /> Đang mở cuộc trò chuyện…
-                </p>
-              )}
-              {work.openFailure && (
-                <div className="composer-notice notice-error">
-                  <p role="alert">Không mở được cuộc trò chuyện “{work.openFailure.title}”.</p>
-                  <button
-                    type="button"
-                    className="button button-quiet"
-                    onClick={() => work.openFailure && void openConversation(work.openFailure)}
-                  >
-                    Thử mở lại
-                  </button>
-                </div>
-              )}
-              {work.sendFailed && (
-                <p className="composer-notice notice-error" role="alert">
-                  Chưa nhận được câu trả lời. Bản nháp vẫn còn, bạn có thể gửi lại.
-                </p>
-              )}
-              {work.hasLocalAnswer && work.history.status === "error" && (
-                <div className="composer-notice notice-error">
-                  <p role="alert">Câu trả lời đã có. Chưa cập nhật được danh sách lịch sử.</p>
-                  <button type="button" className="button button-quiet" onClick={() => void work.refreshHistory()}>
-                    Tải lại lịch sử
-                  </button>
-                </div>
-              )}
-              {(work.models.status === "ready" && !work.modelReady) || work.models.status === "error" ? (
-                <div className="composer-notice notice-error">
-                  <p role="alert">
-                    {work.models.status === "error"
-                      ? "Chưa tải được mô hình trả lời."
-                      : "Chưa có mô hình khả dụng."}
-                  </p>
-                  <button type="button" className="button button-quiet" onClick={work.retryModels}>
-                    Tải lại mô hình
-                  </button>
-                </div>
-              ) : work.models.status === "loading" && work.draft.trim() ? (
-                <p className="status-line composer-notice" role="status">
-                  <LoaderCircle className="spinner" aria-hidden="true" /> Đang tải mô hình…
-                </p>
-              ) : null}
-              <ChatInput
-                retrieval={work.retrieval}
-                onRetrieval={work.setRetrieval}
-                openSettings={setSettingsOpener}
-                provider={work.models.provider}
-                model={work.models.model}
-                inputRef={textarea}
-                value={work.draft}
-                onChange={work.setDraft}
-                onSubmit={() => {
-                  setSelection(null);
-                  void work.sendQuestion();
-                }}
-                sending={sending}
-                sendDisabled={!work.modelReady || locked}
-              />
-              <p id="question-context" className="question-context">
-                {work.models.provider === "local"
-                  ? "Tra cứu tại máy · Chỉ hiển thị trích đoạn"
-                  : "BLHS · Bản hợp nhất 2025 · Hãy kiểm tra căn cứ trước khi áp dụng."}
-              </p>
-            </div>
-          </div>
-
-          {welcome && (
-            <div className="reading-width discovery">
-              <section className="suggestions" aria-labelledby="suggestions-title">
-                <h2 id="suggestions-title">
-                  <BookMarked />
-                  Câu hỏi gợi ý
-                </h2>
-                <ul>
-                  {suggestions.map((question, index) => {
-                    const SymbolIcon = symbols[index];
-                    return (
+            {welcome && (
+              <>
+                <section className="suggestions" aria-labelledby="suggestions-title">
+                  <div className="sample-head">
+                    <h2 id="suggestions-title">Câu hỏi gợi ý</h2>
+                    <button
+                      type="button"
+                      aria-label="Đổi câu hỏi gợi ý"
+                      title="Đổi câu hỏi gợi ý"
+                      onClick={() => setGroup(1 - group)}
+                    >
+                      <Shuffle />
+                    </button>
+                  </div>
+                  <ul key={group}>
+                    {suggestions.slice(group * 3, group * 3 + 3).map((question) => (
                       <li key={question}>
                         <button type="button" onClick={() => fillDraft(question)}>
-                          <SymbolIcon className="suggestion-icon" />
-                          <span>{question}</span>
                           <ArrowUpRight aria-hidden="true" />
+                          <span>{question}</span>
+                          <CornerDownLeft aria-hidden="true" />
                         </button>
                       </li>
-                    );
-                  })}
-                </ul>
-              </section>
-              <AtlasPreview open={setAtlas} />
-            </div>
-          )}
+                    ))}
+                  </ul>
+                </section>
+                <CorpusSphere open={setAtlas} draft={work.draft} compose={fillDraft} disabled={locked} />
+                <footer className="data-line">
+                  <span>
+                    <i />
+                    {data.articles.length} điều luật
+                  </span>
+                  <button
+                    type="button"
+                    onClick={(e) => setAtlas({ origin: "59", selected: "59", opener: e.currentTarget })}
+                  >
+                    <i />
+                    {linkCount} dẫn chiếu
+                  </button>
+                  <span>Kéo để xoay · Chọn nút để xem điều luật</span>
+                </footer>
+              </>
+            )}
+          </div>
         </main>
 
         <aside

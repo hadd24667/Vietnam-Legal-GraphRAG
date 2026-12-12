@@ -1,4 +1,2876 @@
 {
+  "articles": [
+    {
+      "number": "1",
+      "title": "Nhiệm vụ của Bộ luật Hình sự",
+      "chapter": "I",
+      "page": 2,
+      "count": 1
+    },
+    {
+      "number": "2",
+      "title": "Cơ sở của trách nhiệm hình sự",
+      "chapter": "I",
+      "page": 2,
+      "count": 2
+    },
+    {
+      "number": "3",
+      "title": "Nguyên tắc xử lý",
+      "chapter": "I",
+      "page": 2,
+      "count": 13
+    },
+    {
+      "number": "4",
+      "title": "Trách nhiệm phòng ngừa và đấu tranh chống tội phạm",
+      "chapter": "I",
+      "page": 3,
+      "count": 3
+    },
+    {
+      "number": "5",
+      "title": "Hiệu lực của Bộ luật Hình sự đối với những hành vi phạm tội trên lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam",
+      "chapter": "II",
+      "page": 3,
+      "count": 2
+    },
+    {
+      "number": "6",
+      "title": "Hiệu lực của Bộ luật Hình sự đối với những hành vi phạm tội ở ngoài lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam",
+      "chapter": "II",
+      "page": 4,
+      "count": 3
+    },
+    {
+      "number": "7",
+      "title": "Hiệu lực của Bộ luật Hình sự về thời gian",
+      "chapter": "II",
+      "page": 4,
+      "count": 3
+    },
+    {
+      "number": "8",
+      "title": "Khái niệm tội phạm",
+      "chapter": "III",
+      "page": 5,
+      "count": 2
+    },
+    {
+      "number": "9",
+      "title": "Phân loại tội phạm",
+      "chapter": "III",
+      "page": 5,
+      "count": 6
+    },
+    {
+      "number": "10",
+      "title": "Cố ý phạm tội",
+      "chapter": "III",
+      "page": 5,
+      "count": 3
+    },
+    {
+      "number": "11",
+      "title": "Vô ý phạm tội",
+      "chapter": "III",
+      "page": 6,
+      "count": 3
+    },
+    {
+      "number": "12",
+      "title": "Tuổi chịu trách nhiệm hình sự",
+      "chapter": "III",
+      "page": 6,
+      "count": 2
+    },
+    {
+      "number": "13",
+      "title": "Phạm tội do dùng rượu, bia hoặc chất kích thích mạnh khác",
+      "chapter": "III",
+      "page": 6,
+      "count": 1
+    },
+    {
+      "number": "14",
+      "title": "Chuẩn bị phạm tội",
+      "chapter": "III",
+      "page": 6,
+      "count": 3
+    },
+    {
+      "number": "15",
+      "title": "Phạm tội chưa đạt",
+      "chapter": "III",
+      "page": 7,
+      "count": 1
+    },
+    {
+      "number": "16",
+      "title": "Tự ý nửa chừng chấm dứt việc phạm tội",
+      "chapter": "III",
+      "page": 7,
+      "count": 1
+    },
+    {
+      "number": "17",
+      "title": "Đồng phạm",
+      "chapter": "III",
+      "page": 7,
+      "count": 4
+    },
+    {
+      "number": "18",
+      "title": "Che giấu tội phạm",
+      "chapter": "III",
+      "page": 7,
+      "count": 2
+    },
+    {
+      "number": "19",
+      "title": "Không tố giác tội phạm",
+      "chapter": "III",
+      "page": 8,
+      "count": 3
+    },
+    {
+      "number": "20",
+      "title": "Sự kiện bất ngờ",
+      "chapter": "IV",
+      "page": 8,
+      "count": 1
+    },
+    {
+      "number": "21",
+      "title": "Tình trạng không có năng lực trách nhiệm hình sự",
+      "chapter": "IV",
+      "page": 8,
+      "count": 1
+    },
+    {
+      "number": "22",
+      "title": "Phòng vệ chính đáng",
+      "chapter": "IV",
+      "page": 8,
+      "count": 2
+    },
+    {
+      "number": "23",
+      "title": "Tình thế cấp thiết",
+      "chapter": "IV",
+      "page": 9,
+      "count": 2
+    },
+    {
+      "number": "24",
+      "title": "Gây thiệt hại trong khi bắt giữ người phạm tội",
+      "chapter": "IV",
+      "page": 9,
+      "count": 2
+    },
+    {
+      "number": "25",
+      "title": "Rủi ro trong nghiên cứu, thử nghiệm, áp dụng tiến bộ khoa học, kỹ thuật và công nghệ",
+      "chapter": "IV",
+      "page": 9,
+      "count": 1
+    },
+    {
+      "number": "26",
+      "title": "Thi hành mệnh lệnh của người chỉ huy hoặc của cấp trên",
+      "chapter": "IV",
+      "page": 9,
+      "count": 1
+    },
+    {
+      "number": "27",
+      "title": "Thời hiệu truy cứu trách nhiệm hình sự",
+      "chapter": "V",
+      "page": 9,
+      "count": 7
+    },
+    {
+      "number": "28",
+      "title": "Không áp dụng thời hiệu truy cứu trách nhiệm hình sự",
+      "chapter": "V",
+      "page": 10,
+      "count": 4
+    },
+    {
+      "number": "29",
+      "title": "Căn cứ miễn trách nhiệm hình sự",
+      "chapter": "V",
+      "page": 10,
+      "count": 8
+    },
+    {
+      "number": "30",
+      "title": "Khái niệm hình phạt",
+      "chapter": "VI",
+      "page": 11,
+      "count": 1
+    },
+    {
+      "number": "31",
+      "title": "Mục đích của hình phạt",
+      "chapter": "VI",
+      "page": 11,
+      "count": 1
+    },
+    {
+      "number": "32",
+      "title": "Các hình phạt đối với người phạm tội",
+      "chapter": "VI",
+      "page": 11,
+      "count": 17
+    },
+    {
+      "number": "33",
+      "title": "Các hình phạt đối với pháp nhân thương mại phạm tội",
+      "chapter": "VI",
+      "page": 12,
+      "count": 9
+    },
+    {
+      "number": "34",
+      "title": "Cảnh cáo",
+      "chapter": "VI",
+      "page": 12,
+      "count": 1
+    },
+    {
+      "number": "35",
+      "title": "Phạt tiền",
+      "chapter": "VI",
+      "page": 12,
+      "count": 6
+    },
+    {
+      "number": "36",
+      "title": "Cải tạo không giam giữ",
+      "chapter": "VI",
+      "page": 13,
+      "count": 4
+    },
+    {
+      "number": "37",
+      "title": "Trục xuất",
+      "chapter": "VI",
+      "page": 14,
+      "count": 1
+    },
+    {
+      "number": "38",
+      "title": "Tù có thời hạn",
+      "chapter": "VI",
+      "page": 14,
+      "count": 2
+    },
+    {
+      "number": "39",
+      "title": "Tù chung thân",
+      "chapter": "VI",
+      "page": 14,
+      "count": 1
+    },
+    {
+      "number": "40",
+      "title": "Tử hình",
+      "chapter": "VI",
+      "page": 14,
+      "count": 7
+    },
+    {
+      "number": "41",
+      "title": "Cấm đảm nhiệm chức vụ, cấm hành nghề hoặc làm công việc nhất định",
+      "chapter": "VI",
+      "page": 15,
+      "count": 1
+    },
+    {
+      "number": "42",
+      "title": "Cấm cư trú",
+      "chapter": "VI",
+      "page": 15,
+      "count": 1
+    },
+    {
+      "number": "43",
+      "title": "Quản chế",
+      "chapter": "VI",
+      "page": 15,
+      "count": 1
+    },
+    {
+      "number": "44",
+      "title": "Tước một số quyền công dân",
+      "chapter": "VI",
+      "page": 15,
+      "count": 4
+    },
+    {
+      "number": "45",
+      "title": "Tịch thu tài sản",
+      "chapter": "VI",
+      "page": 15,
+      "count": 1
+    },
+    {
+      "number": "46",
+      "title": "Các biện pháp tư pháp",
+      "chapter": "VII",
+      "page": 16,
+      "count": 9
+    },
+    {
+      "number": "47",
+      "title": "Tịch thu vật, tiền trực tiếp liên quan đến tội phạm",
+      "chapter": "VII",
+      "page": 16,
+      "count": 6
+    },
+    {
+      "number": "48",
+      "title": "Trả lại tài sản, sửa chữa hoặc bồi thường thiệt hại; buộc công khai xin lỗi",
+      "chapter": "VII",
+      "page": 17,
+      "count": 2
+    },
+    {
+      "number": "49",
+      "title": "Bắt buộc chữa bệnh",
+      "chapter": "VII",
+      "page": 17,
+      "count": 3
+    },
+    {
+      "number": "50",
+      "title": "Căn cứ quyết định hình phạt",
+      "chapter": "VIII",
+      "page": 17,
+      "count": 2
+    },
+    {
+      "number": "51",
+      "title": "Các tình tiết giảm nhẹ trách nhiệm hình sự",
+      "chapter": "VIII",
+      "page": 18,
+      "count": 25
+    },
+    {
+      "number": "52",
+      "title": "Các tình tiết tăng nặng trách nhiệm hình sự",
+      "chapter": "VIII",
+      "page": 19,
+      "count": 17
+    },
+    {
+      "number": "53",
+      "title": "Tái phạm, tái phạm nguy hiểm",
+      "chapter": "VIII",
+      "page": 20,
+      "count": 4
+    },
+    {
+      "number": "54",
+      "title": "Quyết định hình phạt dưới mức thấp nhất của khung hình phạt được áp dụng",
+      "chapter": "VIII",
+      "page": 20,
+      "count": 3
+    },
+    {
+      "number": "55",
+      "title": "Quyết định hình phạt trong trường hợp phạm nhiều tội",
+      "chapter": "VIII",
+      "page": 21,
+      "count": 11
+    },
+    {
+      "number": "56",
+      "title": "Tổng hợp hình phạt của nhiều bản án",
+      "chapter": "VIII",
+      "page": 21,
+      "count": 3
+    },
+    {
+      "number": "57",
+      "title": "Quyết định hình phạt trong trường hợp chuẩn bị phạm tội, phạm tội chưa đạt",
+      "chapter": "VIII",
+      "page": 22,
+      "count": 3
+    },
+    {
+      "number": "58",
+      "title": "Quyết định hình phạt trong trường hợp đồng phạm",
+      "chapter": "VIII",
+      "page": 22,
+      "count": 1
+    },
+    {
+      "number": "59",
+      "title": "Miễn hình phạt",
+      "chapter": "VIII",
+      "page": 22,
+      "count": 1
+    },
+    {
+      "number": "60",
+      "title": "Thời hiệu thi hành bản án",
+      "chapter": "IX",
+      "page": 22,
+      "count": 9
+    },
+    {
+      "number": "61",
+      "title": "Không áp dụng thời hiệu thi hành bản án",
+      "chapter": "IX",
+      "page": 23,
+      "count": 1
+    },
+    {
+      "number": "62",
+      "title": "Miễn chấp hành hình phạt",
+      "chapter": "IX",
+      "page": 23,
+      "count": 10
+    },
+    {
+      "number": "63",
+      "title": "Giảm mức hình phạt đã tuyên",
+      "chapter": "IX",
+      "page": 24,
+      "count": 6
+    },
+    {
+      "number": "64",
+      "title": "Giảm thời hạn chấp hành hình phạt trong trường hợp đặc biệt",
+      "chapter": "IX",
+      "page": 25,
+      "count": 1
+    },
+    {
+      "number": "65",
+      "title": "Án treo",
+      "chapter": "IX",
+      "page": 25,
+      "count": 5
+    },
+    {
+      "number": "66",
+      "title": "Tha tù trước thời hạn có điều kiện",
+      "chapter": "IX",
+      "page": 26,
+      "count": 14
+    },
+    {
+      "number": "67",
+      "title": "Hoãn chấp hành hình phạt tù",
+      "chapter": "IX",
+      "page": 27,
+      "count": 6
+    },
+    {
+      "number": "68",
+      "title": "Tạm đình chỉ chấp hành hình phạt tù",
+      "chapter": "IX",
+      "page": 27,
+      "count": 2
+    },
+    {
+      "number": "69",
+      "title": "Xóa án tích",
+      "chapter": "X",
+      "page": 28,
+      "count": 2
+    },
+    {
+      "number": "70",
+      "title": "Đương nhiên được xóa án tích",
+      "chapter": "X",
+      "page": 28,
+      "count": 9
+    },
+    {
+      "number": "71",
+      "title": "Xóa án tích theo quyết định của Tòa án",
+      "chapter": "X",
+      "page": 29,
+      "count": 8
+    },
+    {
+      "number": "72",
+      "title": "Xóa án tích trong trường hợp đặc biệt",
+      "chapter": "X",
+      "page": 29,
+      "count": 1
+    },
+    {
+      "number": "73",
+      "title": "Cách tính thời hạn để xóa án tích",
+      "chapter": "X",
+      "page": 29,
+      "count": 4
+    },
+    {
+      "number": "74",
+      "title": "Áp dụng quy định của Bộ luật Hình sự đối với pháp nhân thương mại phạm tội",
+      "chapter": "XI",
+      "page": 30,
+      "count": 1
+    },
+    {
+      "number": "75",
+      "title": "Điều kiện chịu trách nhiệm hình sự của pháp nhân thương mại",
+      "chapter": "XI",
+      "page": 30,
+      "count": 6
+    },
+    {
+      "number": "76",
+      "title": "Phạm vi chịu trách nhiệm hình sự của pháp nhân thương mại",
+      "chapter": "XI",
+      "page": 30,
+      "count": 1
+    },
+    {
+      "number": "77",
+      "title": "Phạt tiền",
+      "chapter": "XI",
+      "page": 30,
+      "count": 2
+    },
+    {
+      "number": "78",
+      "title": "Đình chỉ hoạt động có thời hạn",
+      "chapter": "XI",
+      "page": 31,
+      "count": 2
+    },
+    {
+      "number": "79",
+      "title": "Đình chỉ hoạt động vĩnh viễn",
+      "chapter": "XI",
+      "page": 31,
+      "count": 2
+    },
+    {
+      "number": "80",
+      "title": "Cấm kinh doanh, cấm hoạt động trong một số lĩnh vực nhất định",
+      "chapter": "XI",
+      "page": 31,
+      "count": 3
+    },
+    {
+      "number": "81",
+      "title": "Cấm huy động vốn",
+      "chapter": "XI",
+      "page": 31,
+      "count": 9
+    },
+    {
+      "number": "82",
+      "title": "Các biện pháp tư pháp áp dụng đối với pháp nhân thương mại phạm tội",
+      "chapter": "XI",
+      "page": 32,
+      "count": 12
+    },
+    {
+      "number": "83",
+      "title": "Căn cứ quyết định hình phạt đối với pháp nhân thương mại phạm tội",
+      "chapter": "XI",
+      "page": 33,
+      "count": 1
+    },
+    {
+      "number": "84",
+      "title": "Các tình tiết giảm nhẹ trách nhiệm hình sự áp dụng đối với pháp nhân thương mại",
+      "chapter": "XI",
+      "page": 33,
+      "count": 8
+    },
+    {
+      "number": "85",
+      "title": "Các tình tiết tăng nặng trách nhiệm hình sự áp dụng đối với pháp nhân thương mại",
+      "chapter": "XI",
+      "page": 33,
+      "count": 8
+    },
+    {
+      "number": "86",
+      "title": "Quyết định hình phạt trong trường hợp pháp nhân thương mại phạm nhiều tội",
+      "chapter": "XI",
+      "page": 34,
+      "count": 10
+    },
+    {
+      "number": "87",
+      "title": "Tổng hợp hình phạt của nhiều bản án",
+      "chapter": "XI",
+      "page": 34,
+      "count": 3
+    },
+    {
+      "number": "88",
+      "title": "Miễn hình phạt",
+      "chapter": "XI",
+      "page": 35,
+      "count": 1
+    },
+    {
+      "number": "89",
+      "title": "Xóa án tích",
+      "chapter": "XI",
+      "page": 35,
+      "count": 1
+    },
+    {
+      "number": "108",
+      "title": "Tội phản bội Tổ quốc",
+      "chapter": "XIII",
+      "page": 35,
+      "count": 3
+    },
+    {
+      "number": "109",
+      "title": "Tội hoạt động nhằm lật đổ chính quyền nhân dân",
+      "chapter": "XIII",
+      "page": 35,
+      "count": 4
+    },
+    {
+      "number": "110",
+      "title": "Tội gián điệp",
+      "chapter": "XIII",
+      "page": 36,
+      "count": 7
+    },
+    {
+      "number": "111",
+      "title": "Tội xâm phạm an ninh lãnh thổ",
+      "chapter": "XIII",
+      "page": 36,
+      "count": 4
+    },
+    {
+      "number": "112",
+      "title": "Tội bạo loạn",
+      "chapter": "XIII",
+      "page": 36,
+      "count": 4
+    },
+    {
+      "number": "113",
+      "title": "Tội khủng bố nhằm chống chính quyền nhân dân",
+      "chapter": "XIII",
+      "page": 37,
+      "count": 9
+    },
+    {
+      "number": "114",
+      "title": "Tội phá hoại cơ sở vật chất - kỹ thuật của nước Cộng hòa xã hội chủ nghĩa Việt Nam",
+      "chapter": "XIII",
+      "page": 38,
+      "count": 3
+    },
+    {
+      "number": "115",
+      "title": "Tội phá hoại việc thực hiện các chính sách kinh tế - xã hội",
+      "chapter": "XIII",
+      "page": 38,
+      "count": 3
+    },
+    {
+      "number": "116",
+      "title": "Tội phá hoại chính sách đoàn kết",
+      "chapter": "XIII",
+      "page": 38,
+      "count": 7
+    },
+    {
+      "number": "117",
+      "title": "Tội làm, tàng trữ, phát tán hoặc tuyên truyền thông tin, tài liệu, vật phẩm nhằm chống Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam",
+      "chapter": "XIII",
+      "page": 38,
+      "count": 6
+    },
+    {
+      "number": "118",
+      "title": "Tội phá rối an ninh",
+      "chapter": "XIII",
+      "page": 39,
+      "count": 3
+    },
+    {
+      "number": "119",
+      "title": "Tội chống phá cơ sở giam giữ",
+      "chapter": "XIII",
+      "page": 39,
+      "count": 3
+    },
+    {
+      "number": "120",
+      "title": "Tội tổ chức, cưỡng ép, xúi giục người khác trốn đi nước ngoài hoặc trốn ở lại nước ngoài nhằm chống chính quyền nhân dân",
+      "chapter": "XIII",
+      "page": 39,
+      "count": 3
+    },
+    {
+      "number": "121",
+      "title": "Tội trốn đi nước ngoài hoặc trốn ở lại nước ngoài nhằm chống chính quyền nhân dân",
+      "chapter": "XIII",
+      "page": 39,
+      "count": 3
+    },
+    {
+      "number": "122",
+      "title": "Hình phạt bổ sung",
+      "chapter": "XIII",
+      "page": 40,
+      "count": 1
+    },
+    {
+      "number": "123",
+      "title": "Tội giết người",
+      "chapter": "XIV",
+      "page": 40,
+      "count": 20
+    },
+    {
+      "number": "124",
+      "title": "Tội giết hoặc vứt bỏ con mới đẻ",
+      "chapter": "XIV",
+      "page": 41,
+      "count": 2
+    },
+    {
+      "number": "125",
+      "title": "Tội giết người trong trạng thái tinh thần bị kích động mạnh",
+      "chapter": "XIV",
+      "page": 41,
+      "count": 2
+    },
+    {
+      "number": "126",
+      "title": "Tội giết người do vượt quá giới hạn phòng vệ chính đáng hoặc do vượt quá mức cần thiết khi bắt giữ người phạm tội",
+      "chapter": "XIV",
+      "page": 41,
+      "count": 2
+    },
+    {
+      "number": "127",
+      "title": "Tội làm chết người trong khi thi hành công vụ",
+      "chapter": "XIV",
+      "page": 41,
+      "count": 5
+    },
+    {
+      "number": "128",
+      "title": "Tội vô ý làm chết người",
+      "chapter": "XIV",
+      "page": 41,
+      "count": 2
+    },
+    {
+      "number": "129",
+      "title": "Tội vô ý làm chết người do vi phạm quy tắc nghề nghiệp hoặc quy tắc hành chính",
+      "chapter": "XIV",
+      "page": 42,
+      "count": 3
+    },
+    {
+      "number": "130",
+      "title": "Tội bức tử",
+      "chapter": "XIV",
+      "page": 42,
+      "count": 4
+    },
+    {
+      "number": "131",
+      "title": "Tội xúi giục hoặc giúp người khác tự sát",
+      "chapter": "XIV",
+      "page": 42,
+      "count": 4
+    },
+    {
+      "number": "132",
+      "title": "Tội không cứu giúp người đang ở trong tình trạng nguy hiểm đến tính mạng",
+      "chapter": "XIV",
+      "page": 42,
+      "count": 6
+    },
+    {
+      "number": "133",
+      "title": "Tội đe dọa giết người",
+      "chapter": "XIV",
+      "page": 43,
+      "count": 7
+    },
+    {
+      "number": "134",
+      "title": "Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác",
+      "chapter": "XIV",
+      "page": 43,
+      "count": 32
+    },
+    {
+      "number": "135",
+      "title": "Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác trong trạng thái tinh thần bị kích động mạnh",
+      "chapter": "XIV",
+      "page": 45,
+      "count": 4
+    },
+    {
+      "number": "136",
+      "title": "Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác do vượt quá giới hạn phòng vệ chính đáng hoặc do vượt quá mức cần thiết khi bắt giữ người phạm tội",
+      "chapter": "XIV",
+      "page": 45,
+      "count": 5
+    },
+    {
+      "number": "137",
+      "title": "Tội gây thương tích hoặc gây tổn hại cho sức khỏe của người khác trong khi thi hành công vụ",
+      "chapter": "XIV",
+      "page": 46,
+      "count": 6
+    },
+    {
+      "number": "138",
+      "title": "Tội vô ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác",
+      "chapter": "XIV",
+      "page": 46,
+      "count": 5
+    },
+    {
+      "number": "139",
+      "title": "Tội vô ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác do vi phạm quy tắc nghề nghiệp hoặc quy tắc hành chính",
+      "chapter": "XIV",
+      "page": 47,
+      "count": 6
+    },
+    {
+      "number": "140",
+      "title": "Tội hành hạ người khác",
+      "chapter": "XIV",
+      "page": 47,
+      "count": 5
+    },
+    {
+      "number": "141",
+      "title": "Tội hiếp dâm",
+      "chapter": "XIV",
+      "page": 48,
+      "count": 17
+    },
+    {
+      "number": "142",
+      "title": "Tội hiếp dâm người dưới 16 tuổi",
+      "chapter": "XIV",
+      "page": 49,
+      "count": 19
+    },
+    {
+      "number": "143",
+      "title": "Tội cưỡng dâm",
+      "chapter": "XIV",
+      "page": 50,
+      "count": 15
+    },
+    {
+      "number": "144",
+      "title": "Tội cưỡng dâm người từ đủ 13 tuổi đến dưới 16 tuổi",
+      "chapter": "XIV",
+      "page": 51,
+      "count": 14
+    },
+    {
+      "number": "145",
+      "title": "Tội giao cấu hoặc thực hiện hành vi quan hệ tình dục khác với người từ đủ 13 tuổi đến dưới 16 tuổi",
+      "chapter": "XIV",
+      "page": 52,
+      "count": 12
+    },
+    {
+      "number": "146",
+      "title": "Tội dâm ô đối với người dưới 16 tuổi",
+      "chapter": "XIV",
+      "page": 52,
+      "count": 12
+    },
+    {
+      "number": "147",
+      "title": "Tội sử dụng người dưới 16 tuổi vào mục đích khiêu dâm",
+      "chapter": "XIV",
+      "page": 53,
+      "count": 13
+    },
+    {
+      "number": "148",
+      "title": "Tội lây truyền HIV cho người khác",
+      "chapter": "XIV",
+      "page": 54,
+      "count": 7
+    },
+    {
+      "number": "149",
+      "title": "Tội cố ý truyền HIV cho người khác",
+      "chapter": "XIV",
+      "page": 54,
+      "count": 14
+    },
+    {
+      "number": "150",
+      "title": "Tội mua bán người",
+      "chapter": "XIV",
+      "page": 55,
+      "count": 19
+    },
+    {
+      "number": "151",
+      "title": "Tội mua bán người dưới 16 tuổi",
+      "chapter": "XIV",
+      "page": 56,
+      "count": 22
+    },
+    {
+      "number": "152",
+      "title": "Tội đánh tráo người dưới 01 tuổi",
+      "chapter": "XIV",
+      "page": 57,
+      "count": 10
+    },
+    {
+      "number": "153",
+      "title": "Tội chiếm đoạt người dưới 16 tuổi",
+      "chapter": "XIV",
+      "page": 58,
+      "count": 15
+    },
+    {
+      "number": "154",
+      "title": "Tội mua bán, chiếm đoạt mô hoặc bộ phận cơ thể người",
+      "chapter": "XIV",
+      "page": 59,
+      "count": 15
+    },
+    {
+      "number": "155",
+      "title": "Tội làm nhục người khác",
+      "chapter": "XIV",
+      "page": 59,
+      "count": 13
+    },
+    {
+      "number": "156",
+      "title": "Tội vu khống",
+      "chapter": "XIV",
+      "page": 60,
+      "count": 17
+    },
+    {
+      "number": "157",
+      "title": "Tội bắt, giữ hoặc giam người trái pháp luật",
+      "chapter": "XV",
+      "page": 61,
+      "count": 15
+    },
+    {
+      "number": "158",
+      "title": "Tội xâm phạm chỗ ở của người khác",
+      "chapter": "XV",
+      "page": 62,
+      "count": 12
+    },
+    {
+      "number": "159",
+      "title": "Tội xâm phạm bí mật hoặc an toàn thư tín, điện thoại, điện tín hoặc hình thức trao đổi thông tin riêng tư khác của người khác",
+      "chapter": "XV",
+      "page": 63,
+      "count": 13
+    },
+    {
+      "number": "160",
+      "title": "Tội xâm phạm quyền của công dân về bầu cử, ứng cử hoặc biểu quyết khi Nhà nước trưng cầu ý dân",
+      "chapter": "XV",
+      "page": 63,
+      "count": 6
+    },
+    {
+      "number": "161",
+      "title": "Tội làm sai lệch kết quả bầu cử, kết quả trưng cầu ý dân",
+      "chapter": "XV",
+      "page": 64,
+      "count": 5
+    },
+    {
+      "number": "162",
+      "title": "Tội buộc công chức, viên chức thôi việc hoặc sa thải người lao động trái pháp luật",
+      "chapter": "XV",
+      "page": 64,
+      "count": 11
+    },
+    {
+      "number": "163",
+      "title": "Tội xâm phạm quyền hội họp, lập hội của công dân",
+      "chapter": "XV",
+      "page": 65,
+      "count": 8
+    },
+    {
+      "number": "164",
+      "title": "Tội xâm phạm quyền tự do tín ngưỡng, tôn giáo của người khác",
+      "chapter": "XV",
+      "page": 65,
+      "count": 8
+    },
+    {
+      "number": "165",
+      "title": "Tội xâm phạm quyền bình đẳng giới",
+      "chapter": "XV",
+      "page": 65,
+      "count": 6
+    },
+    {
+      "number": "166",
+      "title": "Tội xâm phạm quyền khiếu nại, tố cáo",
+      "chapter": "XV",
+      "page": 66,
+      "count": 10
+    },
+    {
+      "number": "167",
+      "title": "Tội xâm phạm quyền tự do ngôn luận, tự do báo chí, tiếp cận thông tin, quyền biểu tình của công dân",
+      "chapter": "XV",
+      "page": 66,
+      "count": 6
+    },
+    {
+      "number": "168",
+      "title": "Tội cướp tài sản",
+      "chapter": "XVI",
+      "page": 67,
+      "count": 21
+    },
+    {
+      "number": "169",
+      "title": "Tội bắt cóc nhằm chiếm đoạt tài sản",
+      "chapter": "XVI",
+      "page": 68,
+      "count": 20
+    },
+    {
+      "number": "170",
+      "title": "Tội cưỡng đoạt tài sản",
+      "chapter": "XVI",
+      "page": 69,
+      "count": 15
+    },
+    {
+      "number": "171",
+      "title": "Tội cướp giật tài sản",
+      "chapter": "XVI",
+      "page": 70,
+      "count": 21
+    },
+    {
+      "number": "172",
+      "title": "Tội công nhiên chiếm đoạt tài sản",
+      "chapter": "XVI",
+      "page": 70,
+      "count": 20
+    },
+    {
+      "number": "173",
+      "title": "Tội trộm cắp tài sản",
+      "chapter": "XVI",
+      "page": 72,
+      "count": 21
+    },
+    {
+      "number": "174",
+      "title": "Tội lừa đảo chiếm đoạt tài sản",
+      "chapter": "XVI",
+      "page": 73,
+      "count": 22
+    },
+    {
+      "number": "175",
+      "title": "Tội lạm dụng tín nhiệm chiếm đoạt tài sản",
+      "chapter": "XVI",
+      "page": 74,
+      "count": 14
+    },
+    {
+      "number": "176",
+      "title": "Tội chiếm giữ trái phép tài sản",
+      "chapter": "XVI",
+      "page": 75,
+      "count": 2
+    },
+    {
+      "number": "177",
+      "title": "Tội sử dụng trái phép tài sản",
+      "chapter": "XVI",
+      "page": 75,
+      "count": 9
+    },
+    {
+      "number": "178",
+      "title": "Tội hủy hoại hoặc cố ý làm hư hỏng tài sản",
+      "chapter": "XVI",
+      "page": 76,
+      "count": 17
+    },
+    {
+      "number": "179",
+      "title": "Tội thiếu trách nhiệm gây thiệt hại đến tài sản của Nhà nước, cơ quan, tổ chức, doanh nghiệp",
+      "chapter": "XVI",
+      "page": 77,
+      "count": 4
+    },
+    {
+      "number": "180",
+      "title": "Tội vô ý gây thiệt hại nghiêm trọng đến tài sản",
+      "chapter": "XVI",
+      "page": 78,
+      "count": 2
+    },
+    {
+      "number": "181",
+      "title": "Tội cưỡng ép kết hôn, ly hôn hoặc cản trở hôn nhân tự nguyện, tiến bộ, cản trở ly hôn tự nguyện",
+      "chapter": "XVII",
+      "page": 78,
+      "count": 1
+    },
+    {
+      "number": "182",
+      "title": "Tội vi phạm chế độ một vợ, một chồng",
+      "chapter": "XVII",
+      "page": 78,
+      "count": 6
+    },
+    {
+      "number": "183",
+      "title": "Tội tổ chức tảo hôn",
+      "chapter": "XVII",
+      "page": 79,
+      "count": 1
+    },
+    {
+      "number": "184",
+      "title": "Tội loạn luân",
+      "chapter": "XVII",
+      "page": 79,
+      "count": 1
+    },
+    {
+      "number": "185",
+      "title": "Tội ngược đãi hoặc hành hạ ông bà, cha mẹ, vợ chồng, con, cháu hoặc người có công nuôi dưỡng mình",
+      "chapter": "XVII",
+      "page": 79,
+      "count": 6
+    },
+    {
+      "number": "186",
+      "title": "Tội từ chối hoặc trốn tránh nghĩa vụ cấp dưỡng",
+      "chapter": "XVII",
+      "page": 79,
+      "count": 1
+    },
+    {
+      "number": "187",
+      "title": "Tội tổ chức mang thai hộ vì mục đích thương mại",
+      "chapter": "XVII",
+      "page": 79,
+      "count": 7
+    },
+    {
+      "number": "188",
+      "title": "Tội buôn lậu",
+      "chapter": "XVIII",
+      "page": 80,
+      "count": 28
+    },
+    {
+      "number": "189",
+      "title": "Tội vận chuyển trái phép hàng hóa, tiền tệ qua biên giới",
+      "chapter": "XVIII",
+      "page": 82,
+      "count": 19
+    },
+    {
+      "number": "190",
+      "title": "Tội sản xuất, buôn bán hàng cấm",
+      "chapter": "XVIII",
+      "page": 83,
+      "count": 32
+    },
+    {
+      "number": "191",
+      "title": "Tội tàng trữ, vận chuyển hàng cấm",
+      "chapter": "XVIII",
+      "page": 85,
+      "count": 32
+    },
+    {
+      "number": "192",
+      "title": "Tội sản xuất, buôn bán hàng giả",
+      "chapter": "XVIII",
+      "page": 88,
+      "count": 31
+    },
+    {
+      "number": "193",
+      "title": "Tội sản xuất, buôn bán hàng giả là lương thực, thực phẩm, phụ gia thực phẩm",
+      "chapter": "XVIII",
+      "page": 90,
+      "count": 32
+    },
+    {
+      "number": "194",
+      "title": "Tội sản xuất, buôn bán hàng giả là thuốc chữa bệnh, thuốc phòng bệnh",
+      "chapter": "XVIII",
+      "page": 92,
+      "count": 32
+    },
+    {
+      "number": "195",
+      "title": "Tội sản xuất, buôn bán hàng giả là thức ăn dùng để chăn nuôi, phân bón, thuốc thú y, thuốc bảo vệ thực vật, giống cây trồng, giống vật nuôi",
+      "chapter": "XVIII",
+      "page": 94,
+      "count": 29
+    },
+    {
+      "number": "196",
+      "title": "Tội đầu cơ",
+      "chapter": "XVIII",
+      "page": 96,
+      "count": 20
+    },
+    {
+      "number": "197",
+      "title": "Tội quảng cáo gian dối",
+      "chapter": "XVIII",
+      "page": 97,
+      "count": 2
+    },
+    {
+      "number": "198",
+      "title": "Tội lừa dối khách hàng",
+      "chapter": "XVIII",
+      "page": 97,
+      "count": 9
+    },
+    {
+      "number": "199",
+      "title": "Tội vi phạm quy định về cung ứng điện",
+      "chapter": "XVIII",
+      "page": 97,
+      "count": 14
+    },
+    {
+      "number": "200",
+      "title": "Tội trốn thuế",
+      "chapter": "XVIII",
+      "page": 98,
+      "count": 24
+    },
+    {
+      "number": "201",
+      "title": "Tội cho vay lãi nặng trong giao dịch dân sự",
+      "chapter": "XVIII",
+      "page": 100,
+      "count": 3
+    },
+    {
+      "number": "202",
+      "title": "Tội làm, buôn bán tem giả, vé giả",
+      "chapter": "XVIII",
+      "page": 101,
+      "count": 13
+    },
+    {
+      "number": "203",
+      "title": "Tội in, phát hành, mua bán trái phép hóa đơn, chứng từ thu nộp ngân sách nhà nước",
+      "chapter": "XVIII",
+      "page": 101,
+      "count": 15
+    },
+    {
+      "number": "204",
+      "title": "Tội vi phạm quy định về bảo quản, quản lý hóa đơn, chứng từ thu nộp ngân sách nhà nước",
+      "chapter": "XVIII",
+      "page": 102,
+      "count": 5
+    },
+    {
+      "number": "205",
+      "title": "Tội lập quỹ trái phép",
+      "chapter": "XVIII",
+      "page": 103,
+      "count": 7
+    },
+    {
+      "number": "206",
+      "title": "Tội vi phạm quy định về hoạt động ngân hàng, hoạt động khác liên quan đến hoạt động ngân hàng",
+      "chapter": "XVIII",
+      "page": 103,
+      "count": 15
+    },
+    {
+      "number": "207",
+      "title": "Tội làm, tàng trữ, vận chuyển, lưu hành tiền giả",
+      "chapter": "XVIII",
+      "page": 104,
+      "count": 5
+    },
+    {
+      "number": "208",
+      "title": "Tội làm, tàng trữ, vận chuyển, lưu hành công cụ chuyển nhượng giả hoặc các giấy tờ có giá giả khác",
+      "chapter": "XVIII",
+      "page": 104,
+      "count": 5
+    },
+    {
+      "number": "209",
+      "title": "Tội cố ý công bố thông tin sai lệch hoặc che giấu thông tin trong hoạt động chứng khoán",
+      "chapter": "XVIII",
+      "page": 105,
+      "count": 14
+    },
+    {
+      "number": "210",
+      "title": "Tội sử dụng thông tin nội bộ để mua bán chứng khoán",
+      "chapter": "XVIII",
+      "page": 106,
+      "count": 11
+    },
+    {
+      "number": "211",
+      "title": "Tội thao túng thị trường chứng khoán",
+      "chapter": "XVIII",
+      "page": 106,
+      "count": 18
+    },
+    {
+      "number": "212",
+      "title": "Tội làm giả tài liệu trong hồ sơ chào bán, niêm yết chứng khoán",
+      "chapter": "XVIII",
+      "page": 108,
+      "count": 7
+    },
+    {
+      "number": "213",
+      "title": "Tội gian lận trong kinh doanh bảo hiểm",
+      "chapter": "XVIII",
+      "page": 108,
+      "count": 20
+    },
+    {
+      "number": "214",
+      "title": "Tội gian lận bảo hiểm xã hội, bảo hiểm thất nghiệp",
+      "chapter": "XVIII",
+      "page": 109,
+      "count": 14
+    },
+    {
+      "number": "215",
+      "title": "Tội gian lận bảo hiểm y tế",
+      "chapter": "XVIII",
+      "page": 110,
+      "count": 14
+    },
+    {
+      "number": "216",
+      "title": "Tội trốn đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động",
+      "chapter": "XVIII",
+      "page": 111,
+      "count": 17
+    },
+    {
+      "number": "217",
+      "title": "Tội vi phạm quy định về cạnh tranh",
+      "chapter": "XVIII",
+      "page": 112,
+      "count": 15
+    },
+    {
+      "number": "217a",
+      "title": "Tội vi phạm quy định về kinh doanh theo phương thức đa cấp",
+      "chapter": "XVIII",
+      "page": 113,
+      "count": 9
+    },
+    {
+      "number": "218",
+      "title": "Tội vi phạm quy định về hoạt động bán đấu giá tài sản",
+      "chapter": "XVIII",
+      "page": 114,
+      "count": 11
+    },
+    {
+      "number": "219",
+      "title": "Tội vi phạm quy định về quản lý, sử dụng tài sản Nhà nước gây thất thoát, lãng phí",
+      "chapter": "XVIII",
+      "page": 114,
+      "count": 8
+    },
+    {
+      "number": "220",
+      "title": "Tội vi phạm quy định về quản lý và sử dụng vốn đầu tư công gây hậu quả nghiêm trọng",
+      "chapter": "XVIII",
+      "page": 115,
+      "count": 12
+    },
+    {
+      "number": "221",
+      "title": "Tội vi phạm quy định về kế toán gây hậu quả nghiêm trọng",
+      "chapter": "XVIII",
+      "page": 116,
+      "count": 13
+    },
+    {
+      "number": "222",
+      "title": "Tội vi phạm quy định về đấu thầu gây hậu quả nghiêm trọng",
+      "chapter": "XVIII",
+      "page": 116,
+      "count": 16
+    },
+    {
+      "number": "223",
+      "title": "Tội thông đồng, bao che cho người nộp thuế gây hậu quả nghiêm trọng",
+      "chapter": "XVIII",
+      "page": 117,
+      "count": 10
+    },
+    {
+      "number": "224",
+      "title": "Tội vi phạm quy định về đầu tư công trình xây dựng gây hậu quả nghiêm trọng",
+      "chapter": "XVIII",
+      "page": 118,
+      "count": 12
+    },
+    {
+      "number": "225",
+      "title": "Tội xâm phạm quyền tác giả, quyền liên quan",
+      "chapter": "XVIII",
+      "page": 119,
+      "count": 14
+    },
+    {
+      "number": "226",
+      "title": "Tội xâm phạm quyền sở hữu công nghiệp",
+      "chapter": "XVIII",
+      "page": 120,
+      "count": 12
+    },
+    {
+      "number": "227",
+      "title": "Tội vi phạm quy định về nghiên cứu, thăm dò, khai thác tài nguyên",
+      "chapter": "XVIII",
+      "page": 121,
+      "count": 18
+    },
+    {
+      "number": "228",
+      "title": "Tội vi phạm các quy định về sử dụng đất đai",
+      "chapter": "XVIII",
+      "page": 122,
+      "count": 6
+    },
+    {
+      "number": "229",
+      "title": "Tội vi phạm các quy định về quản lý đất đai",
+      "chapter": "XVIII",
+      "page": 123,
+      "count": 13
+    },
+    {
+      "number": "230",
+      "title": "Tội vi phạm quy định về bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất",
+      "chapter": "XVIII",
+      "page": 124,
+      "count": 11
+    },
+    {
+      "number": "231",
+      "title": "Tội cố ý làm trái quy định về phân phối tiền, hàng cứu trợ",
+      "chapter": "XVIII",
+      "page": 124,
+      "count": 7
+    },
+    {
+      "number": "232",
+      "title": "Tội vi phạm quy định về khai thác, bảo vệ rừng và lâm sản",
+      "chapter": "XVIII",
+      "page": 125,
+      "count": 46
+    },
+    {
+      "number": "233",
+      "title": "Tội vi phạm quy định về quản lý rừng",
+      "chapter": "XVIII",
+      "page": 129,
+      "count": 16
+    },
+    {
+      "number": "234",
+      "title": "Tội vi phạm quy định về bảo vệ động vật hoang dã",
+      "chapter": "XVIII",
+      "page": 131,
+      "count": 24
+    },
+    {
+      "number": "235",
+      "title": "Tội gây ô nhiễm môi trường",
+      "chapter": "XIX",
+      "page": 133,
+      "count": 30
+    },
+    {
+      "number": "236",
+      "title": "Tội vi phạm quy định về quản lý chất thải nguy hại",
+      "chapter": "XIX",
+      "page": 136,
+      "count": 8
+    },
+    {
+      "number": "237",
+      "title": "Tội vi phạm quy định về phòng ngừa, ứng phó, khắc phục sự cố môi trường",
+      "chapter": "XIX",
+      "page": 137,
+      "count": 18
+    },
+    {
+      "number": "238",
+      "title": "Tội vi phạm quy định về bảo vệ an toàn công trình thủy lợi, đê điều và phòng, chống thiên tai; vi phạm quy định về bảo vệ bờ, bãi sông",
+      "chapter": "XIX",
+      "page": 138,
+      "count": 24
+    },
+    {
+      "number": "239",
+      "title": "Tội đưa chất thải vào lãnh thổ Việt Nam",
+      "chapter": "XIX",
+      "page": 139,
+      "count": 17
+    },
+    {
+      "number": "240",
+      "title": "Tội làm lây lan dịch bệnh truyền nhiễm nguy hiểm cho người",
+      "chapter": "XIX",
+      "page": 141,
+      "count": 11
+    },
+    {
+      "number": "241",
+      "title": "Tội làm lây lan dịch bệnh nguy hiểm cho động vật, thực vật",
+      "chapter": "XIX",
+      "page": 141,
+      "count": 11
+    },
+    {
+      "number": "242",
+      "title": "Tội hủy hoại nguồn lợi thủy sản",
+      "chapter": "XIX",
+      "page": 142,
+      "count": 22
+    },
+    {
+      "number": "243",
+      "title": "Tội hủy hoại rừng",
+      "chapter": "XIX",
+      "page": 144,
+      "count": 32
+    },
+    {
+      "number": "244",
+      "title": "Tội vi phạm quy định về bảo vệ động vật nguy cấp, quý, hiếm",
+      "chapter": "XIX",
+      "page": 146,
+      "count": 30
+    },
+    {
+      "number": "245",
+      "title": "Tội vi phạm quy định về quản lý khu bảo tồn thiên nhiên",
+      "chapter": "XIX",
+      "page": 149,
+      "count": 16
+    },
+    {
+      "number": "246",
+      "title": "Tội nhập khẩu, phát tán các loài ngoại lai xâm hại",
+      "chapter": "XIX",
+      "page": 150,
+      "count": 13
+    },
+    {
+      "number": "247",
+      "title": "Tội trồng cây thuốc phiện, cây côca, cây cần sa hoặc các loại cây khác có chứa chất ma túy",
+      "chapter": "XX",
+      "page": 151,
+      "count": 10
+    },
+    {
+      "number": "248",
+      "title": "Tội sản xuất trái phép chất ma túy",
+      "chapter": "XX",
+      "page": 151,
+      "count": 32
+    },
+    {
+      "number": "249",
+      "title": "Tội tàng trữ trái phép chất ma túy",
+      "chapter": "XX",
+      "page": 153,
+      "count": 44
+    },
+    {
+      "number": "250",
+      "title": "Tội vận chuyển trái phép chất ma túy",
+      "chapter": "XX",
+      "page": 155,
+      "count": 45
+    },
+    {
+      "number": "251",
+      "title": "Tội mua bán trái phép chất ma túy",
+      "chapter": "XX",
+      "page": 157,
+      "count": 46
+    },
+    {
+      "number": "252",
+      "title": "Tội chiếm đoạt chất ma túy",
+      "chapter": "XX",
+      "page": 159,
+      "count": 44
+    },
+    {
+      "number": "253",
+      "title": "Tội tàng trữ, vận chuyển, mua bán hoặc chiếm đoạt tiền chất dùng vào việc sản xuất trái phép chất ma túy",
+      "chapter": "XX",
+      "page": 162,
+      "count": 22
+    },
+    {
+      "number": "254",
+      "title": "Tội sản xuất, tàng trữ, vận chuyển hoặc mua bán phương tiện, dụng cụ dùng vào việc sản xuất hoặc sử dụng trái phép chất ma túy",
+      "chapter": "XX",
+      "page": 163,
+      "count": 13
+    },
+    {
+      "number": "255",
+      "title": "Tội tổ chức sử dụng trái phép chất ma túy",
+      "chapter": "XX",
+      "page": 164,
+      "count": 19
+    },
+    {
+      "number": "256",
+      "title": "Tội chứa chấp việc sử dụng trái phép chất ma túy",
+      "chapter": "XX",
+      "page": 165,
+      "count": 8
+    },
+    {
+      "number": "256a",
+      "title": "Tội sử dụng trái phép chất ma túy",
+      "chapter": "XX",
+      "page": 165,
+      "count": 6
+    },
+    {
+      "number": "257",
+      "title": "Tội cưỡng bức người khác sử dụng trái phép chất ma túy",
+      "chapter": "XX",
+      "page": 166,
+      "count": 18
+    },
+    {
+      "number": "258",
+      "title": "Tội lôi kéo người khác sử dụng trái phép chất ma túy",
+      "chapter": "XX",
+      "page": 166,
+      "count": 18
+    },
+    {
+      "number": "259",
+      "title": "Tội vi phạm quy định về quản lý chất ma túy, tiền chất, thuốc gây nghiện, thuốc hướng thần",
+      "chapter": "XX",
+      "page": 167,
+      "count": 12
+    },
+    {
+      "number": "260",
+      "title": "Tội vi phạm quy định về tham gia giao thông đường bộ",
+      "chapter": "XXI",
+      "page": 168,
+      "count": 19
+    },
+    {
+      "number": "261",
+      "title": "Tội cản trở giao thông đường bộ",
+      "chapter": "XXI",
+      "page": 169,
+      "count": 15
+    },
+    {
+      "number": "262",
+      "title": "Tội đưa vào sử dụng phương tiện giao thông cơ giới đường bộ, xe máy chuyên dùng không bảo đảm an toàn",
+      "chapter": "XXI",
+      "page": 170,
+      "count": 14
+    },
+    {
+      "number": "263",
+      "title": "Tội điều động người không đủ điều kiện điều khiển phương tiện tham gia giao thông đường bộ",
+      "chapter": "XXI",
+      "page": 171,
+      "count": 14
+    },
+    {
+      "number": "264",
+      "title": "Tội giao cho người không đủ điều kiện điều khiển phương tiện tham gia giao thông đường bộ",
+      "chapter": "XXI",
+      "page": 172,
+      "count": 14
+    },
+    {
+      "number": "265",
+      "title": "Tội tổ chức đua xe trái phép",
+      "chapter": "XXI",
+      "page": 173,
+      "count": 22
+    },
+    {
+      "number": "266",
+      "title": "Tội đua xe trái phép",
+      "chapter": "XXI",
+      "page": 174,
+      "count": 23
+    },
+    {
+      "number": "267",
+      "title": "Tội vi phạm quy định về điều khiển phương tiện giao thông đường sắt",
+      "chapter": "XXI",
+      "page": 175,
+      "count": 19
+    },
+    {
+      "number": "268",
+      "title": "Tội cản trở giao thông đường sắt",
+      "chapter": "XXI",
+      "page": 176,
+      "count": 14
+    },
+    {
+      "number": "269",
+      "title": "Tội đưa vào sử dụng phương tiện, thiết bị giao thông đường sắt không bảo đảm an toàn",
+      "chapter": "XXI",
+      "page": 177,
+      "count": 14
+    },
+    {
+      "number": "270",
+      "title": "Tội điều động người không đủ điều kiện điều khiển phương tiện giao thông đường sắt",
+      "chapter": "XXI",
+      "page": 178,
+      "count": 14
+    },
+    {
+      "number": "271",
+      "title": "Tội giao cho người không đủ điều kiện điều khiển phương tiện giao thông đường sắt",
+      "chapter": "XXI",
+      "page": 179,
+      "count": 14
+    },
+    {
+      "number": "272",
+      "title": "Tội vi phạm quy định về điều khiển phương tiện giao thông đường thủy",
+      "chapter": "XXI",
+      "page": 180,
+      "count": 19
+    },
+    {
+      "number": "273",
+      "title": "Tội cản trở giao thông đường thủy",
+      "chapter": "XXI",
+      "page": 181,
+      "count": 14
+    },
+    {
+      "number": "274",
+      "title": "Tội đưa vào sử dụng phương tiện giao thông đường thủy không bảo đảm an toàn",
+      "chapter": "XXI",
+      "page": 182,
+      "count": 14
+    },
+    {
+      "number": "275",
+      "title": "Tội điều động người không đủ điều kiện điều khiển phương tiện giao thông đường thủy",
+      "chapter": "XXI",
+      "page": 183,
+      "count": 14
+    },
+    {
+      "number": "276",
+      "title": "Tội giao cho người không đủ điều kiện điều khiển phương tiện giao thông đường thủy",
+      "chapter": "XXI",
+      "page": 184,
+      "count": 14
+    },
+    {
+      "number": "277",
+      "title": "Tội vi phạm quy định về điều khiển tàu bay",
+      "chapter": "XXI",
+      "page": 185,
+      "count": 15
+    },
+    {
+      "number": "278",
+      "title": "Tội cản trở giao thông đường không",
+      "chapter": "XXI",
+      "page": 186,
+      "count": 16
+    },
+    {
+      "number": "279",
+      "title": "Tội đưa vào sử dụng tàu bay, thiết bị bảo đảm hoạt động bay không bảo đảm an toàn",
+      "chapter": "XXI",
+      "page": 187,
+      "count": 15
+    },
+    {
+      "number": "280",
+      "title": "Tội điều động hoặc giao cho người không đủ điều kiện điều khiển tàu bay",
+      "chapter": "XXI",
+      "page": 188,
+      "count": 15
+    },
+    {
+      "number": "281",
+      "title": "Tội vi phạm quy định về duy tu, sửa chữa, quản lý công trình giao thông",
+      "chapter": "XXI",
+      "page": 189,
+      "count": 18
+    },
+    {
+      "number": "282",
+      "title": "Tội chiếm đoạt tàu bay, tàu thủy",
+      "chapter": "XXI",
+      "page": 190,
+      "count": 13
+    },
+    {
+      "number": "283",
+      "title": "Tội điều khiển tàu bay vi phạm quy định về hàng không của nước Cộng hòa xã hội chủ nghĩa Việt Nam",
+      "chapter": "XXI",
+      "page": 191,
+      "count": 3
+    },
+    {
+      "number": "284",
+      "title": "Tội điều khiển phương tiện hàng hải vi phạm quy định về hàng hải của nước Cộng hòa xã hội chủ nghĩa Việt Nam",
+      "chapter": "XXI",
+      "page": 191,
+      "count": 8
+    },
+    {
+      "number": "285",
+      "title": "Tội sản xuất, mua bán, trao đổi hoặc tặng cho công cụ, thiết bị, phần mềm để sử dụng vào mục đích trái pháp luật",
+      "chapter": "XXI",
+      "page": 192,
+      "count": 12
+    },
+    {
+      "number": "286",
+      "title": "Tội phát tán chương trình tin học gây hại cho hoạt động của mạng máy tính, mạng viễn thông, phương tiện điện tử",
+      "chapter": "XXI",
+      "page": 193,
+      "count": 18
+    },
+    {
+      "number": "287",
+      "title": "Tội cản trở hoặc gây rối loạn hoạt động của mạng máy tính, mạng viễn thông, phương tiện điện tử",
+      "chapter": "XXI",
+      "page": 193,
+      "count": 22
+    },
+    {
+      "number": "288",
+      "title": "Tội đưa hoặc sử dụng trái phép thông tin mạng máy tính, mạng viễn thông",
+      "chapter": "XXI",
+      "page": 195,
+      "count": 13
+    },
+    {
+      "number": "289",
+      "title": "Tội xâm nhập trái phép vào mạng máy tính, mạng viễn thông hoặc phương tiện điện tử của người khác",
+      "chapter": "XXI",
+      "page": 195,
+      "count": 14
+    },
+    {
+      "number": "290",
+      "title": "Tội sử dụng mạng máy tính, mạng viễn thông, phương tiện điện tử thực hiện hành vi chiếm đoạt tài sản",
+      "chapter": "XXI",
+      "page": 196,
+      "count": 23
+    },
+    {
+      "number": "291",
+      "title": "Tội thu thập, tàng trữ, trao đổi, mua bán, công khai hóa trái phép thông tin về tài khoản ngân hàng",
+      "chapter": "XXI",
+      "page": 197,
+      "count": 11
+    },
+    {
+      "number": "292",
+      "title": "(được bãi bỏ)",
+      "chapter": "XXI",
+      "page": 198,
+      "count": 0
+    },
+    {
+      "number": "293",
+      "title": "Tội sử dụng trái phép tần số vô tuyến điện dành riêng cho mục đích cấp cứu, an toàn, tìm kiếm, cứu hộ, cứu nạn, quốc phòng, an ninh",
+      "chapter": "XXI",
+      "page": 198,
+      "count": 5
+    },
+    {
+      "number": "294",
+      "title": "Tội cố ý gây nhiễu có hại",
+      "chapter": "XXI",
+      "page": 198,
+      "count": 5
+    },
+    {
+      "number": "295",
+      "title": "Tội vi phạm quy định về an toàn lao động, vệ sinh lao động, về an toàn ở nơi đông người",
+      "chapter": "XXI",
+      "page": 199,
+      "count": 16
+    },
+    {
+      "number": "296",
+      "title": "Tội vi phạm quy định về sử dụng người lao động dưới 16 tuổi",
+      "chapter": "XXI",
+      "page": 200,
+      "count": 13
+    },
+    {
+      "number": "297",
+      "title": "Tội cưỡng bức lao động",
+      "chapter": "XXI",
+      "page": 201,
+      "count": 15
+    },
+    {
+      "number": "298",
+      "title": "Tội vi phạm quy định về xây dựng gây hậu quả nghiêm trọng",
+      "chapter": "XXI",
+      "page": 201,
+      "count": 14
+    },
+    {
+      "number": "299",
+      "title": "Tội khủng bố",
+      "chapter": "XXI",
+      "page": 202,
+      "count": 9
+    },
+    {
+      "number": "300",
+      "title": "Tội tài trợ khủng bố",
+      "chapter": "XXI",
+      "page": 203,
+      "count": 7
+    },
+    {
+      "number": "301",
+      "title": "Tội bắt cóc con tin",
+      "chapter": "XXI",
+      "page": 203,
+      "count": 10
+    },
+    {
+      "number": "302",
+      "title": "Tội cướp biển",
+      "chapter": "XXI",
+      "page": 204,
+      "count": 20
+    },
+    {
+      "number": "303",
+      "title": "Tội phá hủy công trình, cơ sở, phương tiện quan trọng về an ninh quốc gia",
+      "chapter": "XXI",
+      "page": 205,
+      "count": 11
+    },
+    {
+      "number": "304",
+      "title": "Tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt vũ khí quân dụng, phương tiện kỹ thuật quân sự",
+      "chapter": "XXI",
+      "page": 206,
+      "count": 21
+    },
+    {
+      "number": "305",
+      "title": "Tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt vật liệu nổ",
+      "chapter": "XXI",
+      "page": 207,
+      "count": 24
+    },
+    {
+      "number": "306",
+      "title": "Tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt súng săn, vũ khí thô sơ, vũ khí thể thao hoặc công cụ hỗ trợ",
+      "chapter": "XXI",
+      "page": 208,
+      "count": 16
+    },
+    {
+      "number": "307",
+      "title": "Tội vi phạm quy định về quản lý vũ khí, vật liệu nổ, công cụ hỗ trợ",
+      "chapter": "XXI",
+      "page": 209,
+      "count": 15
+    },
+    {
+      "number": "308",
+      "title": "Tội thiếu trách nhiệm trong việc giữ vũ khí, vật liệu nổ, công cụ hỗ trợ gây hậu quả nghiêm trọng",
+      "chapter": "XXI",
+      "page": 210,
+      "count": 14
+    },
+    {
+      "number": "309",
+      "title": "Tội sản xuất, tàng trữ, vận chuyển, sử dụng, phát tán, mua bán trái phép hoặc chiếm đoạt chất phóng xạ, vật liệu hạt nhân",
+      "chapter": "XXI",
+      "page": 211,
+      "count": 18
+    },
+    {
+      "number": "310",
+      "title": "Tội vi phạm quy định về quản lý chất phóng xạ, vật liệu hạt nhân",
+      "chapter": "XXI",
+      "page": 212,
+      "count": 15
+    },
+    {
+      "number": "311",
+      "title": "Tội sản xuất, tàng trữ, vận chuyển, sử dụng hoặc mua bán trái phép chất cháy, chất độc",
+      "chapter": "XXI",
+      "page": 213,
+      "count": 21
+    },
+    {
+      "number": "312",
+      "title": "Tội vi phạm quy định về quản lý chất cháy, chất độc",
+      "chapter": "XXI",
+      "page": 214,
+      "count": 14
+    },
+    {
+      "number": "313",
+      "title": "Tội vi phạm quy định về phòng cháy, chữa cháy",
+      "chapter": "XXI",
+      "page": 214,
+      "count": 15
+    },
+    {
+      "number": "314",
+      "title": "Tội vi phạm quy định về an toàn vận hành công trình điện lực",
+      "chapter": "XXI",
+      "page": 215,
+      "count": 15
+    },
+    {
+      "number": "315",
+      "title": "Tội vi phạm quy định về khám bệnh, chữa bệnh, sản xuất, pha chế, cấp phát, bán thuốc hoặc dịch vụ y tế khác",
+      "chapter": "XXI",
+      "page": 216,
+      "count": 14
+    },
+    {
+      "number": "316",
+      "title": "Tội phá thai trái phép",
+      "chapter": "XXI",
+      "page": 217,
+      "count": 12
+    },
+    {
+      "number": "317",
+      "title": "Ðiều 317. Tội vi phạm quy định về an toàn thực phẩm",
+      "chapter": "XXI",
+      "page": 218,
+      "count": 32
+    },
+    {
+      "number": "318",
+      "title": "Tội gây rối trật tự công cộng",
+      "chapter": "XXI",
+      "page": 221,
+      "count": 8
+    },
+    {
+      "number": "319",
+      "title": "Tội xâm phạm thi thể, mồ mả, hài cốt",
+      "chapter": "XXI",
+      "page": 221,
+      "count": 6
+    },
+    {
+      "number": "320",
+      "title": "Tội hành nghề mê tín, dị đoan",
+      "chapter": "XXI",
+      "page": 222,
+      "count": 6
+    },
+    {
+      "number": "321",
+      "title": "Tội đánh bạc",
+      "chapter": "XXI",
+      "page": 222,
+      "count": 7
+    },
+    {
+      "number": "322",
+      "title": "Tội tổ chức đánh bạc hoặc gá bạc",
+      "chapter": "XXI",
+      "page": 222,
+      "count": 12
+    },
+    {
+      "number": "323",
+      "title": "Tội chứa chấp hoặc tiêu thụ tài sản do người khác phạm tội mà có",
+      "chapter": "XXI",
+      "page": 223,
+      "count": 14
+    },
+    {
+      "number": "324",
+      "title": "Tội rửa tiền",
+      "chapter": "XXI",
+      "page": 224,
+      "count": 26
+    },
+    {
+      "number": "325",
+      "title": "Tội dụ dỗ, ép buộc hoặc chứa chấp người dưới 18 tuổi phạm pháp",
+      "chapter": "XXI",
+      "page": 225,
+      "count": 11
+    },
+    {
+      "number": "326",
+      "title": "Tội truyền bá văn hóa phẩm đồi trụy",
+      "chapter": "XXI",
+      "page": 226,
+      "count": 21
+    },
+    {
+      "number": "327",
+      "title": "Tội chứa mại dâm",
+      "chapter": "XXI",
+      "page": 227,
+      "count": 19
+    },
+    {
+      "number": "328",
+      "title": "Tội môi giới mại dâm",
+      "chapter": "XXI",
+      "page": 228,
+      "count": 13
+    },
+    {
+      "number": "329",
+      "title": "Tội mua dâm người dưới 18 tuổi",
+      "chapter": "XXI",
+      "page": 229,
+      "count": 9
+    },
+    {
+      "number": "330",
+      "title": "Tội chống người thi hành công vụ",
+      "chapter": "XXII",
+      "page": 229,
+      "count": 7
+    },
+    {
+      "number": "331",
+      "title": "Tội lợi dụng các quyền tự do dân chủ xâm phạm lợi ích của Nhà nước, quyền, lợi ích hợp pháp của tổ chức, cá nhân",
+      "chapter": "XXII",
+      "page": 230,
+      "count": 2
+    },
+    {
+      "number": "332",
+      "title": "Tội trốn tránh nghĩa vụ quân sự",
+      "chapter": "XXII",
+      "page": 230,
+      "count": 5
+    },
+    {
+      "number": "333",
+      "title": "Tội không chấp hành lệnh gọi quân nhân dự bị nhập ngũ",
+      "chapter": "XXII",
+      "page": 230,
+      "count": 4
+    },
+    {
+      "number": "334",
+      "title": "Tội làm trái quy định về việc thực hiện nghĩa vụ quân sự",
+      "chapter": "XXII",
+      "page": 230,
+      "count": 3
+    },
+    {
+      "number": "335",
+      "title": "Tội cản trở việc thực hiện nghĩa vụ quân sự",
+      "chapter": "XXII",
+      "page": 231,
+      "count": 2
+    },
+    {
+      "number": "336",
+      "title": "Tội đăng ký hộ tịch trái pháp luật",
+      "chapter": "XXII",
+      "page": 231,
+      "count": 5
+    },
+    {
+      "number": "337",
+      "title": "Tội cố ý làm lộ bí mật nhà nước; tội chiếm đoạt, mua bán hoặc tiêu hủy vật hoặc tài liệu bí mật nhà nước",
+      "chapter": "XXII",
+      "page": 231,
+      "count": 11
+    },
+    {
+      "number": "338",
+      "title": "Tội vô ý làm lộ bí mật nhà nước; tội làm mất vật, tài liệu bí mật nhà nước",
+      "chapter": "XXII",
+      "page": 232,
+      "count": 5
+    },
+    {
+      "number": "339",
+      "title": "Tội giả mạo chức vụ, cấp bậc, vị trí công tác",
+      "chapter": "XXII",
+      "page": 232,
+      "count": 1
+    },
+    {
+      "number": "340",
+      "title": "Tội sửa chữa và sử dụng giấy chứng nhận, các tài liệu của cơ quan, tổ chức",
+      "chapter": "XXII",
+      "page": 232,
+      "count": 5
+    },
+    {
+      "number": "341",
+      "title": "Tội làm giả con dấu, tài liệu của cơ quan, tổ chức; tội sử dụng con dấu hoặc tài liệu giả của cơ quan, tổ chức",
+      "chapter": "XXII",
+      "page": 233,
+      "count": 13
+    },
+    {
+      "number": "342",
+      "title": "Tội chiếm đoạt, mua bán, tiêu hủy con dấu, tài liệu của cơ quan, tổ chức",
+      "chapter": "XXII",
+      "page": 233,
+      "count": 7
+    },
+    {
+      "number": "343",
+      "title": "Tội vi phạm các quy định về quản lý nhà ở",
+      "chapter": "XXII",
+      "page": 234,
+      "count": 2
+    },
+    {
+      "number": "344",
+      "title": "Tội vi phạm quy định về hoạt động xuất bản",
+      "chapter": "XXII",
+      "page": 234,
+      "count": 9
+    },
+    {
+      "number": "345",
+      "title": "Tội vi phạm các quy định về bảo vệ và sử dụng di tích lịch sử - văn hóa, danh lam, thắng cảnh gây hậu quả nghiêm trọng",
+      "chapter": "XXII",
+      "page": 235,
+      "count": 2
+    },
+    {
+      "number": "346",
+      "title": "Tội vi phạm quy chế về khu vực biên giới",
+      "chapter": "XXII",
+      "page": 235,
+      "count": 3
+    },
+    {
+      "number": "347",
+      "title": "Tội vi phạm quy định về xuất cảnh, nhập cảnh; tội ở lại Việt Nam trái phép",
+      "chapter": "XXII",
+      "page": 236,
+      "count": 1
+    },
+    {
+      "number": "348",
+      "title": "Tội tổ chức, môi giới cho người khác xuất cảnh, nhập cảnh hoặc ở lại Việt Nam trái phép",
+      "chapter": "XXII",
+      "page": 236,
+      "count": 13
+    },
+    {
+      "number": "349",
+      "title": "Tội tổ chức, môi giới cho người khác trốn đi nước ngoài hoặc ở lại nước ngoài trái phép",
+      "chapter": "XXII",
+      "page": 236,
+      "count": 13
+    },
+    {
+      "number": "350",
+      "title": "Tội cưỡng ép người khác trốn đi nước ngoài hoặc ở lại nước ngoài trái phép",
+      "chapter": "XXII",
+      "page": 237,
+      "count": 10
+    },
+    {
+      "number": "351",
+      "title": "Tội xúc phạm Quốc kỳ, Quốc huy, Quốc ca",
+      "chapter": "XXII",
+      "page": 238,
+      "count": 1
+    },
+    {
+      "number": "352",
+      "title": "Khái niệm tội phạm về chức vụ",
+      "chapter": "XXIII",
+      "page": 238,
+      "count": 2
+    },
+    {
+      "number": "353",
+      "title": "Tội tham ô tài sản",
+      "chapter": "XXIII",
+      "page": 238,
+      "count": 21
+    },
+    {
+      "number": "354",
+      "title": "Tội nhận hối lộ",
+      "chapter": "XXIII",
+      "page": 239,
+      "count": 19
+    },
+    {
+      "number": "355",
+      "title": "Tội lạm dụng chức vụ, quyền hạn chiếm đoạt tài sản",
+      "chapter": "XXIII",
+      "page": 240,
+      "count": 19
+    },
+    {
+      "number": "356",
+      "title": "Tội lợi dụng chức vụ, quyền hạn trong khi thi hành công vụ",
+      "chapter": "XXIII",
+      "page": 241,
+      "count": 7
+    },
+    {
+      "number": "357",
+      "title": "Tội lạm quyền trong khi thi hành công vụ",
+      "chapter": "XXIII",
+      "page": 242,
+      "count": 8
+    },
+    {
+      "number": "358",
+      "title": "Tội lợi dụng chức vụ, quyền hạn gây ảnh hưởng đối với người khác để trục lợi",
+      "chapter": "XXIII",
+      "page": 243,
+      "count": 15
+    },
+    {
+      "number": "359",
+      "title": "Tội giả mạo trong công tác",
+      "chapter": "XXIII",
+      "page": 244,
+      "count": 15
+    },
+    {
+      "number": "360",
+      "title": "Tội thiếu trách nhiệm gây hậu quả nghiêm trọng",
+      "chapter": "XXIII",
+      "page": 244,
+      "count": 14
+    },
+    {
+      "number": "361",
+      "title": "Tội cố ý làm lộ bí mật công tác; tội chiếm đoạt, mua bán hoặc tiêu hủy tài liệu bí mật công tác",
+      "chapter": "XXIII",
+      "page": 245,
+      "count": 9
+    },
+    {
+      "number": "362",
+      "title": "Tội vô ý làm lộ bí mật công tác; tội làm mất tài liệu bí mật công tác",
+      "chapter": "XXIII",
+      "page": 246,
+      "count": 8
+    },
+    {
+      "number": "363",
+      "title": "Tội đào nhiệm",
+      "chapter": "XXIII",
+      "page": 246,
+      "count": 6
+    },
+    {
+      "number": "364",
+      "title": "Tội đưa hối lộ",
+      "chapter": "XXIII",
+      "page": 247,
+      "count": 15
+    },
+    {
+      "number": "365",
+      "title": "Tội môi giới hối lộ",
+      "chapter": "XXIII",
+      "page": 248,
+      "count": 16
+    },
+    {
+      "number": "366",
+      "title": "Tội lợi dụng ảnh hưởng đối với người có chức vụ, quyền hạn để trục lợi",
+      "chapter": "XXIII",
+      "page": 248,
+      "count": 9
+    },
+    {
+      "number": "367",
+      "title": "Khái niệm tội xâm phạm hoạt động tư pháp",
+      "chapter": "XXIV",
+      "page": 249,
+      "count": 1
+    },
+    {
+      "number": "368",
+      "title": "Tội truy cứu trách nhiệm hình sự người không có tội",
+      "chapter": "XXIV",
+      "page": 249,
+      "count": 14
+    },
+    {
+      "number": "369",
+      "title": "Tội không truy cứu trách nhiệm hình sự người có tội",
+      "chapter": "XXIV",
+      "page": 250,
+      "count": 13
+    },
+    {
+      "number": "370",
+      "title": "Tội ra bản án trái pháp luật",
+      "chapter": "XXIV",
+      "page": 251,
+      "count": 16
+    },
+    {
+      "number": "371",
+      "title": "Tội ra quyết định trái pháp luật",
+      "chapter": "XXIV",
+      "page": 252,
+      "count": 13
+    },
+    {
+      "number": "372",
+      "title": "Tội ép buộc người có thẩm quyền trong hoạt động tư pháp làm trái pháp luật",
+      "chapter": "XXIV",
+      "page": 253,
+      "count": 11
+    },
+    {
+      "number": "373",
+      "title": "Tội dùng nhục hình",
+      "chapter": "XXIV",
+      "page": 253,
+      "count": 12
+    },
+    {
+      "number": "374",
+      "title": "Tội bức cung",
+      "chapter": "XXIV",
+      "page": 254,
+      "count": 17
+    },
+    {
+      "number": "375",
+      "title": "Tội làm sai lệch hồ sơ vụ án, vụ việc",
+      "chapter": "XXIV",
+      "page": 255,
+      "count": 10
+    },
+    {
+      "number": "376",
+      "title": "Tội thiếu trách nhiệm để người bị bắt, người bị tạm giữ, tạm giam, người đang chấp hành án phạt tù trốn",
+      "chapter": "XXIV",
+      "page": 256,
+      "count": 15
+    },
+    {
+      "number": "377",
+      "title": "Tội lợi dụng chức vụ, quyền hạn bắt, giữ, giam người trái pháp luật",
+      "chapter": "XXIV",
+      "page": 257,
+      "count": 17
+    },
+    {
+      "number": "378",
+      "title": "Tội tha trái pháp luật người bị bắt, người đang bị tạm giữ, tạm giam, người đang chấp hành án phạt tù",
+      "chapter": "XXIV",
+      "page": 258,
+      "count": 10
+    },
+    {
+      "number": "379",
+      "title": "Tội không thi hành án",
+      "chapter": "XXIV",
+      "page": 258,
+      "count": 13
+    },
+    {
+      "number": "380",
+      "title": "Tội không chấp hành án",
+      "chapter": "XXIV",
+      "page": 259,
+      "count": 6
+    },
+    {
+      "number": "381",
+      "title": "Tội cản trở việc thi hành án",
+      "chapter": "XXIV",
+      "page": 259,
+      "count": 11
+    },
+    {
+      "number": "382",
+      "title": "Tội cung cấp tài liệu sai sự thật hoặc khai báo gian dối",
+      "chapter": "XXIV",
+      "page": 260,
+      "count": 8
+    },
+    {
+      "number": "383",
+      "title": "Tội từ chối khai báo, từ chối kết luận giám định, định giá tài sản hoặc từ chối cung cấp tài liệu",
+      "chapter": "XXIV",
+      "page": 260,
+      "count": 2
+    },
+    {
+      "number": "384",
+      "title": "Tội mua chuộc hoặc cưỡng ép người khác trong việc khai báo, cung cấp tài liệu",
+      "chapter": "XXIV",
+      "page": 261,
+      "count": 5
+    },
+    {
+      "number": "385",
+      "title": "Tội vi phạm việc niêm phong, kê biên tài sản, phong tỏa tài khoản",
+      "chapter": "XXIV",
+      "page": 261,
+      "count": 7
+    },
+    {
+      "number": "386",
+      "title": "Tội trốn khỏi nơi giam, giữ hoặc trốn khi đang bị áp giải, đang bị xét xử",
+      "chapter": "XXIV",
+      "page": 262,
+      "count": 4
+    },
+    {
+      "number": "387",
+      "title": "Tội đánh tháo người bị bắt, bị tạm giữ, tạm giam, người đang bị áp giải, xét xử, chấp hành án phạt tù",
+      "chapter": "XXIV",
+      "page": 262,
+      "count": 7
+    },
+    {
+      "number": "388",
+      "title": "Tội vi phạm quy định về giam giữ",
+      "chapter": "XXIV",
+      "page": 262,
+      "count": 9
+    },
+    {
+      "number": "389",
+      "title": "Tội che giấu tội phạm",
+      "chapter": "XXIV",
+      "page": 263,
+      "count": 12
+    },
+    {
+      "number": "390",
+      "title": "Tội không tố giác tội phạm",
+      "chapter": "XXIV",
+      "page": 264,
+      "count": 2
+    },
+    {
+      "number": "391",
+      "title": "Tội gây rối trật tự phiên tòa, phiên họp",
+      "chapter": "XXIV",
+      "page": 264,
+      "count": 4
+    },
+    {
+      "number": "392",
+      "title": "Những người phải chịu trách nhiệm hình sự về các tội xâm phạm nghĩa vụ, trách nhiệm của quân nhân",
+      "chapter": "XXV",
+      "page": 265,
+      "count": 4
+    },
+    {
+      "number": "393",
+      "title": "Tội ra mệnh lệnh trái pháp luật",
+      "chapter": "XXV",
+      "page": 265,
+      "count": 8
+    },
+    {
+      "number": "394",
+      "title": "Tội chống mệnh lệnh",
+      "chapter": "XXV",
+      "page": 265,
+      "count": 13
+    },
+    {
+      "number": "395",
+      "title": "Tội chấp hành không nghiêm chỉnh mệnh lệnh",
+      "chapter": "XXV",
+      "page": 266,
+      "count": 7
+    },
+    {
+      "number": "396",
+      "title": "Tội cản trở đồng đội thực hiện nhiệm vụ",
+      "chapter": "XXV",
+      "page": 266,
+      "count": 12
+    },
+    {
+      "number": "397",
+      "title": "Tội làm nhục đồng đội",
+      "chapter": "XXV",
+      "page": 267,
+      "count": 10
+    },
+    {
+      "number": "398",
+      "title": "Tội hành hung đồng đội",
+      "chapter": "XXV",
+      "page": 267,
+      "count": 7
+    },
+    {
+      "number": "399",
+      "title": "Tội đầu hàng địch",
+      "chapter": "XXV",
+      "page": 267,
+      "count": 10
+    },
+    {
+      "number": "400",
+      "title": "Tội khai báo hoặc tự nguyện làm việc cho địch khi bị bắt làm tù binh",
+      "chapter": "XXV",
+      "page": 268,
+      "count": 9
+    },
+    {
+      "number": "401",
+      "title": "Tội bỏ vị trí chiến đấu hoặc không làm nhiệm vụ trong chiến đấu",
+      "chapter": "XXV",
+      "page": 268,
+      "count": 7
+    },
+    {
+      "number": "402",
+      "title": "Tội đào ngũ",
+      "chapter": "XXV",
+      "page": 269,
+      "count": 12
+    },
+    {
+      "number": "403",
+      "title": "Tội trốn tránh nhiệm vụ",
+      "chapter": "XXV",
+      "page": 269,
+      "count": 9
+    },
+    {
+      "number": "404",
+      "title": "Tội cố ý làm lộ bí mật công tác quân sự",
+      "chapter": "XXV",
+      "page": 270,
+      "count": 6
+    },
+    {
+      "number": "405",
+      "title": "Tội chiếm đoạt, mua bán hoặc tiêu hủy tài liệu bí mật công tác quân sự",
+      "chapter": "XXV",
+      "page": 270,
+      "count": 6
+    },
+    {
+      "number": "406",
+      "title": "Tội vô ý làm lộ bí mật công tác quân sự",
+      "chapter": "XXV",
+      "page": 270,
+      "count": 6
+    },
+    {
+      "number": "407",
+      "title": "Tội làm mất tài liệu bí mật công tác quân sự",
+      "chapter": "XXV",
+      "page": 270,
+      "count": 6
+    },
+    {
+      "number": "408",
+      "title": "Tội báo cáo sai",
+      "chapter": "XXV",
+      "page": 271,
+      "count": 6
+    },
+    {
+      "number": "409",
+      "title": "Tội vi phạm quy định về trực ban, trực chiến, trực chỉ huy",
+      "chapter": "XXV",
+      "page": 271,
+      "count": 7
+    },
+    {
+      "number": "410",
+      "title": "Tội vi phạm quy định về bảo vệ",
+      "chapter": "XXV",
+      "page": 271,
+      "count": 13
+    },
+    {
+      "number": "411",
+      "title": "Tội vi phạm các quy định về bảo đảm an toàn trong chiến đấu hoặc trong huấn luyện",
+      "chapter": "XXV",
+      "page": 272,
+      "count": 2
+    },
+    {
+      "number": "412",
+      "title": "Tội vi phạm quy định về sử dụng vũ khí quân dụng, trang bị kỹ thuật quân sự",
+      "chapter": "XXV",
+      "page": 272,
+      "count": 5
+    },
+    {
+      "number": "413",
+      "title": "Tội hủy hoại hoặc cố ý làm hư hỏng vũ khí quân dụng, trang bị kỹ thuật quân sự",
+      "chapter": "XXV",
+      "page": 272,
+      "count": 7
+    },
+    {
+      "number": "414",
+      "title": "Tội làm mất hoặc vô ý làm hư hỏng vũ khí quân dụng, phương tiện kỹ thuật quân sự",
+      "chapter": "XXV",
+      "page": 273,
+      "count": 2
+    },
+    {
+      "number": "415",
+      "title": "Tội quấy nhiễu nhân dân",
+      "chapter": "XXV",
+      "page": 273,
+      "count": 7
+    },
+    {
+      "number": "416",
+      "title": "Tội lạm dụng nhu cầu quân sự trong khi thực hiện nhiệm vụ",
+      "chapter": "XXV",
+      "page": 273,
+      "count": 2
+    },
+    {
+      "number": "417",
+      "title": "Tội cố ý bỏ thương binh, tử sĩ hoặc không chăm sóc, cứu chữa thương binh",
+      "chapter": "XXV",
+      "page": 273,
+      "count": 4
+    },
+    {
+      "number": "418",
+      "title": "Tội chiếm đoạt hoặc hủy hoại di vật của tử sĩ",
+      "chapter": "XXV",
+      "page": 274,
+      "count": 4
+    },
+    {
+      "number": "419",
+      "title": "Tội chiếm đoạt hoặc hủy hoại chiến lợi phẩm",
+      "chapter": "XXV",
+      "page": 274,
+      "count": 11
+    },
+    {
+      "number": "420",
+      "title": "Tội ngược đãi tù binh, hàng binh",
+      "chapter": "XXV",
+      "page": 274,
+      "count": 1
+    },
+    {
+      "number": "421",
+      "title": "Tội phá hoại hòa bình, gây chiến tranh xâm lược",
+      "chapter": "XXVI",
+      "page": 275,
+      "count": 2
+    },
+    {
+      "number": "422",
+      "title": "Tội chống loài người",
+      "chapter": "XXVI",
+      "page": 275,
+      "count": 2
+    },
+    {
+      "number": "423",
+      "title": "Tội phạm chiến tranh",
+      "chapter": "XXVI",
+      "page": 275,
+      "count": 2
+    },
+    {
+      "number": "424",
+      "title": "Tội tuyển mộ, huấn luyện hoặc sử dụng lính đánh thuê",
+      "chapter": "XXVI",
+      "page": 275,
+      "count": 1
+    },
+    {
+      "number": "425",
+      "title": "Tội làm lính đánh thuê",
+      "chapter": "XXVI",
+      "page": 275,
+      "count": 1
+    },
+    {
+      "number": "426",
+      "title": "Hiệu lực thi hành",
+      "chapter": "",
+      "page": 276,
+      "count": 1
+    }
+  ],
   "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
   "edges": {
     "14/1": [

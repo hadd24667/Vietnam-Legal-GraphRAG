@@ -52,7 +52,7 @@ export function ChatInput({
         readOnly={sending}
         aria-describedby="question-context"
         aria-keyshortcuts="Control+Enter Meta+Enter"
-        placeholder="Nhập câu hỏi pháp luật…"
+        placeholder="Đặt câu hỏi về Bộ luật Hình sự…"
         onChange={(event) => onChange(event.target.value)}
         onCompositionStart={() => {
           composing.current = true;

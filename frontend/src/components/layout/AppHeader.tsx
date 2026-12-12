@@ -40,8 +40,12 @@ export function AppHeader({
           onClick={onHome}
           disabled={locked}
         >
-          <svg className="seal" viewBox="0 0 48 48" aria-hidden="true" fill="currentColor">
-            <path d="M24 2 46 12V15H2V12ZM5 17H13V33L5 30ZM16 17H22V38L16 35ZM26 17H32V35L26 38ZM35 17H43V30L35 33ZM2 32L24 41L46 32V37L24 46L2 37Z" />
+          <svg className="seal" viewBox="0 0 44 44" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="3.2">
+            <g transform="rotate(35 22 22)">
+              <ellipse cx="22" cy="22" rx="18.5" ry="12"/>
+              <ellipse cx="22" cy="22" rx="10" ry="19.5"/>
+              <path d="M22 2.5v39"/>
+            </g>
           </svg>
           <span>
             BLHS <span className="brand-full">GraphRAG</span>
@@ -101,7 +105,6 @@ export function AppHeader({
             onClick={(e) => onSettings(e.currentTarget)}
           >
             <SlidersHorizontal />
-            <span>Cài đặt</span>
           </button>
         </nav>
       </div>

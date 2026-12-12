@@ -40,6 +40,18 @@ try {
   await page.goto(url);
   await page.locator(".suggestions").waitFor();
   await checkWidth();
+  await page.locator(".orb[data-ready=true]").waitFor();
+  await page.locator(".index-open").click();
+  const lookup=page.locator(".lookup input");
+  assert.equal(await page.locator(".index-rows button").count(),410);
+  await lookup.fill("trom cap tai san");
+  await lookup.press("Enter");
+  await page.locator(".dialog-index").waitFor({state:"hidden"});
+  assert.equal(await page.locator(".pin-caption span").textContent(),"Điều 173");
+  await page.locator(".pin-links button").click();
+  assert.equal(await page.locator("#legal-query").inputValue(),"Trích Điều 173");
+  await page.locator(".clear-draft").click();
+  await button("Về góc nhìn ban đầu").click();
   await page.locator(".atlas-go:visible").click();
   await page.locator(".dialog-atlas .destination").first().click();
   assert.match(await page.locator(".atlas-location").textContent(), /Điều 54, khoản 1/);

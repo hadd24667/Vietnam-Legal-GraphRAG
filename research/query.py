@@ -3,6 +3,7 @@
 import argparse
 import json
 import os
+import re
 import threading
 import uuid
 from typing import Literal
@@ -11,13 +12,16 @@ from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, ConfigDict, Field
 
 from .release import REPO, VN, Release
+from .resolve import fold, resolve
 from .search import CHANNELS, Search
+from .sources import normalize
 
 
 class Request(BaseModel):
     model_config = ConfigDict(extra="forbid")
     query: str = Field(min_length=1, max_length=1500)
     previous: str | None = Field(default=None, max_length=1500)
+    previous_release: str | None = Field(default=None, pattern=r"^[a-f0-9]{64}$")
     channel: Literal["bm25", "dense", "rrf", "weighted", "cross"] = "bm25"
     arm: Literal["text", "links"] = "text"
     budget: int = Field(default=512, ge=32, le=2048)
@@ -40,11 +44,57 @@ def label(path):
     return ", ".join(f"{name} {value}" for name, value in zip(names, parts))
 
 
-def present(engine, request):
-    prior = [request.previous] if request.previous else []
-    result = engine.evidence(
+def citation_payload(release, c, index):
+    path = c["id"].partition(":")[2]
+    components = path.partition("#")[0].split("/")
+    return {
+        **c,
+        "citation_id": f"[{index}]",
+        "chunk_id": c["id"],
+        "role": release.spans[path]["kind"],
+        "citation_label": label(path),
+        "used_in_answer": True,
+        "article_no": components[0],
+        "clause_no": components[1] if len(components) > 1 else None,
+        "point_no": components[2] if len(components) > 2 else None,
+        "source_id": release.edition,
+        "source_label": release.edition,
+        "source_url": c.get("source") if release.edition == VN else None,
+    }
+
+
+DATED = re.compile(
+    r"\b(?:\d{1,2}[./-]\d{1,2}[./-](?:\d{2}|\d{4})|(?:19|20)\d{2}-\d{1,2}-\d{1,2}"
+    r"|hieu luc|hien tai|thoi diem|luat ap dung|(?:tu|vao|truoc|sau) (?:19|20)\d{2})\b"
+)
+
+
+def scoped_evidence(engine, request):
+    release = engine.release
+    if DATED.search(fold(normalize(request.query))):
+        return {
+            "status": "clarify",
+            "reason": "date_or_scope",
+            "edition": release.edition,
+            "release": release.release,
+            "citations": [],
+        }
+    prior = []
+    if (
+        request.previous
+        and request.previous_release in (None, release.release)
+        and not DATED.search(fold(normalize(request.previous)))
+    ):
+        previous = resolve(release, request.previous)
+        if previous.status == "search" and previous.reason == "locator":
+            prior = [request.previous]
+    return engine.evidence(
         request.query, prior, request.channel, request.arm, request.budget
     )
+
+
+def present(engine, request):
+    result = scoped_evidence(engine, request)
     status = result["status"]
     selected = set()
     # Ranked filler in a fixed-cap experiment is never presented as a quotation
@@ -58,17 +108,7 @@ def present(engine, request):
         path = c["id"].split(":")[1]
         if status != "repeal" and path not in selected:
             continue
-        idx = f"[{len(citations) + 1}]"
-        citations.append(
-            {
-                **c,
-                "citation_id": idx,
-                "chunk_id": c["id"],
-                "role": engine.release.spans[path]["kind"],
-                "citation_label": label(path),
-                "used_in_answer": True,
-            }
-        )
+        citations.append(citation_payload(engine.release, c, len(citations) + 1))
     if status == "evidence":
         notice = "Trích đoạn tìm được trong bản đã chọn. Chưa xác định văn bản áp dụng cho vụ việc."
     else:

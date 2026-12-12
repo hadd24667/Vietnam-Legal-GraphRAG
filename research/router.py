@@ -89,7 +89,7 @@ def request_text(case, r, paths):
     )
 
 
-def evaluate(answer, case, r, paths):
+def inspect_claims(answer, paths):
     try:
         parsed = json.loads(answer)
     except (json.JSONDecodeError, TypeError):
@@ -124,15 +124,23 @@ def evaluate(answer, case, r, paths):
         used.update(indices)
         groups.append(indices)
     chosen = [paths[i - 1] for i in sorted(used)]
-    result = score(case, r, [r.citation(p) for p in chosen], "answer")
     return {
         "status": "answer",
         "claims": len(parsed["claims"]),
         "cited_paths": chosen,
         "claim_citations": groups,
         "missing_parent_claims": missing_parents(paths, groups),
-        "complete_cited_set": result["complete_evidence"],
     }
+
+
+def evaluate(answer, case, r, paths):
+    result = inspect_claims(answer, paths)
+    if result["status"] == "answer":
+        cites = [r.citation(p) for p in result["cited_paths"]]
+        result["complete_cited_set"] = score(case, r, cites, "answer")[
+            "complete_evidence"
+        ]
+    return result
 
 
 def missing_parents(paths, groups):

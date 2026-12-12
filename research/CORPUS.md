@@ -48,4 +48,19 @@ print(citation["pages"], citation["text"])
 
 **Amendment fixtures.** [Law 86/2025/QH15, published text](https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/6/45528/57612-1-2025955-95686-2025-qh15.pdf) provides two independent checks of consolidation. Article 1 item 20 on PDF page 35 matches 256a, including its heading, clauses and points. Item 23 on PDF pages 37–38 matches 354/4, its points and 354/5. The complete quoted replacements match after NFC and whitespace normalization. These are source alignments. A before-and-after historical comparison still requires a separately authenticated earlier edition.
 
+## Direct-reference audit
+
+The broader syntax count in the [pilot](RESULTS.md) depended on the parser's own case-sensitive pattern. For a separate check, I screened every searchable body span in the consolidation for both the word *khoản* and an explicit numbered *Điều*, ignoring case and order. I read the resulting 35 spans and [enumerated their clause locators](fixtures/reference-audit.json). Count a point citation under its parent clause. Count a shared tail once. Exclude references to an entire article, relative references such as *Điều này*, other documents and unnumbered targets. All 142 annotated pairs have a matching clause in this edition. Run `python -B -m research.coverage --audit` to reproduce the comparison.
+
+| Unit of analysis | Observation |
+|---|---:|
+| Spans with a cross-article clause target | 28 of 35 screened |
+| Recognized edges matching an annotated pair | 34 of 34 |
+| Annotated pairs recovered by the frozen parser | 34 of 142 |
+| Positive spans with all targets recovered | 19 of 28 |
+
+Of the 108 missed pairs, 107 come from the enumeration in [Article 389, pages 263–264](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=263). Three sentence-initial capital letters explain the difference between 142 and the earlier screen of 139. The remaining missed pair occurs at [14/1, page 6](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=6), which shares one instrument label across two point citations. Adding every enumerated clause to the prompt would consume far more than the three allowed promotions. Keep the original parser fixed for the registered transfer runs. A future list-aware resolver needs a relevance rule and an equal-budget text control.
+
+This is a single pass by the experiment author, with prior exposure to parser outputs. The screen can miss references across spans or without those words. The numbers describe this structural task only. Edge coverage and legal relevance are separate questions.
+
 **Open review.** The two snapshots differ, including at 173/2/e. No automatic rule infers which version applies on a date. Footnotes, commencement, transition, earlier editions and fact-specific application remain outside the tested extraction scope. The signed page, the three shared tails, the continuation of 3/1/d and exclusions need independent review before legal evaluation. Pending review, use the official release for named-edition engineering probes only.

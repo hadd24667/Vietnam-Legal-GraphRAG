@@ -11,6 +11,7 @@ from unittest.mock import patch
 from research.compare import check_ranks, compare_one
 from research.consultations import Label, Question, select
 from research.controls import Controls, expand_units, locator
+from research.coverage import audited_references
 from research.dependencies import links
 from research.index import documents
 from research.rank import plan_for
@@ -183,6 +184,20 @@ class Transfer(unittest.TestCase):
                 self.assertEqual(
                     ctl.scan(unit), [e["target"] for e in engine.direct([unit])], unit
                 )
+
+    @requires_source
+    def test_audited_clause_references(self):
+        report = audited_references(release(VN))
+        self.assertEqual(report["screened"], 35)
+        self.assertEqual(report["positive_spans"], 28)
+        self.assertEqual(report["complete_positive_spans"], 19)
+        self.assertEqual(report["annotated"], 142)
+        self.assertEqual(report["matched"], 34)
+        self.assertFalse(report["extra"])
+        missed = report["missed_by_span"]
+        self.assertEqual(sum(missed.values()), 108)
+        self.assertEqual(missed["14/1"], 1)
+        self.assertTrue(all(k.startswith("389/") for k in missed if k != "14/1"))
 
     @requires_source
     def test_dependency_inputs_are_unanchored(self):

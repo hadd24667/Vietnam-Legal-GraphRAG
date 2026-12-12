@@ -50,10 +50,57 @@ def coverage(r):
     }
 
 
+def audited_references(r):
+    """Compare with hand-enumerated direct clause locators in screened spans."""
+    from .rubric import FIXTURES
+
+    ref = json.loads((FIXTURES / "reference-audit.json").read_text("utf-8"))
+    if (r.edition, r.release) != (ref["edition"], ref["release"]):
+        raise ValueError("Wrong reference audit edition")
+    docs = documents(r)
+    reviewed = ref["clause_targets"]
+    bodies = dict.fromkeys(
+        p for seq in docs.values() for p in seq if "#heading" not in p
+    )
+    screened = []
+    for path in bodies:
+        text = r.citation(path)["text"].casefold()
+        if "khoản" in text and re.search(r"\bđiều\s+\d", text):
+            screened.append(path)
+    if set(screened) != set(reviewed):
+        raise ValueError("Different clause-reference screen")
+    for targets in reviewed.values():
+        if len(set(targets)) != len(targets) or not set(targets) <= docs.keys():
+            raise ValueError("Invalid reviewed clause")
+    expected = {(p, k) for p, units in reviewed.items() for k in units}
+    found = {(p, e["target"]) for p, edges in links(r, docs).items() for e in edges}
+    if not {p for p, _ in found} <= set(screened):
+        raise ValueError("Review additional source spans")
+    return {
+        "screened": len(screened),
+        "positive_spans": sum(bool(u) for u in reviewed.values()),
+        "complete_positive_spans": sum(
+            bool(u) and set(u) == {target for p, target in found if p == path}
+            for path, u in reviewed.items()
+        ),
+        "annotated": len(expected),
+        "matched": len(expected & found),
+        "extra": sorted(found - expected),
+        "missed_by_span": dict(sorted(Counter(k for k, _ in expected - found).items())),
+    }
+
+
 if __name__ == "__main__":
+    import argparse
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--audit", action="store_true")
+    audit = parser.parse_args().audit
     print(
         json.dumps(
-            {name: coverage(Release(name)) for name in (REPO, VN)},
+            audited_references(Release(VN))
+            if audit
+            else {name: coverage(Release(name)) for name in (REPO, VN)},
             ensure_ascii=False,
             indent=2,
         )

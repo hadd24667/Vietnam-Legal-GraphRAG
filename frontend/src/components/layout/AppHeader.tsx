@@ -1,36 +1,100 @@
 "use client";
 
-import { BookOpen, LibraryBig, PanelLeft, SlidersHorizontal } from "lucide-react";
+import { History, Network, LibraryBig, Plus, SlidersHorizontal } from "lucide-react";
+import type { OpenAtlas } from "../chat/ReferenceAtlas";
 
 interface AppHeaderProps {
-  onHistory: (opener: HTMLButtonElement) => void;
-  onEvidence: (opener: HTMLButtonElement) => void;
-  onSettings: (opener: HTMLButtonElement) => void;
+  onHistory: (opener: HTMLElement) => void;
+  onEvidence: (opener: HTMLElement) => void;
+  onSettings: (opener: HTMLElement) => void;
+  onAtlas: OpenAtlas;
+  newSearch: () => void;
+  welcome: boolean;
+  locked: boolean;
+  pinned: boolean;
 }
 
-export function AppHeader({ onHistory, onEvidence, onSettings }: AppHeaderProps) {
+export function AppHeader({
+  onHistory,
+  onEvidence,
+  onSettings,
+  onAtlas,
+  newSearch,
+  welcome,
+  locked,
+  pinned,
+}: AppHeaderProps) {
   return (
     <header className="topbar">
-      <a className="skip-link" href="#research">Đến nội dung tra cứu</a>
+      <a className="skip-link" href="#research">
+        Đến nội dung tra cứu
+      </a>
       <div className="topbar-inner">
-        <div className="brand">
-          <BookOpen aria-hidden="true" className="brand-mark" />
-          <span>BLHS<span className="brand-full"> Legal GraphRAG V2</span></span>
+        <div className="brand" aria-label="BLHS Legal GraphRAG V2">
+          <svg className="seal" viewBox="0 0 48 48" aria-hidden="true" fill="currentColor">
+            <path d="M24 2 46 12V15H2V12ZM5 17H13V33L5 30ZM16 17H22V38L16 35ZM26 17H32V35L26 38ZM35 17H43V30L35 33ZM2 32L24 41L46 32V37L24 46L2 37Z" />
+          </svg>
+          <span>
+            BLHS <span className="brand-full">GraphRAG</span>
+          </span>
         </div>
-        <div className="topbar-actions">
-          <button type="button" className="button header-button compact-nav" aria-haspopup="dialog" onClick={(event) => onHistory(event.currentTarget)}>
-            <PanelLeft aria-hidden="true" />
-            Lịch sử
+        <nav className="topbar-actions" aria-label="Không gian tra cứu">
+          {!welcome && (
+            <button
+              type="button"
+              className="button header-button start-new"
+              disabled={locked}
+              aria-label="Tra cứu mới"
+              onClick={newSearch}
+            >
+              <Plus />
+              <span>Tra cứu mới</span>
+            </button>
+          )}
+          <button
+            type="button"
+            className="button header-button history-toggle"
+            aria-label="Lịch sử"
+            aria-pressed={pinned}
+            onClick={(e) => onHistory(e.currentTarget)}
+          >
+            <History />
+            <span>Lịch sử</span>
           </button>
-          <button type="button" className="button header-button compact-nav" aria-haspopup="dialog" onClick={(event) => onEvidence(event.currentTarget)}>
-            <LibraryBig aria-hidden="true" />
-            Căn cứ
+          <button
+            type="button"
+            className="button header-button"
+            aria-label="Bản đồ dẫn chiếu"
+            aria-haspopup="dialog"
+            onClick={(e) => onAtlas({ origin: "59", selected: "59", opener: e.currentTarget })}
+          >
+            <Network />
+            <span>Bản đồ dẫn chiếu</span>
           </button>
-          <button type="button" className="button header-button settings-button" aria-haspopup="dialog" aria-label="Cài đặt mô hình" title="Cài đặt mô hình" onClick={(event) => onSettings(event.currentTarget)}>
-            <SlidersHorizontal aria-hidden="true" />
+          {!welcome && (
+            <button
+              type="button"
+              className="button header-button compact-nav"
+              aria-label="Căn cứ"
+              aria-haspopup="dialog"
+              onClick={(e) => onEvidence(e.currentTarget)}
+            >
+              <LibraryBig />
+              <span>Căn cứ</span>
+            </button>
+          )}
+          <button
+            type="button"
+            className="button header-button settings-button"
+            aria-haspopup="dialog"
+            aria-label="Cài đặt mô hình"
+            title="Cài đặt mô hình"
+            onClick={(e) => onSettings(e.currentTarget)}
+          >
+            <SlidersHorizontal />
             <span>Cài đặt</span>
           </button>
-        </div>
+        </nav>
       </div>
     </header>
   );

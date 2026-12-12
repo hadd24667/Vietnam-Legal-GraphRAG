@@ -1,0 +1,311 @@
+{
+  "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+  "edges": {
+    "14/1": [
+      "299/2"
+    ],
+    "26": [
+      "421/2",
+      "422/2",
+      "423/2"
+    ],
+    "28/3": [
+      "353/3",
+      "353/4",
+      "354/3",
+      "354/4"
+    ],
+    "54/1": [
+      "51/1"
+    ],
+    "59": [
+      "54/1",
+      "54/2"
+    ],
+    "61": [
+      "353/3",
+      "353/4",
+      "354/3",
+      "354/4"
+    ],
+    "63/6": [
+      "40/3"
+    ],
+    "66/2/b": [
+      "40/3"
+    ],
+    "68/1": [
+      "67/1"
+    ],
+    "72": [
+      "70/2",
+      "71/2"
+    ],
+    "75/1/d": [
+      "27/2",
+      "27/3"
+    ],
+    "86/1/d": [
+      "79/2"
+    ],
+    "233/1/c": [
+      "232/1"
+    ],
+    "233/1/d": [
+      "232/1"
+    ],
+    "233/2/đ": [
+      "232/2"
+    ],
+    "233/3/c": [
+      "232/3"
+    ],
+    "329/1": [
+      "142/1"
+    ],
+    "383/1": [
+      "19/2"
+    ],
+    "389/1": [
+      "18/2"
+    ],
+    "390/1": [
+      "14/2",
+      "14/3",
+      "19/2",
+      "19/3"
+    ]
+  },
+  "spans": {
+    "14/1": {
+      "title": "Điều 14. Chuẩn bị phạm tội",
+      "text": "1. Chuẩn bị phạm tội là tìm kiếm, sửa soạn công cụ, phương tiện hoặc tạo ra những điều kiện khác để thực hiện tội phạm hoặc thành lập, tham gia nhóm tội phạm, trừ trường hợp thành lập hoặc tham gia nhóm tội phạm quy định tại Điều 109, điểm a khoản 2 Điều 113 hoặc điểm a khoản 2 Điều 299 của Bộ luật này.",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=6"
+    },
+    "14/2": {
+      "title": "Điều 14. Chuẩn bị phạm tội",
+      "text": "2. Người chuẩn bị phạm tội quy định tại một trong các điều 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 123, 134, 168, 169, 207, 299, 300, 301, 302, 303 và 324 của Bộ luật này thì phải chịu trách nhiệm hình sự.",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=6"
+    },
+    "14/3": {
+      "title": "Điều 14. Chuẩn bị phạm tội",
+      "text": "3. Người từ đủ 14 tuổi đến dưới 16 tuổi chuẩn bị phạm tội quy định tại Điều 123, Điều 168 của Bộ luật này thì phải chịu trách nhiệm hình sự.",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=6"
+    },
+    "142/1": {
+      "title": "Điều 142. Tội hiếp dâm người dưới 16 tuổi",
+      "text": "1. Người nào thực hiện một trong các hành vi sau đây, thì bị phạt tù từ 07 năm đến 15 năm:",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=49"
+    },
+    "18/2": {
+      "title": "Điều 18. Che giấu tội phạm",
+      "text": "2. Người che giấu tội phạm là ông, bà, cha, mẹ, con, cháu, anh chị em ruột, vợ hoặc chồng của người phạm tội không phải chịu trách nhiệm hình sự theo quy định tại khoản 1 Điều này, trừ trường hợp che giấu các tội xâm phạm an ninh quốc gia hoặc tội đặc biệt nghiêm trọng khác quy định tại Điều 389 của Bộ luật này.",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=7"
+    },
+    "19/2": {
+      "title": "Điều 19. Không tố giác tội phạm",
+      "text": "2. Người không tố giác là ông, bà, cha, mẹ, con, cháu, anh chị em ruột, vợ hoặc chồng của người phạm tội không phải chịu trách nhiệm hình sự theo quy định tại khoản 1 Điều này, trừ trường hợp không tố giác các tội quy định tại Chương XIII của Bộ luật này hoặc tội khác là tội phạm đặc biệt nghiêm trọng.",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=8"
+    },
+    "19/3": {
+      "title": "Điều 19. Không tố giác tội phạm",
+      "text": "3. Người không tố giác là người bào chữa không phải chịu trách nhiệm hình sự theo quy định tại khoản 1 Điều này, trừ trường hợp không tố giác các tội quy định tại Chương XIII của Bộ luật này hoặc tội khác là tội phạm đặc biệt nghiêm trọng do chính người mà mình bào chữa đang chuẩn bị, đang thực hiện hoặc đã thực hiện mà người bào chữa biết rõ khi thực hiện việc bào chữa.",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=8"
+    },
+    "232/1": {
+      "title": "Điều 232. Tội vi phạm quy định về khai thác, bảo vệ rừng và lâm sản",
+      "text": "1. Người nào thực hiện một trong các hành vi sau đây, nếu không thuộc trường hợp quy định tại Điều 243 của Bộ luật này, thì bị phạt tiền từ 50.000.000 đồng đến 300.000.000 đồng, phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù từ 06 tháng đến 03 năm:",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=125"
+    },
+    "232/2": {
+      "title": "Điều 232. Tội vi phạm quy định về khai thác, bảo vệ rừng và lâm sản",
+      "text": "2. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tiền từ 300.000.000 đồng đến 1.500.000.000 đồng hoặc phạt tù từ 02 năm đến 07 năm:",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=126"
+    },
+    "232/3": {
+      "title": "Điều 232. Tội vi phạm quy định về khai thác, bảo vệ rừng và lâm sản",
+      "text": "3. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 05 năm đến 10 năm:",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=128"
+    },
+    "233/1/c": {
+      "title": "Điều 233. Tội vi phạm quy định về quản lý rừng",
+      "text": "c) Cho phép khai thác, vận chuyển lâm sản trái pháp luật thuộc một trong các trường hợp quy định tại khoản 1 Điều 232 của Bộ luật này;",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=130"
+    },
+    "233/1/d": {
+      "title": "Điều 233. Tội vi phạm quy định về quản lý rừng",
+      "text": "d) Giao rừng, thu hồi rừng, cho thuê rừng, cho phép chuyển mục đích sử dụng rừng trái pháp luật hoặc cho phép khai thác, vận chuyển lâm sản trái pháp luật dưới mức quy định tại điểm a, điểm b khoản này và các điểm từ điểm a đến điểm l khoản 1 Điều 232 của Bộ luật này nhưng đã bị xử lý kỷ luật về một trong các hành vi quy định tại Điều này mà còn vi phạm.",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=130"
+    },
+    "233/2/đ": {
+      "title": "Điều 233. Tội vi phạm quy định về quản lý rừng",
+      "text": "đ) Cho phép khai thác, vận chuyển lâm sản trái pháp luật thuộc một trong các trường hợp quy định tại các điểm từ điểm a đến điểm l khoản 2 Điều 232 của Bộ luật này.",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=130"
+    },
+    "233/3/c": {
+      "title": "Điều 233. Tội vi phạm quy định về quản lý rừng",
+      "text": "c) Cho phép khai thác, vận chuyển lâm sản trái pháp luật thuộc một trong các trường hợp quy định tại khoản 3 Điều 232 của Bộ luật này.",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=130"
+    },
+    "26": {
+      "title": "Điều 26. Thi hành mệnh lệnh của người chỉ huy hoặc của cấp trên",
+      "text": "Người thực hiện hành vi gây thiệt hại trong khi thi hành mệnh lệnh của người chỉ huy hoặc của cấp trên trong lực lượng vũ trang nhân dân để thực hiện nhiệm vụ quốc phòng, an ninh nếu đã thực hiện đầy đủ quy trình báo cáo người ra mệnh lệnh nhưng người ra mệnh lệnh vẫn yêu cầu chấp hành mệnh lệnh đó, thì không phải chịu trách nhiệm hình sự. Trong trường hợp này người ra mệnh lệnh phải chịu trách nhiệm hình sự.\nQuy định này không áp dụng đối với các trường hợp quy định tại khoản 2 Điều 421, khoản 2 Điều 422 và khoản 2 Điều 423 của Bộ luật này.",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=9"
+    },
+    "27/2": {
+      "title": "Điều 27. Thời hiệu truy cứu trách nhiệm hình sự",
+      "text": "2. Thời hiệu truy cứu trách nhiệm hình sự được quy định như sau:",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=10"
+    },
+    "27/3": {
+      "title": "Điều 27. Thời hiệu truy cứu trách nhiệm hình sự",
+      "text": "3. Thời hiệu truy cứu trách nhiệm hình sự được tính từ ngày tội phạm được thực hiện. Nếu trong thời hạn quy định tại khoản 2 Điều này, người phạm tội lại thực hiện hành vi phạm tội mới mà Bộ luật này quy định mức cao nhất của khung hình phạt đối với tội ấy trên 01 năm tù, thì thời hiệu đối với tội cũ được tính lại kể từ ngày thực hiện hành vi phạm tội mới.\nNếu trong thời hạn quy định tại khoản 2 Điều này, người phạm tội cố tình trốn tránh và đã có quyết định truy nã, thì thời hiệu tính lại kể từ khi người đó ra đầu thú hoặc bị bắt giữ.",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=10"
+    },
+    "28/3": {
+      "title": "Điều 28. Không áp dụng thời hiệu truy cứu trách nhiệm hình sự",
+      "text": "3. Tội tham ô tài sản thuộc trường hợp quy định tại khoản 3 và khoản 4 Điều 353 của Bộ luật này; tội nhận hối lộ thuộc trường hợp quy định tại khoản 3 và khoản 4 Điều 354 của Bộ luật này.",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=10"
+    },
+    "299/2": {
+      "title": "Điều 299. Tội khủng bố",
+      "text": "2. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 05 năm đến 15 năm:",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=202"
+    },
+    "329/1": {
+      "title": "Điều 329. Tội mua dâm người dưới 18 tuổi",
+      "text": "1. Người nào đủ 18 tuổi trở lên mua dâm người dưới 18 tuổi trừ trường hợp quy định tại điểm b khoản 1 Điều 142 của Bộ luật này, thì bị phạt tù từ 01 năm đến 05 năm.",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=229"
+    },
+    "353/3": {
+      "title": "Điều 353. Tội tham ô tài sản",
+      "text": "3. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 15 năm đến 20 năm:",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=239"
+    },
+    "353/4": {
+      "title": "Điều 353. Tội tham ô tài sản",
+      "text": "4. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù 20 năm hoặc tù chung thân:",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=239"
+    },
+    "354/3": {
+      "title": "Điều 354. Tội nhận hối lộ",
+      "text": "3. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 15 năm đến 20 năm:",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=240"
+    },
+    "354/4": {
+      "title": "Điều 354. Tội nhận hối lộ",
+      "text": "4. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù 20 năm hoặc tù chung thân:",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=240"
+    },
+    "383/1": {
+      "title": "Điều 383. Tội từ chối khai báo, từ chối kết luận giám định, định giá tài sản hoặc từ chối cung cấp tài liệu",
+      "text": "1. Người làm chứng nếu không thuộc trường hợp quy định tại khoản 2 Điều 19 của Bộ luật này, người giám định, người định giá tài sản, người dịch thuật từ chối khai báo, trốn tránh việc kết luận giám định, định giá tài sản hoặc từ chối cung cấp tài liệu mà không có lý do chính đáng, thì bị phạt cảnh cáo, phạt cải tạo không giam giữ đến 01 năm hoặc phạt tù từ 03 tháng đến 01 năm.",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=260"
+    },
+    "389/1": {
+      "title": "Điều 389. Tội che giấu tội phạm",
+      "text": "1. Người nào không hứa hẹn trước mà che giấu một trong các tội phạm quy định tại các điều sau đây của Bộ luật này, nếu không thuộc trường hợp quy định tại khoản 2 Điều 18 của Bộ luật này, thì bị phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù từ 06 tháng đến 05 năm:",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=263"
+    },
+    "390/1": {
+      "title": "Điều 390. Tội không tố giác tội phạm",
+      "text": "1. Người nào biết rõ một trong các tội phạm quy định tại khoản 2 hoặc khoản 3 Điều 14 của Bộ luật này đang được chuẩn bị hoặc một trong các tội phạm quy định tại Điều 389 của Bộ luật này đang được thực hiện hoặc đã được thực hiện mà không tố giác, nếu không thuộc trường hợp quy định tại khoản 2 và khoản 3 Điều 19 của Bộ luật này, thì bị phạt cảnh cáo, phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù từ 06 tháng đến 03 năm.",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=264"
+    },
+    "40/3": {
+      "title": "Điều 40. Tử hình",
+      "text": "3. Không thi hành án tử hình đối với người bị kết án nếu thuộc một trong các trường hợp sau đây:",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=14"
+    },
+    "421/2": {
+      "title": "Điều 421. Tội phá hoại hòa bình, gây chiến tranh xâm lược",
+      "text": "2. Phạm tội trong trường hợp do bị ép buộc hoặc do thi hành mệnh lệnh của cấp trên, thì bị phạt tù từ 10 năm đến 20 năm.",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=275"
+    },
+    "422/2": {
+      "title": "Điều 422. Tội chống loài người",
+      "text": "2. Phạm tội trong trường hợp do bị ép buộc hoặc do thi hành mệnh lệnh của cấp trên, thì bị phạt tù từ 10 năm đến 20 năm.",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=275"
+    },
+    "423/2": {
+      "title": "Điều 423. Tội phạm chiến tranh",
+      "text": "2. Phạm tội trong trường hợp do bị ép buộc hoặc do thi hành mệnh lệnh của cấp trên, thì bị phạt tù từ 10 năm đến 20 năm.",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=275"
+    },
+    "51/1": {
+      "title": "Điều 51. Các tình tiết giảm nhẹ trách nhiệm hình sự",
+      "text": "1. Các tình tiết sau đây là tình tiết giảm nhẹ trách nhiệm hình sự:",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=18"
+    },
+    "54/1": {
+      "title": "Điều 54. Quyết định hình phạt dưới mức thấp nhất của khung hình phạt được áp dụng",
+      "text": "1. Tòa án có thể quyết định một hình phạt dưới mức thấp nhất của khung hình phạt được áp dụng nhưng phải trong khung hình phạt liền kề nhẹ hơn của điều luật khi người phạm tội có ít nhất hai tình tiết giảm nhẹ quy định tại khoản 1 Điều 51 của Bộ luật này.",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=20"
+    },
+    "54/2": {
+      "title": "Điều 54. Quyết định hình phạt dưới mức thấp nhất của khung hình phạt được áp dụng",
+      "text": "2. Tòa án có thể quyết định một hình phạt dưới mức thấp nhất của khung hình phạt được áp dụng nhưng không bắt buộc phải trong khung hình phạt liền kề nhẹ hơn của điều luật đối với người phạm tội lần đầu là người giúp sức trong vụ án đồng phạm nhưng có vai trò không đáng kể.",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=20"
+    },
+    "59": {
+      "title": "Điều 59. Miễn hình phạt",
+      "text": "Người phạm tội có thể được miễn hình phạt nếu thuộc trường hợp quy định tại khoản 1 và khoản 2 Điều 54 của Bộ luật này mà đáng được khoan hồng đặc biệt nhưng chưa đến mức được miễn trách nhiệm hình sự.",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=22"
+    },
+    "61": {
+      "title": "Điều 61. Không áp dụng thời hiệu thi hành bản án",
+      "text": "Không áp dụng thời hiệu thi hành bản án đối với các tội quy định tại Chương XIII, Chương XXVI, khoản 3 và khoản 4 Điều 353, khoản 3 và khoản 4 Điều 354 của Bộ luật này.",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=23"
+    },
+    "63/6": {
+      "title": "Điều 63. Giảm mức hình phạt đã tuyên",
+      "text": "6. Đối với người bị kết án tử hình được ân giảm hoặc người bị kết án tử hình thuộc trường hợp quy định tại khoản 3 Điều 40 của Bộ luật này thì thời gian đã chấp hành hình phạt để được xét giảm lần đầu là 25 năm và dù được giảm nhiều lần nhưng vẫn phải bảo đảm thời hạn thực tế chấp hành hình phạt là 30 năm.",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=25"
+    },
+    "66/2/b": {
+      "title": "Điều 66. Tha tù trước thời hạn có điều kiện",
+      "text": "b) Người bị kết án tử hình được ân giảm hoặc thuộc trường hợp quy định tại khoản 3 Điều 40 của Bộ luật này.",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=26"
+    },
+    "67/1": {
+      "title": "Điều 67. Hoãn chấp hành hình phạt tù",
+      "text": "1. Người bị xử phạt tù có thể được hoãn chấp hành hình phạt trong các trường hợp sau đây:",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=27"
+    },
+    "68/1": {
+      "title": "Điều 68. Tạm đình chỉ chấp hành hình phạt tù",
+      "text": "1. Người đang chấp hành hình phạt tù mà thuộc một trong các trường hợp quy định tại khoản 1 Điều 67 của Bộ luật này, thì có thể được tạm đình chỉ chấp hành hình phạt tù.",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=27"
+    },
+    "70/2": {
+      "title": "Điều 70. Đương nhiên được xóa án tích",
+      "text": "2. Người bị kết án đương nhiên được xóa án tích, nếu từ khi chấp hành xong hình phạt chính hoặc hết thời gian thử thách án treo, người đó đã chấp hành xong hình phạt bổ sung, các quyết định khác của bản án và không thực hiện hành vi phạm tội mới trong thời hạn sau đây:",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=28"
+    },
+    "71/2": {
+      "title": "Điều 71. Xóa án tích theo quyết định của Tòa án",
+      "text": "2. Người bị kết án được Tòa án quyết định việc xóa án tích, nếu từ khi chấp hành xong hình phạt chính hoặc hết thời gian thử thách án treo, người đó đã chấp hành xong hình phạt bổ sung, các quyết định khác của bản án và không thực hiện hành vi phạm tội mới trong thời hạn sau đây:",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=29"
+    },
+    "72": {
+      "title": "Điều 72. Xóa án tích trong trường hợp đặc biệt",
+      "text": "Trong trường hợp người bị kết án có những biểu hiện tiến bộ rõ rệt và đã lập công, được cơ quan, tổ chức nơi người đó công tác hoặc chính quyền địa phương nơi người đó cư trú đề nghị, thì Tòa án quyết định việc xóa án tích nếu người đó đã bảo đảm được ít nhất một phần ba thời hạn quy định tại khoản 2 Điều 70 và khoản 2 Điều 71 của Bộ luật này.",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=29"
+    },
+    "75/1/d": {
+      "title": "Điều 75. Điều kiện chịu trách nhiệm hình sự của pháp nhân thương mại",
+      "text": "d) Chưa hết thời hiệu truy cứu trách nhiệm hình sự quy định tại khoản 2 và khoản 3 Điều 27 của Bộ luật này.",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=30"
+    },
+    "79/2": {
+      "title": "Điều 79. Đình chỉ hoạt động vĩnh viễn",
+      "text": "2. Pháp nhân thương mại được thành lập chỉ để thực hiện tội phạm thì bị đình chỉ vĩnh viễn toàn bộ hoạt động.",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=31"
+    },
+    "86/1/d": {
+      "title": "Điều 86. Quyết định hình phạt trong trường hợp pháp nhân thương mại phạm nhiều tội",
+      "text": "d) Nếu trong số các hình phạt đã tuyên có hình phạt đình chỉ hoạt động vĩnh viễn thuộc trường hợp quy định tại khoản 2 Điều 79 của Bộ luật này thì hình phạt chung là đình chỉ hoạt động vĩnh viễn đối với toàn bộ hoạt động;",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=34"
+    }
+  }
+}

@@ -1,7 +1,10 @@
 import { chromium } from "playwright-core";
 import assert from "node:assert/strict";
 
-const url = "http://127.0.0.1:8102";
+const port = process.env.V2_PORT ?? "8102";
+assert.match(port, /^\d+$/);
+const url = "http://127.0.0.1:" + port;
+const local = process.argv.includes("--local");
 const browser = await chromium.launch({channel:"chrome", headless:true});
 const page = await browser.newPage({viewport:{width:1440,height:900}});
 const errors=[];
@@ -37,10 +40,20 @@ try {
   await page.goto(url);
   await page.locator(".suggestions").waitFor();
   await checkWidth();
+  await page.locator(".atlas-go:visible").click();
+  await page.locator(".dialog-atlas .destination").first().click();
+  assert.match(await page.locator(".atlas-location").textContent(), /Điều 54, khoản 1/);
+  await page.locator(".atlas-reader .button-primary").click();
+  assert.equal(await page.locator("#legal-query").inputValue(), "Trích khoản 1 Điều 54");
+  if (local) {
+    await button("Cài đặt mô hình").click();
+    await page.locator("#llm-provider").selectOption("local");
+    await page.keyboard.press("Escape");
+  }
   const question="Cướp tài sản theo khoản 1 Điều 168 bị phạt tù bao lâu?";
   const first=await ask(question);
-  assert.equal(first.provider,"9router");
-  assert.equal(first.status,"answer");
+  assert.equal(first.provider,local ? "local" : "9router");
+  if (!local) assert.equal(first.status,"answer");
   assert.ok(first.citations.some(c=>c.clause_no==="1"&&c.article_no==="168"));
   await page.locator(".citation-marker").first().click();
   const link=page.locator(".source-link:visible");
@@ -51,6 +64,8 @@ try {
   assert.equal(second.conversation_id,first.conversation_id);
   assert.ok(second.citations.some(c=>c.clause_no==="2"&&c.article_no==="168"));
   await page.reload();
+  await page.locator(".history-toggle").click();
+  await page.locator(".history-item:visible").first().waitFor();
   const item=page.locator(".history-item").filter({hasText:question});
   if(await item.count()>1)throw Error("Ambiguous history title");
   await item.click();
@@ -66,6 +81,12 @@ try {
   const third=await ask("Điều 59 và các khoản được dẫn chiếu");
   assert.equal(third.provider,"local");
   assert.ok(third.citations.some(c=>c.article_no==="54"));
+  await page.locator(".source-index button").first().click();
+  await page.locator("dialog .atlas-go").click();
+  await page.locator(".dialog-atlas .destination").last().click();
+  assert.match(await page.locator(".atlas-location").textContent(), /Điều 54, khoản 2/);
+  await page.keyboard.press("Escape");
+  await page.keyboard.press("Escape");
   await page.locator(".citation-marker").last().click();
   await page.locator("dialog .source-link:visible").waitFor();
   await checkWidth();
@@ -80,7 +101,7 @@ try {
   assert.equal((await deleted).status(),204);
   owned.delete(cid);
   assert.deepEqual(errors,[]);
-  console.log("Desktop, live answer, PDF, follow-up, restored history, provider switch, mobile drawer and deletion passed.");
+  console.log("Desktop, reference map, answer, PDF, follow-up, restored history, provider switch, mobile drawer and deletion passed.");
 } catch(e) {
   console.log(errors);
   throw e;

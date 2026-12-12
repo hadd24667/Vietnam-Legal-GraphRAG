@@ -13,6 +13,7 @@ export interface ChatRequest {
 
 export interface Citation {
   id: string;
+  isHeading?: boolean;
   label?: string;
   sourceLabel?: string;
   article?: string;

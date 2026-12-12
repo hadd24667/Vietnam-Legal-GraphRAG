@@ -93,19 +93,19 @@ export const AnswerPanel = memo(function AnswerPanel({ message, activeCitationId
 
       {hasAnswer ? (
         <CitationControls.Provider value={{ activeId: activeCitationId, open: (id, opener) => onCitation(message.id, id, opener) }}>
+          {message.citations.length > 0 && (
+            <nav className="source-index" aria-label="Tra theo căn cứ">
+              {message.citations.map(c => (
+                <button type="button" key={c.id} aria-expanded={activeCitationId===c.id}
+                  onClick={e=>onCitation(message.id,c.id,e.currentTarget)}>
+                  <b>[{c.id}]</b>{c.isHeading && c.article ? "Tên Điều " + c.article : c.label || c.sourceLabel || "Trích dẫn"}
+                </button>
+              ))}
+            </nav>
+          )}
           <div className="answer-prose">
             <Markdown skipHtml remarkPlugins={plugins} components={components}>{message.content}</Markdown>
           </div>
-          {!/\[\d+\]/.test(message.content) && (
-            message.citations.length ? (
-              <div className="related-sources">
-                <p>Đoạn luật liên quan</p>
-                <ul>
-                  {message.citations.map((citation) => <li key={citation.id}><CitationMarker id={citation.id} /></li>)}
-                </ul>
-              </div>
-            ) : null
-          )}
         </CitationControls.Provider>
       ) : <p className="answer-note">Chưa có câu trả lời cho lượt này. Bạn có thể nhập lại câu hỏi để thử lại.</p>}
 

@@ -119,6 +119,7 @@ env/
 
 # Package managers
 package-lock.json
+!frontend/package-lock.json
 yarn.lock
 poetry.lock
 

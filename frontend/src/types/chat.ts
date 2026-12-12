@@ -3,6 +3,7 @@ export interface ChatRequest {
   query: string;
   provider: string;
   model: string;
+  retrieval?: "auto" | "links" | "text";
   max_chunks: number;
   stream: false;
   debug: false;

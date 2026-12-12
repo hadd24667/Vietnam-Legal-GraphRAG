@@ -1,4 +1,30 @@
-# Hướng dẫn chạy project BLHS GraphRAG từ đầu đến cuối
+# BLHS Legal GraphRAG V2
+
+Giao diện tra cứu và API V2 chạy cùng địa chỉ [http://127.0.0.1:8102](http://127.0.0.1:8102). Chạy từ thư mục gốc của nhánh `codex/evidence-first-v2`. Bản này dùng văn bản hợp nhất 135/VBHN-VPQH năm 2025 và không cần dịch vụ Neo4j. Kết quả chỉ phục vụ tra cứu theo bản đã chọn.
+
+### Lần đầu cài đặt
+
+Dùng Python 3.10 và Node.js 22. Phần chuẩn bị tải hai PDF chính thức cùng mô hình BGE-M3 và lập chỉ mục trên CPU. Nếu đã có dữ liệu trong bộ nhớ đệm, chương trình kiểm tra lại các tệp.
+
+```powershell
+python -m pip install -r research/requirements.txt
+python -m v2 --prepare
+Push-Location frontend
+npm.cmd ci
+npm.cmd run build:v2
+Pop-Location
+python -m v2
+```
+
+### Những lần chạy sau
+
+Chạy `python -m v2` trong cùng môi trường Python. Sau khi sửa giao diện, chạy lại `npm.cmd run build:v2` trong `frontend` rồi khởi động lại V2. Trong phần **Cài đặt**, chọn mô hình hoặc **Tra cứu tại máy** để đọc văn bản mà không gửi câu hỏi cho nhà cung cấp. Chọn **Tự động**, **Chỉ tìm theo câu hỏi** hoặc **Theo dẫn chiếu** để thay đổi cách chọn căn cứ.
+
+Xem [kiến trúc, cấu hình 9Router và kiểm thử V2](v2/README.md) và [kết quả nghiên cứu](research/README.md). Các hướng dẫn từ đây trở xuống mô tả hệ thống gốc dùng để so sánh. Để tái hiện giao diện gốc, dùng bản `main` ở `04c48f0`.
+
+---
+
+# Hướng dẫn chạy hệ thống gốc BLHS GraphRAG
 
 Mặc định hướng dẫn dùng **Windows PowerShell** và chạy từ repo root:
 

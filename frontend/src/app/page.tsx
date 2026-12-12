@@ -185,7 +185,7 @@ export default function Home() {
           {welcome && (
             <div className="reading-width welcome-heading">
               <h1>Tra cứu <span>Bộ luật Hình sự</span></h1>
-              <p>Đặt câu hỏi và đối chiếu câu trả lời với điều luật được trích dẫn.</p>
+              <p>Tra cứu bản hợp nhất 135/VBHN-VPQH năm 2025 và đối chiếu từng trích dẫn với văn bản gốc.</p>
             </div>
           )}
 
@@ -253,7 +253,7 @@ export default function Home() {
                 sending={sending}
                 sendDisabled={!work.modelReady || locked}
               />
-              <p id="question-context" className="question-context">Mỗi câu hỏi được tra cứu riêng. Hãy nêu đủ bối cảnh.</p>
+              <p id="question-context" className="question-context">{work.models.provider === "local" ? "Tra cứu tại máy · Chỉ hiển thị trích đoạn" : "BLHS · Bản hợp nhất 2025 · Hãy kiểm tra căn cứ trước khi áp dụng."}</p>
             </div>
           </div>
 
@@ -313,6 +313,20 @@ export default function Home() {
             onModelChange={work.selectModel}
             onRetry={work.retryModels}
           />
+          <fieldset className="model-field retrieval-options" disabled={sending}>
+            <legend className="field-label">Cách tra cứu</legend>
+            {([
+              ["auto", "Tự động", "Mở thêm khoản liên quan khi bạn yêu cầu dẫn chiếu."],
+              ["text", "Chỉ tìm theo câu hỏi", "Ưu tiên các đoạn khớp với nội dung bạn hỏi."],
+              ["links", "Theo dẫn chiếu", "Ưu tiên thêm các khoản được dẫn trực tiếp từ kết quả đầu."],
+            ] as const).map(([value, label, note]) => (
+              <label className="model-option" key={value}>
+                <input type="radio" name="retrieval" checked={work.retrieval === value} onChange={() => work.setRetrieval(value)} />
+                <span>{label}<small>{note}</small></span>
+              </label>
+            ))}
+          </fieldset>
+          <p className="answer-note">Khi cần soạn câu trả lời, mô hình đã chọn sẽ nhận câu hỏi và các đoạn luật. Chọn tra cứu tại máy để chỉ đọc văn bản.</p>
         </WorkspaceDialog>
       )}
 

@@ -1,5 +1,7 @@
 # Vietnamese Legal GraphRAG experiment
 
+**Application update.** The [V2 workspace](../v2/README.md) now uses this library. This report records the experimental snapshot at `a6a91a4`, before workspace integration. The original backend, graph and corpus remain available for replay.
+
 **[Read the transfer study](TRANSFER_RESULTS.md)** · [Packing experiment](PACKING.md) · [Initial pilot](RESULTS.md) · [Live 9Router tests](LIVE.md) · [Source checks](CORPUS.md) · [Comparison design](PILOT.md)
 
 This is the isolated research branch. The unchanged application and its tracked data at `04c48f0` supply the baseline. The central comparison is a strong text retriever versus the same retriever with explicit cross-provision links. See the [evaluation protocol](PROTOCOL.md) for the hypotheses, labeling rubric, decision rule and limitations. Results here describe development data.

@@ -17,7 +17,7 @@ from .router import DIR, dependency_trials, inspect_claims, sha
 from .sources import normalize
 
 
-def bind(release, question, citations, raw, model):
+def bind(release, question, citations, raw, model, *, include_notice=True):
     """Resolve markers against exactly the supplied spans. Has no access to labels."""
     reply = {
         "success": False,
@@ -68,6 +68,8 @@ def bind(release, question, citations, raw, model):
             else "Bản lưu trong kho, chưa xác thực."
         )
     ]
+    if not include_notice:
+        lines = []
     used = {}
     for claim in claims:
         text = claim["text"].strip()

@@ -104,7 +104,7 @@ export const AnswerPanel = memo(function AnswerPanel({ message, activeCitationId
                   {message.citations.map((citation) => <li key={citation.id}><CitationMarker id={citation.id} /></li>)}
                 </ul>
               </div>
-            ) : <p className="answer-note">Câu trả lời này chưa có trích dẫn để đối chiếu.</p>
+            ) : null
           )}
         </CitationControls.Provider>
       ) : <p className="answer-note">Chưa có câu trả lời cho lượt này. Bạn có thể nhập lại câu hỏi để thử lại.</p>}

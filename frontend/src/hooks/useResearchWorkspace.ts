@@ -17,6 +17,7 @@ export function useResearchWorkspace() {
   const [models, setModels] = useState<ModelState>({
     status: "loading", providers: [], provider: "", model: "",
   });
+  const [retrieval, setRetrieval] = useState<"auto" | "links" | "text">("auto");
   const [modelAttempt, setModelAttempt] = useState(0);
   const [history, setHistory] = useState<{ status: LoadStatus; items: ConversationSummary[] }>({
     status: "loading", items: [],
@@ -168,7 +169,8 @@ export function useResearchWorkspace() {
         stream: false,
         debug: false,
         temperature: 0.0,
-        max_tokens: 512,
+        max_tokens: 1024,
+        retrieval,
       });
       if (result.conversationId) setConversationId(result.conversationId);
       if (!result.answer) {
@@ -199,7 +201,7 @@ export function useResearchWorkspace() {
   }
 
   return {
-    models, modelReady, retryModels, selectProvider, selectModel,
+    retrieval, setRetrieval, models, modelReady, retryModels, selectProvider, selectModel,
     history, historyFeedback, refreshHistory, conversationId, messages, draft, setDraft,
     newConversation, openConversation, removeConversation, sendQuestion,
     pendingQuestion, opening, deleting, openFailure, sendFailed, hasLocalAnswer, announcement,

@@ -963,3 +963,6 @@ button:disabled, select:disabled, fieldset:disabled {
   .history-row[data-current="true"], .model-option:has(:checked), .citation-marker[aria-expanded="true"] { outline: 2px solid Highlight; }
   .composer:has(textarea:focus-visible) { outline-color: Highlight; }
 }
+
+.retrieval-options { margin-top: var(--space-4); }
+.retrieval-options small { display: block; font-size: .8125rem; line-height: 1.45; font-weight: 400; margin-top: .2rem; }

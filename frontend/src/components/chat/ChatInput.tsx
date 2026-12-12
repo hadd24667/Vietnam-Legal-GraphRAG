@@ -29,6 +29,7 @@ export function ChatInput({ inputRef, value, onChange, onSubmit, sendDisabled, s
         ref={inputRef}
         value={value}
         rows={2}
+        maxLength={1500}
         readOnly={sending}
         aria-describedby="question-context"
         aria-keyshortcuts="Control+Enter Meta+Enter"

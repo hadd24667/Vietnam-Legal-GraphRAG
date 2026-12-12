@@ -16,6 +16,7 @@ interface ModelSelectorProps {
 
 function providerLabel(id: string) {
   switch (id.toLowerCase()) {
+    case "local": return "Tra cứu tại máy";
     case "9router": return "9Router";
     case "groq": return "Groq";
     case "ollama": return "Ollama";

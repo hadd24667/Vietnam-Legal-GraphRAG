@@ -41,6 +41,7 @@ class ContextService:
             query=query,
             expansion=expansion,
             candidates=candidates,
+            chunk_store=self.chunk_store,
         )
         candidate_records = collect_mod.build_candidate_records(
             candidates=candidates,

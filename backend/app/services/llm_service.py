@@ -3,12 +3,36 @@
 
 from __future__ import annotations
 
+import logging
+import os
 import time
 from datetime import datetime
 from typing import Any, Dict
 
+import requests
+
 from app.config import settings
 from scripts.retrieval import answer_generation_blhs as answer_mod
+
+
+def available_models() -> dict[str, list[str]]:
+    """List configured providers and put the preferred choices first."""
+    providers = {}
+    if settings.NINE_ROUTER_ENDPOINT and settings.NINE_ROUTER_MODEL:
+        providers["9router"] = [settings.NINE_ROUTER_MODEL]
+    if os.getenv("GROQ_API_KEY"):
+        providers["groq"] = list(dict.fromkeys([settings.GROQ_MODEL, "llama-3.3-70b-versatile", "llama-3.1-8b-instant"]))
+
+    try:
+        response = requests.get(f"{settings.OLLAMA_URL}/api/tags", timeout=3)
+        response.raise_for_status()
+        installed = [model["name"] for model in response.json()["models"]]
+        if installed:
+            providers["ollama"] = sorted(installed, key=lambda name: name != settings.OLLAMA_MODEL)
+    except (requests.RequestException, ValueError, KeyError) as exc:
+        logging.getLogger(__name__).warning("Could not list Ollama models: %s", exc)
+
+    return dict(sorted(providers.items(), key=lambda item: item[0] != settings.DEFAULT_PROVIDER))
 
 
 class LLMService:
@@ -35,35 +59,42 @@ class LLMService:
                 prompt=user_prompt,
                 system_prompt=system_prompt,
                 model=model,
-                ollama_url="http://localhost:11434",
+                ollama_url=settings.OLLAMA_URL,
                 temperature=temperature,
                 max_tokens=max_tokens,
                 stream=stream,
                 timeout=timeout,
             )
         elif provider == "groq":
-            if stream:
-                answer, raw_response = answer_mod.call_groq_chat_stream(
-                    prompt=user_prompt,
-                    system_prompt=system_prompt,
-                    model=model,
-                    api_key=None,
-                    base_url="https://api.groq.com/openai/v1",
-                    temperature=temperature,
-                    max_tokens=max_tokens,
-                    timeout=timeout,
-                )
-            else:
-                answer, raw_response = answer_mod.call_groq_chat(
-                    prompt=user_prompt,
-                    system_prompt=system_prompt,
-                    model=model,
-                    api_key=None,
-                    base_url="https://api.groq.com/openai/v1",
-                    temperature=temperature,
-                    max_tokens=max_tokens,
-                    timeout=timeout,
-                )
+            answer, raw_response = answer_mod.call_groq_chat(
+                prompt=user_prompt,
+                system_prompt=system_prompt,
+                model=model,
+                api_key=None,
+                base_url="https://api.groq.com/openai/v1",
+                temperature=temperature,
+                max_tokens=max_tokens,
+                timeout=timeout,
+                stream=stream,
+            )
+        elif provider == "9router":
+            if not settings.NINE_ROUTER_ENDPOINT or not settings.NINE_ROUTER_MODEL:
+                raise ValueError("Set NINE_ROUTER_ENDPOINT and NINE_ROUTER_MODEL to use 9Router.")
+            endpoint = settings.NINE_ROUTER_ENDPOINT.removesuffix("/chat/completions") + "/chat/completions"
+            answer, raw_response = answer_mod.call_openai_chat(
+                prompt=user_prompt,
+                system_prompt=system_prompt,
+                model=model,
+                api_key=settings.NINE_ROUTER_API_KEY,
+                endpoint=endpoint,
+                temperature=temperature,
+                max_tokens=max_tokens,
+                timeout=timeout,
+                provider_name="9Router",
+                stream=stream,
+            )
+            if not answer:
+                raise ValueError("9Router returned an empty answer.")
         else:
             raise ValueError(f"Unsupported provider: {provider}")
 
@@ -73,14 +104,14 @@ class LLMService:
         sanity = answer_mod.citation_sanity_check(answer, citation_map)
 
         usage: Dict[str, Any] = {}
-        if provider == "groq":
+        if provider in {"groq", "9router"}:
             usage = raw_response.get("usage") or {}
             if raw_response.get("stream"):
                 usage = {
                     "stream": True,
                     "chunk_count": raw_response.get("chunk_count"),
                     "finish_reason": raw_response.get("finish_reason"),
-                    "note": "Groq streaming response may not include token usage.",
+                    "note": "Streaming responses may not include token usage.",
                 }
         elif provider == "ollama":
             total_ns = raw_response.get("total_duration")

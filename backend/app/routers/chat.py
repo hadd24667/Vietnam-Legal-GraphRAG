@@ -3,11 +3,14 @@
 Chat/query router - main endpoint.
 """
 
+import asyncio
+
 from fastapi import APIRouter, HTTPException
 
 from app.schemas import ChatRequest, ChatResponse, ErrorResponse
 from app.services.graphrag_service import get_graphrag_service
 from app.services.chat_history_service import get_chat_history_service
+from app.services.llm_service import available_models
 from app.utils.errors import PipelineExecutionError
 
 router = APIRouter(tags=["chat"])
@@ -20,7 +23,7 @@ async def chat(request: ChatRequest):
     
     Request:
     - query: Vietnamese legal question
-    - provider: "groq" or "ollama"
+    - provider: "9router", "groq", or "ollama"
     - model: LLM model name
     - max_chunks: max evidence chunks (1-20)
     - debug: include debug info
@@ -29,6 +32,17 @@ async def chat(request: ChatRequest):
     Response: ChatResponse with answer, citations, focus_summary, etc.
     """
     try:
+        provider, model = request.provider, request.model
+        if not provider or not model:
+            providers = await asyncio.to_thread(available_models)
+            provider = provider or next(iter(providers), None)
+            if provider not in providers:
+                raise HTTPException(
+                    status_code=503,
+                    detail="No model available. Configure 9Router or Groq, or start Ollama and pull a model.",
+                )
+            model = model or providers[provider][0]
+
         history = get_chat_history_service()
         try:
             conversation = history.get_or_create_for_query(
@@ -49,8 +63,8 @@ async def chat(request: ChatRequest):
         
         response = await service.run_chat(
             query=request.query,
-            provider=request.provider,
-            model=request.model,
+            provider=provider,
+            model=model,
             max_chunks=request.max_chunks,
             stream=request.stream,
             debug=request.debug,

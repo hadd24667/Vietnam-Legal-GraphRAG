@@ -17,13 +17,11 @@
     "declaration": true,
     "declarationMap": true,
     "sourceMap": true,
-    "rootDir": "./src",
     "outDir": "./.next",
     "baseUrl": ".",
     "paths": {
       "@/*": ["./src/*"]
     },
-    "ignoreDeprecations": "6.0",
     "allowJs": true,
     "noEmit": true,
     "incremental": true,
@@ -37,7 +35,8 @@
   },
   "include": [
     "src",
-    ".next/types/**/*.ts"
+    ".next/types/**/*.ts",
+    ".cache/next/types/**/*.ts"
   ],
   "exclude": [
     "node_modules",

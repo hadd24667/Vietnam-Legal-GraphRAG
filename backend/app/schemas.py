@@ -54,8 +54,8 @@ class ChatRequest(BaseModel):
     """Chat request."""
     conversation_id: Optional[str] = Field(default=None, description="Existing conversation id")
     query: str = Field(..., description="Vietnamese legal question")
-    provider: str = Field(default="groq", description="LLM provider: groq or ollama")
-    model: str = Field(default="llama-3.3-70b-versatile", description="Model name")
+    provider: Optional[str] = Field(default=None, description="LLM provider: 9router, groq, or ollama")
+    model: Optional[str] = Field(default=None, description="Model name")
     max_chunks: int = Field(default=4, ge=1, le=20, description="Max evidence chunks")
     stream: bool = Field(default=False, description="Stream answer generation")
     debug: bool = Field(default=False, description="Include debug info in response")
@@ -131,18 +131,7 @@ class HealthResponse(BaseModel):
 
 class ModelsResponse(BaseModel):
     """Available models response."""
-    providers: Dict[str, List[str]] = {
-        "groq": [
-            "llama-3.3-70b-versatile",
-            "llama-3.1-8b-instant",
-            "mixtral-8x7b-32768",
-        ],
-        "ollama": [
-            "qwen2.5:7b",
-            "llama2:7b",
-            "mistral:7b",
-        ],
-    }
+    providers: Dict[str, List[str]]
 
 
 class ErrorResponse(BaseModel):

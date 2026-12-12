@@ -6,6 +6,8 @@ Mặc định hướng dẫn dùng **Windows PowerShell** và chạy từ repo r
 cd D:\3thSs2\DeepLearning\LegalGraphRAGPrj\criminal_law_full_crawler
 ```
 
+Nếu đã có dữ liệu, chỉ mục và đồ thị Neo4j, xem [cách chạy backend](backend/README.md) và [frontend](frontend/README.md) để mở giao diện hỏi đáp ngay.
+
 ## 1. Yêu cầu hệ thống
 
 Cần cài trước:

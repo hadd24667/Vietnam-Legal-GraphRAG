@@ -11,13 +11,18 @@ from .release import Release, digest
 from .rubric import load_cases
 
 
-def worksheet(pilot, legacy, out):
+def worksheet(pilot, legacy, out, dependencies=None):
     rows = []
     seen = set()
-    for panel, folder in [("pilot", pilot), ("legacy", legacy)]:
+    panels = [("pilot", pilot), ("legacy", legacy)]
+    if dependencies:
+        panels.append(("dependencies", dependencies))
+    for panel, folder in panels:
         cases = {c["id"]: c for c in load_cases(panel)}
         source = Release(next(iter(cases.values()))["edition"])
         for r in read_rows(folder / "diagnostics.jsonl"):
+            if r.get("error"):
+                raise ValueError("Resolve provider failure before assigning a review")
             if r["release"] != source.release:
                 raise ValueError("Wrong release")
             key = r["id"] + "-" + r["arm"]
@@ -87,5 +92,6 @@ if __name__ == "__main__":
     parser.add_argument("pilot", type=Path)
     parser.add_argument("legacy", type=Path)
     parser.add_argument("destination", type=Path)
+    parser.add_argument("--dependencies", type=Path)
     args = parser.parse_args()
-    worksheet(args.pilot, args.legacy, args.destination)
+    worksheet(args.pilot, args.legacy, args.destination, args.dependencies)

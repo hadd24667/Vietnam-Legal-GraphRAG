@@ -203,7 +203,60 @@ def call(model, system, prompt, legacy=None):
         return "", error
 
 
+def family_first(cases):
+    chosen = {}
+    for case in cases:
+        chosen.setdefault(case["family"], case["pair"])
+    panel = [case for case in cases if case["pair"] == chosen[case["family"]]]
+    if len(chosen) != 8 or len(panel) != 16:
+        raise ValueError("Expected one pair from each of eight provision families")
+    return panel
+
+
+def dependency_trials(source):
+    from .controls import expand_units
+    from .index import documents
+    from .rubric import FIXTURES
+    from .sources import VN
+    from .transfer_scores import read_run
+
+    meta, _, rows = read_run(source)
+    spec = meta["spec"]
+    if (
+        spec["panel"] != "dependencies"
+        or spec["edition"] != VN
+        or spec["source_sha256"]
+        != sha((FIXTURES / "dependencies.json").read_text("utf-8"))
+    ):
+        raise ValueError("Only the authored Vietnamese dependency panel is allowed")
+    r = Release(VN)
+    cases = load_cases("dependencies")
+    validate_cases(r, cases)
+    docs = documents(r)
+    matched = [
+        row
+        for row in rows
+        if (row["mode"], row["method"], row["cap"]) == ("natural", "cross", 512)
+    ]
+    if spec["release"] != r.release or [x["id"] for x in matched] != [
+        x["id"] for x in cases
+    ]:
+        raise ValueError("Wrong corpus or case order")
+    by_id = {row["id"]: row["units"] for row in matched}
+    arms = ("text", "feedback", "links", "gold")
+    for i, case in enumerate(family_first(cases)):
+        units = by_id[case["id"]]
+        j = i % len(arms)
+        for arm in arms[j:] + arms[:j]:
+            paths = gold(case, r) if arm == "gold" else expand_units(docs, units[arm])
+            yield (case, r, arm, paths, SYSTEM, request_text(case, r, paths), None)
+
+
 def trials(mode, source):
+    if mode == "dependencies":
+        yield from dependency_trials(source)
+        return
+
     from app.services.llm_service import answer_mod
 
     panel = "legacy" if mode in ("baseline", "repeat") else mode
@@ -267,6 +320,11 @@ def run(mode, source, run_id, env):
         "selection": "A0" if mode == "baseline" else "cross-512 and fixture support",
         "at_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
     }
+    if mode == "dependencies":
+        meta.update(
+            selection="first pair per family, natural cross-512 with feedback and fixture support",
+            manifest_sha256=sha((source / "manifest.json").read_text("utf-8")),
+        )
     (out / "info.json").write_bytes((json.dumps(meta, indent=2) + "\n").encode())
     cache = {}
     with (out / "diagnostics.jsonl").open("x", encoding="utf-8", newline="\n") as log:
@@ -316,7 +374,9 @@ def run(mode, source, run_id, env):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=["baseline", "legacy", "pilot", "repeat"])
+    parser.add_argument(
+        "mode", choices=["baseline", "legacy", "pilot", "repeat", "dependencies"]
+    )
     parser.add_argument("source", type=Path)
     parser.add_argument("run_id")
     parser.add_argument("--env-file", type=Path)

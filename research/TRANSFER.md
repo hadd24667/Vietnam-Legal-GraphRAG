@@ -6,6 +6,8 @@ Use the development split of [Nguyen et al., ViLegalExpert](https://arxiv.org/ab
 
 The release under test here is the repository snapshot, since it contains all 156 article numbers and can be compared with the pinned product. The publisher's linked `context_245154.json` cannot be fetched at the chosen revision. The same number need not imply the same wording. Three target articles do not even have an individual heading in the other, consolidated release. Report **locator retrieval** only. These foreign labels neither prove legal sufficiency nor rule out additional correct passages. Overlap with model pretraining is unknown. This is an independent source of development questions, outside the proposed sealed evaluation.
 
+A pre-scoring check of the compiled locators found 98 article families and one unavailable target clause, `306/4`. Preserve all 32 clause labels in the denominator and also give the available-locator count (31). The separate consolidated release contains that clause. Substituting its wording would change the comparison. The live evaluation includes an empty retrieved context if a mandatory first unit exceeds the cap. An answer in that situation cannot earn citation credit.
+
 ## Methods
 
 Freeze the unmodified retrieval and context services at `04c48f0`. Replay against a fresh local graph. Score the initial top five IDs and final selected IDs by their article metadata. Record misses and rank changes for the original product separately. Comparing A0 with a new pipeline changes source coverage, indexing and packing.

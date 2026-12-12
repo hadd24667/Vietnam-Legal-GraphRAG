@@ -1,8 +1,15 @@
+import json
 import unittest
 from types import SimpleNamespace
 
-from research.packing import PointFallback
+from research.baseline import read_rows
+from research.consultations import PATH
+from research.packing import PointFallback, evaluate
+from research.router import DIR
 from research.search import Search
+from research.sources import VN, digest
+from research.tests.test_receipts import requires_source
+from research.tests.test_search import release
 
 
 class Packing(unittest.TestCase):
@@ -44,3 +51,35 @@ class Packing(unittest.TestCase):
         self.assertEqual(units, ["28/2", "28/1/a"])
         self.assertEqual(cost, 6)
         self.assertEqual(len(spans), len(set(spans)))
+
+
+class PackingReports(unittest.TestCase):
+    def check_report(self, name):
+        folder = DIR / "packing"
+        ref = DIR / "transfer" / name
+        record = json.loads((folder / (name + ".json")).read_text("utf8"))
+        source = folder / (name + ".jsonl")
+        self.assertEqual(
+            record["parent_sha256"],
+            digest((ref / "manifest.json").read_text("utf8").encode()),
+        )
+        self.assertEqual(
+            record["rows_sha256"], digest(source.read_text("utf8").encode())
+        )
+        rows = read_rows(source)
+        self.assertEqual(record["results"], evaluate(name, rows))
+        for row in rows:
+            for key, cost in zip(("old", "new"), row["tokens"]):
+                self.assertTrue(0 <= cost <= 512)
+                self.assertEqual(not row[key], cost == 0)
+
+    @requires_source
+    def test_support_sets(self):
+        release(VN)
+        self.check_report("dependencies")
+
+    @unittest.skipUnless(
+        PATH.is_file(), "Public development file needed for locator scoring"
+    )
+    def test_public_locators(self):
+        self.check_report("consultations")

@@ -111,4 +111,6 @@ The study design began at `894676e`, the external ranking code at `ffb57d7` and 
 
 ## Decision
 
+The [subsequent packing experiment](PACKING.md#results--13-december-2026) restored empty contexts but produced mixed results on full evidence. It remains separate from the fixed comparison.
+
 Keep a shared, edition-bound text search and one optional reference parser. No evidence from this study warrants a graph database or a learned ontology. The useful effect is narrow and sensitive to context assembly. Prioritize reliable packing, then test the incremental value of the rule against that improved text control. Keep the product baseline pinned. The study reached 60 authored development questions by adding these 24 to the original 36, with visibly uneven strata. The public questions and prior legacy probes are separate diagnostics. No held-out comparison or current-law validation has occurred.

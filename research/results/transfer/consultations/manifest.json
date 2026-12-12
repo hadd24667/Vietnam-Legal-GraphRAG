@@ -1,0 +1,55 @@
+{
+  "code": "ffb57d7e4b6c04d212297ed8d442e43f153ecdf1",
+  "spec": {
+    "panel": "consultations",
+    "source_sha256": "40ea2f580ec3bd82992d9761310305419e65d68c24257d34cfafd58de55403c2",
+    "edition": "repo-04c48f0",
+    "release": "76250d3aac19f21657b2243e8e3efedd9634fa10d814a99455d7627faf4c7f61",
+    "query_count": 156,
+    "rankers": [
+      "bm25",
+      "dense",
+      "rrf",
+      "weighted",
+      "cross"
+    ],
+    "encoder": "5617a9f61b028005a4858fdac845db406aefb181",
+    "cross": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+    "threads": 4,
+    "device": "cpu",
+    "python": "3.10.20",
+    "packages": {
+      "torch": "2.11.0",
+      "sentence-transformers": "2.7.0",
+      "transformers": "4.40.2",
+      "tokenizers": "0.19.1",
+      "numpy": "1.26.4",
+      "rank-bm25": "0.2.2"
+    },
+    "vectors": "4ce1bf4dbbd9b32e7fa51f5fcba7035952ecb9fe1e9a66b06098799b1b1cf9cd",
+    "sources": {
+      "rank.py": "dbadb2fe5ddab3fe90864a3af137581ee9386028a6a34280c1c2a28b32988121",
+      "consultations.py": "71264f326cd61274fa3d3c53cd674e352c50168601185d1eaa0f79693cde7b2c",
+      "index.py": "bd9ea15d04f4a11c45da1feba4d1d277a30862ce339febaa854d74ca8a613731",
+      "search.py": "2949220bd01ad052ca1406cc05360fd72f390572f27377d9ec2b41218ba354d3",
+      "reranker.py": "a030c90efaae588b5090124a352e18574e2e809ed18151c75edf2c79faa64dc8",
+      "resolve.py": "01bfd5d0cd220302f7e5b4a5fafd1b3e94a20c0145920b49c9cb75d54fe0d6a3"
+    }
+  },
+  "replay": {
+    "code": "9cf9877f2d93554c53c92916fba84de0a4e9ca30",
+    "matched_contexts": 780,
+    "scan_equal": true,
+    "sessions": [
+      {
+        "completed": 156,
+        "init_s": 15.1732,
+        "total_s": 2007.2905
+      }
+    ],
+    "files": {
+      "selections.jsonl": "6dab0459350674ab23a2c0efe8bfa0631743ba94c902f5685734c0739933149f",
+      "ranks.jsonl": "c701a0ed6ba8582f94c20c54e9ac77b55c12744bd89f12cc178c1d7b7a3f7d5d"
+    }
+  }
+}

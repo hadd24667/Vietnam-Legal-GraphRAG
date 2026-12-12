@@ -21,6 +21,16 @@ The first two commands use the matched 512-token, cross-encoder contexts and pub
 
 The prompt requests JSON with either an insufficient-evidence decision or a list of Vietnamese claims with numeric citations. The parser rejects malformed structures and invalid markers. A set-level pass requires the cited spans to cover at least one complete support set for each issue. It does not establish per-claim entailment. The code rejects missing evidence when **scoring**. A mechanically valid output may still contain an error and must not be served as reviewed legal advice.
 
+## Paired follow-up
+
+The [dependency study](TRANSFER_RESULTS.md#3-live-9router-generation) uses 16 additional authored prompts and four conditions. It reuses the same system prompt and provider adapter. To replay the live calls directly from the portable selections, rebuild the named consolidation and use a fresh local name.
+
+```sh
+python -B -m research.router dependencies research/results/transfer/dependencies paired-live
+```
+
+The local run `deps01` produced 64 assignments from 55 distinct prompts. See [the study instructions](TRANSFER.md#reproduce-the-study) for the combined worksheet. The local `review02` packet contains 74 unique prompt records across the controlled pilot, legacy and dependency runs. It excludes repeats, the original product and the exploratory ambiguity probe. Response texts and the shuffle key stay local.
+
 ## Original-service comparison
 
 After following the [baseline replay instructions](README.md#reproduce-the-baseline), use the run directory containing the original organized contexts. The checker removes a machine-specific filename before matching each hash to the pinned replay.

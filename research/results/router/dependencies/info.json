@@ -1,0 +1,12 @@
+{
+  "provider": "9router",
+  "requested_model": "cx/gpt-6.1-terra(medium)",
+  "mode": "dependencies",
+  "temperature": 0,
+  "max_tokens": 1024,
+  "stream": false,
+  "trials": 64,
+  "selection": "first pair per family, natural cross-512 with feedback and fixture support",
+  "at_utc": "2026-12-12T19:06:41Z",
+  "manifest_sha256": "34bf26686e9a67f597e2cb4de0ef8137355b313acb61552d23e1c3034ef7ed90"
+}

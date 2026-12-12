@@ -1,0 +1,7518 @@
+{
+  "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+  "panel": "dependencies",
+  "bootstrap": {
+    "seed": 20261213,
+    "draws": 10000
+  },
+  "timings_ms": {
+    "lookup": {
+      "n": 24,
+      "median": 219.35,
+      "p95": 308.735
+    },
+    "cross": {
+      "n": 24,
+      "median": 10527.91,
+      "p95": 13357.183
+    },
+    "pairs": 480
+  },
+  "results": {
+    "given_source-bm25-256-all": {
+      "n": 24,
+      "eligible": 24,
+      "source_first": 24,
+      "text": {
+        "hits": 10,
+        "avg_tokens": 219.96,
+        "empty": 2,
+        "issues_met": 28,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M010",
+          "M011",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "feedback": {
+        "hits": 10,
+        "avg_tokens": 219.08,
+        "empty": 2,
+        "issues_met": 27,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M010",
+          "M011",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "links": {
+        "hits": 10,
+        "avg_tokens": 214.62,
+        "empty": 2,
+        "issues_met": 27,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M006",
+          "M009",
+          "M010",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M020",
+          "M021",
+          "M023",
+          "M024"
+        ]
+      },
+      "unrelated": {
+        "hits": 7,
+        "avg_tokens": 217.21,
+        "empty": 2,
+        "issues_met": 24,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M006",
+          "M007",
+          "M009",
+          "M010",
+          "M011",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M020",
+          "M021",
+          "M023",
+          "M024"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 3,
+        "losses": 3,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          -16.67,
+          16.67
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 3,
+        "losses": 3,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          -16.67,
+          16.67
+        ]
+      }
+    },
+    "given_source-bm25-256-dependency": {
+      "n": 12,
+      "eligible": 12,
+      "source_first": 12,
+      "text": {
+        "hits": 0,
+        "avg_tokens": 221.25,
+        "empty": 1,
+        "issues_met": 12,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "feedback": {
+        "hits": 0,
+        "avg_tokens": 221.42,
+        "empty": 1,
+        "issues_met": 11,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "links": {
+        "hits": 3,
+        "avg_tokens": 213.92,
+        "empty": 1,
+        "issues_met": 14,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M009",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "unrelated": {
+        "hits": 0,
+        "avg_tokens": 216,
+        "empty": 1,
+        "issues_met": 11,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 25.0,
+        "family_interval_pp": [
+          7.69,
+          42.86
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 25.0,
+        "family_interval_pp": [
+          7.69,
+          42.86
+        ]
+      }
+    },
+    "given_source-bm25-256-distractor": {
+      "n": 12,
+      "eligible": 12,
+      "source_first": 12,
+      "text": {
+        "hits": 10,
+        "avg_tokens": 218.67,
+        "empty": 1,
+        "issues_met": 16,
+        "issues_required": 19,
+        "misses": [
+          "M010",
+          "M014"
+        ]
+      },
+      "feedback": {
+        "hits": 10,
+        "avg_tokens": 216.75,
+        "empty": 1,
+        "issues_met": 16,
+        "issues_required": 19,
+        "misses": [
+          "M010",
+          "M014"
+        ]
+      },
+      "links": {
+        "hits": 7,
+        "avg_tokens": 215.33,
+        "empty": 1,
+        "issues_met": 13,
+        "issues_required": 19,
+        "misses": [
+          "M006",
+          "M010",
+          "M014",
+          "M020",
+          "M024"
+        ]
+      },
+      "unrelated": {
+        "hits": 7,
+        "avg_tokens": 218.42,
+        "empty": 1,
+        "issues_met": 13,
+        "issues_required": 19,
+        "misses": [
+          "M006",
+          "M010",
+          "M014",
+          "M020",
+          "M024"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 3,
+        "delta_pp": -25.0,
+        "family_interval_pp": [
+          -53.85,
+          0.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 0,
+        "losses": 3,
+        "delta_pp": -25.0,
+        "family_interval_pp": [
+          -53.85,
+          0.0
+        ]
+      }
+    },
+    "given_source-bm25-512-all": {
+      "n": 24,
+      "eligible": 24,
+      "source_first": 24,
+      "text": {
+        "hits": 16,
+        "avg_tokens": 492.04,
+        "empty": 0,
+        "issues_met": 38,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M005",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "feedback": {
+        "hits": 15,
+        "avg_tokens": 495.62,
+        "empty": 0,
+        "issues_met": 37,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M005",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links": {
+        "hits": 20,
+        "avg_tokens": 493.33,
+        "empty": 0,
+        "issues_met": 42,
+        "issues_required": 46,
+        "misses": [
+          "M015",
+          "M017",
+          "M019",
+          "M020"
+        ]
+      },
+      "unrelated": {
+        "hits": 13,
+        "avg_tokens": 491,
+        "empty": 0,
+        "issues_met": 33,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M020",
+          "M021",
+          "M023"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 5,
+        "losses": 1,
+        "delta_pp": 16.67,
+        "family_interval_pp": [
+          3.33,
+          33.33
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 6,
+        "losses": 1,
+        "delta_pp": 20.83,
+        "family_interval_pp": [
+          5.0,
+          37.5
+        ]
+      }
+    },
+    "given_source-bm25-512-dependency": {
+      "n": 12,
+      "eligible": 12,
+      "source_first": 12,
+      "text": {
+        "hits": 4,
+        "avg_tokens": 493.25,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M005",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "feedback": {
+        "hits": 3,
+        "avg_tokens": 495.75,
+        "empty": 0,
+        "issues_met": 18,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M005",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links": {
+        "hits": 9,
+        "avg_tokens": 495.42,
+        "empty": 0,
+        "issues_met": 24,
+        "issues_required": 27,
+        "misses": [
+          "M015",
+          "M017",
+          "M019"
+        ]
+      },
+      "unrelated": {
+        "hits": 2,
+        "avg_tokens": 491.83,
+        "empty": 0,
+        "issues_met": 15,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 5,
+        "losses": 0,
+        "delta_pp": 41.67,
+        "family_interval_pp": [
+          11.11,
+          69.23
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 6,
+        "losses": 0,
+        "delta_pp": 50.0,
+        "family_interval_pp": [
+          21.43,
+          78.57
+        ]
+      }
+    },
+    "given_source-bm25-512-distractor": {
+      "n": 12,
+      "eligible": 12,
+      "source_first": 12,
+      "text": {
+        "hits": 12,
+        "avg_tokens": 490.83,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "feedback": {
+        "hits": 12,
+        "avg_tokens": 495.5,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "links": {
+        "hits": 11,
+        "avg_tokens": 491.25,
+        "empty": 0,
+        "issues_met": 18,
+        "issues_required": 19,
+        "misses": [
+          "M020"
+        ]
+      },
+      "unrelated": {
+        "hits": 11,
+        "avg_tokens": 490.17,
+        "empty": 0,
+        "issues_met": 18,
+        "issues_required": 19,
+        "misses": [
+          "M020"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 1,
+        "delta_pp": -8.33,
+        "family_interval_pp": [
+          -25.0,
+          0.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 0,
+        "losses": 1,
+        "delta_pp": -8.33,
+        "family_interval_pp": [
+          -25.0,
+          0.0
+        ]
+      }
+    },
+    "given_source-bm25-1024-all": {
+      "n": 24,
+      "eligible": 24,
+      "source_first": 24,
+      "text": {
+        "hits": 19,
+        "avg_tokens": 994.25,
+        "empty": 0,
+        "issues_met": 41,
+        "issues_required": 46,
+        "misses": [
+          "M005",
+          "M011",
+          "M013",
+          "M017",
+          "M019"
+        ]
+      },
+      "feedback": {
+        "hits": 20,
+        "avg_tokens": 988.67,
+        "empty": 0,
+        "issues_met": 42,
+        "issues_required": 46,
+        "misses": [
+          "M005",
+          "M011",
+          "M017",
+          "M019"
+        ]
+      },
+      "links": {
+        "hits": 23,
+        "avg_tokens": 1000.96,
+        "empty": 0,
+        "issues_met": 45,
+        "issues_required": 46,
+        "misses": [
+          "M019"
+        ]
+      },
+      "unrelated": {
+        "hits": 18,
+        "avg_tokens": 999.92,
+        "empty": 0,
+        "issues_met": 40,
+        "issues_required": 46,
+        "misses": [
+          "M005",
+          "M011",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 4,
+        "losses": 0,
+        "delta_pp": 16.67,
+        "family_interval_pp": [
+          3.85,
+          30.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 12.5,
+        "family_interval_pp": [
+          3.85,
+          21.43
+        ]
+      }
+    },
+    "given_source-bm25-1024-dependency": {
+      "n": 12,
+      "eligible": 12,
+      "source_first": 12,
+      "text": {
+        "hits": 7,
+        "avg_tokens": 1003.17,
+        "empty": 0,
+        "issues_met": 22,
+        "issues_required": 27,
+        "misses": [
+          "M005",
+          "M011",
+          "M013",
+          "M017",
+          "M019"
+        ]
+      },
+      "feedback": {
+        "hits": 8,
+        "avg_tokens": 994.75,
+        "empty": 0,
+        "issues_met": 23,
+        "issues_required": 27,
+        "misses": [
+          "M005",
+          "M011",
+          "M017",
+          "M019"
+        ]
+      },
+      "links": {
+        "hits": 11,
+        "avg_tokens": 999.25,
+        "empty": 0,
+        "issues_met": 26,
+        "issues_required": 27,
+        "misses": [
+          "M019"
+        ]
+      },
+      "unrelated": {
+        "hits": 6,
+        "avg_tokens": 1002.42,
+        "empty": 0,
+        "issues_met": 21,
+        "issues_required": 27,
+        "misses": [
+          "M005",
+          "M011",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 4,
+        "losses": 0,
+        "delta_pp": 33.33,
+        "family_interval_pp": [
+          7.69,
+          60.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 25.0,
+        "family_interval_pp": [
+          7.69,
+          42.86
+        ]
+      }
+    },
+    "given_source-bm25-1024-distractor": {
+      "n": 12,
+      "eligible": 12,
+      "source_first": 12,
+      "text": {
+        "hits": 12,
+        "avg_tokens": 985.33,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "feedback": {
+        "hits": 12,
+        "avg_tokens": 982.58,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "links": {
+        "hits": 12,
+        "avg_tokens": 1002.67,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "unrelated": {
+        "hits": 12,
+        "avg_tokens": 997.42,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "given_source-cross-256-all": {
+      "n": 24,
+      "eligible": 24,
+      "source_first": 24,
+      "text": {
+        "hits": 10,
+        "avg_tokens": 219.38,
+        "empty": 2,
+        "issues_met": 28,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M010",
+          "M011",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "feedback": {
+        "hits": 10,
+        "avg_tokens": 220.75,
+        "empty": 2,
+        "issues_met": 27,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M010",
+          "M011",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "links": {
+        "hits": 10,
+        "avg_tokens": 215.17,
+        "empty": 2,
+        "issues_met": 27,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M006",
+          "M009",
+          "M010",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M020",
+          "M021",
+          "M023",
+          "M024"
+        ]
+      },
+      "unrelated": {
+        "hits": 7,
+        "avg_tokens": 217.75,
+        "empty": 2,
+        "issues_met": 24,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M006",
+          "M007",
+          "M009",
+          "M010",
+          "M011",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M020",
+          "M021",
+          "M023",
+          "M024"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 3,
+        "losses": 3,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          -16.67,
+          16.67
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 3,
+        "losses": 3,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          -16.67,
+          16.67
+        ]
+      }
+    },
+    "given_source-cross-256-dependency": {
+      "n": 12,
+      "eligible": 12,
+      "source_first": 12,
+      "text": {
+        "hits": 0,
+        "avg_tokens": 218.5,
+        "empty": 1,
+        "issues_met": 12,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "feedback": {
+        "hits": 0,
+        "avg_tokens": 221.08,
+        "empty": 1,
+        "issues_met": 11,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "links": {
+        "hits": 3,
+        "avg_tokens": 212.33,
+        "empty": 1,
+        "issues_met": 14,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M009",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "unrelated": {
+        "hits": 0,
+        "avg_tokens": 214.42,
+        "empty": 1,
+        "issues_met": 11,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 25.0,
+        "family_interval_pp": [
+          7.69,
+          42.86
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 25.0,
+        "family_interval_pp": [
+          7.69,
+          42.86
+        ]
+      }
+    },
+    "given_source-cross-256-distractor": {
+      "n": 12,
+      "eligible": 12,
+      "source_first": 12,
+      "text": {
+        "hits": 10,
+        "avg_tokens": 220.25,
+        "empty": 1,
+        "issues_met": 16,
+        "issues_required": 19,
+        "misses": [
+          "M010",
+          "M014"
+        ]
+      },
+      "feedback": {
+        "hits": 10,
+        "avg_tokens": 220.42,
+        "empty": 1,
+        "issues_met": 16,
+        "issues_required": 19,
+        "misses": [
+          "M010",
+          "M014"
+        ]
+      },
+      "links": {
+        "hits": 7,
+        "avg_tokens": 218,
+        "empty": 1,
+        "issues_met": 13,
+        "issues_required": 19,
+        "misses": [
+          "M006",
+          "M010",
+          "M014",
+          "M020",
+          "M024"
+        ]
+      },
+      "unrelated": {
+        "hits": 7,
+        "avg_tokens": 221.08,
+        "empty": 1,
+        "issues_met": 13,
+        "issues_required": 19,
+        "misses": [
+          "M006",
+          "M010",
+          "M014",
+          "M020",
+          "M024"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 3,
+        "delta_pp": -25.0,
+        "family_interval_pp": [
+          -53.85,
+          0.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 0,
+        "losses": 3,
+        "delta_pp": -25.0,
+        "family_interval_pp": [
+          -53.85,
+          0.0
+        ]
+      }
+    },
+    "given_source-cross-512-all": {
+      "n": 24,
+      "eligible": 24,
+      "source_first": 24,
+      "text": {
+        "hits": 19,
+        "avg_tokens": 489.67,
+        "empty": 0,
+        "issues_met": 41,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M011",
+          "M015",
+          "M017",
+          "M019"
+        ]
+      },
+      "feedback": {
+        "hits": 15,
+        "avg_tokens": 491.42,
+        "empty": 0,
+        "issues_met": 36,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M005",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links": {
+        "hits": 20,
+        "avg_tokens": 496.25,
+        "empty": 0,
+        "issues_met": 42,
+        "issues_required": 46,
+        "misses": [
+          "M015",
+          "M017",
+          "M019",
+          "M020"
+        ]
+      },
+      "unrelated": {
+        "hits": 14,
+        "avg_tokens": 494.17,
+        "empty": 0,
+        "issues_met": 34,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M020",
+          "M021",
+          "M023"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 2,
+        "losses": 1,
+        "delta_pp": 4.17,
+        "family_interval_pp": [
+          -9.09,
+          18.75
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 6,
+        "losses": 1,
+        "delta_pp": 20.83,
+        "family_interval_pp": [
+          5.0,
+          37.5
+        ]
+      }
+    },
+    "given_source-cross-512-dependency": {
+      "n": 12,
+      "eligible": 12,
+      "source_first": 12,
+      "text": {
+        "hits": 7,
+        "avg_tokens": 492,
+        "empty": 0,
+        "issues_met": 22,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M011",
+          "M015",
+          "M017",
+          "M019"
+        ]
+      },
+      "feedback": {
+        "hits": 3,
+        "avg_tokens": 493.42,
+        "empty": 0,
+        "issues_met": 17,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M005",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links": {
+        "hits": 9,
+        "avg_tokens": 495.17,
+        "empty": 0,
+        "issues_met": 24,
+        "issues_required": 27,
+        "misses": [
+          "M015",
+          "M017",
+          "M019"
+        ]
+      },
+      "unrelated": {
+        "hits": 3,
+        "avg_tokens": 492.25,
+        "empty": 0,
+        "issues_met": 16,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 2,
+        "losses": 0,
+        "delta_pp": 16.67,
+        "family_interval_pp": [
+          0.0,
+          40.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 6,
+        "losses": 0,
+        "delta_pp": 50.0,
+        "family_interval_pp": [
+          21.43,
+          78.57
+        ]
+      }
+    },
+    "given_source-cross-512-distractor": {
+      "n": 12,
+      "eligible": 12,
+      "source_first": 12,
+      "text": {
+        "hits": 12,
+        "avg_tokens": 487.33,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "feedback": {
+        "hits": 12,
+        "avg_tokens": 489.42,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "links": {
+        "hits": 11,
+        "avg_tokens": 497.33,
+        "empty": 0,
+        "issues_met": 18,
+        "issues_required": 19,
+        "misses": [
+          "M020"
+        ]
+      },
+      "unrelated": {
+        "hits": 11,
+        "avg_tokens": 496.08,
+        "empty": 0,
+        "issues_met": 18,
+        "issues_required": 19,
+        "misses": [
+          "M020"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 1,
+        "delta_pp": -8.33,
+        "family_interval_pp": [
+          -25.0,
+          0.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 0,
+        "losses": 1,
+        "delta_pp": -8.33,
+        "family_interval_pp": [
+          -25.0,
+          0.0
+        ]
+      }
+    },
+    "given_source-cross-1024-all": {
+      "n": 24,
+      "eligible": 24,
+      "source_first": 24,
+      "text": {
+        "hits": 22,
+        "avg_tokens": 1003.46,
+        "empty": 0,
+        "issues_met": 44,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M019"
+        ]
+      },
+      "feedback": {
+        "hits": 22,
+        "avg_tokens": 1004.88,
+        "empty": 0,
+        "issues_met": 44,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M019"
+        ]
+      },
+      "links": {
+        "hits": 23,
+        "avg_tokens": 998.29,
+        "empty": 0,
+        "issues_met": 45,
+        "issues_required": 46,
+        "misses": [
+          "M019"
+        ]
+      },
+      "unrelated": {
+        "hits": 19,
+        "avg_tokens": 1007.42,
+        "empty": 0,
+        "issues_met": 41,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M011",
+          "M015",
+          "M017",
+          "M019"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 1,
+        "losses": 0,
+        "delta_pp": 4.17,
+        "family_interval_pp": [
+          0.0,
+          15.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 1,
+        "losses": 0,
+        "delta_pp": 4.17,
+        "family_interval_pp": [
+          0.0,
+          15.0
+        ]
+      }
+    },
+    "given_source-cross-1024-dependency": {
+      "n": 12,
+      "eligible": 12,
+      "source_first": 12,
+      "text": {
+        "hits": 10,
+        "avg_tokens": 1001.5,
+        "empty": 0,
+        "issues_met": 25,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M019"
+        ]
+      },
+      "feedback": {
+        "hits": 10,
+        "avg_tokens": 1003,
+        "empty": 0,
+        "issues_met": 25,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M019"
+        ]
+      },
+      "links": {
+        "hits": 11,
+        "avg_tokens": 996.17,
+        "empty": 0,
+        "issues_met": 26,
+        "issues_required": 27,
+        "misses": [
+          "M019"
+        ]
+      },
+      "unrelated": {
+        "hits": 7,
+        "avg_tokens": 1010.75,
+        "empty": 0,
+        "issues_met": 22,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M011",
+          "M015",
+          "M017",
+          "M019"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 1,
+        "losses": 0,
+        "delta_pp": 8.33,
+        "family_interval_pp": [
+          0.0,
+          30.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 1,
+        "losses": 0,
+        "delta_pp": 8.33,
+        "family_interval_pp": [
+          0.0,
+          30.0
+        ]
+      }
+    },
+    "given_source-cross-1024-distractor": {
+      "n": 12,
+      "eligible": 12,
+      "source_first": 12,
+      "text": {
+        "hits": 12,
+        "avg_tokens": 1005.42,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "feedback": {
+        "hits": 12,
+        "avg_tokens": 1006.75,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "links": {
+        "hits": 12,
+        "avg_tokens": 1000.42,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "unrelated": {
+        "hits": 12,
+        "avg_tokens": 1004.08,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "given_source-dense-256-all": {
+      "n": 24,
+      "eligible": 24,
+      "source_first": 24,
+      "text": {
+        "hits": 10,
+        "avg_tokens": 222.5,
+        "empty": 2,
+        "issues_met": 28,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M010",
+          "M011",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "feedback": {
+        "hits": 10,
+        "avg_tokens": 220.96,
+        "empty": 2,
+        "issues_met": 27,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M010",
+          "M011",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "links": {
+        "hits": 10,
+        "avg_tokens": 217.21,
+        "empty": 2,
+        "issues_met": 27,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M006",
+          "M009",
+          "M010",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M020",
+          "M021",
+          "M023",
+          "M024"
+        ]
+      },
+      "unrelated": {
+        "hits": 7,
+        "avg_tokens": 219.79,
+        "empty": 2,
+        "issues_met": 24,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M006",
+          "M007",
+          "M009",
+          "M010",
+          "M011",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M020",
+          "M021",
+          "M023",
+          "M024"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 3,
+        "losses": 3,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          -16.67,
+          16.67
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 3,
+        "losses": 3,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          -16.67,
+          16.67
+        ]
+      }
+    },
+    "given_source-dense-256-dependency": {
+      "n": 12,
+      "eligible": 12,
+      "source_first": 12,
+      "text": {
+        "hits": 0,
+        "avg_tokens": 223.17,
+        "empty": 1,
+        "issues_met": 12,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "feedback": {
+        "hits": 0,
+        "avg_tokens": 217.75,
+        "empty": 1,
+        "issues_met": 11,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "links": {
+        "hits": 3,
+        "avg_tokens": 216.58,
+        "empty": 1,
+        "issues_met": 14,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M009",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "unrelated": {
+        "hits": 0,
+        "avg_tokens": 218.67,
+        "empty": 1,
+        "issues_met": 11,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 25.0,
+        "family_interval_pp": [
+          7.69,
+          42.86
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 25.0,
+        "family_interval_pp": [
+          7.69,
+          42.86
+        ]
+      }
+    },
+    "given_source-dense-256-distractor": {
+      "n": 12,
+      "eligible": 12,
+      "source_first": 12,
+      "text": {
+        "hits": 10,
+        "avg_tokens": 221.83,
+        "empty": 1,
+        "issues_met": 16,
+        "issues_required": 19,
+        "misses": [
+          "M010",
+          "M014"
+        ]
+      },
+      "feedback": {
+        "hits": 10,
+        "avg_tokens": 224.17,
+        "empty": 1,
+        "issues_met": 16,
+        "issues_required": 19,
+        "misses": [
+          "M010",
+          "M014"
+        ]
+      },
+      "links": {
+        "hits": 7,
+        "avg_tokens": 217.83,
+        "empty": 1,
+        "issues_met": 13,
+        "issues_required": 19,
+        "misses": [
+          "M006",
+          "M010",
+          "M014",
+          "M020",
+          "M024"
+        ]
+      },
+      "unrelated": {
+        "hits": 7,
+        "avg_tokens": 220.92,
+        "empty": 1,
+        "issues_met": 13,
+        "issues_required": 19,
+        "misses": [
+          "M006",
+          "M010",
+          "M014",
+          "M020",
+          "M024"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 3,
+        "delta_pp": -25.0,
+        "family_interval_pp": [
+          -53.85,
+          0.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 0,
+        "losses": 3,
+        "delta_pp": -25.0,
+        "family_interval_pp": [
+          -53.85,
+          0.0
+        ]
+      }
+    },
+    "given_source-dense-512-all": {
+      "n": 24,
+      "eligible": 24,
+      "source_first": 24,
+      "text": {
+        "hits": 18,
+        "avg_tokens": 484.75,
+        "empty": 0,
+        "issues_met": 39,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M011",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "feedback": {
+        "hits": 15,
+        "avg_tokens": 486.46,
+        "empty": 0,
+        "issues_met": 36,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M005",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links": {
+        "hits": 20,
+        "avg_tokens": 491.17,
+        "empty": 0,
+        "issues_met": 42,
+        "issues_required": 46,
+        "misses": [
+          "M015",
+          "M017",
+          "M019",
+          "M020"
+        ]
+      },
+      "unrelated": {
+        "hits": 13,
+        "avg_tokens": 492.46,
+        "empty": 0,
+        "issues_met": 33,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M007",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M020",
+          "M021",
+          "M023"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 3,
+        "losses": 1,
+        "delta_pp": 8.33,
+        "family_interval_pp": [
+          0.0,
+          20.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 6,
+        "losses": 1,
+        "delta_pp": 20.83,
+        "family_interval_pp": [
+          5.0,
+          37.5
+        ]
+      }
+    },
+    "given_source-dense-512-dependency": {
+      "n": 12,
+      "eligible": 12,
+      "source_first": 12,
+      "text": {
+        "hits": 6,
+        "avg_tokens": 483.25,
+        "empty": 0,
+        "issues_met": 20,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M011",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "feedback": {
+        "hits": 3,
+        "avg_tokens": 485,
+        "empty": 0,
+        "issues_met": 17,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M005",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links": {
+        "hits": 9,
+        "avg_tokens": 491.25,
+        "empty": 0,
+        "issues_met": 24,
+        "issues_required": 27,
+        "misses": [
+          "M015",
+          "M017",
+          "M019"
+        ]
+      },
+      "unrelated": {
+        "hits": 2,
+        "avg_tokens": 488.83,
+        "empty": 0,
+        "issues_met": 15,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M007",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 25.0,
+        "family_interval_pp": [
+          7.14,
+          50.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 6,
+        "losses": 0,
+        "delta_pp": 50.0,
+        "family_interval_pp": [
+          21.43,
+          78.57
+        ]
+      }
+    },
+    "given_source-dense-512-distractor": {
+      "n": 12,
+      "eligible": 12,
+      "source_first": 12,
+      "text": {
+        "hits": 12,
+        "avg_tokens": 486.25,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "feedback": {
+        "hits": 12,
+        "avg_tokens": 487.92,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "links": {
+        "hits": 11,
+        "avg_tokens": 491.08,
+        "empty": 0,
+        "issues_met": 18,
+        "issues_required": 19,
+        "misses": [
+          "M020"
+        ]
+      },
+      "unrelated": {
+        "hits": 11,
+        "avg_tokens": 496.08,
+        "empty": 0,
+        "issues_met": 18,
+        "issues_required": 19,
+        "misses": [
+          "M020"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 1,
+        "delta_pp": -8.33,
+        "family_interval_pp": [
+          -25.0,
+          0.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 0,
+        "losses": 1,
+        "delta_pp": -8.33,
+        "family_interval_pp": [
+          -25.0,
+          0.0
+        ]
+      }
+    },
+    "given_source-dense-1024-all": {
+      "n": 24,
+      "eligible": 24,
+      "source_first": 24,
+      "text": {
+        "hits": 20,
+        "avg_tokens": 1007.29,
+        "empty": 0,
+        "issues_met": 42,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M011",
+          "M019",
+          "M021"
+        ]
+      },
+      "feedback": {
+        "hits": 20,
+        "avg_tokens": 1003.25,
+        "empty": 0,
+        "issues_met": 42,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M011",
+          "M019",
+          "M021"
+        ]
+      },
+      "links": {
+        "hits": 23,
+        "avg_tokens": 1006.38,
+        "empty": 0,
+        "issues_met": 45,
+        "issues_required": 46,
+        "misses": [
+          "M019"
+        ]
+      },
+      "unrelated": {
+        "hits": 18,
+        "avg_tokens": 1005.17,
+        "empty": 0,
+        "issues_met": 38,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M011",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 12.5,
+        "family_interval_pp": [
+          3.57,
+          25.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 12.5,
+        "family_interval_pp": [
+          3.57,
+          25.0
+        ]
+      }
+    },
+    "given_source-dense-1024-dependency": {
+      "n": 12,
+      "eligible": 12,
+      "source_first": 12,
+      "text": {
+        "hits": 8,
+        "avg_tokens": 1008.17,
+        "empty": 0,
+        "issues_met": 23,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M011",
+          "M019",
+          "M021"
+        ]
+      },
+      "feedback": {
+        "hits": 8,
+        "avg_tokens": 1005.25,
+        "empty": 0,
+        "issues_met": 23,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M011",
+          "M019",
+          "M021"
+        ]
+      },
+      "links": {
+        "hits": 11,
+        "avg_tokens": 1002.08,
+        "empty": 0,
+        "issues_met": 26,
+        "issues_required": 27,
+        "misses": [
+          "M019"
+        ]
+      },
+      "unrelated": {
+        "hits": 6,
+        "avg_tokens": 1002.75,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M011",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 25.0,
+        "family_interval_pp": [
+          7.14,
+          50.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 25.0,
+        "family_interval_pp": [
+          7.14,
+          50.0
+        ]
+      }
+    },
+    "given_source-dense-1024-distractor": {
+      "n": 12,
+      "eligible": 12,
+      "source_first": 12,
+      "text": {
+        "hits": 12,
+        "avg_tokens": 1006.42,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "feedback": {
+        "hits": 12,
+        "avg_tokens": 1001.25,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "links": {
+        "hits": 12,
+        "avg_tokens": 1010.67,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "unrelated": {
+        "hits": 12,
+        "avg_tokens": 1007.58,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "given_source-rrf-256-all": {
+      "n": 24,
+      "eligible": 24,
+      "source_first": 24,
+      "text": {
+        "hits": 10,
+        "avg_tokens": 220.88,
+        "empty": 2,
+        "issues_met": 28,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M010",
+          "M011",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "feedback": {
+        "hits": 10,
+        "avg_tokens": 220.21,
+        "empty": 2,
+        "issues_met": 27,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M010",
+          "M011",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "links": {
+        "hits": 10,
+        "avg_tokens": 214.79,
+        "empty": 2,
+        "issues_met": 27,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M006",
+          "M009",
+          "M010",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M020",
+          "M021",
+          "M023",
+          "M024"
+        ]
+      },
+      "unrelated": {
+        "hits": 7,
+        "avg_tokens": 217.38,
+        "empty": 2,
+        "issues_met": 24,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M006",
+          "M007",
+          "M009",
+          "M010",
+          "M011",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M020",
+          "M021",
+          "M023",
+          "M024"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 3,
+        "losses": 3,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          -16.67,
+          16.67
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 3,
+        "losses": 3,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          -16.67,
+          16.67
+        ]
+      }
+    },
+    "given_source-rrf-256-dependency": {
+      "n": 12,
+      "eligible": 12,
+      "source_first": 12,
+      "text": {
+        "hits": 0,
+        "avg_tokens": 222.58,
+        "empty": 1,
+        "issues_met": 12,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "feedback": {
+        "hits": 0,
+        "avg_tokens": 221.42,
+        "empty": 1,
+        "issues_met": 11,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "links": {
+        "hits": 3,
+        "avg_tokens": 214.67,
+        "empty": 1,
+        "issues_met": 14,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M009",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "unrelated": {
+        "hits": 0,
+        "avg_tokens": 216.75,
+        "empty": 1,
+        "issues_met": 11,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 25.0,
+        "family_interval_pp": [
+          7.69,
+          42.86
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 25.0,
+        "family_interval_pp": [
+          7.69,
+          42.86
+        ]
+      }
+    },
+    "given_source-rrf-256-distractor": {
+      "n": 12,
+      "eligible": 12,
+      "source_first": 12,
+      "text": {
+        "hits": 10,
+        "avg_tokens": 219.17,
+        "empty": 1,
+        "issues_met": 16,
+        "issues_required": 19,
+        "misses": [
+          "M010",
+          "M014"
+        ]
+      },
+      "feedback": {
+        "hits": 10,
+        "avg_tokens": 219,
+        "empty": 1,
+        "issues_met": 16,
+        "issues_required": 19,
+        "misses": [
+          "M010",
+          "M014"
+        ]
+      },
+      "links": {
+        "hits": 7,
+        "avg_tokens": 214.92,
+        "empty": 1,
+        "issues_met": 13,
+        "issues_required": 19,
+        "misses": [
+          "M006",
+          "M010",
+          "M014",
+          "M020",
+          "M024"
+        ]
+      },
+      "unrelated": {
+        "hits": 7,
+        "avg_tokens": 218,
+        "empty": 1,
+        "issues_met": 13,
+        "issues_required": 19,
+        "misses": [
+          "M006",
+          "M010",
+          "M014",
+          "M020",
+          "M024"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 3,
+        "delta_pp": -25.0,
+        "family_interval_pp": [
+          -53.85,
+          0.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 0,
+        "losses": 3,
+        "delta_pp": -25.0,
+        "family_interval_pp": [
+          -53.85,
+          0.0
+        ]
+      }
+    },
+    "given_source-rrf-512-all": {
+      "n": 24,
+      "eligible": 24,
+      "source_first": 24,
+      "text": {
+        "hits": 16,
+        "avg_tokens": 494.92,
+        "empty": 0,
+        "issues_met": 38,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M005",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "feedback": {
+        "hits": 15,
+        "avg_tokens": 490.79,
+        "empty": 0,
+        "issues_met": 36,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M005",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links": {
+        "hits": 20,
+        "avg_tokens": 492,
+        "empty": 0,
+        "issues_met": 42,
+        "issues_required": 46,
+        "misses": [
+          "M015",
+          "M017",
+          "M019",
+          "M020"
+        ]
+      },
+      "unrelated": {
+        "hits": 13,
+        "avg_tokens": 492.38,
+        "empty": 0,
+        "issues_met": 33,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M020",
+          "M021",
+          "M023"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 5,
+        "losses": 1,
+        "delta_pp": 16.67,
+        "family_interval_pp": [
+          3.33,
+          33.33
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 6,
+        "losses": 1,
+        "delta_pp": 20.83,
+        "family_interval_pp": [
+          5.0,
+          37.5
+        ]
+      }
+    },
+    "given_source-rrf-512-dependency": {
+      "n": 12,
+      "eligible": 12,
+      "source_first": 12,
+      "text": {
+        "hits": 4,
+        "avg_tokens": 497,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M005",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "feedback": {
+        "hits": 3,
+        "avg_tokens": 493.83,
+        "empty": 0,
+        "issues_met": 17,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M005",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links": {
+        "hits": 9,
+        "avg_tokens": 494.5,
+        "empty": 0,
+        "issues_met": 24,
+        "issues_required": 27,
+        "misses": [
+          "M015",
+          "M017",
+          "M019"
+        ]
+      },
+      "unrelated": {
+        "hits": 2,
+        "avg_tokens": 492.83,
+        "empty": 0,
+        "issues_met": 15,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 5,
+        "losses": 0,
+        "delta_pp": 41.67,
+        "family_interval_pp": [
+          11.11,
+          69.23
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 6,
+        "losses": 0,
+        "delta_pp": 50.0,
+        "family_interval_pp": [
+          21.43,
+          78.57
+        ]
+      }
+    },
+    "given_source-rrf-512-distractor": {
+      "n": 12,
+      "eligible": 12,
+      "source_first": 12,
+      "text": {
+        "hits": 12,
+        "avg_tokens": 492.83,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "feedback": {
+        "hits": 12,
+        "avg_tokens": 487.75,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "links": {
+        "hits": 11,
+        "avg_tokens": 489.5,
+        "empty": 0,
+        "issues_met": 18,
+        "issues_required": 19,
+        "misses": [
+          "M020"
+        ]
+      },
+      "unrelated": {
+        "hits": 11,
+        "avg_tokens": 491.92,
+        "empty": 0,
+        "issues_met": 18,
+        "issues_required": 19,
+        "misses": [
+          "M020"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 1,
+        "delta_pp": -8.33,
+        "family_interval_pp": [
+          -25.0,
+          0.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 0,
+        "losses": 1,
+        "delta_pp": -8.33,
+        "family_interval_pp": [
+          -25.0,
+          0.0
+        ]
+      }
+    },
+    "given_source-rrf-1024-all": {
+      "n": 24,
+      "eligible": 24,
+      "source_first": 24,
+      "text": {
+        "hits": 19,
+        "avg_tokens": 1000.33,
+        "empty": 0,
+        "issues_met": 41,
+        "issues_required": 46,
+        "misses": [
+          "M005",
+          "M011",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "feedback": {
+        "hits": 19,
+        "avg_tokens": 1002.46,
+        "empty": 0,
+        "issues_met": 41,
+        "issues_required": 46,
+        "misses": [
+          "M011",
+          "M013",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links": {
+        "hits": 23,
+        "avg_tokens": 999.25,
+        "empty": 0,
+        "issues_met": 45,
+        "issues_required": 46,
+        "misses": [
+          "M019"
+        ]
+      },
+      "unrelated": {
+        "hits": 17,
+        "avg_tokens": 1002.71,
+        "empty": 0,
+        "issues_met": 39,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M005",
+          "M011",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 4,
+        "losses": 0,
+        "delta_pp": 16.67,
+        "family_interval_pp": [
+          5.56,
+          23.33
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 4,
+        "losses": 0,
+        "delta_pp": 16.67,
+        "family_interval_pp": [
+          3.85,
+          30.77
+        ]
+      }
+    },
+    "given_source-rrf-1024-dependency": {
+      "n": 12,
+      "eligible": 12,
+      "source_first": 12,
+      "text": {
+        "hits": 7,
+        "avg_tokens": 996.58,
+        "empty": 0,
+        "issues_met": 22,
+        "issues_required": 27,
+        "misses": [
+          "M005",
+          "M011",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "feedback": {
+        "hits": 7,
+        "avg_tokens": 1001.92,
+        "empty": 0,
+        "issues_met": 22,
+        "issues_required": 27,
+        "misses": [
+          "M011",
+          "M013",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links": {
+        "hits": 11,
+        "avg_tokens": 995.58,
+        "empty": 0,
+        "issues_met": 26,
+        "issues_required": 27,
+        "misses": [
+          "M019"
+        ]
+      },
+      "unrelated": {
+        "hits": 5,
+        "avg_tokens": 1001.17,
+        "empty": 0,
+        "issues_met": 20,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M005",
+          "M011",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 4,
+        "losses": 0,
+        "delta_pp": 33.33,
+        "family_interval_pp": [
+          11.11,
+          46.67
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 4,
+        "losses": 0,
+        "delta_pp": 33.33,
+        "family_interval_pp": [
+          7.69,
+          61.54
+        ]
+      }
+    },
+    "given_source-rrf-1024-distractor": {
+      "n": 12,
+      "eligible": 12,
+      "source_first": 12,
+      "text": {
+        "hits": 12,
+        "avg_tokens": 1004.08,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "feedback": {
+        "hits": 12,
+        "avg_tokens": 1003,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "links": {
+        "hits": 12,
+        "avg_tokens": 1002.92,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "unrelated": {
+        "hits": 12,
+        "avg_tokens": 1004.25,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "given_source-weighted-256-all": {
+      "n": 24,
+      "eligible": 24,
+      "source_first": 24,
+      "text": {
+        "hits": 10,
+        "avg_tokens": 221.17,
+        "empty": 2,
+        "issues_met": 28,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M010",
+          "M011",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "feedback": {
+        "hits": 10,
+        "avg_tokens": 220.5,
+        "empty": 2,
+        "issues_met": 27,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M010",
+          "M011",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "links": {
+        "hits": 10,
+        "avg_tokens": 215.21,
+        "empty": 2,
+        "issues_met": 27,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M006",
+          "M009",
+          "M010",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M020",
+          "M021",
+          "M023",
+          "M024"
+        ]
+      },
+      "unrelated": {
+        "hits": 7,
+        "avg_tokens": 217.79,
+        "empty": 2,
+        "issues_met": 24,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M006",
+          "M007",
+          "M009",
+          "M010",
+          "M011",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M020",
+          "M021",
+          "M023",
+          "M024"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 3,
+        "losses": 3,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          -16.67,
+          16.67
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 3,
+        "losses": 3,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          -16.67,
+          16.67
+        ]
+      }
+    },
+    "given_source-weighted-256-dependency": {
+      "n": 12,
+      "eligible": 12,
+      "source_first": 12,
+      "text": {
+        "hits": 0,
+        "avg_tokens": 222,
+        "empty": 1,
+        "issues_met": 12,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "feedback": {
+        "hits": 0,
+        "avg_tokens": 221.42,
+        "empty": 1,
+        "issues_met": 11,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "links": {
+        "hits": 3,
+        "avg_tokens": 214.67,
+        "empty": 1,
+        "issues_met": 14,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M009",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "unrelated": {
+        "hits": 0,
+        "avg_tokens": 216.75,
+        "empty": 1,
+        "issues_met": 11,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 25.0,
+        "family_interval_pp": [
+          7.69,
+          42.86
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 25.0,
+        "family_interval_pp": [
+          7.69,
+          42.86
+        ]
+      }
+    },
+    "given_source-weighted-256-distractor": {
+      "n": 12,
+      "eligible": 12,
+      "source_first": 12,
+      "text": {
+        "hits": 10,
+        "avg_tokens": 220.33,
+        "empty": 1,
+        "issues_met": 16,
+        "issues_required": 19,
+        "misses": [
+          "M010",
+          "M014"
+        ]
+      },
+      "feedback": {
+        "hits": 10,
+        "avg_tokens": 219.58,
+        "empty": 1,
+        "issues_met": 16,
+        "issues_required": 19,
+        "misses": [
+          "M010",
+          "M014"
+        ]
+      },
+      "links": {
+        "hits": 7,
+        "avg_tokens": 215.75,
+        "empty": 1,
+        "issues_met": 13,
+        "issues_required": 19,
+        "misses": [
+          "M006",
+          "M010",
+          "M014",
+          "M020",
+          "M024"
+        ]
+      },
+      "unrelated": {
+        "hits": 7,
+        "avg_tokens": 218.83,
+        "empty": 1,
+        "issues_met": 13,
+        "issues_required": 19,
+        "misses": [
+          "M006",
+          "M010",
+          "M014",
+          "M020",
+          "M024"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 3,
+        "delta_pp": -25.0,
+        "family_interval_pp": [
+          -53.85,
+          0.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 0,
+        "losses": 3,
+        "delta_pp": -25.0,
+        "family_interval_pp": [
+          -53.85,
+          0.0
+        ]
+      }
+    },
+    "given_source-weighted-512-all": {
+      "n": 24,
+      "eligible": 24,
+      "source_first": 24,
+      "text": {
+        "hits": 17,
+        "avg_tokens": 488.75,
+        "empty": 0,
+        "issues_met": 39,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "feedback": {
+        "hits": 15,
+        "avg_tokens": 493.42,
+        "empty": 0,
+        "issues_met": 36,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M005",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links": {
+        "hits": 20,
+        "avg_tokens": 492.04,
+        "empty": 0,
+        "issues_met": 42,
+        "issues_required": 46,
+        "misses": [
+          "M015",
+          "M017",
+          "M019",
+          "M020"
+        ]
+      },
+      "unrelated": {
+        "hits": 14,
+        "avg_tokens": 490.79,
+        "empty": 0,
+        "issues_met": 34,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M020",
+          "M021",
+          "M023"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 4,
+        "losses": 1,
+        "delta_pp": 12.5,
+        "family_interval_pp": [
+          0.0,
+          30.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 6,
+        "losses": 1,
+        "delta_pp": 20.83,
+        "family_interval_pp": [
+          5.0,
+          37.5
+        ]
+      }
+    },
+    "given_source-weighted-512-dependency": {
+      "n": 12,
+      "eligible": 12,
+      "source_first": 12,
+      "text": {
+        "hits": 5,
+        "avg_tokens": 492.42,
+        "empty": 0,
+        "issues_met": 20,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "feedback": {
+        "hits": 3,
+        "avg_tokens": 496.08,
+        "empty": 0,
+        "issues_met": 17,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M005",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links": {
+        "hits": 9,
+        "avg_tokens": 494.25,
+        "empty": 0,
+        "issues_met": 24,
+        "issues_required": 27,
+        "misses": [
+          "M015",
+          "M017",
+          "M019"
+        ]
+      },
+      "unrelated": {
+        "hits": 3,
+        "avg_tokens": 489.33,
+        "empty": 0,
+        "issues_met": 16,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 4,
+        "losses": 0,
+        "delta_pp": 33.33,
+        "family_interval_pp": [
+          7.14,
+          66.67
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 6,
+        "losses": 0,
+        "delta_pp": 50.0,
+        "family_interval_pp": [
+          21.43,
+          78.57
+        ]
+      }
+    },
+    "given_source-weighted-512-distractor": {
+      "n": 12,
+      "eligible": 12,
+      "source_first": 12,
+      "text": {
+        "hits": 12,
+        "avg_tokens": 485.08,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "feedback": {
+        "hits": 12,
+        "avg_tokens": 490.75,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "links": {
+        "hits": 11,
+        "avg_tokens": 489.83,
+        "empty": 0,
+        "issues_met": 18,
+        "issues_required": 19,
+        "misses": [
+          "M020"
+        ]
+      },
+      "unrelated": {
+        "hits": 11,
+        "avg_tokens": 492.25,
+        "empty": 0,
+        "issues_met": 18,
+        "issues_required": 19,
+        "misses": [
+          "M020"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 1,
+        "delta_pp": -8.33,
+        "family_interval_pp": [
+          -25.0,
+          0.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 0,
+        "losses": 1,
+        "delta_pp": -8.33,
+        "family_interval_pp": [
+          -25.0,
+          0.0
+        ]
+      }
+    },
+    "given_source-weighted-1024-all": {
+      "n": 24,
+      "eligible": 24,
+      "source_first": 24,
+      "text": {
+        "hits": 18,
+        "avg_tokens": 1003.29,
+        "empty": 0,
+        "issues_met": 40,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M011",
+          "M013",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "feedback": {
+        "hits": 18,
+        "avg_tokens": 1005.42,
+        "empty": 0,
+        "issues_met": 40,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M011",
+          "M013",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links": {
+        "hits": 23,
+        "avg_tokens": 1001.96,
+        "empty": 0,
+        "issues_met": 45,
+        "issues_required": 46,
+        "misses": [
+          "M019"
+        ]
+      },
+      "unrelated": {
+        "hits": 18,
+        "avg_tokens": 999.58,
+        "empty": 0,
+        "issues_met": 40,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M011",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 5,
+        "losses": 0,
+        "delta_pp": 20.83,
+        "family_interval_pp": [
+          5.56,
+          34.62
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 5,
+        "losses": 0,
+        "delta_pp": 20.83,
+        "family_interval_pp": [
+          5.56,
+          34.62
+        ]
+      }
+    },
+    "given_source-weighted-1024-dependency": {
+      "n": 12,
+      "eligible": 12,
+      "source_first": 12,
+      "text": {
+        "hits": 6,
+        "avg_tokens": 1001.33,
+        "empty": 0,
+        "issues_met": 21,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M011",
+          "M013",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "feedback": {
+        "hits": 6,
+        "avg_tokens": 1005.25,
+        "empty": 0,
+        "issues_met": 21,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M011",
+          "M013",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links": {
+        "hits": 11,
+        "avg_tokens": 1000.17,
+        "empty": 0,
+        "issues_met": 26,
+        "issues_required": 27,
+        "misses": [
+          "M019"
+        ]
+      },
+      "unrelated": {
+        "hits": 6,
+        "avg_tokens": 1003.33,
+        "empty": 0,
+        "issues_met": 21,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M011",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 5,
+        "losses": 0,
+        "delta_pp": 41.67,
+        "family_interval_pp": [
+          11.11,
+          69.23
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 5,
+        "losses": 0,
+        "delta_pp": 41.67,
+        "family_interval_pp": [
+          11.11,
+          69.23
+        ]
+      }
+    },
+    "given_source-weighted-1024-distractor": {
+      "n": 12,
+      "eligible": 12,
+      "source_first": 12,
+      "text": {
+        "hits": 12,
+        "avg_tokens": 1005.25,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "feedback": {
+        "hits": 12,
+        "avg_tokens": 1005.58,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "links": {
+        "hits": 12,
+        "avg_tokens": 1003.75,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "unrelated": {
+        "hits": 12,
+        "avg_tokens": 995.83,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "natural-bm25-256-all": {
+      "n": 24,
+      "eligible": 12,
+      "source_first": 12,
+      "text": {
+        "hits": 9,
+        "avg_tokens": 216.17,
+        "empty": 2,
+        "issues_met": 25,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M010",
+          "M011",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023",
+          "M024"
+        ]
+      },
+      "feedback": {
+        "hits": 9,
+        "avg_tokens": 214.29,
+        "empty": 2,
+        "issues_met": 26,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M010",
+          "M011",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023",
+          "M024"
+        ]
+      },
+      "links": {
+        "hits": 11,
+        "avg_tokens": 212.54,
+        "empty": 2,
+        "issues_met": 27,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M007",
+          "M009",
+          "M010",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023",
+          "M024"
+        ]
+      },
+      "unrelated": {
+        "hits": 9,
+        "avg_tokens": 214.08,
+        "empty": 2,
+        "issues_met": 25,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M010",
+          "M011",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023",
+          "M024"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 2,
+        "losses": 0,
+        "delta_pp": 8.33,
+        "family_interval_pp": [
+          0.0,
+          16.67
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 2,
+        "losses": 0,
+        "delta_pp": 8.33,
+        "family_interval_pp": [
+          0.0,
+          16.67
+        ]
+      }
+    },
+    "natural-bm25-256-dependency": {
+      "n": 12,
+      "eligible": 7,
+      "source_first": 7,
+      "text": {
+        "hits": 0,
+        "avg_tokens": 215.58,
+        "empty": 1,
+        "issues_met": 10,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "feedback": {
+        "hits": 0,
+        "avg_tokens": 217.17,
+        "empty": 1,
+        "issues_met": 11,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "links": {
+        "hits": 2,
+        "avg_tokens": 210.5,
+        "empty": 1,
+        "issues_met": 12,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M007",
+          "M009",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "unrelated": {
+        "hits": 0,
+        "avg_tokens": 210.5,
+        "empty": 1,
+        "issues_met": 10,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 2,
+        "losses": 0,
+        "delta_pp": 16.67,
+        "family_interval_pp": [
+          0.0,
+          33.33
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 2,
+        "losses": 0,
+        "delta_pp": 16.67,
+        "family_interval_pp": [
+          0.0,
+          33.33
+        ]
+      }
+    },
+    "natural-bm25-256-distractor": {
+      "n": 12,
+      "eligible": 5,
+      "source_first": 5,
+      "text": {
+        "hits": 9,
+        "avg_tokens": 216.75,
+        "empty": 1,
+        "issues_met": 15,
+        "issues_required": 19,
+        "misses": [
+          "M010",
+          "M014",
+          "M024"
+        ]
+      },
+      "feedback": {
+        "hits": 9,
+        "avg_tokens": 211.42,
+        "empty": 1,
+        "issues_met": 15,
+        "issues_required": 19,
+        "misses": [
+          "M010",
+          "M014",
+          "M024"
+        ]
+      },
+      "links": {
+        "hits": 9,
+        "avg_tokens": 214.58,
+        "empty": 1,
+        "issues_met": 15,
+        "issues_required": 19,
+        "misses": [
+          "M010",
+          "M014",
+          "M024"
+        ]
+      },
+      "unrelated": {
+        "hits": 9,
+        "avg_tokens": 217.67,
+        "empty": 1,
+        "issues_met": 15,
+        "issues_required": 19,
+        "misses": [
+          "M010",
+          "M014",
+          "M024"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "natural-bm25-512-all": {
+      "n": 24,
+      "eligible": 12,
+      "source_first": 12,
+      "text": {
+        "hits": 15,
+        "avg_tokens": 491.25,
+        "empty": 0,
+        "issues_met": 36,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M005",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M024"
+        ]
+      },
+      "feedback": {
+        "hits": 16,
+        "avg_tokens": 493.25,
+        "empty": 0,
+        "issues_met": 36,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M005",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links": {
+        "hits": 19,
+        "avg_tokens": 491.83,
+        "empty": 0,
+        "issues_met": 40,
+        "issues_required": 46,
+        "misses": [
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M024"
+        ]
+      },
+      "unrelated": {
+        "hits": 14,
+        "avg_tokens": 492,
+        "empty": 0,
+        "issues_met": 34,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M024"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 4,
+        "losses": 0,
+        "delta_pp": 16.67,
+        "family_interval_pp": [
+          5.0,
+          26.92
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 4,
+        "losses": 1,
+        "delta_pp": 12.5,
+        "family_interval_pp": [
+          3.57,
+          25.0
+        ]
+      }
+    },
+    "natural-bm25-512-dependency": {
+      "n": 12,
+      "eligible": 7,
+      "source_first": 7,
+      "text": {
+        "hits": 4,
+        "avg_tokens": 495.58,
+        "empty": 0,
+        "issues_met": 18,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M005",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "feedback": {
+        "hits": 4,
+        "avg_tokens": 497.5,
+        "empty": 0,
+        "issues_met": 17,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M005",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links": {
+        "hits": 8,
+        "avg_tokens": 494.75,
+        "empty": 0,
+        "issues_met": 22,
+        "issues_required": 27,
+        "misses": [
+          "M013",
+          "M015",
+          "M017",
+          "M019"
+        ]
+      },
+      "unrelated": {
+        "hits": 3,
+        "avg_tokens": 495.92,
+        "empty": 0,
+        "issues_met": 16,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 4,
+        "losses": 0,
+        "delta_pp": 33.33,
+        "family_interval_pp": [
+          10.0,
+          53.85
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 4,
+        "losses": 0,
+        "delta_pp": 33.33,
+        "family_interval_pp": [
+          10.0,
+          53.85
+        ]
+      }
+    },
+    "natural-bm25-512-distractor": {
+      "n": 12,
+      "eligible": 5,
+      "source_first": 5,
+      "text": {
+        "hits": 11,
+        "avg_tokens": 486.92,
+        "empty": 0,
+        "issues_met": 18,
+        "issues_required": 19,
+        "misses": [
+          "M024"
+        ]
+      },
+      "feedback": {
+        "hits": 12,
+        "avg_tokens": 489,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "links": {
+        "hits": 11,
+        "avg_tokens": 488.92,
+        "empty": 0,
+        "issues_met": 18,
+        "issues_required": 19,
+        "misses": [
+          "M024"
+        ]
+      },
+      "unrelated": {
+        "hits": 11,
+        "avg_tokens": 488.08,
+        "empty": 0,
+        "issues_met": 18,
+        "issues_required": 19,
+        "misses": [
+          "M024"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 0,
+        "losses": 1,
+        "delta_pp": -8.33,
+        "family_interval_pp": [
+          -25.0,
+          0.0
+        ]
+      }
+    },
+    "natural-bm25-1024-all": {
+      "n": 24,
+      "eligible": 12,
+      "source_first": 12,
+      "text": {
+        "hits": 19,
+        "avg_tokens": 994.25,
+        "empty": 0,
+        "issues_met": 41,
+        "issues_required": 46,
+        "misses": [
+          "M005",
+          "M011",
+          "M013",
+          "M017",
+          "M019"
+        ]
+      },
+      "feedback": {
+        "hits": 19,
+        "avg_tokens": 991.04,
+        "empty": 0,
+        "issues_met": 41,
+        "issues_required": 46,
+        "misses": [
+          "M005",
+          "M011",
+          "M013",
+          "M017",
+          "M019"
+        ]
+      },
+      "links": {
+        "hits": 22,
+        "avg_tokens": 995.92,
+        "empty": 0,
+        "issues_met": 44,
+        "issues_required": 46,
+        "misses": [
+          "M013",
+          "M019"
+        ]
+      },
+      "unrelated": {
+        "hits": 18,
+        "avg_tokens": 992.96,
+        "empty": 0,
+        "issues_met": 40,
+        "issues_required": 46,
+        "misses": [
+          "M005",
+          "M011",
+          "M013",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 12.5,
+        "family_interval_pp": [
+          3.85,
+          21.43
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 12.5,
+        "family_interval_pp": [
+          3.85,
+          21.43
+        ]
+      }
+    },
+    "natural-bm25-1024-dependency": {
+      "n": 12,
+      "eligible": 7,
+      "source_first": 7,
+      "text": {
+        "hits": 7,
+        "avg_tokens": 1003.17,
+        "empty": 0,
+        "issues_met": 22,
+        "issues_required": 27,
+        "misses": [
+          "M005",
+          "M011",
+          "M013",
+          "M017",
+          "M019"
+        ]
+      },
+      "feedback": {
+        "hits": 7,
+        "avg_tokens": 996.5,
+        "empty": 0,
+        "issues_met": 22,
+        "issues_required": 27,
+        "misses": [
+          "M005",
+          "M011",
+          "M013",
+          "M017",
+          "M019"
+        ]
+      },
+      "links": {
+        "hits": 10,
+        "avg_tokens": 995.25,
+        "empty": 0,
+        "issues_met": 25,
+        "issues_required": 27,
+        "misses": [
+          "M013",
+          "M019"
+        ]
+      },
+      "unrelated": {
+        "hits": 6,
+        "avg_tokens": 993.58,
+        "empty": 0,
+        "issues_met": 21,
+        "issues_required": 27,
+        "misses": [
+          "M005",
+          "M011",
+          "M013",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 25.0,
+        "family_interval_pp": [
+          7.69,
+          42.86
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 25.0,
+        "family_interval_pp": [
+          7.69,
+          42.86
+        ]
+      }
+    },
+    "natural-bm25-1024-distractor": {
+      "n": 12,
+      "eligible": 5,
+      "source_first": 5,
+      "text": {
+        "hits": 12,
+        "avg_tokens": 985.33,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "feedback": {
+        "hits": 12,
+        "avg_tokens": 985.58,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "links": {
+        "hits": 12,
+        "avg_tokens": 996.58,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "unrelated": {
+        "hits": 12,
+        "avg_tokens": 992.33,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "natural-cross-256-all": {
+      "n": 24,
+      "eligible": 14,
+      "source_first": 14,
+      "text": {
+        "hits": 10,
+        "avg_tokens": 208.46,
+        "empty": 3,
+        "issues_met": 27,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M010",
+          "M011",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "feedback": {
+        "hits": 9,
+        "avg_tokens": 206.96,
+        "empty": 3,
+        "issues_met": 26,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M010",
+          "M011",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023",
+          "M024"
+        ]
+      },
+      "links": {
+        "hits": 13,
+        "avg_tokens": 204.58,
+        "empty": 3,
+        "issues_met": 30,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M009",
+          "M010",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "unrelated": {
+        "hits": 10,
+        "avg_tokens": 207.17,
+        "empty": 3,
+        "issues_met": 27,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M010",
+          "M011",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 12.5,
+        "family_interval_pp": [
+          3.85,
+          21.43
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 4,
+        "losses": 0,
+        "delta_pp": 16.67,
+        "family_interval_pp": [
+          3.85,
+          30.77
+        ]
+      }
+    },
+    "natural-cross-256-dependency": {
+      "n": 12,
+      "eligible": 9,
+      "source_first": 9,
+      "text": {
+        "hits": 0,
+        "avg_tokens": 199.33,
+        "empty": 2,
+        "issues_met": 11,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "feedback": {
+        "hits": 0,
+        "avg_tokens": 199.42,
+        "empty": 2,
+        "issues_met": 11,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "links": {
+        "hits": 3,
+        "avg_tokens": 193.67,
+        "empty": 2,
+        "issues_met": 14,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M009",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "unrelated": {
+        "hits": 0,
+        "avg_tokens": 195.75,
+        "empty": 2,
+        "issues_met": 11,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 25.0,
+        "family_interval_pp": [
+          7.69,
+          42.86
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 25.0,
+        "family_interval_pp": [
+          7.69,
+          42.86
+        ]
+      }
+    },
+    "natural-cross-256-distractor": {
+      "n": 12,
+      "eligible": 5,
+      "source_first": 5,
+      "text": {
+        "hits": 10,
+        "avg_tokens": 217.58,
+        "empty": 1,
+        "issues_met": 16,
+        "issues_required": 19,
+        "misses": [
+          "M010",
+          "M014"
+        ]
+      },
+      "feedback": {
+        "hits": 9,
+        "avg_tokens": 214.5,
+        "empty": 1,
+        "issues_met": 15,
+        "issues_required": 19,
+        "misses": [
+          "M010",
+          "M014",
+          "M024"
+        ]
+      },
+      "links": {
+        "hits": 10,
+        "avg_tokens": 215.5,
+        "empty": 1,
+        "issues_met": 16,
+        "issues_required": 19,
+        "misses": [
+          "M010",
+          "M014"
+        ]
+      },
+      "unrelated": {
+        "hits": 10,
+        "avg_tokens": 218.58,
+        "empty": 1,
+        "issues_met": 16,
+        "issues_required": 19,
+        "misses": [
+          "M010",
+          "M014"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 1,
+        "losses": 0,
+        "delta_pp": 8.33,
+        "family_interval_pp": [
+          0.0,
+          25.0
+        ]
+      }
+    },
+    "natural-cross-512-all": {
+      "n": 24,
+      "eligible": 14,
+      "source_first": 14,
+      "text": {
+        "hits": 18,
+        "avg_tokens": 489.67,
+        "empty": 0,
+        "issues_met": 39,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019"
+        ]
+      },
+      "feedback": {
+        "hits": 16,
+        "avg_tokens": 489.79,
+        "empty": 0,
+        "issues_met": 36,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M005",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019"
+        ]
+      },
+      "links": {
+        "hits": 20,
+        "avg_tokens": 491.75,
+        "empty": 0,
+        "issues_met": 41,
+        "issues_required": 46,
+        "misses": [
+          "M013",
+          "M015",
+          "M017",
+          "M019"
+        ]
+      },
+      "unrelated": {
+        "hits": 17,
+        "avg_tokens": 490.29,
+        "empty": 0,
+        "issues_met": 36,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M013",
+          "M015",
+          "M017",
+          "M019"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 2,
+        "losses": 0,
+        "delta_pp": 8.33,
+        "family_interval_pp": [
+          0.0,
+          20.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 4,
+        "losses": 0,
+        "delta_pp": 16.67,
+        "family_interval_pp": [
+          4.55,
+          30.0
+        ]
+      }
+    },
+    "natural-cross-512-dependency": {
+      "n": 12,
+      "eligible": 9,
+      "source_first": 9,
+      "text": {
+        "hits": 6,
+        "avg_tokens": 492,
+        "empty": 0,
+        "issues_met": 20,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019"
+        ]
+      },
+      "feedback": {
+        "hits": 4,
+        "avg_tokens": 492.75,
+        "empty": 0,
+        "issues_met": 17,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M005",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019"
+        ]
+      },
+      "links": {
+        "hits": 8,
+        "avg_tokens": 490.83,
+        "empty": 0,
+        "issues_met": 22,
+        "issues_required": 27,
+        "misses": [
+          "M013",
+          "M015",
+          "M017",
+          "M019"
+        ]
+      },
+      "unrelated": {
+        "hits": 5,
+        "avg_tokens": 490.25,
+        "empty": 0,
+        "issues_met": 17,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M013",
+          "M015",
+          "M017",
+          "M019"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 2,
+        "losses": 0,
+        "delta_pp": 16.67,
+        "family_interval_pp": [
+          0.0,
+          40.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 4,
+        "losses": 0,
+        "delta_pp": 33.33,
+        "family_interval_pp": [
+          9.09,
+          60.0
+        ]
+      }
+    },
+    "natural-cross-512-distractor": {
+      "n": 12,
+      "eligible": 5,
+      "source_first": 5,
+      "text": {
+        "hits": 12,
+        "avg_tokens": 487.33,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "feedback": {
+        "hits": 12,
+        "avg_tokens": 486.83,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "links": {
+        "hits": 12,
+        "avg_tokens": 492.67,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "unrelated": {
+        "hits": 12,
+        "avg_tokens": 490.33,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "natural-cross-1024-all": {
+      "n": 24,
+      "eligible": 14,
+      "source_first": 14,
+      "text": {
+        "hits": 22,
+        "avg_tokens": 1003.46,
+        "empty": 0,
+        "issues_met": 44,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M019"
+        ]
+      },
+      "feedback": {
+        "hits": 21,
+        "avg_tokens": 1006.21,
+        "empty": 0,
+        "issues_met": 43,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M013",
+          "M019"
+        ]
+      },
+      "links": {
+        "hits": 23,
+        "avg_tokens": 1002.08,
+        "empty": 0,
+        "issues_met": 45,
+        "issues_required": 46,
+        "misses": [
+          "M019"
+        ]
+      },
+      "unrelated": {
+        "hits": 19,
+        "avg_tokens": 1008.88,
+        "empty": 0,
+        "issues_met": 41,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M011",
+          "M015",
+          "M017",
+          "M019"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 1,
+        "losses": 0,
+        "delta_pp": 4.17,
+        "family_interval_pp": [
+          0.0,
+          15.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 2,
+        "losses": 0,
+        "delta_pp": 8.33,
+        "family_interval_pp": [
+          0.0,
+          20.0
+        ]
+      }
+    },
+    "natural-cross-1024-dependency": {
+      "n": 12,
+      "eligible": 9,
+      "source_first": 9,
+      "text": {
+        "hits": 10,
+        "avg_tokens": 1001.5,
+        "empty": 0,
+        "issues_met": 25,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M019"
+        ]
+      },
+      "feedback": {
+        "hits": 9,
+        "avg_tokens": 1006.08,
+        "empty": 0,
+        "issues_met": 24,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M013",
+          "M019"
+        ]
+      },
+      "links": {
+        "hits": 11,
+        "avg_tokens": 997.25,
+        "empty": 0,
+        "issues_met": 26,
+        "issues_required": 27,
+        "misses": [
+          "M019"
+        ]
+      },
+      "unrelated": {
+        "hits": 7,
+        "avg_tokens": 1011.17,
+        "empty": 0,
+        "issues_met": 22,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M011",
+          "M015",
+          "M017",
+          "M019"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 1,
+        "losses": 0,
+        "delta_pp": 8.33,
+        "family_interval_pp": [
+          0.0,
+          30.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 2,
+        "losses": 0,
+        "delta_pp": 16.67,
+        "family_interval_pp": [
+          0.0,
+          40.0
+        ]
+      }
+    },
+    "natural-cross-1024-distractor": {
+      "n": 12,
+      "eligible": 5,
+      "source_first": 5,
+      "text": {
+        "hits": 12,
+        "avg_tokens": 1005.42,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "feedback": {
+        "hits": 12,
+        "avg_tokens": 1006.33,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "links": {
+        "hits": 12,
+        "avg_tokens": 1006.92,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "unrelated": {
+        "hits": 12,
+        "avg_tokens": 1006.58,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "natural-dense-256-all": {
+      "n": 24,
+      "eligible": 16,
+      "source_first": 15,
+      "text": {
+        "hits": 9,
+        "avg_tokens": 223.83,
+        "empty": 2,
+        "issues_met": 25,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M010",
+          "M011",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M018",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "feedback": {
+        "hits": 9,
+        "avg_tokens": 222,
+        "empty": 2,
+        "issues_met": 26,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M010",
+          "M011",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023",
+          "M024"
+        ]
+      },
+      "links": {
+        "hits": 11,
+        "avg_tokens": 218.25,
+        "empty": 2,
+        "issues_met": 27,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M009",
+          "M010",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M018",
+          "M019",
+          "M020",
+          "M021",
+          "M023"
+        ]
+      },
+      "unrelated": {
+        "hits": 8,
+        "avg_tokens": 220.83,
+        "empty": 2,
+        "issues_met": 24,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M010",
+          "M011",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M018",
+          "M019",
+          "M020",
+          "M021",
+          "M023"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 3,
+        "losses": 1,
+        "delta_pp": 8.33,
+        "family_interval_pp": [
+          -8.33,
+          19.23
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 4,
+        "losses": 2,
+        "delta_pp": 8.33,
+        "family_interval_pp": [
+          -9.09,
+          26.92
+        ]
+      }
+    },
+    "natural-dense-256-dependency": {
+      "n": 12,
+      "eligible": 9,
+      "source_first": 8,
+      "text": {
+        "hits": 0,
+        "avg_tokens": 224,
+        "empty": 1,
+        "issues_met": 10,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "feedback": {
+        "hits": 0,
+        "avg_tokens": 222.33,
+        "empty": 1,
+        "issues_met": 11,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "links": {
+        "hits": 3,
+        "avg_tokens": 215.08,
+        "empty": 1,
+        "issues_met": 13,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M009",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "unrelated": {
+        "hits": 0,
+        "avg_tokens": 217.17,
+        "empty": 1,
+        "issues_met": 10,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 25.0,
+        "family_interval_pp": [
+          7.69,
+          42.86
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 25.0,
+        "family_interval_pp": [
+          7.69,
+          42.86
+        ]
+      }
+    },
+    "natural-dense-256-distractor": {
+      "n": 12,
+      "eligible": 7,
+      "source_first": 7,
+      "text": {
+        "hits": 9,
+        "avg_tokens": 223.67,
+        "empty": 1,
+        "issues_met": 15,
+        "issues_required": 19,
+        "misses": [
+          "M010",
+          "M014",
+          "M018"
+        ]
+      },
+      "feedback": {
+        "hits": 9,
+        "avg_tokens": 221.67,
+        "empty": 1,
+        "issues_met": 15,
+        "issues_required": 19,
+        "misses": [
+          "M010",
+          "M014",
+          "M024"
+        ]
+      },
+      "links": {
+        "hits": 8,
+        "avg_tokens": 221.42,
+        "empty": 1,
+        "issues_met": 14,
+        "issues_required": 19,
+        "misses": [
+          "M010",
+          "M014",
+          "M018",
+          "M020"
+        ]
+      },
+      "unrelated": {
+        "hits": 8,
+        "avg_tokens": 224.5,
+        "empty": 1,
+        "issues_met": 14,
+        "issues_required": 19,
+        "misses": [
+          "M010",
+          "M014",
+          "M018",
+          "M020"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 1,
+        "delta_pp": -8.33,
+        "family_interval_pp": [
+          -25.0,
+          0.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 1,
+        "losses": 2,
+        "delta_pp": -8.33,
+        "family_interval_pp": [
+          -33.33,
+          20.0
+        ]
+      }
+    },
+    "natural-dense-512-all": {
+      "n": 24,
+      "eligible": 16,
+      "source_first": 15,
+      "text": {
+        "hits": 18,
+        "avg_tokens": 484.25,
+        "empty": 0,
+        "issues_met": 37,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M011",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "feedback": {
+        "hits": 14,
+        "avg_tokens": 486.79,
+        "empty": 0,
+        "issues_met": 34,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links": {
+        "hits": 19,
+        "avg_tokens": 488.75,
+        "empty": 0,
+        "issues_met": 40,
+        "issues_required": 46,
+        "misses": [
+          "M015",
+          "M017",
+          "M019",
+          "M020",
+          "M021"
+        ]
+      },
+      "unrelated": {
+        "hits": 15,
+        "avg_tokens": 490.92,
+        "empty": 0,
+        "issues_met": 34,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M007",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M020",
+          "M021"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 2,
+        "losses": 1,
+        "delta_pp": 4.17,
+        "family_interval_pp": [
+          -9.09,
+          18.75
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 6,
+        "losses": 1,
+        "delta_pp": 20.83,
+        "family_interval_pp": [
+          0.0,
+          41.67
+        ]
+      }
+    },
+    "natural-dense-512-dependency": {
+      "n": 12,
+      "eligible": 9,
+      "source_first": 8,
+      "text": {
+        "hits": 6,
+        "avg_tokens": 482.25,
+        "empty": 0,
+        "issues_met": 18,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M011",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "feedback": {
+        "hits": 2,
+        "avg_tokens": 483.25,
+        "empty": 0,
+        "issues_met": 15,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links": {
+        "hits": 8,
+        "avg_tokens": 488,
+        "empty": 0,
+        "issues_met": 22,
+        "issues_required": 27,
+        "misses": [
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "unrelated": {
+        "hits": 4,
+        "avg_tokens": 486.67,
+        "empty": 0,
+        "issues_met": 16,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M007",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 2,
+        "losses": 0,
+        "delta_pp": 16.67,
+        "family_interval_pp": [
+          0.0,
+          40.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 6,
+        "losses": 0,
+        "delta_pp": 50.0,
+        "family_interval_pp": [
+          20.0,
+          83.33
+        ]
+      }
+    },
+    "natural-dense-512-distractor": {
+      "n": 12,
+      "eligible": 7,
+      "source_first": 7,
+      "text": {
+        "hits": 12,
+        "avg_tokens": 486.25,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "feedback": {
+        "hits": 12,
+        "avg_tokens": 490.33,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "links": {
+        "hits": 11,
+        "avg_tokens": 489.5,
+        "empty": 0,
+        "issues_met": 18,
+        "issues_required": 19,
+        "misses": [
+          "M020"
+        ]
+      },
+      "unrelated": {
+        "hits": 11,
+        "avg_tokens": 495.17,
+        "empty": 0,
+        "issues_met": 18,
+        "issues_required": 19,
+        "misses": [
+          "M020"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 1,
+        "delta_pp": -8.33,
+        "family_interval_pp": [
+          -25.0,
+          0.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 0,
+        "losses": 1,
+        "delta_pp": -8.33,
+        "family_interval_pp": [
+          -25.0,
+          0.0
+        ]
+      }
+    },
+    "natural-dense-1024-all": {
+      "n": 24,
+      "eligible": 16,
+      "source_first": 15,
+      "text": {
+        "hits": 19,
+        "avg_tokens": 1006.33,
+        "empty": 0,
+        "issues_met": 40,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M011",
+          "M018",
+          "M019",
+          "M021"
+        ]
+      },
+      "feedback": {
+        "hits": 19,
+        "avg_tokens": 1003.62,
+        "empty": 0,
+        "issues_met": 41,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M011",
+          "M015",
+          "M019",
+          "M021"
+        ]
+      },
+      "links": {
+        "hits": 22,
+        "avg_tokens": 1006.71,
+        "empty": 0,
+        "issues_met": 44,
+        "issues_required": 46,
+        "misses": [
+          "M018",
+          "M019"
+        ]
+      },
+      "unrelated": {
+        "hits": 18,
+        "avg_tokens": 1005.75,
+        "empty": 0,
+        "issues_met": 39,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M011",
+          "M017",
+          "M018",
+          "M019",
+          "M021"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 12.5,
+        "family_interval_pp": [
+          3.57,
+          25.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 4,
+        "losses": 1,
+        "delta_pp": 12.5,
+        "family_interval_pp": [
+          -3.85,
+          30.0
+        ]
+      }
+    },
+    "natural-dense-1024-dependency": {
+      "n": 12,
+      "eligible": 9,
+      "source_first": 8,
+      "text": {
+        "hits": 8,
+        "avg_tokens": 1004.25,
+        "empty": 0,
+        "issues_met": 22,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M011",
+          "M019",
+          "M021"
+        ]
+      },
+      "feedback": {
+        "hits": 7,
+        "avg_tokens": 1006.33,
+        "empty": 0,
+        "issues_met": 22,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M011",
+          "M015",
+          "M019",
+          "M021"
+        ]
+      },
+      "links": {
+        "hits": 11,
+        "avg_tokens": 1002.25,
+        "empty": 0,
+        "issues_met": 26,
+        "issues_required": 27,
+        "misses": [
+          "M019"
+        ]
+      },
+      "unrelated": {
+        "hits": 7,
+        "avg_tokens": 1005.25,
+        "empty": 0,
+        "issues_met": 21,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M011",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 25.0,
+        "family_interval_pp": [
+          7.14,
+          50.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 4,
+        "losses": 0,
+        "delta_pp": 33.33,
+        "family_interval_pp": [
+          9.09,
+          60.0
+        ]
+      }
+    },
+    "natural-dense-1024-distractor": {
+      "n": 12,
+      "eligible": 7,
+      "source_first": 7,
+      "text": {
+        "hits": 11,
+        "avg_tokens": 1008.42,
+        "empty": 0,
+        "issues_met": 18,
+        "issues_required": 19,
+        "misses": [
+          "M018"
+        ]
+      },
+      "feedback": {
+        "hits": 12,
+        "avg_tokens": 1000.92,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "links": {
+        "hits": 11,
+        "avg_tokens": 1011.17,
+        "empty": 0,
+        "issues_met": 18,
+        "issues_required": 19,
+        "misses": [
+          "M018"
+        ]
+      },
+      "unrelated": {
+        "hits": 11,
+        "avg_tokens": 1006.25,
+        "empty": 0,
+        "issues_met": 18,
+        "issues_required": 19,
+        "misses": [
+          "M018"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 0,
+        "losses": 1,
+        "delta_pp": -8.33,
+        "family_interval_pp": [
+          -25.0,
+          0.0
+        ]
+      }
+    },
+    "natural-rrf-256-all": {
+      "n": 24,
+      "eligible": 11,
+      "source_first": 10,
+      "text": {
+        "hits": 10,
+        "avg_tokens": 219.42,
+        "empty": 2,
+        "issues_met": 27,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M010",
+          "M011",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "feedback": {
+        "hits": 9,
+        "avg_tokens": 217.62,
+        "empty": 2,
+        "issues_met": 26,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M010",
+          "M011",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023",
+          "M024"
+        ]
+      },
+      "links": {
+        "hits": 12,
+        "avg_tokens": 215.75,
+        "empty": 2,
+        "issues_met": 28,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M007",
+          "M009",
+          "M010",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "unrelated": {
+        "hits": 10,
+        "avg_tokens": 216.58,
+        "empty": 2,
+        "issues_met": 26,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M010",
+          "M011",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 2,
+        "losses": 0,
+        "delta_pp": 8.33,
+        "family_interval_pp": [
+          0.0,
+          16.67
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 12.5,
+        "family_interval_pp": [
+          0.0,
+          27.27
+        ]
+      }
+    },
+    "natural-rrf-256-dependency": {
+      "n": 12,
+      "eligible": 6,
+      "source_first": 5,
+      "text": {
+        "hits": 0,
+        "avg_tokens": 219.67,
+        "empty": 1,
+        "issues_met": 11,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "feedback": {
+        "hits": 0,
+        "avg_tokens": 219.92,
+        "empty": 1,
+        "issues_met": 11,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "links": {
+        "hits": 2,
+        "avg_tokens": 215.42,
+        "empty": 1,
+        "issues_met": 12,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M007",
+          "M009",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "unrelated": {
+        "hits": 0,
+        "avg_tokens": 214,
+        "empty": 1,
+        "issues_met": 10,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 2,
+        "losses": 0,
+        "delta_pp": 16.67,
+        "family_interval_pp": [
+          0.0,
+          33.33
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 2,
+        "losses": 0,
+        "delta_pp": 16.67,
+        "family_interval_pp": [
+          0.0,
+          33.33
+        ]
+      }
+    },
+    "natural-rrf-256-distractor": {
+      "n": 12,
+      "eligible": 5,
+      "source_first": 5,
+      "text": {
+        "hits": 10,
+        "avg_tokens": 219.17,
+        "empty": 1,
+        "issues_met": 16,
+        "issues_required": 19,
+        "misses": [
+          "M010",
+          "M014"
+        ]
+      },
+      "feedback": {
+        "hits": 9,
+        "avg_tokens": 215.33,
+        "empty": 1,
+        "issues_met": 15,
+        "issues_required": 19,
+        "misses": [
+          "M010",
+          "M014",
+          "M024"
+        ]
+      },
+      "links": {
+        "hits": 10,
+        "avg_tokens": 216.08,
+        "empty": 1,
+        "issues_met": 16,
+        "issues_required": 19,
+        "misses": [
+          "M010",
+          "M014"
+        ]
+      },
+      "unrelated": {
+        "hits": 10,
+        "avg_tokens": 219.17,
+        "empty": 1,
+        "issues_met": 16,
+        "issues_required": 19,
+        "misses": [
+          "M010",
+          "M014"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 1,
+        "losses": 0,
+        "delta_pp": 8.33,
+        "family_interval_pp": [
+          0.0,
+          25.0
+        ]
+      }
+    },
+    "natural-rrf-512-all": {
+      "n": 24,
+      "eligible": 11,
+      "source_first": 10,
+      "text": {
+        "hits": 16,
+        "avg_tokens": 494.92,
+        "empty": 0,
+        "issues_met": 38,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M005",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "feedback": {
+        "hits": 15,
+        "avg_tokens": 491.92,
+        "empty": 0,
+        "issues_met": 34,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M005",
+          "M011",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links": {
+        "hits": 19,
+        "avg_tokens": 488.75,
+        "empty": 0,
+        "issues_met": 41,
+        "issues_required": 46,
+        "misses": [
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "unrelated": {
+        "hits": 16,
+        "avg_tokens": 489.88,
+        "empty": 0,
+        "issues_met": 36,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M005",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 12.5,
+        "family_interval_pp": [
+          3.33,
+          25.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 4,
+        "losses": 0,
+        "delta_pp": 16.67,
+        "family_interval_pp": [
+          3.33,
+          33.33
+        ]
+      }
+    },
+    "natural-rrf-512-dependency": {
+      "n": 12,
+      "eligible": 6,
+      "source_first": 5,
+      "text": {
+        "hits": 4,
+        "avg_tokens": 497,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M005",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "feedback": {
+        "hits": 4,
+        "avg_tokens": 497.83,
+        "empty": 0,
+        "issues_met": 16,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M005",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links": {
+        "hits": 7,
+        "avg_tokens": 491.25,
+        "empty": 0,
+        "issues_met": 22,
+        "issues_required": 27,
+        "misses": [
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "unrelated": {
+        "hits": 4,
+        "avg_tokens": 493,
+        "empty": 0,
+        "issues_met": 17,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M005",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 25.0,
+        "family_interval_pp": [
+          6.67,
+          50.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 25.0,
+        "family_interval_pp": [
+          6.67,
+          50.0
+        ]
+      }
+    },
+    "natural-rrf-512-distractor": {
+      "n": 12,
+      "eligible": 5,
+      "source_first": 5,
+      "text": {
+        "hits": 12,
+        "avg_tokens": 492.83,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "feedback": {
+        "hits": 11,
+        "avg_tokens": 486,
+        "empty": 0,
+        "issues_met": 18,
+        "issues_required": 19,
+        "misses": [
+          "M014"
+        ]
+      },
+      "links": {
+        "hits": 12,
+        "avg_tokens": 486.25,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "unrelated": {
+        "hits": 12,
+        "avg_tokens": 486.75,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 1,
+        "losses": 0,
+        "delta_pp": 8.33,
+        "family_interval_pp": [
+          0.0,
+          25.0
+        ]
+      }
+    },
+    "natural-rrf-1024-all": {
+      "n": 24,
+      "eligible": 11,
+      "source_first": 10,
+      "text": {
+        "hits": 19,
+        "avg_tokens": 1000.33,
+        "empty": 0,
+        "issues_met": 41,
+        "issues_required": 46,
+        "misses": [
+          "M005",
+          "M011",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "feedback": {
+        "hits": 19,
+        "avg_tokens": 1000.58,
+        "empty": 0,
+        "issues_met": 41,
+        "issues_required": 46,
+        "misses": [
+          "M011",
+          "M013",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links": {
+        "hits": 23,
+        "avg_tokens": 1001.67,
+        "empty": 0,
+        "issues_met": 45,
+        "issues_required": 46,
+        "misses": [
+          "M019"
+        ]
+      },
+      "unrelated": {
+        "hits": 18,
+        "avg_tokens": 1001.12,
+        "empty": 0,
+        "issues_met": 40,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M005",
+          "M011",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 4,
+        "losses": 0,
+        "delta_pp": 16.67,
+        "family_interval_pp": [
+          5.56,
+          23.33
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 4,
+        "losses": 0,
+        "delta_pp": 16.67,
+        "family_interval_pp": [
+          3.85,
+          30.77
+        ]
+      }
+    },
+    "natural-rrf-1024-dependency": {
+      "n": 12,
+      "eligible": 6,
+      "source_first": 5,
+      "text": {
+        "hits": 7,
+        "avg_tokens": 996.58,
+        "empty": 0,
+        "issues_met": 22,
+        "issues_required": 27,
+        "misses": [
+          "M005",
+          "M011",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "feedback": {
+        "hits": 7,
+        "avg_tokens": 1000,
+        "empty": 0,
+        "issues_met": 22,
+        "issues_required": 27,
+        "misses": [
+          "M011",
+          "M013",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links": {
+        "hits": 11,
+        "avg_tokens": 997.75,
+        "empty": 0,
+        "issues_met": 26,
+        "issues_required": 27,
+        "misses": [
+          "M019"
+        ]
+      },
+      "unrelated": {
+        "hits": 6,
+        "avg_tokens": 995.67,
+        "empty": 0,
+        "issues_met": 21,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M005",
+          "M011",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 4,
+        "losses": 0,
+        "delta_pp": 33.33,
+        "family_interval_pp": [
+          11.11,
+          46.67
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 4,
+        "losses": 0,
+        "delta_pp": 33.33,
+        "family_interval_pp": [
+          7.69,
+          61.54
+        ]
+      }
+    },
+    "natural-rrf-1024-distractor": {
+      "n": 12,
+      "eligible": 5,
+      "source_first": 5,
+      "text": {
+        "hits": 12,
+        "avg_tokens": 1004.08,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "feedback": {
+        "hits": 12,
+        "avg_tokens": 1001.17,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "links": {
+        "hits": 12,
+        "avg_tokens": 1005.58,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "unrelated": {
+        "hits": 12,
+        "avg_tokens": 1006.58,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "natural-weighted-256-all": {
+      "n": 24,
+      "eligible": 13,
+      "source_first": 12,
+      "text": {
+        "hits": 10,
+        "avg_tokens": 208.62,
+        "empty": 3,
+        "issues_met": 26,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M010",
+          "M011",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "feedback": {
+        "hits": 9,
+        "avg_tokens": 207.38,
+        "empty": 3,
+        "issues_met": 25,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M010",
+          "M011",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023",
+          "M024"
+        ]
+      },
+      "links": {
+        "hits": 13,
+        "avg_tokens": 204.08,
+        "empty": 3,
+        "issues_met": 28,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M009",
+          "M010",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "unrelated": {
+        "hits": 10,
+        "avg_tokens": 205.96,
+        "empty": 3,
+        "issues_met": 25,
+        "issues_required": 46,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M010",
+          "M011",
+          "M013",
+          "M014",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 12.5,
+        "family_interval_pp": [
+          3.85,
+          21.43
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 4,
+        "losses": 0,
+        "delta_pp": 16.67,
+        "family_interval_pp": [
+          3.85,
+          30.77
+        ]
+      }
+    },
+    "natural-weighted-256-dependency": {
+      "n": 12,
+      "eligible": 8,
+      "source_first": 7,
+      "text": {
+        "hits": 0,
+        "avg_tokens": 199.58,
+        "empty": 2,
+        "issues_met": 10,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "feedback": {
+        "hits": 0,
+        "avg_tokens": 201.08,
+        "empty": 2,
+        "issues_met": 10,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "links": {
+        "hits": 3,
+        "avg_tokens": 194.17,
+        "empty": 2,
+        "issues_met": 12,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M009",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "unrelated": {
+        "hits": 0,
+        "avg_tokens": 194.83,
+        "empty": 2,
+        "issues_met": 9,
+        "issues_required": 27,
+        "misses": [
+          "M001",
+          "M003",
+          "M005",
+          "M007",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021",
+          "M023"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 25.0,
+        "family_interval_pp": [
+          7.69,
+          42.86
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 25.0,
+        "family_interval_pp": [
+          7.69,
+          42.86
+        ]
+      }
+    },
+    "natural-weighted-256-distractor": {
+      "n": 12,
+      "eligible": 5,
+      "source_first": 5,
+      "text": {
+        "hits": 10,
+        "avg_tokens": 217.67,
+        "empty": 1,
+        "issues_met": 16,
+        "issues_required": 19,
+        "misses": [
+          "M010",
+          "M014"
+        ]
+      },
+      "feedback": {
+        "hits": 9,
+        "avg_tokens": 213.67,
+        "empty": 1,
+        "issues_met": 15,
+        "issues_required": 19,
+        "misses": [
+          "M010",
+          "M014",
+          "M024"
+        ]
+      },
+      "links": {
+        "hits": 10,
+        "avg_tokens": 214,
+        "empty": 1,
+        "issues_met": 16,
+        "issues_required": 19,
+        "misses": [
+          "M010",
+          "M014"
+        ]
+      },
+      "unrelated": {
+        "hits": 10,
+        "avg_tokens": 217.08,
+        "empty": 1,
+        "issues_met": 16,
+        "issues_required": 19,
+        "misses": [
+          "M010",
+          "M014"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 1,
+        "losses": 0,
+        "delta_pp": 8.33,
+        "family_interval_pp": [
+          0.0,
+          25.0
+        ]
+      }
+    },
+    "natural-weighted-512-all": {
+      "n": 24,
+      "eligible": 13,
+      "source_first": 12,
+      "text": {
+        "hits": 17,
+        "avg_tokens": 488.75,
+        "empty": 0,
+        "issues_met": 39,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "feedback": {
+        "hits": 15,
+        "avg_tokens": 493.42,
+        "empty": 0,
+        "issues_met": 34,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M005",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links": {
+        "hits": 19,
+        "avg_tokens": 488.17,
+        "empty": 0,
+        "issues_met": 41,
+        "issues_required": 46,
+        "misses": [
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "unrelated": {
+        "hits": 17,
+        "avg_tokens": 486.83,
+        "empty": 0,
+        "issues_met": 37,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 2,
+        "losses": 0,
+        "delta_pp": 8.33,
+        "family_interval_pp": [
+          0.0,
+          20.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 4,
+        "losses": 0,
+        "delta_pp": 16.67,
+        "family_interval_pp": [
+          4.55,
+          30.0
+        ]
+      }
+    },
+    "natural-weighted-512-dependency": {
+      "n": 12,
+      "eligible": 8,
+      "source_first": 7,
+      "text": {
+        "hits": 5,
+        "avg_tokens": 492.42,
+        "empty": 0,
+        "issues_met": 20,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "feedback": {
+        "hits": 3,
+        "avg_tokens": 497.58,
+        "empty": 0,
+        "issues_met": 15,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M005",
+          "M009",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links": {
+        "hits": 7,
+        "avg_tokens": 492.83,
+        "empty": 0,
+        "issues_met": 22,
+        "issues_required": 27,
+        "misses": [
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "unrelated": {
+        "hits": 5,
+        "avg_tokens": 489.67,
+        "empty": 0,
+        "issues_met": 18,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M011",
+          "M013",
+          "M015",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 2,
+        "losses": 0,
+        "delta_pp": 16.67,
+        "family_interval_pp": [
+          0.0,
+          40.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 4,
+        "losses": 0,
+        "delta_pp": 33.33,
+        "family_interval_pp": [
+          9.09,
+          60.0
+        ]
+      }
+    },
+    "natural-weighted-512-distractor": {
+      "n": 12,
+      "eligible": 5,
+      "source_first": 5,
+      "text": {
+        "hits": 12,
+        "avg_tokens": 485.08,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "feedback": {
+        "hits": 12,
+        "avg_tokens": 489.25,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "links": {
+        "hits": 12,
+        "avg_tokens": 483.5,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "unrelated": {
+        "hits": 12,
+        "avg_tokens": 484,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "natural-weighted-1024-all": {
+      "n": 24,
+      "eligible": 13,
+      "source_first": 12,
+      "text": {
+        "hits": 18,
+        "avg_tokens": 1003.29,
+        "empty": 0,
+        "issues_met": 40,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M011",
+          "M013",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "feedback": {
+        "hits": 19,
+        "avg_tokens": 1004.5,
+        "empty": 0,
+        "issues_met": 41,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M011",
+          "M013",
+          "M017",
+          "M019"
+        ]
+      },
+      "links": {
+        "hits": 22,
+        "avg_tokens": 1006.04,
+        "empty": 0,
+        "issues_met": 44,
+        "issues_required": 46,
+        "misses": [
+          "M013",
+          "M019"
+        ]
+      },
+      "unrelated": {
+        "hits": 18,
+        "avg_tokens": 1001.25,
+        "empty": 0,
+        "issues_met": 40,
+        "issues_required": 46,
+        "misses": [
+          "M003",
+          "M011",
+          "M013",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 4,
+        "losses": 0,
+        "delta_pp": 16.67,
+        "family_interval_pp": [
+          5.0,
+          26.92
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 12.5,
+        "family_interval_pp": [
+          3.33,
+          23.08
+        ]
+      }
+    },
+    "natural-weighted-1024-dependency": {
+      "n": 12,
+      "eligible": 8,
+      "source_first": 7,
+      "text": {
+        "hits": 6,
+        "avg_tokens": 1001.33,
+        "empty": 0,
+        "issues_met": 21,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M011",
+          "M013",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "feedback": {
+        "hits": 7,
+        "avg_tokens": 1003.25,
+        "empty": 0,
+        "issues_met": 22,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M011",
+          "M013",
+          "M017",
+          "M019"
+        ]
+      },
+      "links": {
+        "hits": 10,
+        "avg_tokens": 1003.17,
+        "empty": 0,
+        "issues_met": 25,
+        "issues_required": 27,
+        "misses": [
+          "M013",
+          "M019"
+        ]
+      },
+      "unrelated": {
+        "hits": 6,
+        "avg_tokens": 1001,
+        "empty": 0,
+        "issues_met": 21,
+        "issues_required": 27,
+        "misses": [
+          "M003",
+          "M011",
+          "M013",
+          "M017",
+          "M019",
+          "M021"
+        ]
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 4,
+        "losses": 0,
+        "delta_pp": 33.33,
+        "family_interval_pp": [
+          10.0,
+          53.85
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 25.0,
+        "family_interval_pp": [
+          6.67,
+          46.15
+        ]
+      }
+    },
+    "natural-weighted-1024-distractor": {
+      "n": 12,
+      "eligible": 5,
+      "source_first": 5,
+      "text": {
+        "hits": 12,
+        "avg_tokens": 1005.25,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "feedback": {
+        "hits": 12,
+        "avg_tokens": 1005.75,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "links": {
+        "hits": 12,
+        "avg_tokens": 1008.92,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "unrelated": {
+        "hits": 12,
+        "avg_tokens": 1001.5,
+        "empty": 0,
+        "issues_met": 19,
+        "issues_required": 19,
+        "misses": []
+      },
+      "links_vs_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "links_vs_feedback": {
+        "families": 8,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  }
+}

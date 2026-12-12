@@ -63,6 +63,8 @@ The [retrieval design](PILOT.md) was recorded at `286051c` before the lexical sm
 
 ## Next decisions
 
+The [follow-up study](TRANSFER_RESULTS.md) tests implicit dependencies, unrelated references, lexical feedback, CPU cost and transfer to 156 external questions. These initial recommendations describe the earlier milestone.
+
 1. Require an independent review of the signed-page transcription, point-list attachments, version boundaries and alternative sufficient evidence sets. Keep the older file explicitly unauthenticated. Current-law and transitional applicability remain unresolved.
 2. Expand the development set with implicit dependencies and distracting citations. Compare simple reference following to a text retriever that can issue a second query under the same resource budget. Test narrower evidence packing on identical prompts and measure citation support claim by claim.
 3. Recheck the cross-encoder with isolated CPU measurements. Fusion with direct links was one case behind the reranker with links. The extra compute needs better justification on a broader sample.

@@ -169,7 +169,6 @@ export function useResearchWorkspace() {
         stream: false,
         debug: false,
         temperature: 0.0,
-        max_tokens: 1024,
         retrieval,
       });
       if (result.conversationId) setConversationId(result.conversationId);

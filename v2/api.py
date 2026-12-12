@@ -29,7 +29,7 @@ from .evidence import Library
 
 class Request(ChatRequest):
     query: str = Field(min_length=1, max_length=1500)
-    max_tokens: int = Field(default=1024, ge=100, le=2000)
+    max_tokens: int = Field(default=1024, ge=100, le=4096)
     retrieval: Literal["auto", "text", "links"] = "auto"
 
 
@@ -190,6 +190,9 @@ def create_app(library=None, db=None):
         trace = {
             "channel": lib.channel,
             "policy": request.retrieval,
+            "intent": evidence.purpose
+            if evidence.status == "search"
+            else evidence.status,
             "arm": evidence.mode,
             "release": lib.source.release,
             "status": result.status,

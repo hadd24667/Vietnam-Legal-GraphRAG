@@ -8,7 +8,7 @@ export interface ChatRequest {
   stream: false;
   debug: false;
   temperature: number;
-  max_tokens: number;
+  max_tokens?: number;
 }
 
 export interface Citation {

@@ -70,7 +70,127 @@ class AppTests(unittest.TestCase):
         self.assertEqual(linked.promoted, ["54/1", "54/2"])
         self.assertEqual(self.lib.lookup(question, "links"), linked)
         self.assertTrue(linked.tokens <= 1024)
-        self.assertEqual(self.lib.lookup("Giải thích Điều 59").mode, "text")
+        self.assertEqual(self.lib.lookup("Giải thích Điều 59").mode, "links")
+
+    def test_response_planning(self):
+        for q in ["Điều 173 quy định gì?", "Trích và giải thích khoản 1 Điều 168"]:
+            self.assertEqual(self.lib.lookup(q).purpose, "explain")
+        self.assertEqual(self.lib.lookup("Trích khoản 1 Điều 168").status, "quote")
+        self.assertEqual(self.lib.lookup("Điều 173").status, "quote")
+        self.assertEqual(
+            self.lib.lookup("Điều 59 quy định gì?", "text").paths, ["59#heading", "59"]
+        )
+        for q in [
+            "So sánh Điều 168 và 173",
+            "Phân biệt tội cướp tài sản và tội trộm cắp tài sản",
+        ]:
+            e = self.lib.lookup(q)
+            self.assertEqual(e.purpose, "compare")
+            self.assertTrue({"168/1", "173/1"} <= set(e.paths))
+            self.assertEqual(
+                {k.split("#")[0].split("/")[0] for k in e.paths}, {"168", "173"}
+            )
+
+    def compose_claims(self, q, claims):
+        e = self.lib.lookup(q)
+        req = Request(query=q, provider="9router", model="test")
+        data = {
+            "status": "answer",
+            "claims": [
+                {
+                    "section": section,
+                    "text": text,
+                    "citations": [e.paths.index(p) + 1 for p in paths],
+                }
+                for section, text, paths in claims
+            ],
+        }
+        return answer(self.lib, e, req, complete=lambda *_: json.dumps(data))
+
+    def test_comparison_and_markers(self):
+        q = "So sánh Điều 22 và Điều 23"
+        rows = [
+            ("compare", "Phòng vệ chính đáng.", ["22/1"]),
+            ("compare", "Tình thế cấp thiết.", ["23/1"]),
+        ]
+        self.assertFalse(self.compose_claims(q, rows[:1]).generated)
+        result = self.compose_claims(
+            q, [("answer", "Đối chiếu hai quy định.", ["23/1", "22/1"]), *rows]
+        )
+        self.assertTrue(result.generated)
+        self.assertIn(
+            "| **Điều 22, khoản 1** | Phòng vệ chính đáng. [2] |", result.text
+        )
+        self.assertEqual([c["article_no"] for c in result.citations], ["23", "22"])
+        self.assertTrue(all(self.lib.source.verify(c) for c in result.citations))
+        q = "So sánh khoản 1 và khoản 2 Điều 22"
+        self.assertFalse(self.compose_claims(q, rows[:1]).generated)
+
+    def test_references_and_quotes(self):
+        q = "Giải thích Điều 59 và các khoản được dẫn chiếu"
+        rows = [
+            ("answer", "Điều 59 dẫn chiếu Điều 54.", ["59"]),
+            ("links", "Khoản 1 Điều 54.", ["59", "54/1"]),
+            ("links", "Khoản 2 Điều 54.", ["59", "54/2"]),
+        ]
+        self.assertFalse(self.compose_claims(q, rows[:2]).generated)
+        result = self.compose_claims(q, rows)
+        self.assertIn("- Khoản 2 Điều 54. [1] [3]", result.text)
+        result = self.compose_claims(
+            "Trích và giải thích khoản 1 Điều 168",
+            [("analysis", "Diễn giải.", ["168/1"])],
+        )
+        self.assertIn("### Cách hiểu", result.text)
+        self.assertIn("> [1] " + self.lib.source.citation("168/1")["text"], result.text)
+        self.assertEqual(len(result.citations), 1)
+
+    def test_formatting_cannot_bypass_binding(self):
+        q = "Giải thích khoản 1 Điều 168"
+        for section, text in [
+            ("invented", "Nội dung"),
+            ("rule", "Điều 999"),
+            ("rule", "Dieu 10"),
+            ("rule", "“không có căn cứ”"),
+            ("conditions", "03 tháng"),
+            ("rule", "khoản 10"),
+            ("answer", "[2]"),
+            ("analysis", "<em>"),
+            ("links", "https://example.org"),
+        ]:
+            with self.subTest(text=text):
+                self.assertFalse(
+                    self.compose_claims(q, [(section, text, ["168/1"])]).generated
+                )
+        escaped = self.compose_claims(
+            q, [("rule", "### Mục | **đậm**\n# Tiếp", ["168/1"])]
+        )
+        self.assertIn(r"\### Mục \| \*\*đậm\*\* # Tiếp", escaped.text)
+        self.assertFalse(
+            self.compose_claims(
+                "Giải thích khoản 2 Điều 173", [("conditions", "Điểm a.", ["173/2/a"])]
+            ).generated
+        )
+
+    def test_output_budget_and_prompt(self):
+        from .answers import generate
+
+        q = "So sánh Điều 22 và 23"
+        evidence = self.lib.lookup(q)
+        with patch(
+            "v2.answers.answer_mod.call_openai_chat", return_value=("{}", {})
+        ) as adapter:
+            for options, expected in [({}, 3072), ({"max_tokens": 500}, 500)]:
+                req = Request(query=q, provider="9router", model="test", **options)
+                generate(evidence, self.lib.source, req)
+                call = adapter.call_args.kwargs
+                self.assertEqual(call["max_tokens"], expected)
+                self.assertIn("compare", call["system_prompt"])
+                self.assertIn("22/1", call["prompt"])
+                self.assertIn("23/1", call["prompt"])
+        self.assertEqual(
+            self.lib.lookup("Khoản 1 Điều 168 quy định mức phạt tù bao lâu?").purpose,
+            "direct",
+        )
 
     def test_model_contract(self):
         prompt = "Khoản 1 Điều 168 bị xử lý thế nào?"

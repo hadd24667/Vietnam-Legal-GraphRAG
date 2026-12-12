@@ -1115,3 +1115,22 @@
     padding-inline: 6px;
   }
 }
+
+/* Keep the conclusion in view. The full source index follows the analysis. */
+.answer-prose { max-inline-size: 100%; }
+.answer-prose > :first-child { margin-block-start: 0; }
+.answer-prose h3 { font: 560 1.32rem/1.3 var(--display); letter-spacing: -.022em; }
+.answer-prose strong { font-weight: 600; }
+.answer-prose li::marker { color: var(--color-accent); }
+.answer-prose li + li { margin-top: .6rem; }
+.answer-prose blockquote { font: 400 1.12rem/1.65 var(--display); border-color: #b7936a; }
+.answer-prose :is(li,td,blockquote):has(.citation-marker[aria-expanded="true"]) { background: var(--color-accent-muted); }
+.answer-table { margin-block: 1rem; }
+.answer-prose :is(td,th) { vertical-align: top; padding: .75rem 1rem; }
+.answer-prose th { background: var(--color-evidence); color: var(--color-accent); font: 550 1.04rem var(--display); }
+.answer-prose td:first-child { width: 24%; font: 450 1rem/1.55 var(--display); }
+.answer-sheet .source-index { margin-top: 1.6rem; }
+@media(max-width: 540px) {
+  .answer-prose :is(td,th) { padding: .55rem; }
+  .answer-prose td:first-child { width: 30%; }
+}

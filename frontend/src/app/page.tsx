@@ -498,9 +498,9 @@ export default function Home() {
             <legend className="field-label">Cách tra cứu</legend>
             {(
               [
-                ["auto", "Tự động", "Mở thêm khoản liên quan khi bạn yêu cầu dẫn chiếu."],
+                ["auto", "Tự động", "Tra thêm dẫn chiếu trực tiếp khi cần giải thích, so sánh hoặc khi bạn yêu cầu."],
                 ["text", "Chỉ tìm theo câu hỏi", "Ưu tiên các đoạn khớp với nội dung bạn hỏi."],
-                ["links", "Theo dẫn chiếu", "Ưu tiên thêm các khoản được dẫn trực tiếp từ kết quả đầu."],
+                ["links", "Theo dẫn chiếu", "Ưu tiên thêm các khoản được dẫn trực tiếp từ các điều khoản đang xét."],
               ] as const
             ).map(([value, label, note]) => (
               <label className="model-option" key={value}>

@@ -94,12 +94,12 @@ export const AnswerPanel = memo(function AnswerPanel({ message, activeCitationId
 
       {hasAnswer ? (
         <CitationControls.Provider value={{ activeId: activeCitationId, open: (id, opener) => onCitation(message.id, id, opener) }}>
-          {message.citations.length > 0 && (
-            <EvidenceTree citations={message.citations} active={activeCitationId} open={(id,opener)=>onCitation(message.id,id,opener)}/>
-          )}
           <div className="answer-prose">
             <Markdown skipHtml remarkPlugins={plugins} components={components}>{message.content}</Markdown>
           </div>
+          {message.citations.length > 0 && (
+            <EvidenceTree citations={message.citations} active={activeCitationId} open={(id,opener)=>onCitation(message.id,id,opener)}/>
+          )}
         </CitationControls.Provider>
       ) : <p className="answer-note">Chưa có câu trả lời cho lượt này. Bạn có thể nhập lại câu hỏi để thử lại.</p>}
 

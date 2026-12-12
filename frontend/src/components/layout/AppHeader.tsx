@@ -8,6 +8,7 @@ interface AppHeaderProps {
   onEvidence: (opener: HTMLElement) => void;
   onSettings: (opener: HTMLElement) => void;
   onAtlas: OpenAtlas;
+  onHome: () => void;
   newSearch: () => void;
   welcome: boolean;
   locked: boolean;
@@ -19,6 +20,7 @@ export function AppHeader({
   onEvidence,
   onSettings,
   onAtlas,
+  onHome,
   newSearch,
   welcome,
   locked,
@@ -30,14 +32,21 @@ export function AppHeader({
         Đến nội dung tra cứu
       </a>
       <div className="topbar-inner">
-        <div className="brand" aria-label="BLHS Legal GraphRAG V2">
+        <button
+          type="button"
+          className="brand"
+          aria-label="BLHS GraphRAG – Về trang chủ"
+          title="Về trang chủ"
+          onClick={onHome}
+          disabled={locked}
+        >
           <svg className="seal" viewBox="0 0 48 48" aria-hidden="true" fill="currentColor">
             <path d="M24 2 46 12V15H2V12ZM5 17H13V33L5 30ZM16 17H22V38L16 35ZM26 17H32V35L26 38ZM35 17H43V30L35 33ZM2 32L24 41L46 32V37L24 46L2 37Z" />
           </svg>
           <span>
             BLHS <span className="brand-full">GraphRAG</span>
           </span>
-        </div>
+        </button>
         <nav className="topbar-actions" aria-label="Không gian tra cứu">
           {!welcome && (
             <button

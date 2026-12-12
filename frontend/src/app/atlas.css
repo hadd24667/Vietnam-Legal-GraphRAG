@@ -52,7 +52,14 @@
   margin: auto;
   padding-inline: 4%;
 }
+.brand:not(:disabled) {
+  cursor: pointer;
+}
+.brand:hover:not(:disabled) {
+  color: var(--color-accent);
+}
 .brand {
+  min-height: 44px;
   font: 640 1.55rem/1 var(--font-reading);
   letter-spacing: -0.05em;
   gap: 12px;

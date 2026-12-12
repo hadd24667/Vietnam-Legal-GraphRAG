@@ -146,6 +146,18 @@ export default function Home() {
     textarea.current?.focus();
   }
 
+  function goHome() {
+    if (!welcome && !work.newConversation()) return;
+    setSelection(null);
+    setDrawer(null);
+    setPinned(false);
+    requestAnimationFrame(() => {
+      const main = shell.current?.querySelector<HTMLElement>("#research");
+      main?.scrollTo({ top: 0 });
+      main?.focus({ preventScroll: true });
+    });
+  }
+
   function startConversation() {
     if (!work.newConversation()) return;
     setSelection(null);
@@ -237,6 +249,7 @@ export default function Home() {
         onHistory={(opener) => (desktop ? setPinned(!pinned) : setDrawer({ name: "history", opener }))}
         onAtlas={setAtlas}
         welcome={welcome}
+        onHome={goHome}
         newSearch={startConversation}
         locked={locked}
         pinned={desktop && pinned}

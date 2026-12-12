@@ -2,6 +2,10 @@
 
 This is the isolated research branch. The unchanged application and its tracked data at `04c48f0` supply the baseline. The central comparison is a strong text retriever versus the same retriever with explicit cross-provision links. See the [evaluation protocol](PROTOCOL.md) for the hypotheses, labeling rubric, decision rule and limitations. Results here describe development data.
 
+## Source releases and fixtures
+
+The [corpus audit](CORPUS.md) documents the two rebuild commands, coverage, source exceptions, amendment cross-checks and 39 development fixtures. Neither release establishes legal applicability.
+
 ## Reproduce the baseline
 
 Use a trusted checkout at the repository root. The original retriever loads a pickled BM25 index. The direct package versions in [requirements.txt](requirements.txt) describe the tested Python 3.10.20 CPU environment. The runner checks the original Git paths, uses local model files and rejects a different cached revision. Use an isolated dependency environment.

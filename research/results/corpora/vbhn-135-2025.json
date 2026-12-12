@@ -1,0 +1,92 @@
+{
+  "amendment_checks": [
+    {
+      "amending_law": "86/2025/QH15",
+      "matches": [
+        "vbhn-135-2025:256a#heading",
+        "vbhn-135-2025:256a/1",
+        "vbhn-135-2025:256a/1/a",
+        "vbhn-135-2025:256a/1/b",
+        "vbhn-135-2025:256a/1/c",
+        "vbhn-135-2025:256a/1/d",
+        "vbhn-135-2025:256a/2"
+      ],
+      "nfc_space_sha256": "2eae0610ee8972f036648d148fc928764c24434c14b2358ea8e4c3ab19907d8e",
+      "path": "1/20",
+      "pdf_pages": [
+        35
+      ]
+    },
+    {
+      "amending_law": "86/2025/QH15",
+      "matches": [
+        "vbhn-135-2025:354/4",
+        "vbhn-135-2025:354/4/a",
+        "vbhn-135-2025:354/4/b",
+        "vbhn-135-2025:354/5"
+      ],
+      "nfc_space_sha256": "29e4339c090c94d3e797487096683aebeee1a285b264531399c605746631a11e",
+      "path": "1/23",
+      "pdf_pages": [
+        37,
+        38
+      ]
+    }
+  ],
+  "applicability": "unassessed",
+  "blocks": 4755,
+  "characters": 513769,
+  "edition": "vbhn-135-2025",
+  "files": {
+    "blocks.jsonl": "11aaad1c104a64630383093f1e50f0bcf430749786c59637642b287a47c01f12",
+    "ledger.jsonl": "bb9b7cdc79d947377790e2a1a634a5f050914a69b6befc4d68febcee3c60cfc4",
+    "spans.jsonl": "ed781778ea94356ec685044902d87adf745172bfe119185701be4035b0edd142",
+    "text.txt": "d290033c8f021ad37c9a7359d5e961fdcf938be7ad28a728c98a7f5f15282ca3"
+  },
+  "format": 1,
+  "fragment_roles": {
+    "body": 9564,
+    "exponent": 188,
+    "folio": 275,
+    "front": 17,
+    "manual": 2,
+    "note": 1348,
+    "note_number": 400,
+    "reference": 400,
+    "scan": 575
+  },
+  "kinds": {
+    "body": 40,
+    "clause": 1324,
+    "heading": 410,
+    "lead": 8,
+    "point": 2833,
+    "structure": 92,
+    "tail": 3
+  },
+  "normalized_sha256": "d290033c8f021ad37c9a7359d5e961fdcf938be7ad28a728c98a7f5f15282ca3",
+  "point_sequence_exceptions": {},
+  "repeal_markers": [
+    "@543",
+    "172/2/đ",
+    "172/3/b",
+    "172/4/b",
+    "174/2/g",
+    "174/3/b",
+    "174/4/b",
+    "292#heading"
+  ],
+  "source": {
+    "amendment": {
+      "name": "86-2025-qh15.pdf",
+      "sha256": "b0f74b7fabe056f2b16232a82b5f53bde9e7b43e9141ee8ea03ea88b806137e3",
+      "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/6/45528/57612-1-2025955-95686-2025-qh15.pdf"
+    },
+    "code": {
+      "name": "135-vbhn-vpqh.pdf",
+      "sha256": "ce7f1dc86e2f40c102f26e5d6980519d51842f864070a979939e182125400155",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf"
+    }
+  },
+  "spans": 4710
+}

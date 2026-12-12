@@ -4,13 +4,50 @@
 
 This is the isolated research branch. The unchanged application and its tracked data at `04c48f0` supply the baseline. The central comparison is a strong text retriever versus the same retriever with explicit cross-provision links. See the [evaluation protocol](PROTOCOL.md) for the hypotheses, labeling rubric, decision rule and limitations. Results here describe development data.
 
-## Source releases and fixtures
+## Decision · 13 December 2026
 
-The [corpus audit](CORPUS.md) documents the two rebuild commands, coverage, source exceptions, amendment cross-checks and 39 development fixtures. Neither release establishes legal applicability.
+**Use text retrieval by default. Keep direct legal citations as an optional way to reorder evidence.** This branch preserves the application, frontend, history, original data and graph imports at `04c48f0`. All new tracked work lives in `research/`. The reviewer-led sealed evaluation was removed from this run by request. All reported results are development observations. Nothing has been deployed or promoted as a legally validated answer system.
 
-## Controlled development runs
+| Matched comparison at 512 tokens | Reranked text | Same ranking with direct links | What was counted |
+|---|---:|---:|---|
+| [Initial author pilot](RESULTS.md) | 23/26 | 26/26 | All required evidence on answerable cases |
+| [Implicit dependencies and paired controls](TRANSFER_RESULTS.md#2-questions-that-may-need-another-provision) | 18/24 | 20/24 | All required evidence without explicit article numbers |
+| [External development questions](TRANSFER_RESULTS.md#1-independent-questions-with-article-labels) | 128/156 | 128/156 | Presence of a matching article number |
+| [Live 9Router subset](TRANSFER_RESULTS.md#3-live-9router-generation) | 12/16 | 14/16 | Every required span cited at least once |
 
-The [pilot design and commands](PILOT.md) cover retrieval, reference traversal, the unrelated control, and the extractive CLI and HTTP interface.
+The live subset is drawn from the 24 paired prompts. Do not pool the rows. On the twelve implicit dependency questions the change was 6 to 8 complete contexts. On the twelve paired controls it was 12 to 12. Both gains came from promoting existing candidates, and the family interval includes zero. The external data offers a test of locator transfer with few opportunities for one-hop expansion. It cannot settle multi-provision QA quality.
+
+**Architecture.** Bind citations to one immutable release. Resolve exact locations and requests needing clarification before ranking. For open questions, compare Vietnamese BM25, BGE-M3, RRF and equal-weight fusion. Keep the multilingual cross-encoder as the strongest offline control on the external article metric. It added a median 11.5 seconds per question on the tested CPU. Equal-weight fusion is the practical dense alternative here. Neither needs a graph database. The optional one-hop rule can parse a source span on demand or read its saved targets. Both produced identical ordered contexts in all 1,500 matched selections. The [scope audit](CORPUS.md#direct-reference-audit) documents the parser's narrow coverage.
+
+**Answer policy.** Render literal quotations from verified spans. The [live replay](LIVE.md#literal-excerpts) found full literal text in only 12 of 28 non-abstaining assignments requesting excerpts despite complete citation sets. The research interface shows numbered source passages. Free-form generation stays in the controlled 9Router experiment. The system does not determine which edition applies to a particular case. The [point fallback](PACKING.md) remains experimental because it sometimes displaced a necessary clause.
+
+## Run or inspect the experiment
+
+After [installing the dependencies and model](#reproduce-the-baseline), [building the two releases](CORPUS.md) and [building the indexes](PILOT.md#reproduction), use the following commands from the worktree root.
+
+```sh
+python -B -m research.query vbhn-135-2025 "Điểm đ khoản 2 Điều 174 ghi gì?"
+python -B -m research.query vbhn-135-2025 "Điều 59 và hai khoản được dẫn chiếu" --channel weighted --arm links
+python -B -m research.query vbhn-135-2025 --serve 8107 --dense
+```
+
+The server binds to loopback. Its endpoint is `POST /research/evidence`. The default channel is BM25 so lexical-only use needs no vector index. Request `weighted` with `--dense` enabled for the CPU hybrid. The service displays anchors and retained linked excerpts. Controlled model experiments use the full packed evidence including backfill. The unchanged application remains available in the original checkout.
+
+- [Source checks and limitations](CORPUS.md) cover two reproducible editions, all 56 previously omitted passages, the two amendment alignments and the reference audit.
+- [Transfer protocol and commands](TRANSFER.md#reproduce-the-study) explain how to obtain the public development file locally, rescore the receipts or reproduce inference. External consultation text and model answers stay outside Git.
+- [Live generation and replay](LIVE.md) describe which commands make real requests through 9Router. The [response bridge](bridge.py) checks the existing backend schema and TypeScript client without connecting the product to a new provider.
+- [Study boundaries](PROTOCOL.md) distinguish mechanical checks, author labels, public locator transfer and a future independent evaluation. No sealed dataset or production chat history was used.
+
+## Verification
+
+On 13 December 2026, all 59 research tests passed on the documented CPU environment with both sources, the tokenizer, Node 22.23.1 and the public development file available. Lint and formatting checks passed. A new loopback process answered six HTTP probes with 24 mapped citations, including weighted fusion with and without direct links. The CLI and HTTP adapter returned the same quotation and marker bindings for a point lookup. A subsequent follow-up without previous context asked for clarification. The temporary server and baseline database were closed.
+
+A second [offline replay](results/transfer/replay.json) matched 1,500 selection rows and their detailed packing traces, plus 1,800 exploratory fallback rows, byte for byte. Both panels' scores regenerated exactly. These repeats reuse the frozen initial ranking and do not imply reproducible generation. The separate earlier A0 database replays matched on all 30 contexts. Live model outputs may vary even at temperature zero.
+
+```sh
+python -B -m unittest discover -s research/tests -v
+python -B -m research.coverage --audit
+```
 
 ## Reproduce the baseline
 
@@ -63,4 +100,4 @@ For the separate answer probe, the unmodified chat service used local Qwen2.5 3B
 | Q013 | 168/4/c with 168/4 | The first seed was in 168. Every selected ID came from 171. The answer cited 171/4/c. |
 | Q030 | 59, with 54/1 and 54/2 for the referenced conditions | The only indexed chunk for 59 was its heading. The selected context and answer relied on 62. |
 
-These spot checks compare emitted claims to the repository snapshot. No accuracy score has been assigned to the other responses. The data do not support choosing graph or text retrieval yet.
+These spot checks compare emitted claims to the repository snapshot. No accuracy score has been assigned to the other responses. Those 30 questions alone cannot select a retrieval method. See the [controlled follow-up](TRANSFER_RESULTS.md) for the recommendation.

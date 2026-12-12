@@ -2,6 +2,8 @@
 
 **Question.** With a common edition, exact resolver, hierarchy, retrieval model, evidence budget and answer contract, does following explicit legal references improve Vietnamese criminal-law QA over strong text retrieval? The unit of comparison is one user case, including the whole dialogue. The experimental variable is access to cross-provision edges. A hierarchy, co-mention, change of edition or expanded token limit cannot count as a graph gain.
 
+**Scope at close of this development cycle.** The reviewer-led holdout below was skipped at the project owner's request. The original protocol remains here to make the change visible. No sealed questions were opened, no independent legal judgments or reviewer agreement were inferred, and no promotion decision was made from the development sets.
+
 ## Comparisons and order of work
 
 1. Freeze A0 at Git commit `04c48f055037ed3b5c3c93f8ba0fc94c4c183f19`. Preserve its text omissions, graph, indexing, service logic and prompt. The committed 30 questions are public regression material. Their labels are chunk IDs, with aliases and partial answers. Report any-hit counts, reciprocal rank and fraction of labeled IDs recovered as diagnostics only. Record answer generation separately.

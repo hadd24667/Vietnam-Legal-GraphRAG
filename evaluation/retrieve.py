@@ -19,11 +19,14 @@ def original(chat, query):
     expansion = chat.graph_service.expand(grounding=grounded, max_hops=1)
     try:
         ctx = chat.context_service.collect_context(query, expansion, 4)
-        chat.context_service.organize_context(ctx)
     except ValueError as exc:
-        if not str(exc).startswith(("No candidate chunks", "No selected_chunks")):
+        if not str(exc).startswith("No candidate chunks"):
             raise
         ctx = dict(selected_chunks=[], stats=dict(candidate_count=0), error=str(exc))
+    if ctx["selected_chunks"]:
+        chat.context_service.organize_context(ctx)
+    else:
+        ctx.setdefault("error", "No selected_chunks found in context payload.")
     return ids, ctx
 
 

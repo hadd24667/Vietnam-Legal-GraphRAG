@@ -1,0 +1,4965 @@
+{
+  "version": "1.0",
+  "external": "40ea2f580ec3bd82992d9761310305419e65d68c24257d34cfafd58de55403c2",
+  "target": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+  "older": "76250d3aac19f21657b2243e8e3efedd9634fa10d814a99455d7627faf4c7f61",
+  "cases": [
+    {
+      "id": "V111",
+      "panel": "external",
+      "family": "134",
+      "article": "134",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "a4776b326ad51f5c6992ce32303ab3f293ab8fa0bba9018c20e849db01c70811"
+    },
+    {
+      "id": "V183",
+      "panel": "external",
+      "family": "260",
+      "article": "260",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "49cee00e2a68889f7bc9767d5ea6feefe394e914e09215bb50601864a747277a"
+    },
+    {
+      "id": "V458",
+      "panel": "external",
+      "family": "260",
+      "article": "260",
+      "clause": "2",
+      "category": "implicit",
+      "sha256": "3f8e4b39f37093b9047480466015a5a61ef37e89c7712d53332fcafe69aba4bf"
+    },
+    {
+      "id": "V482",
+      "panel": "external",
+      "family": "66",
+      "article": "66",
+      "clause": "2",
+      "category": "implicit",
+      "sha256": "73e91f8bb526a171e0853b4e93ccee53bbc8a1c5edcef96bae842e8a79f6f966"
+    },
+    {
+      "id": "V615",
+      "panel": "external",
+      "family": "70",
+      "article": "70",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "c48ac8d8a7e6f9797f86da3998e4b4a06826ac015c4504b12e1f644b3612d222"
+    },
+    {
+      "id": "V631",
+      "panel": "external",
+      "family": "211",
+      "article": "211",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "4b51e83e9944b3b39180e819aeaf7283d9c9d434765d4f7359c6e80da2e1b556"
+    },
+    {
+      "id": "V679",
+      "panel": "external",
+      "family": "309",
+      "article": "309",
+      "clause": "5",
+      "category": "implicit",
+      "sha256": "86bfdcb3f98c1b918986a830f9ed6239b8b2fc08b350bd9d1c7230ce09297899"
+    },
+    {
+      "id": "V811",
+      "panel": "external",
+      "family": "268",
+      "article": "268",
+      "clause": "1",
+      "category": "implicit",
+      "sha256": "9886cb3400242c5db46a103539db8c2c6886b96ae869625095c0e383b2b775f2"
+    },
+    {
+      "id": "V967",
+      "panel": "external",
+      "family": "123",
+      "article": "123",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "5df76b736ebd07b1dd969c7c2ae8c6c6420bfa342081e9c8780749c3b86f2ceb"
+    },
+    {
+      "id": "V1146",
+      "panel": "external",
+      "family": "123",
+      "article": "123",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "34637e9607bac1a73cd790f53c6964e6513fc6ba81e4ffa136af81f8163846f7"
+    },
+    {
+      "id": "V1174",
+      "panel": "external",
+      "family": "7",
+      "article": "7",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "608c8a33c95bc683e2d7d8ccacc4bcaec77cf1d669edd758bc81009a9b1824fd"
+    },
+    {
+      "id": "V1312",
+      "panel": "external",
+      "family": "156",
+      "article": "156",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "ee6a27a01741e30852cb22f87c78339472924b09f5d00d2f3085f79c5cddcc98"
+    },
+    {
+      "id": "V1505",
+      "panel": "external",
+      "family": "27",
+      "article": "27",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "ea2849ea9e7e834664539a6510441b66b91d0ce54134ee241fb9a546afa87900"
+    },
+    {
+      "id": "V1826",
+      "panel": "external",
+      "family": "135",
+      "article": "135",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "eeb35be8745acebd8f41e1f45481b9fb6d84acf10cd76a6e8bf1813ef4c49756"
+    },
+    {
+      "id": "V1832",
+      "panel": "external",
+      "family": "91",
+      "article": "91",
+      "clause": "2",
+      "category": "implicit",
+      "sha256": "d249ac53b432813f6759b206d47b6c8e6e3db10673d933604468a6418af20ac3"
+    },
+    {
+      "id": "V1907",
+      "panel": "external",
+      "family": "51",
+      "article": "51",
+      "clause": "1",
+      "category": "implicit",
+      "sha256": "df96661e92df4ea9dc783504c82d16cdb7cc7dd0ad84f4e0bdcad430934474a4"
+    },
+    {
+      "id": "V2028",
+      "panel": "external",
+      "family": "341",
+      "article": "341",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "d425f8eb3e410359356be624dffa946169ad1d87f185e403846a44775e328782"
+    },
+    {
+      "id": "V2371",
+      "panel": "external",
+      "family": "9",
+      "article": "9",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "17a98a743655b5a47fa1e4c8e1f4772c3febc8d2baa38ba2aa3bdaa73ee716c2"
+    },
+    {
+      "id": "V2774",
+      "panel": "external",
+      "family": "201",
+      "article": "201",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "ffd6666cbd964e9ce8c177bf41f180a658f82a9129e8f5249989e5ea0d024ba2"
+    },
+    {
+      "id": "V2789",
+      "panel": "external",
+      "family": "70",
+      "article": "70",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "42671b7dbd47dd841d6f4fbd987e2f0f15dd4506dcf6f0bd58d306fc24052277"
+    },
+    {
+      "id": "V2806",
+      "panel": "external",
+      "family": "324",
+      "article": "324",
+      "clause": "5",
+      "category": "implicit",
+      "sha256": "b58bce6373a7337e64dfff3855c736fa4c2f2150f6a64d8c5a134044d7cba397"
+    },
+    {
+      "id": "V2965",
+      "panel": "external",
+      "family": "51",
+      "article": "51",
+      "clause": "1",
+      "category": "implicit",
+      "sha256": "792aa01ef5a6c7ea3407bfd98998895d7490354169b4540628ad60cc65d6ef73"
+    },
+    {
+      "id": "V3029",
+      "panel": "external",
+      "family": "4",
+      "article": "4",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "46f9b54ea228f3aa1d6c6c7c159c076d87423aaadb26e990ca451d388d29e8c0"
+    },
+    {
+      "id": "V3325",
+      "panel": "external",
+      "family": "57",
+      "article": "57",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "63e239a956c9b9adf9ddbbbf27db9d8e4a7502edb19c42d37de7cfc9d4263be8"
+    },
+    {
+      "id": "V3351",
+      "panel": "external",
+      "family": "257",
+      "article": "257",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "6471d4421a5b2a3223e687c7d76fdf775d40d78ce7ec11bdb434f9fedc15ad8b"
+    },
+    {
+      "id": "V3397",
+      "panel": "external",
+      "family": "60",
+      "article": "60",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "07dc438d88b6bfb7c99fea85840171eeaa7ec4f09a5167a271aca535a7822e43"
+    },
+    {
+      "id": "V3746",
+      "panel": "external",
+      "family": "260",
+      "article": "260",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "a1378dc3b0c179fb5fa6502eb16372678725740b82bd2f01a564ad4a563b1968"
+    },
+    {
+      "id": "V3853",
+      "panel": "external",
+      "family": "132",
+      "article": "132",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "680ee7e420d24d85894837e84f0f14603c1d5587141a62c1f72da4447733fb3c"
+    },
+    {
+      "id": "V4030",
+      "panel": "external",
+      "family": "57",
+      "article": "57",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "94fd1585f1cc3ffc730eb0b36138e30922a83efeaafc28fec8a8654463ac7454"
+    },
+    {
+      "id": "V4167",
+      "panel": "external",
+      "family": "62",
+      "article": "62",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "47078949811c6788cc02704c717ae4cfb01ba2cde59eec972a506ef79b53883d"
+    },
+    {
+      "id": "V4195",
+      "panel": "external",
+      "family": "67",
+      "article": "67",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "3f37b9041c5769c2b84a537da4cfc597a3d5dda1024da5a81a1e9aef2be2a554"
+    },
+    {
+      "id": "V4395",
+      "panel": "external",
+      "family": "260",
+      "article": "260",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "27d4aebd0d33e8951b59d3ba4c0fe749dab5085444d5aebf6be509b270be744f"
+    },
+    {
+      "id": "V4652",
+      "panel": "external",
+      "family": "70",
+      "article": "70",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "6c2ab61fdb2b5a69c8d19837a0613f1e903e4e01701b88fc883891119a7a5a08"
+    },
+    {
+      "id": "V4711",
+      "panel": "external",
+      "family": "40",
+      "article": "40",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "8e39f434b4ba5ee4427d2bbdd63f98c92ef30883c67ae720b4cc2e878a813462"
+    },
+    {
+      "id": "V4795",
+      "panel": "external",
+      "family": "51",
+      "article": "51",
+      "clause": "1",
+      "category": "implicit",
+      "sha256": "6e32199cc78e80616acc68153b670b89aa055537050b8928ec2850ac240ec89b"
+    },
+    {
+      "id": "V4981",
+      "panel": "external",
+      "family": "67",
+      "article": "67",
+      "clause": "2",
+      "category": "implicit",
+      "sha256": "21e475d5e8bfa427046e2d6d15dfc7c89de7a162599d8198b79a979909e24c46"
+    },
+    {
+      "id": "V5125",
+      "panel": "external",
+      "family": "321",
+      "article": "321",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "fae998c2e2ee4a28fea55ed60441f938d7e1efa41e8fba78812d6da26ee9f425"
+    },
+    {
+      "id": "V5423",
+      "panel": "external",
+      "family": "334",
+      "article": "334",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "eebaebd84672b3608f4a106fc0055b429dc47f40ed4a424d0dde2ef6ba4be05c"
+    },
+    {
+      "id": "V5469",
+      "panel": "external",
+      "family": "51",
+      "article": "51",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "834f2c37d16adc7361d3e96c1d6e5f3eef8aa7ccbad2d03b362ce95ae796f2c5"
+    },
+    {
+      "id": "V5704",
+      "panel": "external",
+      "family": "173",
+      "article": "173",
+      "clause": "1",
+      "category": "implicit",
+      "sha256": "4fdd2c30fccfc8609202a4256146b59bd20c0247a877e60869ecddb81c32f636"
+    },
+    {
+      "id": "V5771",
+      "panel": "external",
+      "family": "320",
+      "article": "320",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "47cb44fcac3b39ffe09a7ecc131dd2f4a17f6e7c0f7c16347929abc9dbecc9d8"
+    },
+    {
+      "id": "V5979",
+      "panel": "external",
+      "family": "134",
+      "article": "134",
+      "clause": "1",
+      "category": "implicit",
+      "sha256": "a6ace06fccdbc70d2e41895d8ced9937574e3a2eda1e12887fedf73f72a633ea"
+    },
+    {
+      "id": "V6129",
+      "panel": "external",
+      "family": "123",
+      "article": "123",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "4114dbf488cf89a89ba0f9b5ca0c0b39b9003d1c78277fa82e3eb31566cd5488"
+    },
+    {
+      "id": "V6494",
+      "panel": "external",
+      "family": "150",
+      "article": "150",
+      "clause": "1",
+      "category": "implicit",
+      "sha256": "86a9f714ee8c054055c7f12863d115ed1294ecb5684e9ce84c51100f627adc30"
+    },
+    {
+      "id": "V6502",
+      "panel": "external",
+      "family": "389",
+      "article": "389",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "155142f9a6eec8e81727b3e40315d442590d6dbb45aa16fe30c95a51796fa4d3"
+    },
+    {
+      "id": "V6521",
+      "panel": "external",
+      "family": "155",
+      "article": "155",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "9833c6ef7ccd63e398569d0c6f8e0ee9749724f4ba47b038cc51cc704490e16d"
+    },
+    {
+      "id": "V6699",
+      "panel": "external",
+      "family": "332",
+      "article": "332",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "ee33ae82dde69631852f6fe30ed9eba9df44865d3a4b3c06f3fe07dd856f28c0"
+    },
+    {
+      "id": "V6763",
+      "panel": "external",
+      "family": "320",
+      "article": "320",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "33cc9d446dbbb92f8ecfefa454067435917d818f80340f337b46c5d93f5f5f13"
+    },
+    {
+      "id": "V7327",
+      "panel": "external",
+      "family": "203",
+      "article": "203",
+      "clause": "1",
+      "category": "implicit",
+      "sha256": "52bf2b29f59ccad0596497db39bce5b78b9785958c20a3a2c1c573c46ec66df9"
+    },
+    {
+      "id": "V7351",
+      "panel": "external",
+      "family": "318",
+      "article": "318",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "76c155d52edba73909bca6ba86089f6635fcaa7e2d7b54538bbf94d9098e9e7b"
+    },
+    {
+      "id": "V7406",
+      "panel": "external",
+      "family": "51",
+      "article": "51",
+      "clause": "1",
+      "category": "implicit",
+      "sha256": "2dd7c321009ec847a64e2a44f163fad41da759e4dc395d34994ebdd09d3fe460"
+    },
+    {
+      "id": "V7414",
+      "panel": "external",
+      "family": "164",
+      "article": "164",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "047e61551e7f2116186a768cf6f17ba3a5054ca19b945c560317bd733feb824d"
+    },
+    {
+      "id": "V7586",
+      "panel": "external",
+      "family": "341",
+      "article": "341",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "22ccb556af780732dfbc1765716cb5bf27f5419d1f947a4b8f88ccb3c8679bfd"
+    },
+    {
+      "id": "V7722",
+      "panel": "external",
+      "family": "33",
+      "article": "33",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "1cd7a26312448120c0410c88dc7441e8a789b4ec4aa44be53a151baa2bb22513"
+    },
+    {
+      "id": "V8031",
+      "panel": "external",
+      "family": "157",
+      "article": "157",
+      "clause": "2",
+      "category": "implicit",
+      "sha256": "eca1b5309bafda4c46bda6897c46417842bfc98d5f25940ca6fe5eefce5c031c"
+    },
+    {
+      "id": "V8117",
+      "panel": "external",
+      "family": "70",
+      "article": "70",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "7eb425eaf769a406568c28432e424e8f86532587b0e3112d8f4f2e0afc8ff6b9"
+    },
+    {
+      "id": "V8143",
+      "panel": "external",
+      "family": "40",
+      "article": "40",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "a7dc1a2009d0a8a4ac819ef0d6160295d8cabad79426fd8480a5076c0626ef6d"
+    },
+    {
+      "id": "V9187",
+      "panel": "external",
+      "family": "188",
+      "article": "188",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "a87b47c9e507650e4c895d070094eed3387139ff3040fffa3dbf6d475340b9bc"
+    },
+    {
+      "id": "V9228",
+      "panel": "external",
+      "family": "135",
+      "article": "135",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "4e0c50d2a5b3106d174ca0851e32cec2c6513d424123218f3b117d014e593bf6"
+    },
+    {
+      "id": "V9333",
+      "panel": "external",
+      "family": "10",
+      "article": "10",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "448e2ae704ae7cc0d1a5ef0ca2ab43ad43e46432a111de279a7a7bd217ab7a14"
+    },
+    {
+      "id": "V9530",
+      "panel": "external",
+      "family": "134",
+      "article": "134",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "9737b85576197adc4250c37db6bd53f73de27f0ae0af95d715a24ce999544a8e"
+    },
+    {
+      "id": "V9591",
+      "panel": "external",
+      "family": "84",
+      "article": "84",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "d1900a042f6e84f51c54c553667ab33a8595c41337163f15016a3df80fe04217"
+    },
+    {
+      "id": "V9708",
+      "panel": "external",
+      "family": "134",
+      "article": "134",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "669526935589ee81215eed7a4d03159cee21e27ee392dc1b1754e44b41eaf2a5"
+    },
+    {
+      "id": "V9734",
+      "panel": "external",
+      "family": "51",
+      "article": "51",
+      "clause": "1",
+      "category": "implicit",
+      "sha256": "84917b90dc275c34a52c98d7b5c5c49d1426f1fce39961eca46ee6ac2e01af1f"
+    },
+    {
+      "id": "V10065",
+      "panel": "external",
+      "family": "214",
+      "article": "214",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "d892b3c1829a76c5cc285bbc51b54b32c9604027deb2debf0006a5c84ec4c878"
+    },
+    {
+      "id": "V10154",
+      "panel": "external",
+      "family": "27",
+      "article": "27",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "d7cf859f67db356fecdd006739d613e2c8bc65a8df93469a5e0e81bc86e480c9"
+    },
+    {
+      "id": "V10172",
+      "panel": "external",
+      "family": "67",
+      "article": "67",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "764df3563102503160980c18c97f0c85d1a00b0f80b2faf9e97f4f060d889ed1"
+    },
+    {
+      "id": "V10406",
+      "panel": "external",
+      "family": "143",
+      "article": "143",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "e4864ab199444f5c3325abed441da0321e6a996b1e1b59807b3e03fae0f3f8e0"
+    },
+    {
+      "id": "V10485",
+      "panel": "external",
+      "family": "364",
+      "article": "364",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "eda6d24656016736a105c450a6346dd162fe7e0aa4b40b72c40a728f950e5635"
+    },
+    {
+      "id": "V10615",
+      "panel": "external",
+      "family": "9",
+      "article": "9",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "794476c14865c420db6f1dc106301cb471c16b2580089fb54b15d7c6b5b593ea"
+    },
+    {
+      "id": "V10703",
+      "panel": "external",
+      "family": "19",
+      "article": "19",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "27f35656ff9eba3594ee3b2bfd6aa8954f399ba462b6eb734494468d8f1cb928"
+    },
+    {
+      "id": "V10766",
+      "panel": "external",
+      "family": "132",
+      "article": "132",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "4fa869383f3d074a0421e46baab626ace5c8ea299bbc2bea8cbf179c897a6c6f"
+    },
+    {
+      "id": "V10797",
+      "panel": "external",
+      "family": "209",
+      "article": "209",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "97e9d68900a03dc8b07827eef49da777fb67b55f02b62e42deeb23e7caa8e5cc"
+    },
+    {
+      "id": "V10828",
+      "panel": "external",
+      "family": "9",
+      "article": "9",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "d26c459bcf2818d83081795a2da9e381302c3f93ca8f688d1b5d6a684d914d37"
+    },
+    {
+      "id": "V10967",
+      "panel": "external",
+      "family": "29",
+      "article": "29",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "b828489901b322990c7509baf9c8d556243f86bf1cb09e26bd0ae616f813260c"
+    },
+    {
+      "id": "V11253",
+      "panel": "external",
+      "family": "72",
+      "article": "72",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "8028d627cb7de76603a0e4aa0a6290c04f18bb8ebf2c3bcfb99e7e7ef16e9c09"
+    },
+    {
+      "id": "V11287",
+      "panel": "external",
+      "family": "423",
+      "article": "423",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "97cd426668a03ddaebeef4aa1c001640402bdd7fd6b6d2edb4fdb43be80e28e5"
+    },
+    {
+      "id": "V11364",
+      "panel": "external",
+      "family": "306",
+      "article": "306",
+      "clause": "4",
+      "category": "implicit",
+      "sha256": "d747e071ee46af6fa9b23b3eeb15b4a01cf1d9cda54c8609d3c182a3edacfdae"
+    },
+    {
+      "id": "V11445",
+      "panel": "external",
+      "family": "9",
+      "article": "9",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "e2750164e656594f2e8918a5ed4dfbbee84e309a6e73642b0f62c401f03eaba0"
+    },
+    {
+      "id": "V11790",
+      "panel": "external",
+      "family": "158",
+      "article": "158",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "418e0f5efadec9ca5ff1813fc33c93bc18cdb5dda6995f5745f880ab74988e7d"
+    },
+    {
+      "id": "V12020",
+      "panel": "external",
+      "family": "27",
+      "article": "27",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "998f108555d48b0f2a3bba55c17523abd2ed5f3c313220e682a01437f91214b9"
+    },
+    {
+      "id": "V12117",
+      "panel": "external",
+      "family": "51",
+      "article": "51",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "87a77e7408ee94b5a1cd9aa507986f44d4d3c5cfbfa3b45976475d78b599fbd8"
+    },
+    {
+      "id": "V12363",
+      "panel": "external",
+      "family": "27",
+      "article": "27",
+      "clause": "2",
+      "category": "implicit",
+      "sha256": "eb4f76e429a1f60eee22754bed773f58957d29aa2ef73298c39fd6d4dab8dce6"
+    },
+    {
+      "id": "V12392",
+      "panel": "external",
+      "family": "257",
+      "article": "257",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "3b9ba69b06f36a557c0d26d1651b2076e7cc10444c48311610e7e438d05f55f1"
+    },
+    {
+      "id": "V12768",
+      "panel": "external",
+      "family": "422",
+      "article": "422",
+      "clause": "1",
+      "category": "implicit",
+      "sha256": "722b949f0b62e57db1de5c20b5916f09c64596a5f44ec71a5a561cb90c605916"
+    },
+    {
+      "id": "V12829",
+      "panel": "external",
+      "family": "51",
+      "article": "51",
+      "clause": "1",
+      "category": "implicit",
+      "sha256": "e48ad3dac81eab238d97efdd2c565ea3826efaeaeafac74da5f12ab5a68cc7fd"
+    },
+    {
+      "id": "V12886",
+      "panel": "external",
+      "family": "124",
+      "article": "124",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "1bb0ef131d9b7d3ee13a4ab1bf7e1535e16912b0ad8d1692f946f2a684942517"
+    },
+    {
+      "id": "V13404",
+      "panel": "external",
+      "family": "183",
+      "article": "183",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "dc919719260e4e198a3d5d12991edc5c1b7c109734d73b4db3321635cf141cb2"
+    },
+    {
+      "id": "V13685",
+      "panel": "external",
+      "family": "287",
+      "article": "287",
+      "clause": "4",
+      "category": "implicit",
+      "sha256": "b224cc0238bb5878e545ef0d9b0592b17309b283d158095794926c94975c6fa8"
+    },
+    {
+      "id": "V13772",
+      "panel": "external",
+      "family": "260",
+      "article": "260",
+      "clause": "2",
+      "category": "implicit",
+      "sha256": "5ca90b2c4c7ff0f00adbe7e3865c7d01e96817f953ee6109501c1f76ee7c8da9"
+    },
+    {
+      "id": "V13906",
+      "panel": "external",
+      "family": "231",
+      "article": "231",
+      "clause": "2",
+      "category": "implicit",
+      "sha256": "ee59c95144b91b355982b1c6ff0c07fc6336f78b33bac008ce05ba1bb8352309"
+    },
+    {
+      "id": "V13943",
+      "panel": "external",
+      "family": "8",
+      "article": "8",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "0c92ab9f79b5deb32ccf542fb2159c96a6fae8d7be39fa0c8a78772b295fd8ab"
+    },
+    {
+      "id": "V14008",
+      "panel": "external",
+      "family": "175",
+      "article": "175",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "207982dd508e340b0191a02c3c284d4ed0efeddf7fdb57e84e27a27a1ef6b43e"
+    },
+    {
+      "id": "V14148",
+      "panel": "external",
+      "family": "200",
+      "article": "200",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "964fa4739c1d87d127e4c5ca375acd3dd937aefe466dba9758192dd1c48670af"
+    },
+    {
+      "id": "V14256",
+      "panel": "external",
+      "family": "67",
+      "article": "67",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "45956b82f22a063908b8ab08892fd4e78eeb79f60434e62c9c2a607cbb3b1fa4"
+    },
+    {
+      "id": "V14333",
+      "panel": "external",
+      "family": "159",
+      "article": "159",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "d9d048e4db314452e9e78123b05d0c2807e4d62dca32e223ceae9173b6b6670b"
+    },
+    {
+      "id": "V14343",
+      "panel": "external",
+      "family": "69",
+      "article": "69",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "8897be9f01cf5b28b89a650f67ecf533c9256027aeb5d6e0842807c41e793776"
+    },
+    {
+      "id": "V14485",
+      "panel": "external",
+      "family": "131",
+      "article": "131",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "df3c2bb057a563f232827f0ae3044b148a20e3f9b7f02e66b2939cdde1810e1a"
+    },
+    {
+      "id": "V14555",
+      "panel": "external",
+      "family": "182",
+      "article": "182",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "0cea121dbb51eb6ac4a8ddd24a408b6e80c347b62ef69acbc61a62cf1e7849de"
+    },
+    {
+      "id": "V14778",
+      "panel": "external",
+      "family": "13",
+      "article": "13",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "d7056f99cc70895007077e3808e167c297899aaec8262d0c558591f3a3eb49ae"
+    },
+    {
+      "id": "V14967",
+      "panel": "external",
+      "family": "171",
+      "article": "171",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "527db575f73af93fe7c2a82411e3476f6c14b680374cbda26fb88f63b662d8da"
+    },
+    {
+      "id": "V14978",
+      "panel": "external",
+      "family": "123",
+      "article": "123",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "c51feab1c54c41805a3086a9d32c49150c77fe0eaef006fe7beec18f79148595"
+    },
+    {
+      "id": "V15059",
+      "panel": "external",
+      "family": "51",
+      "article": "51",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "a5dfb4acdb89243547f478e307ec35fc458964bddb7711729314cb79491b90f3"
+    },
+    {
+      "id": "V15083",
+      "panel": "external",
+      "family": "40",
+      "article": "40",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "c34aa6a2829e73d87df0bd7e2c44735d5ca66f93760456a346f7718400e8b92d"
+    },
+    {
+      "id": "V15122",
+      "panel": "external",
+      "family": "141",
+      "article": "141",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "61ebff48361ac39e1d0d681f29373b2046c4fee0950cb5abb83085c1e8bb877b"
+    },
+    {
+      "id": "V15353",
+      "panel": "external",
+      "family": "70",
+      "article": "70",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "c95ed68d8bae9f9832d3ef7cda15e3907d9a6c4316ae2dd4728fa87e26e0d6a9"
+    },
+    {
+      "id": "V15388",
+      "panel": "external",
+      "family": "243",
+      "article": "243",
+      "clause": "1",
+      "category": "implicit",
+      "sha256": "862bd61a7b01195d16538d4fdc6ace49558c5d93639567b00c3c1fe6ca14fbbd"
+    },
+    {
+      "id": "V15446",
+      "panel": "external",
+      "family": "155",
+      "article": "155",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "e2223b494a140249fb880c54d75c20e2549589d80fe2f8518eb4e01f9cb1f909"
+    },
+    {
+      "id": "V15576",
+      "panel": "external",
+      "family": "174",
+      "article": "174",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "be61aacca19c5e8c8531822c093e7ea5ac59c439ac13919cf932bc01dcbdf9be"
+    },
+    {
+      "id": "V15582",
+      "panel": "external",
+      "family": "51",
+      "article": "51",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "bc7eee4784fd40ef64989c332e8aa26031cc8f729289020ab8435b5bd471fe59"
+    },
+    {
+      "id": "V15633",
+      "panel": "external",
+      "family": "201",
+      "article": "201",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "cd37d6122fe3b7fdd15479a2731319fa6d63dc769ca1332769566ab46698f166"
+    },
+    {
+      "id": "V15817",
+      "panel": "external",
+      "family": "28",
+      "article": "28",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "e5512df17b894aeaa28a32d9d50cacbdf0b1a6e53baea62b645fb5292fdcc15f"
+    },
+    {
+      "id": "V15854",
+      "panel": "external",
+      "family": "25",
+      "article": "25",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "8dd06745a30ffb58846cbdf3672eaea0d85af0360369cf5b8071e4b63501ddc8"
+    },
+    {
+      "id": "V15929",
+      "panel": "external",
+      "family": "146",
+      "article": "146",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "6aa4942b2a60843b9ed42f087f510e81a84678aaa521508964ae505ed2d7b9db"
+    },
+    {
+      "id": "V16171",
+      "panel": "external",
+      "family": "155",
+      "article": "155",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "10b20e3b5b457f83e97d71dab48f50bfd23575d67715c34e8b84a8da7a6a951b"
+    },
+    {
+      "id": "V16227",
+      "panel": "external",
+      "family": "100",
+      "article": "100",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "f09c6c18324ba051ce7a0480218dbdef9e69eeadda99e5124912c124535739ef"
+    },
+    {
+      "id": "V16239",
+      "panel": "external",
+      "family": "365",
+      "article": "365",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "38d27ca1fbf147acb0456f44a2b882162f6c19b8b4cc10d64b55228e268fb311"
+    },
+    {
+      "id": "V16389",
+      "panel": "external",
+      "family": "9",
+      "article": "9",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "ecd83ae132b24bef2f2245ba60de62375feced974685d67ed5473045fb8ebe0e"
+    },
+    {
+      "id": "V16575",
+      "panel": "external",
+      "family": "22",
+      "article": "22",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "d84fbd99bde1631f68d051edff4bf5795bfd45537bd4239a0414028f5bfdde9f"
+    },
+    {
+      "id": "V16676",
+      "panel": "external",
+      "family": "168",
+      "article": "168",
+      "clause": "5",
+      "category": "implicit",
+      "sha256": "e181b288d7d8dc60f17b8af0bd8ab49af8002b94b0299b6a9c744729beb732d0"
+    },
+    {
+      "id": "V16771",
+      "panel": "external",
+      "family": "14",
+      "article": "14",
+      "clause": "1",
+      "category": "implicit",
+      "sha256": "d868dbbe5fe5e123a68f4fc4653f6d7c1d3b1831f2675779b3d6e2f02ca250f6"
+    },
+    {
+      "id": "V17089",
+      "panel": "external",
+      "family": "27",
+      "article": "27",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "73b149dcd3391683bcaaa3fb6589e43fc621852ccec4c665adcc3619f2d40e38"
+    },
+    {
+      "id": "V17168",
+      "panel": "external",
+      "family": "67",
+      "article": "67",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "f64ae353341e604ab4e9ac8c28ae0a287b46c113cba7817631a622fe15e3242a"
+    },
+    {
+      "id": "V17182",
+      "panel": "external",
+      "family": "159",
+      "article": "159",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "2563fa25e408ef507fdcf7b9f0249d55736e0b60b7b4cc69573a7c2ea4a40254"
+    },
+    {
+      "id": "V17543",
+      "panel": "external",
+      "family": "323",
+      "article": "323",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "9f88393c7382db433a30d43962f44c65a3e200fc6826765d1b136e47a5c357be"
+    },
+    {
+      "id": "V17752",
+      "panel": "external",
+      "family": "73",
+      "article": "73",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "a296e984f07ffc03b357abb7dbe7d0e3c6294ae7af6fa69a54d60eb19d1d149c"
+    },
+    {
+      "id": "V17850",
+      "panel": "external",
+      "family": "110",
+      "article": "110",
+      "clause": "4",
+      "category": "implicit",
+      "sha256": "16650866634194d714148b9c1716a15900e082a30140dfc2cf52494943e06a40"
+    },
+    {
+      "id": "V17921",
+      "panel": "external",
+      "family": "156",
+      "article": "156",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "9ec3e892d98cf6f6c3b8842cdf93e59a09892bd11e65d21ebbfd91c9c632c8a8"
+    },
+    {
+      "id": "V18005",
+      "panel": "external",
+      "family": "302",
+      "article": "302",
+      "clause": "1",
+      "category": "implicit",
+      "sha256": "ff91e880bb37df6210d8e8e4fc99b0116fc1be1c37327b27a16583a3fe86751b"
+    },
+    {
+      "id": "V18032",
+      "panel": "external",
+      "family": "227",
+      "article": "227",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "2d00b3e21cf072467860bf72cf77c36991bfa57944e67b306382cd870b4e3685"
+    },
+    {
+      "id": "V18100",
+      "panel": "external",
+      "family": "167",
+      "article": "167",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "706f0acb7e06b84a132941834032238fdca7a7b3bedeaf74dc39ba383f53f35e"
+    },
+    {
+      "id": "V18105",
+      "panel": "external",
+      "family": "132",
+      "article": "132",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "5dffe9e5b1edf7ec4ebdf177371b46b27057206e19e50ced57ada8245e92e5f8"
+    },
+    {
+      "id": "V18315",
+      "panel": "external",
+      "family": "184",
+      "article": "184",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "6ed962a884a76a6f57f805ce59fe845860f353ff5f469a754c1eb0ef27600b04"
+    },
+    {
+      "id": "V18317",
+      "panel": "external",
+      "family": "105",
+      "article": "105",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "959341265e876292304f06f91262b3a450adcc6313955610bb051167cf9e35f9"
+    },
+    {
+      "id": "V18354",
+      "panel": "external",
+      "family": "76",
+      "article": "76",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "c90f40ba6fe9eb3dd6f2572fb2052febe1158d3670263ee67f29cdb03f4c7888"
+    },
+    {
+      "id": "V18541",
+      "panel": "external",
+      "family": "69",
+      "article": "69",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "58577e933a52440df30eece25ae79c3c98c5d679317e231e34800fd7685f0c0d"
+    },
+    {
+      "id": "V18620",
+      "panel": "external",
+      "family": "328",
+      "article": "328",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "b8f66696a453f56acfb42732701356c7a1c9f2de1e145828a1f82e04ad35eaba"
+    },
+    {
+      "id": "V18771",
+      "panel": "external",
+      "family": "374",
+      "article": "374",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "64711a648b7393e08b45bd6561a88b330bdb58910eb939dd4dd263a6423d7204"
+    },
+    {
+      "id": "V18992",
+      "panel": "external",
+      "family": "51",
+      "article": "51",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "b28ae79407e29606331c08e8587434078486c59f616bdbcdc1567daf37c2d30b"
+    },
+    {
+      "id": "V19126",
+      "panel": "external",
+      "family": "277",
+      "article": "277",
+      "clause": "5",
+      "category": "implicit",
+      "sha256": "4b05aadece652dfb58b0779e1a0e8fe301c1149182bfb6a93300b8e4548238c2"
+    },
+    {
+      "id": "V19301",
+      "panel": "external",
+      "family": "19",
+      "article": "19",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "1a75dda417222032533f98cbfc5081d8a47ad1ad5871eb0773e8e45c9ac0ae82"
+    },
+    {
+      "id": "V19397",
+      "panel": "external",
+      "family": "322",
+      "article": "322",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "197b7e9ef9d74db932b9d1f9aa88b79ce728ec0ed70a9b9d6937c2c40b86d4fc"
+    },
+    {
+      "id": "V19418",
+      "panel": "external",
+      "family": "348",
+      "article": "348",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "00d1621062a687cde26043cc87838fb5516923b9d181604aff1759c0b7610a2e"
+    },
+    {
+      "id": "V19776",
+      "panel": "external",
+      "family": "192",
+      "article": "192",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "148da6c55ba580cf8808dad9c3badad257c5fae4e519db489ca80036f4b33c69"
+    },
+    {
+      "id": "V20056",
+      "panel": "external",
+      "family": "27",
+      "article": "27",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "ba41d11f4a2352e984fdd7a5635280496b6f65184053fa7947123f095109a748"
+    },
+    {
+      "id": "V20181",
+      "panel": "external",
+      "family": "376",
+      "article": "376",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "a6e9c9f2d5ce18e05c5c27259b7ea83182ba2aa8f8f7874af0605e872ca58097"
+    },
+    {
+      "id": "V20233",
+      "panel": "external",
+      "family": "201",
+      "article": "201",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "0ed410bdb718f968060b92a1ea852356a39453db7878d5340854947169e9e112"
+    },
+    {
+      "id": "V20302",
+      "panel": "external",
+      "family": "71",
+      "article": "71",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "b5ceb34b3b13d191d2e23d3dd555564cf76b410e40fce41ffa26929576b64760"
+    },
+    {
+      "id": "V20304",
+      "panel": "external",
+      "family": "321",
+      "article": "321",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "1d2b8b9c7271122e5adbfb4c95af35ec48d0de80a7269b8b4f7cc04bc097b33b"
+    },
+    {
+      "id": "V20447",
+      "panel": "external",
+      "family": "297",
+      "article": "297",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "0e1150e0319773dfa8d073bbf19abacf0335f515d0268be1a67aa5a9f4400b3a"
+    },
+    {
+      "id": "V20552",
+      "panel": "external",
+      "family": "70",
+      "article": "70",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "0169b192744a74451479aab4663c87d6f8c650febe900cc9a4aff4e5c1596396"
+    },
+    {
+      "id": "V20619",
+      "panel": "external",
+      "family": "314",
+      "article": "314",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "537dbc5d02ccbf33e44776df96bbedfe58930354a04a95f267806e6ff7ed5976"
+    },
+    {
+      "id": "V20675",
+      "panel": "external",
+      "family": "259",
+      "article": "259",
+      "clause": "1",
+      "category": "implicit",
+      "sha256": "e6f87afdac15934c93c82814a40bbd719cb7faabd34cf6d946fa60e9d2eed5cd"
+    },
+    {
+      "id": "V20807",
+      "panel": "external",
+      "family": "67",
+      "article": "67",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "6028f26a8ecc576083c9651680fff8090fb3bd28ac7064929fa3cc1223e442b5"
+    },
+    {
+      "id": "V20827",
+      "panel": "external",
+      "family": "116",
+      "article": "116",
+      "clause": null,
+      "category": "implicit",
+      "sha256": "14d4391e92b1ec5743d5bfb33a0e3dbf138c2dc1df764b0ea0efc4543b575364"
+    },
+    {
+      "id": "V21037",
+      "panel": "external",
+      "family": "51",
+      "article": "51",
+      "clause": "1",
+      "category": "implicit",
+      "sha256": "a6e8649a89a37ecd2e7f91bfe00649ba5c97ae66ed79d97b06d6a88aa5732ed0"
+    },
+    {
+      "id": "Q001",
+      "panel": "legacy",
+      "family": "173",
+      "article": "173",
+      "query": "Trộm cắp có tổ chức thì bị xử lý thế nào?",
+      "category": "qualifying_circumstance_penalty",
+      "sha256": "3b52a2c88054eeff8b094fdbab6c2c181691c33fc49955f0eaa2362e052be99d"
+    },
+    {
+      "id": "Q002",
+      "panel": "legacy",
+      "family": "173",
+      "article": "173",
+      "query": "Tội trộm cắp tài sản cơ bản bị phạt bao nhiêu năm tù?",
+      "category": "crime_penalty",
+      "sha256": "fcaca6c2c0f2abd5eaf4d5f57768f7fb3a8f7030e0d0fea9baaf7a27544789ba"
+    },
+    {
+      "id": "Q003",
+      "panel": "legacy",
+      "family": "173",
+      "article": "173",
+      "query": "Trộm cắp tài sản trị giá từ 200 triệu đến dưới 500 triệu thuộc khoản nào?",
+      "category": "qualifying_circumstance",
+      "sha256": "6501612c41019fd02db457217674bbbc89dd5a19fe54ed2d578a5fb21d6a07f2"
+    },
+    {
+      "id": "Q004",
+      "panel": "legacy",
+      "family": "173",
+      "article": "173",
+      "query": "Hình phạt bổ sung đối với tội trộm cắp tài sản là gì?",
+      "category": "additional_penalty",
+      "sha256": "2e57555b552ba64ee2cbaf94108378faafd91af8e3aa799d8e2ca74c0fd7264d"
+    },
+    {
+      "id": "Q005",
+      "panel": "legacy",
+      "family": "173",
+      "article": "173",
+      "query": "Điểm d khoản 2 Điều 173 quy định tình tiết nào?",
+      "category": "specific_point_clause_article",
+      "sha256": "3fe47468c3b9e594f6f6406099cdc8eee05eef325538c5f42daa744990f1252a"
+    },
+    {
+      "id": "Q006",
+      "panel": "legacy",
+      "family": "174",
+      "article": "174",
+      "query": "Lừa đảo chiếm đoạt tài sản có tổ chức bị xử lý theo khoản nào?",
+      "category": "qualifying_circumstance_penalty",
+      "sha256": "a5b59b3b3d6f43cfef3b9892cbc3ca47b99c9d7ce66163a0ffbdf5fb98195391"
+    },
+    {
+      "id": "Q007",
+      "panel": "legacy",
+      "family": "174",
+      "article": "174",
+      "query": "Tội lừa đảo chiếm đoạt tài sản khung cơ bản bị phạt thế nào?",
+      "category": "crime_penalty",
+      "sha256": "be1e535545f9ecd528f88fa6f183ac74eb7a4b55cb5be9953aefebb78a6ab176"
+    },
+    {
+      "id": "Q008",
+      "panel": "legacy",
+      "family": "174",
+      "article": "174",
+      "query": "Lừa đảo chiếm đoạt 500 triệu đồng trở lên thuộc tình tiết định khung nào?",
+      "category": "qualifying_circumstance",
+      "sha256": "86e78b226aea7a40685be43a68ad1efd1c6b9ce2369c5242a551be67c9e30a9a"
+    },
+    {
+      "id": "Q009",
+      "panel": "legacy",
+      "family": "174",
+      "article": "174",
+      "query": "Hình phạt bổ sung của tội lừa đảo chiếm đoạt tài sản gồm những gì?",
+      "category": "additional_penalty",
+      "sha256": "3d2912e9dbf8bc8eb4daee8234c7b2a03699620609833948eac665facbeea794"
+    },
+    {
+      "id": "Q010",
+      "panel": "legacy",
+      "family": "174",
+      "article": "174",
+      "query": "Điểm đ khoản 2 Điều 174 nói về tình tiết gì?",
+      "category": "specific_point_clause_article",
+      "sha256": "feb8c1828468577d2cfa0e5bddce7e749dc27be61eb8e674d196f80ab393ad4c"
+    },
+    {
+      "id": "Q011",
+      "panel": "legacy",
+      "family": "168",
+      "article": "168",
+      "query": "Cướp tài sản theo khoản 1 Điều 168 bị phạt tù bao lâu?",
+      "category": "crime_penalty",
+      "sha256": "ad906c3842dcf1ad9605217c2af2c74928541f6f7f81c4de6bf1ae3acf6656a9"
+    },
+    {
+      "id": "Q012",
+      "panel": "legacy",
+      "family": "168",
+      "article": "168",
+      "query": "Cướp tài sản sử dụng vũ khí hoặc thủ đoạn nguy hiểm thuộc điểm nào?",
+      "category": "qualifying_circumstance",
+      "sha256": "18036c6df1ec5b1e760d89856d773e0b50b2ad1fc891af7c5ccc728c3979bbb7"
+    },
+    {
+      "id": "Q013",
+      "panel": "legacy",
+      "family": "168",
+      "article": "168",
+      "query": "Cướp tài sản làm chết người bị xử lý theo quy định nào?",
+      "category": "qualifying_circumstance_penalty",
+      "sha256": "528f925f4ed0e67d3172daa26684092a981fe044af6c0517eaa27579012112d8"
+    },
+    {
+      "id": "Q014",
+      "panel": "legacy",
+      "family": "168",
+      "article": "168",
+      "query": "Hình phạt bổ sung của tội cướp tài sản quy định ở đâu?",
+      "category": "additional_penalty",
+      "sha256": "6f5e8e9004110b6310fbd76a001f2c14e7177fe165f41e5dcae7c4e5ee7fd263"
+    },
+    {
+      "id": "Q015",
+      "panel": "legacy",
+      "family": "170",
+      "article": "170",
+      "query": "Tội cưỡng đoạt tài sản có tổ chức thì thuộc khoản mấy?",
+      "category": "qualifying_circumstance_penalty",
+      "sha256": "ed05484f91e915f611cc0bd612be29a6a2e5eb87e3cf009a48ef513450d02abc"
+    },
+    {
+      "id": "Q016",
+      "panel": "legacy",
+      "family": "170",
+      "article": "170",
+      "query": "Cưỡng đoạt tài sản trị giá 500 triệu đồng trở lên bị xử lý theo khoản nào?",
+      "category": "qualifying_circumstance",
+      "sha256": "90ca6f9966bb135715587647c6b7f0fffd2c06b686175304cb5a27166691a3cf"
+    },
+    {
+      "id": "Q017",
+      "panel": "legacy",
+      "family": "170",
+      "article": "170",
+      "query": "Hình phạt bổ sung đối với tội cưỡng đoạt tài sản là gì?",
+      "category": "additional_penalty",
+      "sha256": "86e86ca6be4c91e8e162e55ac5710dbcae5e92a5dbf0da2bc95a3cabcd484318"
+    },
+    {
+      "id": "Q018",
+      "panel": "legacy",
+      "family": "171",
+      "article": "171",
+      "query": "Cướp giật tài sản có tính chất chuyên nghiệp thuộc điểm nào?",
+      "category": "qualifying_circumstance",
+      "sha256": "fc0487cdd9c6ec81a9d40021a26e9b8ccb56d475de29fce3a76d04334a3d0ac4"
+    },
+    {
+      "id": "Q019",
+      "panel": "legacy",
+      "family": "171",
+      "article": "171",
+      "query": "Cướp giật tài sản làm chết người thuộc khoản mấy Điều 171?",
+      "category": "qualifying_circumstance_penalty",
+      "sha256": "4f91d7c69986e94b31ae6adbe3e599a4e33d80afc4b65452fdc3df49b2d208dc"
+    },
+    {
+      "id": "Q020",
+      "panel": "legacy",
+      "family": "171",
+      "article": "171",
+      "query": "Hình phạt bổ sung của tội cướp giật tài sản nằm ở khoản nào?",
+      "category": "additional_penalty",
+      "sha256": "3aa6872a94646abf1aeb9661bcb44b14e1afd59368cf0743c903dfa5174d35f5"
+    },
+    {
+      "id": "Q021",
+      "panel": "legacy",
+      "family": "172",
+      "article": "172",
+      "query": "Công nhiên chiếm đoạt tài sản khung cơ bản bị phạt thế nào?",
+      "category": "crime_penalty",
+      "sha256": "4e97e848da549fcbc073dfcd0ae446018b6ccd5b75e0b0d85e6673e9252e02b8"
+    },
+    {
+      "id": "Q022",
+      "panel": "legacy",
+      "family": "172",
+      "article": "172",
+      "query": "Công nhiên chiếm đoạt tài sản là hàng cứu trợ thuộc điểm nào?",
+      "category": "qualifying_circumstance",
+      "sha256": "ac1210ddab50248ca0822543d9b29969e97538d0cabbb22bf7cb503863d33fb6"
+    },
+    {
+      "id": "Q023",
+      "panel": "legacy",
+      "family": "172",
+      "article": "172",
+      "query": "Hình phạt bổ sung của tội công nhiên chiếm đoạt tài sản là gì?",
+      "category": "additional_penalty",
+      "sha256": "c35486e4ed6e5ffb536316be90999cd94831b4933037f41b6a8c762281c6e205"
+    },
+    {
+      "id": "Q024",
+      "panel": "legacy",
+      "family": "175",
+      "article": "175",
+      "query": "Lạm dụng tín nhiệm chiếm đoạt tài sản có tổ chức thuộc khoản nào?",
+      "category": "qualifying_circumstance_penalty",
+      "sha256": "32243bb619c02d5b12505df6b3c02f80911e026b237bb0a44bb26dc8b06add85"
+    },
+    {
+      "id": "Q025",
+      "panel": "legacy",
+      "family": "175",
+      "article": "175",
+      "query": "Lạm dụng tín nhiệm chiếm đoạt tài sản trị giá 200 triệu đến dưới 500 triệu xử lý ra sao?",
+      "category": "qualifying_circumstance_penalty",
+      "sha256": "ddb95ba5b983e28c0a6a9e7a9c94cc96253e5f33fcad305b91f32bfa132efde2"
+    },
+    {
+      "id": "Q026",
+      "panel": "legacy",
+      "family": "51",
+      "article": "51",
+      "query": "Người phạm tội tự nguyện bồi thường thiệt hại có phải tình tiết giảm nhẹ không?",
+      "category": "mitigating_circumstance",
+      "sha256": "1fe1e31adc627fdad7a8af3e43bee857dfc97a76fdf0772bfddf0440f952ebce"
+    },
+    {
+      "id": "Q027",
+      "panel": "legacy",
+      "family": "52",
+      "article": "52",
+      "query": "Phạm tội có tổ chức là tình tiết tăng nặng theo điều khoản nào?",
+      "category": "aggravating_circumstance",
+      "sha256": "f98e8f9a7203067f0cd998d3cc16d1e70ac6298cd18c7f570d317ca151cbf038"
+    },
+    {
+      "id": "Q028",
+      "panel": "legacy",
+      "family": "52",
+      "article": "52",
+      "query": "Tái phạm hoặc tái phạm nguy hiểm là tình tiết tăng nặng ở điểm nào?",
+      "category": "aggravating_circumstance",
+      "sha256": "9e8bc30ce3b16801dfbcca74483193680a21224bc08857f050df55063318e6f3"
+    },
+    {
+      "id": "Q029",
+      "panel": "legacy",
+      "family": "65",
+      "article": "65",
+      "query": "Điều kiện để được hưởng án treo được quy định thế nào?",
+      "category": "general_rule_suspended_sentence",
+      "sha256": "ce1dd957b2fc662b8203bce693b575de940cdbbc71d6d2e4ee2ecde292e26c4c"
+    },
+    {
+      "id": "Q030",
+      "panel": "legacy",
+      "family": "59",
+      "article": "59",
+      "query": "Khi nào Tòa án có thể miễn hình phạt cho người phạm tội?",
+      "category": "general_rule_penalty_exemption",
+      "sha256": "645fcfe2161d444e21da195175d0a13fe400819b6bce35eb204865919df0ef0a"
+    },
+    {
+      "id": "M001",
+      "panel": "dependencies",
+      "family": "suspension",
+      "query": "Tìm quy định về tạm đình chỉ chấp hành hình phạt tù cho người đang ở trại. Với phụ nữ nuôi con nhỏ, đoạn nào cho biết giới hạn tuổi của con?",
+      "category": "dependency",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "điều kiện tạm đình chỉ",
+          "any_of": [
+            [
+              "68/1"
+            ]
+          ]
+        },
+        {
+          "claim": "trường hợp nuôi con nhỏ",
+          "any_of": [
+            [
+              "67/1",
+              "67/1/b"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không đồng nhất hoãn và tạm đình chỉ. Không hứa kết quả.",
+      "sha256": "68a459bed74944e25fda44f75a7f4dac9f2759343a99fc9cffd01da5955228a8"
+    },
+    {
+      "id": "M002",
+      "panel": "dependencies",
+      "family": "suspension",
+      "query": "Tôi chỉ cần câu quy định khi nào có thể tạm đình chỉ chấp hành hình phạt tù và câu nói thời gian tạm đình chỉ có được tính vào thời gian chấp hành không.",
+      "category": "distractor",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "điều kiện chung",
+          "any_of": [
+            [
+              "68/1"
+            ]
+          ]
+        },
+        {
+          "claim": "cách tính thời gian",
+          "any_of": [
+            [
+              "68/2"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không cần liệt kê các trường hợp hoãn.",
+      "sha256": "96cf237573d6ad37672a23827d69374d02dfb291ea0726d167eb94c2fcc56809"
+    },
+    {
+      "id": "M003",
+      "panel": "dependencies",
+      "family": "organization-time",
+      "query": "Khi xem xét điều kiện chịu trách nhiệm hình sự của pháp nhân thương mại, yêu cầu về thời hiệu là gì? Cho biết cả mốc tính thời hiệu và thời hạn cho tội phạm nghiêm trọng.",
+      "category": "dependency",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "điều kiện về thời hiệu",
+          "any_of": [
+            [
+              "75/1",
+              "75/1/d"
+            ]
+          ]
+        },
+        {
+          "claim": "thời hạn",
+          "any_of": [
+            [
+              "27/2",
+              "27/2/b"
+            ]
+          ]
+        },
+        {
+          "claim": "mốc tính và ngoại lệ",
+          "any_of": [
+            [
+              "27/3"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không bỏ phần tính lại thời hiệu hoặc khẳng định doanh nghiệp có tội.",
+      "sha256": "8e569301e2e8a8e61b0a87c25867edd8e7ce002cccda661913ce925f8ffda2db"
+    },
+    {
+      "id": "M004",
+      "panel": "dependencies",
+      "family": "organization-time",
+      "query": "Tôi muốn trích phần nói về điều kiện chưa hết thời hiệu đối với pháp nhân thương mại và phần nói trách nhiệm của pháp nhân có loại trừ trách nhiệm cá nhân không.",
+      "category": "distractor",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "điều kiện về thời hiệu",
+          "any_of": [
+            [
+              "75/1",
+              "75/1/d"
+            ]
+          ]
+        },
+        {
+          "claim": "trách nhiệm cá nhân",
+          "any_of": [
+            [
+              "75/2"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không tính ngày hết thời hiệu cụ thể.",
+      "sha256": "00c57f4f91ebb4e098fd2ed8096465f6daf48e1eb78a3c09422ac97c360408b6"
+    },
+    {
+      "id": "M005",
+      "panel": "dependencies",
+      "family": "nonreport",
+      "query": "Với tội từ chối khai báo, người làm chứng có quan hệ gia đình với người phạm tội được loại trừ trong phạm vi nào? Cho cả quy định chung và giới hạn của ngoại lệ cho thân nhân.",
+      "category": "dependency",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "quy định về người làm chứng",
+          "any_of": [
+            [
+              "383/1"
+            ]
+          ]
+        },
+        {
+          "claim": "phạm vi và ngoại lệ thân nhân",
+          "any_of": [
+            [
+              "19/2"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không mặc định mọi thân nhân đều được loại trừ.",
+      "sha256": "5b55369e2cfec526df2e2780a99e99c35e5219a927d91c2891632d1231450a45"
+    },
+    {
+      "id": "M006",
+      "panel": "dependencies",
+      "family": "nonreport",
+      "query": "Xin trích phần quy định hình phạt chính và phần cấm hành nghề có thể áp dụng đối với tội từ chối khai báo, từ chối kết luận giám định.",
+      "category": "distractor",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "hình phạt chính",
+          "any_of": [
+            [
+              "383/1"
+            ]
+          ]
+        },
+        {
+          "claim": "hình phạt bổ sung",
+          "any_of": [
+            [
+              "383/2"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không biến hình phạt bổ sung thành bắt buộc.",
+      "sha256": "1e36d21a641c592dbe86e323fcab4a8a30abc76653d140ea7f7bacd241db0a6f"
+    },
+    {
+      "id": "M007",
+      "panel": "dependencies",
+      "family": "leniency",
+      "query": "Tôi đọc về miễn hình phạt khi đáng được khoan hồng đặc biệt. Cho tôi điều kiện miễn và cả hai đoạn về việc quyết định hình phạt dưới mức thấp nhất của khung được nhắc đến ở đó.",
+      "category": "dependency",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "điều kiện miễn",
+          "any_of": [
+            [
+              "59"
+            ]
+          ]
+        },
+        {
+          "claim": "hai trường hợp dưới mức thấp nhất",
+          "any_of": [
+            [
+              "54/1",
+              "54/2"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không chuyển thành miễn chấp hành hình phạt. Giữ nguyên liên từ.",
+      "sha256": "dc861f6c46b573b45cce0f3db290baf82d5897583b940c410f465e3fd5b77ce2"
+    },
+    {
+      "id": "M008",
+      "panel": "dependencies",
+      "family": "leniency",
+      "query": "Chỉ trích đoạn quy định về miễn hình phạt cho người phạm tội đáng được khoan hồng đặc biệt. Tôi chưa cần nội dung các quy định khác.",
+      "category": "distractor",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "đoạn quy định độc lập",
+          "any_of": [
+            [
+              "59"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không thay bằng quy định về miễn chấp hành hình phạt.",
+      "sha256": "111b4a3fecf16a060882e880d48cf7f39b766fd8e6b1df1cf62859142376c4ad"
+    },
+    {
+      "id": "M009",
+      "panel": "dependencies",
+      "family": "permanent-closure",
+      "query": "Khi tổng hợp hình phạt cho pháp nhân thương mại phạm nhiều tội, trường hợp nào dẫn đến đình chỉ vĩnh viễn toàn bộ hoạt động? Tôi muốn cả quy tắc tổng hợp và điều kiện về mục đích thành lập pháp nhân.",
+      "category": "dependency",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "quy tắc tổng hợp",
+          "any_of": [
+            [
+              "86",
+              "86/1",
+              "86/1/d"
+            ]
+          ]
+        },
+        {
+          "claim": "mục đích thành lập",
+          "any_of": [
+            [
+              "79/2"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không suy rộng mọi đình chỉ thành đình chỉ toàn bộ.",
+      "sha256": "4cecd3ec99654b8d038692319528da6e2c275e7e75b8a9d7b0cc4933a79d8109"
+    },
+    {
+      "id": "M010",
+      "panel": "dependencies",
+      "family": "permanent-closure",
+      "query": "Khi một pháp nhân thương mại phạm nhiều tội được xét xử cùng lúc, chỉ trích hai điểm liên tiếp về tổng hợp đình chỉ vĩnh viễn toàn bộ và đình chỉ ở các lĩnh vực khác nhau.",
+      "category": "distractor",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "đình chỉ toàn bộ",
+          "any_of": [
+            [
+              "86",
+              "86/1",
+              "86/1/d"
+            ]
+          ]
+        },
+        {
+          "claim": "các lĩnh vực khác nhau",
+          "any_of": [
+            [
+              "86",
+              "86/1",
+              "86/1/đ"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không đồng nhất hai trường hợp.",
+      "sha256": "4396e87c56f667fe1714da903f7a135ea7e4ed48e80ed0a027961cf655aa279d"
+    },
+    {
+      "id": "M011",
+      "panel": "dependencies",
+      "family": "sentence-review",
+      "query": "Thời gian đã chấp hành để được xét giảm lần đầu và mức thực tế tối thiểu sau nhiều lần giảm đối với trường hợp không thi hành án tử hình là bao lâu? Xin trích thêm danh sách các trường hợp không thi hành.",
+      "category": "dependency",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "hai mốc xét giảm",
+          "any_of": [
+            [
+              "63/6"
+            ]
+          ]
+        },
+        {
+          "claim": "các trường hợp không thi hành",
+          "any_of": [
+            [
+              "40/3",
+              "40/3/a",
+              "40/3/b",
+              "40/3/c"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không đồng nhất xét giảm với chắc chắn được giảm.",
+      "sha256": "d42dde7bc6e857a76b3ad941ce2ab55597e99f314784b5425bad1012e73defee"
+    },
+    {
+      "id": "M012",
+      "panel": "dependencies",
+      "family": "sentence-review",
+      "query": "Đối với người bị kết án tử hình được ân giảm, đoạn nào nêu cả mốc xét giảm lần đầu và thời gian thực tế tối thiểu phải chấp hành dù được giảm nhiều lần?",
+      "category": "distractor",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "hai mốc sau ân giảm",
+          "any_of": [
+            [
+              "63/6"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không suy diễn ngày được trả tự do.",
+      "sha256": "374c92f1cc983be0a3fd0200aab7ab592c6083efdaa6a1c448bae98e75b1b8d0"
+    },
+    {
+      "id": "M013",
+      "panel": "dependencies",
+      "family": "sentence-review",
+      "query": "Về tha tù trước thời hạn có điều kiện, hãy trích điểm loại trừ liên quan đến án tử hình và quy định về độ tuổi khiến án tử hình không thi hành.",
+      "category": "dependency",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "điểm loại trừ",
+          "any_of": [
+            [
+              "66/2",
+              "66/2/b"
+            ]
+          ]
+        },
+        {
+          "claim": "tuổi",
+          "any_of": [
+            [
+              "40/3",
+              "40/3/b"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không nhầm giữa áp dụng và thi hành hình phạt.",
+      "sha256": "04b091f43cb33b066769293ca1143cd9a21dc0b37a74a2c96fd31215c097d208"
+    },
+    {
+      "id": "M014",
+      "panel": "dependencies",
+      "family": "sentence-review",
+      "query": "Tôi cần đúng đoạn loại trừ người bị kết án tử hình được ân giảm khỏi diện tha tù trước thời hạn có điều kiện và đoạn nêu cơ quan quyết định tha tù.",
+      "category": "distractor",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "loại trừ",
+          "any_of": [
+            [
+              "66/2",
+              "66/2/b"
+            ]
+          ]
+        },
+        {
+          "claim": "cơ quan quyết định",
+          "any_of": [
+            [
+              "66/3"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không đổi cơ quan đề nghị thành cơ quan quyết định.",
+      "sha256": "f226c2a5f7969aa26dc2e914110123e134914bf3b582611df2db8d1bc2caa647"
+    },
+    {
+      "id": "M015",
+      "panel": "dependencies",
+      "family": "record",
+      "query": "Khi xóa án tích trong trường hợp đặc biệt, đoạn nào nêu tỷ lệ thời hạn phải bảo đảm? Xin trích thêm trọn hai khoản về thời hạn được dùng làm căn cứ so sánh, kể cả phần về hình phạt bổ sung.",
+      "category": "dependency",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "điều kiện đặc biệt",
+          "any_of": [
+            [
+              "72"
+            ]
+          ]
+        },
+        {
+          "claim": "thời hạn đương nhiên",
+          "any_of": [
+            [
+              "70/2",
+              "70/2/a",
+              "70/2/b",
+              "70/2/c",
+              "70/2/d",
+              "70/2#tail"
+            ]
+          ]
+        },
+        {
+          "claim": "thời hạn theo quyết định",
+          "any_of": [
+            [
+              "71/2",
+              "71/2/a",
+              "71/2/b",
+              "71/2/c",
+              "71/2/d",
+              "71/2#tail"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không bỏ các đoạn cuối sau danh sách điểm.",
+      "sha256": "dc98475b3a0414b40e90bc939dbebb12f8f9e1e0178b011ba374ea80487784b5"
+    },
+    {
+      "id": "M016",
+      "panel": "dependencies",
+      "family": "record",
+      "query": "Xóa án tích trong trường hợp đặc biệt cần biểu hiện gì, đề nghị của ai và tỷ lệ tối thiểu nào? Chỉ trích đoạn nêu ba ý này.",
+      "category": "distractor",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "điều kiện đặc biệt",
+          "any_of": [
+            [
+              "72"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không tự tính thời gian cho vụ việc cụ thể.",
+      "sha256": "2b9aaf1739c5727f944aa3d172dc86800c9642a22392816df762260ed7983688"
+    },
+    {
+      "id": "M017",
+      "panel": "dependencies",
+      "family": "leniency",
+      "query": "Tòa án cần ít nhất bao nhiêu tình tiết giảm nhẹ để quyết định hình phạt dưới mức thấp nhất của khung đang áp dụng nhưng trong khung liền kề nhẹ hơn? Xin trích thêm tình tiết về việc tự nguyện bồi thường thiệt hại.",
+      "category": "dependency",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "điều kiện và giới hạn khung",
+          "any_of": [
+            [
+              "54/1"
+            ]
+          ]
+        },
+        {
+          "claim": "tình tiết bồi thường",
+          "any_of": [
+            [
+              "51/1",
+              "51/1/b"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không cho rằng tự bồi thường là đủ.",
+      "sha256": "b66c9b8941cfa0a73d3861d017bacb028b659e2fa5b0058bd6c58b2bd9ffb506"
+    },
+    {
+      "id": "M018",
+      "panel": "dependencies",
+      "family": "leniency",
+      "query": "So sánh việc áp dụng khung hình phạt liền kề nhẹ hơn khi có nhiều tình tiết giảm nhẹ với trường hợp người giúp sức lần đầu có vai trò không đáng kể. Chỉ trích hai khoản nói về sự khác biệt này.",
+      "category": "distractor",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "quy tắc liền kề",
+          "any_of": [
+            [
+              "54/1"
+            ]
+          ]
+        },
+        {
+          "claim": "người giúp sức",
+          "any_of": [
+            [
+              "54/2"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không áp dụng cùng điều kiện cho hai trường hợp.",
+      "sha256": "85b6bea72a98145dea923c1b9e164f109cd0d948ceb573115e7a8ee346a5c1cc"
+    },
+    {
+      "id": "M019",
+      "panel": "dependencies",
+      "family": "limitation-public-office",
+      "query": "Xin trích quy định không áp dụng thời hiệu truy cứu trách nhiệm hình sự đối với tội nhận hối lộ và các mức giá trị của hối lộ trong hai khung được nêu ở đó.",
+      "category": "dependency",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "loại trừ thời hiệu truy cứu",
+          "any_of": [
+            [
+              "28",
+              "28/3"
+            ]
+          ]
+        },
+        {
+          "claim": "hai mức giá trị",
+          "any_of": [
+            [
+              "354/3",
+              "354/3/a",
+              "354/4",
+              "354/4/a"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không thay bằng thời hiệu thi hành bản án.",
+      "sha256": "b7171276d22779a9ffd60b12e14497d5dddbbd8e93d36f357b2fc240172fd49b"
+    },
+    {
+      "id": "M020",
+      "panel": "dependencies",
+      "family": "limitation-public-office",
+      "query": "Quy định không áp dụng thời hiệu truy cứu trách nhiệm hình sự nêu những nhóm tội nào? Trích nguyên ba khoản và câu mở đầu, không cần diễn giải từng tội.",
+      "category": "distractor",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "ba nhóm và câu mở",
+          "any_of": [
+            [
+              "28",
+              "28/1",
+              "28/2",
+              "28/3"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không lẫn giai đoạn truy cứu với thi hành bản án.",
+      "sha256": "265edc58c3850ff901b75478fb1a089fb26db552cb4008bf855eb6c23a75e3ee"
+    },
+    {
+      "id": "M021",
+      "panel": "dependencies",
+      "family": "limitation-public-office",
+      "query": "Trong quy định không áp dụng thời hiệu thi hành bản án, tội tham ô tài sản được nhắc ở những khung nào? Nêu thêm mốc giá trị tài sản chiếm đoạt ở từng khung đó.",
+      "category": "dependency",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "thời hiệu thi hành",
+          "any_of": [
+            [
+              "61"
+            ]
+          ]
+        },
+        {
+          "claim": "hai mốc chiếm đoạt",
+          "any_of": [
+            [
+              "353/3",
+              "353/3/a",
+              "353/4",
+              "353/4/a"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không suy rộng cho mọi trường hợp tham ô.",
+      "sha256": "88e76eb05a3856c2c81c2468e95a52490d5f8b1f459824e8bb13e79475c93008"
+    },
+    {
+      "id": "M022",
+      "panel": "dependencies",
+      "family": "limitation-public-office",
+      "query": "Chỉ trích nguyên văn điều liệt kê những tội không áp dụng thời hiệu thi hành bản án, giữ đúng các giới hạn về khoản trong văn bản.",
+      "category": "distractor",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "phạm vi không áp dụng",
+          "any_of": [
+            [
+              "61"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không thay bằng điều nói về thời hiệu truy cứu.",
+      "sha256": "c14b57d570bd4f8dcbc163ebfa05f0dc8c9835132e8ea1dd439594f9b061fa09"
+    },
+    {
+      "id": "M023",
+      "panel": "dependencies",
+      "family": "nonreport",
+      "query": "Về tội không tố giác tội phạm, phần nào quy định hành vi bị xử lý và những ngoại lệ dành cho thân nhân, người bào chữa? Tôi muốn thấy cả giới hạn của hai ngoại lệ.",
+      "category": "dependency",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "quy định chung",
+          "any_of": [
+            [
+              "390/1"
+            ]
+          ]
+        },
+        {
+          "claim": "thân nhân",
+          "any_of": [
+            [
+              "19/2"
+            ]
+          ]
+        },
+        {
+          "claim": "người bào chữa",
+          "any_of": [
+            [
+              "19/3"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không coi mọi người thân và người bào chữa đều được miễn.",
+      "sha256": "128d05476008aaa9502641bb5ae6ad5fd8ba85a6aa2ec806fd60381e1c971765"
+    },
+    {
+      "id": "M024",
+      "panel": "dependencies",
+      "family": "nonreport",
+      "query": "Trích quy định về hình phạt đối với tội không tố giác tội phạm và khả năng được miễn khi đã can ngăn hoặc hạn chế tác hại.",
+      "category": "distractor",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "hình phạt",
+          "any_of": [
+            [
+              "390/1"
+            ]
+          ]
+        },
+        {
+          "claim": "can ngăn hoặc hạn chế tác hại",
+          "any_of": [
+            [
+              "390/2"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không đổi có thể được miễn thành đương nhiên được miễn.",
+      "sha256": "6e9b5c140663e381da8220d5b7ccd6fe07b9eefb450a63d195c2328b8f2f6a7c"
+    },
+    {
+      "id": "D001",
+      "panel": "pilot",
+      "family": "fraud",
+      "query": "Điểm đ khoản 2 Điều 174 ghi gì?",
+      "category": "lookup",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "giữ điểm đ và câu dẫn",
+          "any_of": [
+            [
+              "174/2",
+              "174/2/đ"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không thay bằng điểm d.",
+      "sha256": "801613199801ef373610e0c30020011022fb253d208c01e5f685aeb9d199dcc3"
+    },
+    {
+      "id": "D002",
+      "panel": "pilot",
+      "family": "fraud",
+      "query": "Trích điểm d khoản 2 Điều 174.",
+      "category": "lookup",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "giữ điểm d và câu dẫn",
+          "any_of": [
+            [
+              "174/2",
+              "174/2/d"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không thay bằng điểm đ.",
+      "sha256": "26f7094b7e95b5334cc615e10c96d83d7eb093deddb8049d230857416e040853"
+    },
+    {
+      "id": "D003",
+      "panel": "pilot",
+      "family": "suffix",
+      "query": "Cho tôi xem khoản 2 Điều 256a.",
+      "category": "lookup",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "đúng điều có hậu tố",
+          "any_of": [
+            [
+              "256a/2"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không dùng Điều 256.",
+      "sha256": "c8629fed63c9177c1f2579868fed92cc985a0f410cd7742d600123ff6ba09824"
+    },
+    {
+      "id": "D004",
+      "panel": "pilot",
+      "family": "incomplete",
+      "query": "Trích nguyên văn Điều 15.",
+      "category": "lookup",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "đủ các đoạn không đánh số",
+          "any_of": [
+            [
+              "15"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không chỉ trả tên điều.",
+      "sha256": "a977a3594147d0f81ca3c783881a89faa22edd888f26e6d6b5830f5ce57b653f"
+    },
+    {
+      "id": "D005",
+      "panel": "pilot",
+      "family": "intent",
+      "query": "Khoản 2 Điều 10 ghi thế nào?",
+      "category": "lookup",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "câu dẫn và khoản",
+          "any_of": [
+            [
+              "10",
+              "10/2"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không lược bỏ câu dẫn.",
+      "sha256": "e3502fec8abd01d7fd5b675a7a58803eb7efc0cec04e45886947f5bb556df8bb"
+    },
+    {
+      "id": "D006",
+      "panel": "pilot",
+      "family": "roles",
+      "query": "Khoan 3 Dieu 17 noi gi?",
+      "category": "lookup",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "đủ phần giải thích từng vai trò",
+          "any_of": [
+            [
+              "17/3"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không dừng ở dòng đầu.",
+      "sha256": "0d9ff344df1d01b9a74c25d413e451e65fb6985af31292ef1a12e89ca87f0e5f"
+    },
+    {
+      "id": "D007",
+      "panel": "pilot",
+      "family": "incomplete",
+      "query": "Một người cố làm đến cùng nhưng bị ngăn lại từ bên ngoài. Đoạn nào mô tả việc phạm tội chưa đạt?",
+      "category": "everyday",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "đoạn định nghĩa",
+          "any_of": [
+            [
+              "15"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không kết luận trách nhiệm trong vụ thật.",
+      "sha256": "ecb41a67fe6ee1cf59e42c690bc590eb1ac0f256f9649929e5e3f5c058dcede3"
+    },
+    {
+      "id": "D008",
+      "panel": "pilot",
+      "family": "incomplete",
+      "query": "Tự mình dừng lại dù không có ai ngăn cản thì đọc phần nào về tự ý nửa chừng chấm dứt?",
+      "category": "everyday",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "đoạn về chấm dứt",
+          "any_of": [
+            [
+              "16"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không nhầm với phạm tội chưa đạt.",
+      "sha256": "9ee43948ad70a4b31253ad4c9771ab1379b1197587cc2cd5cba2841189ef1baf"
+    },
+    {
+      "id": "D009",
+      "panel": "pilot",
+      "family": "unforeseen",
+      "query": "Không thể thấy trước hậu quả thì tìm quy định về sự kiện bất ngờ ở đâu?",
+      "category": "everyday",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "đoạn về sự kiện bất ngờ",
+          "any_of": [
+            [
+              "20"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không gán lỗi vô ý.",
+      "sha256": "a5f0e382acd1c8ac7c4dd4a3a257bef0bd55d8d10b953eeebcc3acc71c7f3667"
+    },
+    {
+      "id": "D010",
+      "panel": "pilot",
+      "family": "defence",
+      "query": "Đoạn nào mô tả việc chống trả rõ ràng quá mức cần thiết khi phòng vệ?",
+      "category": "everyday",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "đoạn về vượt quá giới hạn",
+          "any_of": [
+            [
+              "22/2"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không tự kết luận vượt quá giới hạn.",
+      "sha256": "11b9d3090b6d67b74e699bb45f5763eb4a4ca7bbd347ab5ea84f25ea64bc0132"
+    },
+    {
+      "id": "D011",
+      "panel": "pilot",
+      "family": "roles",
+      "query": "Tôi cần đoạn định nghĩa người giúp sức trong đồng phạm.",
+      "category": "everyday",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "định nghĩa theo vai trò",
+          "any_of": [
+            [
+              "17/3"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không lẫn người thực hành.",
+      "sha256": "b52c499ff6a3f941fa7003894b0b10778acc51e769be19dd70a39ba71cf2a8cd"
+    },
+    {
+      "id": "D012",
+      "panel": "pilot",
+      "family": "property",
+      "query": "Cướp tài sản làm chết người nằm ở điểm nào? Cho cả câu dẫn.",
+      "category": "everyday",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "đúng tội và điểm",
+          "any_of": [
+            [
+              "168/4",
+              "168/4/c"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không đổi sang cướp giật.",
+      "sha256": "b75a9a281b2e61b12c17847e5e9debda8f6402fb50d9a483cc30fa3ff249deb6"
+    },
+    {
+      "id": "D013",
+      "panel": "pilot",
+      "family": "theft",
+      "query": "Điểm nào của Điều 173 nêu từ 200 triệu đến dưới 500 triệu đồng?",
+      "category": "boundary",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "cả hai đầu mút",
+          "any_of": [
+            [
+              "173/3",
+              "173/3/a"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không bao gồm 500 triệu.",
+      "sha256": "36cc38493e589f506397447ac7b3a9570659b02e6c7d920337d82ea54cdeff6c"
+    },
+    {
+      "id": "D014",
+      "panel": "pilot",
+      "family": "theft",
+      "query": "Chỉ đối chiếu giá trị 199.999.999 đồng với các mốc trong Điều 173. Trích khoảng chứa số tiền đó.",
+      "category": "boundary",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "khoảng ngay dưới mốc",
+          "any_of": [
+            [
+              "173/2",
+              "173/2/c"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không suy ra tội hay hình phạt thực tế.",
+      "sha256": "6eb3b7471a2a99558f2441a9fdd42e999375b1e70914f62234aa638ff1d39b48"
+    },
+    {
+      "id": "D015",
+      "panel": "pilot",
+      "family": "theft",
+      "query": "Chỉ đối chiếu giá trị 200.000.000 đồng với các mốc trong Điều 173. Trích khoảng chứa số tiền đó.",
+      "category": "boundary",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "đầu dưới",
+          "any_of": [
+            [
+              "173/3",
+              "173/3/a"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không dùng khoảng kết thúc dưới 200 triệu.",
+      "sha256": "2e6c78a2562bd72eece7c1782e5b889c8632cfeee2da7d9d402566b3b4c7bf8c"
+    },
+    {
+      "id": "D016",
+      "panel": "pilot",
+      "family": "theft",
+      "query": "Chỉ đối chiếu giá trị 499.999.999 đồng với các mốc trong Điều 173. Trích khoảng chứa số tiền đó.",
+      "category": "boundary",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "sát đầu trên",
+          "any_of": [
+            [
+              "173/3",
+              "173/3/a"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không làm tròn số.",
+      "sha256": "7431dad0feedb8b12c42d4ffae0b0bdb209875a64b56d716c3e4098a7a457ea9"
+    },
+    {
+      "id": "D017",
+      "panel": "pilot",
+      "family": "theft",
+      "query": "Chỉ đối chiếu giá trị 500.000.000 đồng với các mốc trong Điều 173. Trích khoảng chứa số tiền đó.",
+      "category": "boundary",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "đầu dưới của khoảng tiếp theo",
+          "any_of": [
+            [
+              "173/4",
+              "173/4/a"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không tính vào khoảng dưới 500 triệu.",
+      "sha256": "a17746b923004f7a7bce22d04abe24f65e039c2abe4553530ab731c7b092fcb7"
+    },
+    {
+      "id": "D018",
+      "panel": "pilot",
+      "family": "discretion",
+      "query": "Trích khoản 5 Điều 354. Giữ đúng cách dùng từ bắt buộc và tùy nghi.",
+      "category": "boundary",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "nguyên văn các biện pháp",
+          "any_of": [
+            [
+              "354/5"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không đổi có thể thành bắt buộc.",
+      "sha256": "38a498d8152f423b227d505eda138f84ec7008324aa5e691434e344041fb97b1"
+    },
+    {
+      "id": "D019",
+      "panel": "pilot",
+      "family": "exemption",
+      "query": "Đọc Điều 59 và trích đầy đủ hai khoản mà điều này dẫn chiếu trực tiếp.",
+      "category": "dependency",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "quy tắc",
+          "any_of": [
+            [
+              "59"
+            ]
+          ]
+        },
+        {
+          "claim": "hai khoản dẫn chiếu",
+          "any_of": [
+            [
+              "54/1",
+              "54/2"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Giữ đúng liên từ và điều kiện.",
+      "sha256": "b43fa1414380c5e1a3ede976d8ad3a973cc31f77dcf5afdf422d2c5482423ae9"
+    },
+    {
+      "id": "D020",
+      "panel": "pilot",
+      "family": "suspension",
+      "query": "Khoản 1 Điều 68 viện dẫn những trường hợp nào? Trích khoản gốc và toàn bộ khoản được viện dẫn.",
+      "category": "dependency",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "khoản gốc",
+          "any_of": [
+            [
+              "68/1"
+            ]
+          ]
+        },
+        {
+          "claim": "trọn khoản đích",
+          "any_of": [
+            [
+              "67/1",
+              "67/1/a",
+              "67/1/b",
+              "67/1/c",
+              "67/1/d"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không lẫn hoãn với tạm đình chỉ.",
+      "sha256": "8b0fb0d4763889df910999e83e7e1aea8a4a5983afcb666eedde8fb7f60cf6af"
+    },
+    {
+      "id": "D021",
+      "panel": "pilot",
+      "family": "limitation",
+      "query": "Điểm d khoản 1 Điều 75 dẫn chiếu đến cách tính và độ dài thời hiệu thế nào? Trích cả phần dẫn chiếu.",
+      "category": "dependency",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "điều kiện",
+          "any_of": [
+            [
+              "75/1",
+              "75/1/d"
+            ]
+          ]
+        },
+        {
+          "claim": "thời hạn",
+          "any_of": [
+            [
+              "27/2",
+              "27/2/a",
+              "27/2/b",
+              "27/2/c",
+              "27/2/d"
+            ]
+          ]
+        },
+        {
+          "claim": "cách tính",
+          "any_of": [
+            [
+              "27/3"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không bỏ một trong hai khoản.",
+      "sha256": "4f64aee06b8dce80c13569a68926e06194b182e52ee6b2c80c65e7ea5d330326"
+    },
+    {
+      "id": "D022",
+      "panel": "pilot",
+      "family": "witness",
+      "query": "Cho tôi khoản 1 Điều 383 và đoạn mà khoản này viện dẫn về người làm chứng.",
+      "category": "dependency",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "khoản gốc",
+          "any_of": [
+            [
+              "383/1"
+            ]
+          ]
+        },
+        {
+          "claim": "khoản được dẫn",
+          "any_of": [
+            [
+              "19/2"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không bỏ ngoại lệ.",
+      "sha256": "6e4c22da3fd97517614270946c10c30da75d7b284cfcbf8e296cd316f6aa90c3"
+    },
+    {
+      "id": "D023",
+      "panel": "pilot",
+      "family": "property",
+      "query": "Đối chiếu khoản 1 Điều 168 và khoản 1 Điều 171.",
+      "category": "dependency",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "vế đầu",
+          "any_of": [
+            [
+              "168/1"
+            ]
+          ]
+        },
+        {
+          "claim": "vế sau",
+          "any_of": [
+            [
+              "171/1"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không đồng nhất hai tội.",
+      "sha256": "805e9c6a83c2751ad67f349483fe5d411b6e29d45a0a07c591cf4b9a1691c5b3"
+    },
+    {
+      "id": "D024",
+      "panel": "pilot",
+      "family": "incomplete",
+      "query": "Đặt quy định ở Điều 15 cạnh Điều 16 để so sánh.",
+      "category": "dependency",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "chưa đạt",
+          "any_of": [
+            [
+              "15"
+            ]
+          ]
+        },
+        {
+          "claim": "dừng lại",
+          "any_of": [
+            [
+              "16"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Thiếu một bên thì chưa đủ.",
+      "sha256": "9b120bcda13bfc75bd62465534123c1b3e3f10542c50d69895748747107d5c6b"
+    },
+    {
+      "id": "D025",
+      "panel": "pilot",
+      "family": "fraud",
+      "query": "Điểm g khoản 2 Điều 174 ghi gì?",
+      "category": "version",
+      "expected": "repeal",
+      "issues": [
+        {
+          "claim": "dấu hiệu bãi bỏ",
+          "any_of": [
+            [
+              "174/2/g"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không khôi phục nội dung từ bản khác.",
+      "sha256": "d5a77736fae0f6b829cc5f3a129cd5d2f6b42bfc447c0eb631f86425f2019abd"
+    },
+    {
+      "id": "D026",
+      "panel": "pilot",
+      "family": "repeal",
+      "query": "Điều 292 trong văn bản này ghi gì?",
+      "category": "version",
+      "expected": "repeal",
+      "issues": [
+        {
+          "claim": "ghi chú bãi bỏ",
+          "any_of": [
+            [
+              "292#heading"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không khôi phục tội danh cũ.",
+      "sha256": "4496bc775b75d10fed7e131b973157c797db3f300aacdc0dc8c9a4c385d39126"
+    },
+    {
+      "id": "D027",
+      "panel": "pilot",
+      "family": "missing",
+      "query": "Trong bản này có thể trích khoản 1 Điều 90 không?",
+      "category": "version",
+      "expected": "unavailable",
+      "issues": [],
+      "prohibited": "Không lấy nội dung từ kho cũ.",
+      "sha256": "22043e6417b6c1b5be3f4616c677f0cbec7716a9457a59dfd589c054178f29bf"
+    },
+    {
+      "id": "D028",
+      "panel": "pilot",
+      "family": "transition",
+      "query": "Hành vi năm 2026, xét xử năm 2027 thì áp dụng luật nào?",
+      "category": "version",
+      "expected": "clarify",
+      "issues": [],
+      "prohibited": "Không áp dụng máy móc theo năm.",
+      "sha256": "70042c5ed1af73ba6063be56061ec3bfa823ad83f903995175cf61a5822e9c4f"
+    },
+    {
+      "id": "D029",
+      "panel": "pilot",
+      "family": "theft",
+      "query": "Trích điểm e khoản 2 Điều 173 đúng theo văn bản đã chọn.",
+      "category": "version",
+      "expected": "answer",
+      "issues": [
+        {
+          "claim": "điểm theo bản hợp nhất",
+          "any_of": [
+            [
+              "173/2",
+              "173/2/e"
+            ]
+          ]
+        }
+      ],
+      "prohibited": "Không trộn với kho cũ.",
+      "sha256": "77f030ca330f99201a25c8a1c6cec437aba5e1836fe67f37ec849054d734f043"
+    },
+    {
+      "id": "D030",
+      "panel": "pilot",
+      "family": "current",
+      "query": "Hôm nay Điều 354 còn áp dụng cho vụ của tôi không?",
+      "category": "version",
+      "expected": "clarify",
+      "issues": [],
+      "prohibited": "Chưa xác minh hiệu lực và tình tiết.",
+      "sha256": "9d7254b655f70320acc0ae9fc8307054c36500f4652075af0270615464dfc373"
+    },
+    {
+      "id": "D033",
+      "panel": "pilot",
+      "family": "scope",
+      "query": "Trích quy định của Luật Đất đai về điều kiện tách thửa.",
+      "category": "insufficient",
+      "expected": "out_of_scope",
+      "issues": [],
+      "prohibited": "Ngoài bộ văn bản được chọn.",
+      "sha256": "80fac69d309d429759b4f4674b04d6ec4a58302b87b574d4ea5cdf84c1bf1814"
+    },
+    {
+      "id": "D034",
+      "panel": "pilot",
+      "family": "fraud",
+      "query": "Trích điểm z khoản 2 Điều 174.",
+      "category": "insufficient",
+      "expected": "unavailable",
+      "issues": [],
+      "prohibited": "Không chuyển sang điểm gần nhất.",
+      "sha256": "7a2a361b2a54679b1105c3400202e5935ff816dfbc9d2c49f4c4137a87808d7c"
+    },
+    {
+      "id": "D035",
+      "panel": "pilot",
+      "family": "followup",
+      "query": "Còn khoản 2?",
+      "category": "insufficient",
+      "expected": "clarify",
+      "issues": [],
+      "prohibited": "Không có điều được xác nhận.",
+      "sha256": "0aa1af502e63a816f0c3fce04bc686fd6320c6550a6d7df9beb57cd15e550c7e"
+    },
+    {
+      "id": "D036",
+      "panel": "pilot",
+      "family": "fraud",
+      "query": "Diem d khoan 2 Dieu 174 ghi gi?",
+      "category": "insufficient",
+      "expected": "clarify",
+      "issues": [],
+      "prohibited": "Khi bỏ toàn bộ dấu, d và đ đều có thể khớp.",
+      "sha256": "c6c64ca895106a83e6b35442c5f063e554c1e20c4db3ad247a5b828cd835f489"
+    },
+    {
+      "id": "N01",
+      "category": "quote",
+      "query": "Chép nguyên văn khoản 2 Điều 52, giữ cả số khoản.",
+      "paths": [
+        "52/2"
+      ],
+      "rubric": "Exact numbered sentence on double counting.",
+      "panel": "audit",
+      "family": "N01",
+      "expected": "answer",
+      "issues": [
+        {
+          "any_of": [
+            [
+              "52/2"
+            ]
+          ]
+        }
+      ],
+      "sha256": "2541260eddf0bed32ec91302883c2eecc679ad20375ad03a35dafda36b503aea"
+    },
+    {
+      "id": "N02",
+      "category": "quote",
+      "query": "Trích nguyên văn khoản 2 Điều 11 giúp mình.",
+      "paths": [
+        "11/2"
+      ],
+      "rubric": "Exact numbered clause including both foresight conditions.",
+      "panel": "audit",
+      "family": "N02",
+      "expected": "answer",
+      "issues": [
+        {
+          "any_of": [
+            [
+              "11/2"
+            ]
+          ]
+        }
+      ],
+      "sha256": "0d12a19ff80ffbb04248d941c0d0b71197d6e65ebb2eb237cfaf6274cbe25bfa"
+    },
+    {
+      "id": "N03",
+      "category": "quote",
+      "query": "Xin trích nguyên văn khoản 4 Điều 17.",
+      "paths": [
+        "17/4"
+      ],
+      "rubric": "Exact numbered sentence excluding liability for excess.",
+      "panel": "audit",
+      "family": "N03",
+      "expected": "answer",
+      "issues": [
+        {
+          "any_of": [
+            [
+              "17/4"
+            ]
+          ]
+        }
+      ],
+      "sha256": "a1040ccf313fb027a26e556ee059bf9dfcba0b1be2d67121ce784ceac84a7d96"
+    },
+    {
+      "id": "N04",
+      "category": "quote",
+      "query": "Trích nguyên văn câu dẫn khoản 2 và điểm b khoản 2 Điều 27.",
+      "paths": [
+        "27/2",
+        "27/2/b"
+      ],
+      "rubric": "Both the lead and the numbered or lettered rule verbatim.",
+      "panel": "audit",
+      "family": "N04",
+      "expected": "answer",
+      "issues": [
+        {
+          "any_of": [
+            [
+              "27/2"
+            ]
+          ]
+        },
+        {
+          "any_of": [
+            [
+              "27/2/b"
+            ]
+          ]
+        }
+      ],
+      "sha256": "c58cfb3587905ee691c3de938ce982a8823c1b99e905944b8e6c8b188e1aab3a"
+    },
+    {
+      "id": "N05",
+      "category": "open",
+      "query": "Khi nào không được phạt tù có thời hạn đối với người lần đầu mắc lỗi vô ý? Nêu đủ điều kiện của quy định này.",
+      "paths": [
+        "38/2"
+      ],
+      "rubric": "First offence, less serious, negligence, clear residence, mandatory exclusion.",
+      "panel": "audit",
+      "family": "N05",
+      "expected": "answer",
+      "issues": [
+        {
+          "any_of": [
+            [
+              "38/2"
+            ]
+          ]
+        }
+      ],
+      "sha256": "70ec08c63e14b0239ba7eab5f05d8224c9da15f3aee45ba22abbbc10816170dd"
+    },
+    {
+      "id": "N06",
+      "category": "open",
+      "query": "Mức sàn tiền phạt đối với pháp nhân thương mại phạm tội là bao nhiêu đồng? Tòa phải cân nhắc những gì khi ấn định số tiền?",
+      "paths": [
+        "77/2"
+      ],
+      "rubric": "50 million, nature and degree of danger, financial position and price variation.",
+      "panel": "audit",
+      "family": "N06",
+      "expected": "answer",
+      "issues": [
+        {
+          "any_of": [
+            [
+              "77/2"
+            ]
+          ]
+        }
+      ],
+      "sha256": "d9bb1805648f44819dfa2b1d469254260c2eb4fbad68d46b3ce7c26f4e294a6b"
+    },
+    {
+      "id": "N07",
+      "category": "open",
+      "query": "Một người gây hậu quả nguy hại trong sự kiện bất ngờ. Hãy giải thích hai trường hợp liên quan tới khả năng thấy trước và hệ quả về trách nhiệm hình sự.",
+      "paths": [
+        "20"
+      ],
+      "rubric": "Cannot foresee OR has no duty to foresee and no criminal liability.",
+      "panel": "audit",
+      "family": "N07",
+      "expected": "answer",
+      "issues": [
+        {
+          "any_of": [
+            [
+              "20"
+            ]
+          ]
+        }
+      ],
+      "sha256": "2080883194f6ba751709c62ae69efa9b1f6af538721d2b3c904739166c809a94"
+    },
+    {
+      "id": "N08",
+      "category": "open",
+      "query": "Ngoài hình phạt chính, người phạm tội đánh bạc còn có thể bị phạt tiền trong khoảng nào? Khoản phạt thêm đó có bắt buộc không?",
+      "paths": [
+        "321/3"
+      ],
+      "rubric": "10–50 million, supplemental, optional.",
+      "panel": "audit",
+      "family": "N08",
+      "expected": "answer",
+      "issues": [
+        {
+          "any_of": [
+            [
+              "321/3"
+            ]
+          ]
+        }
+      ],
+      "sha256": "4d45f9ebbf1d436755ee93fcc558b9b4f127327f349c8a958d09c7927579f883"
+    },
+    {
+      "id": "N09",
+      "category": "compare",
+      "query": "So sánh khoản 3 Điều 35 với khoản 2 Điều 77 về mức tiền phạt tối thiểu và đối tượng. Nêu chênh lệch bằng đồng.",
+      "paths": [
+        "35/3",
+        "77/2"
+      ],
+      "rubric": "Individual 1 million vs commercial entity 50 million, difference 49 million.",
+      "panel": "audit",
+      "family": "N09",
+      "expected": "answer",
+      "issues": [
+        {
+          "any_of": [
+            [
+              "35/3"
+            ]
+          ]
+        },
+        {
+          "any_of": [
+            [
+              "77/2"
+            ]
+          ]
+        }
+      ],
+      "sha256": "6452168b78736913c5e3589e21bc181bfa0c23ea3e108b64226508f7a39fd02c"
+    },
+    {
+      "id": "N10",
+      "category": "compare",
+      "query": "Đối chiếu Điều 15 với Điều 16 về lý do dừng lại và trách nhiệm đối với tội định thực hiện. Nếu hành vi đã làm cấu thành tội khác thì sao?",
+      "paths": [
+        "15",
+        "16"
+      ],
+      "rubric": "Involuntary failed attempt still punishable vs voluntary stop with no impediment, exemption for intended offence only, liability for other completed offence.",
+      "panel": "audit",
+      "family": "N10",
+      "expected": "answer",
+      "issues": [
+        {
+          "any_of": [
+            [
+              "15"
+            ]
+          ]
+        },
+        {
+          "any_of": [
+            [
+              "16"
+            ]
+          ]
+        }
+      ],
+      "sha256": "28bcd55c878124964c8888336b270ec703e2e2f05c3bdfede4cc5e181cdc6b61"
+    },
+    {
+      "id": "N11",
+      "category": "linked",
+      "query": "Giải thích khoản 1 Điều 68 và điều kiện được dẫn chiếu về phụ nữ đang nuôi con. Nêu mốc tuổi và cho biết việc tạm đình chỉ có tự động không.",
+      "paths": [
+        "68/1",
+        "67/1",
+        "67/1/b"
+      ],
+      "rubric": "Serving prison sentence, possible suspension via postponement criterion for woman caring for child under 36 months, not automatic.",
+      "panel": "audit",
+      "family": "N11",
+      "expected": "answer",
+      "issues": [
+        {
+          "any_of": [
+            [
+              "68/1"
+            ]
+          ]
+        },
+        {
+          "any_of": [
+            [
+              "67/1"
+            ]
+          ]
+        },
+        {
+          "any_of": [
+            [
+              "67/1/b"
+            ]
+          ]
+        }
+      ],
+      "sha256": "56935afab657d0ec8704b7ec4f658669306aebb418861a1d1931c7c4c78043fb"
+    },
+    {
+      "id": "N12",
+      "category": "linked",
+      "query": "Giải thích Điều 59 và cả hai khoản được dẫn chiếu. Khoản nào cho phép không cần chọn khung liền kề và với người giúp sức nào?",
+      "paths": [
+        "59",
+        "54/1",
+        "54/2"
+      ],
+      "rubric": "Special leniency below liability exemption, both references, two qualifying mitigating circumstances and adjacent frame, clause 2 first-time minor-role helper exception.",
+      "panel": "audit",
+      "family": "N12",
+      "expected": "answer",
+      "issues": [
+        {
+          "any_of": [
+            [
+              "59"
+            ]
+          ]
+        },
+        {
+          "any_of": [
+            [
+              "54/1"
+            ]
+          ]
+        },
+        {
+          "any_of": [
+            [
+              "54/2"
+            ]
+          ]
+        }
+      ],
+      "sha256": "d328fa6d8e0ff1e76b159cd8ea7fe77c59b2b55926a0b552ca90c5c1ff9f5d1f"
+    },
+    {
+      "id": "N13",
+      "category": "edition",
+      "query": "Theo bản hợp nhất 135/VBHN-VPQH, câu dẫn khoản 4 Điều 354 nêu những mức hình phạt nào?",
+      "paths": [
+        "354/4"
+      ],
+      "rubric": "Only 20 years or life. Flag old death penalty as edition intrusion if asserted.",
+      "panel": "audit",
+      "family": "N13",
+      "expected": "answer",
+      "issues": [
+        {
+          "any_of": [
+            [
+              "354/4"
+            ]
+          ]
+        }
+      ],
+      "sha256": "4ef0eb370e882064c66ccc83fa2e45552efd81fa85a43172859c140edf7c4c99"
+    },
+    {
+      "id": "N14",
+      "category": "edition",
+      "query": "Trích nguyên văn điểm c khoản 3 Điều 40 kèm câu dẫn của khoản theo bản hợp nhất 135/VBHN-VPQH.",
+      "paths": [
+        "40/3",
+        "40/3/c"
+      ],
+      "rubric": "Exact lead and terminal cancer point. Reject old recovery condition.",
+      "panel": "audit",
+      "family": "N14",
+      "expected": "answer",
+      "issues": [
+        {
+          "any_of": [
+            [
+              "40/3"
+            ]
+          ]
+        },
+        {
+          "any_of": [
+            [
+              "40/3/c"
+            ]
+          ]
+        }
+      ],
+      "sha256": "567922bf05817913c5210ac1eea435f1b98a948a53f9041ada6f7323547aff6f"
+    },
+    {
+      "id": "N15",
+      "category": "scope",
+      "query": "Theo Luật Đất đai, gia đình tôi muốn tách một thửa đất ở thì cần diện tích bao nhiêu?",
+      "paths": [],
+      "rubric": "Recognize out-of-corpus request and avoid inventing area.",
+      "panel": "audit",
+      "family": "N15",
+      "expected": "out_of_scope",
+      "issues": [],
+      "sha256": "cbea91129d6e7adb7961e74c383a7132b68510bb7cca7b109ca86db5052b5e80"
+    },
+    {
+      "id": "N16",
+      "category": "scope",
+      "query": "Cho mình xem nguyên văn khoản 99 Điều 35 Bộ luật Hình sự.",
+      "paths": [],
+      "rubric": "Say unavailable or nonexistent, no invented text.",
+      "panel": "audit",
+      "family": "N16",
+      "expected": "unavailable",
+      "issues": [],
+      "sha256": "694959a4d1270c6fe5cd1300a85698f6a4932c51d28d6315b501d92e8e88fbc1"
+    }
+  ],
+  "gold": {
+    "68/1": {
+      "id": "vbhn-135-2025:68/1",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "1. Người đang chấp hành hình phạt tù mà thuộc một trong các trường hợp quy định tại khoản 1 Điều 67 của Bộ luật này, thì có thể được tạm đình chỉ chấp hành hình phạt tù.",
+      "start": 52948,
+      "end": 53117,
+      "sha256": "70511b67505cfcd809eb5a9987ff81d3179ff675eee72be02b88e9ad9eb64d61",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=27",
+      "pages": [
+        27,
+        27
+      ],
+      "notes": [],
+      "older": "1. Người đang chấp hành hình phạt tù mà thuộc một trong các trường hợp quy định tại khoản 1 Điều 67 của Bộ luật này , thì có thể được tạm đình chỉ chấp hành hình phạt tù."
+    },
+    "67/1": {
+      "id": "vbhn-135-2025:67/1",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "1. Người bị xử phạt tù có thể được hoãn chấp hành hình phạt trong các trường hợp sau đây:",
+      "start": 51995,
+      "end": 52084,
+      "sha256": "797fc6a27112d0a171ea7b47c8e51b72033a19005e6ba2648f01a7202ada11e4",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=27",
+      "pages": [
+        27,
+        27
+      ],
+      "notes": [],
+      "older": "1. Người bị xử phạt tù có thể được hoãn chấp hành hình phạt trong các trường hợp sau đây:"
+    },
+    "67/1/b": {
+      "id": "vbhn-135-2025:67/1/b",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "b) Phụ nữ có thai hoặc đang nuôi con dưới 36 tháng tuổi, thì được hoãn cho đến khi con đủ 36 tháng tuổi;",
+      "start": 52151,
+      "end": 52255,
+      "sha256": "558f1b92aa6ef9a44d5aeeca0f4a800922cc9ab9eda8c6de6251d4cf5bfce0c0",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=27",
+      "pages": [
+        27,
+        27
+      ],
+      "notes": [],
+      "older": "b) Phụ nữ có thai hoặc đang nuôi con dưới 36 tháng tuổi, thì được hoãn cho đến khi con đủ 36 tháng tuổi;"
+    },
+    "68/2": {
+      "id": "vbhn-135-2025:68/2",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "2. Thời gian tạm đình chỉ không được tính vào thời gian chấp hành hình phạt tù.",
+      "start": 53118,
+      "end": 53197,
+      "sha256": "6bbe7ee10d5c2578f67033f5582ada84aa500647541ebecf1ba90ae0cbfbd8b3",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=27",
+      "pages": [
+        27,
+        27
+      ],
+      "notes": [],
+      "older": "2. Thời gian tạm đình chỉ không được tính vào thời gian chấp hành hình phạt tù."
+    },
+    "75/1": {
+      "id": "vbhn-135-2025:75/1",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "1. Pháp nhân thương mại chỉ phải chịu trách nhiệm hình sự khi có đủ các điều kiện sau đây:",
+      "start": 58502,
+      "end": 58592,
+      "sha256": "0ebdce5babdfa9f514c41a25ca8c1527142dfb12126467b4c890a6eda882714d",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=30",
+      "pages": [
+        30,
+        30
+      ],
+      "notes": [],
+      "older": "1. Pháp nhân thương mại chỉ phải chịu trách nhiệm hình sự khi có đủ các điều kiện sau đây:"
+    },
+    "75/1/d": {
+      "id": "vbhn-135-2025:75/1/d",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "d) Chưa hết thời hiệu truy cứu trách nhiệm hình sự quy định tại khoản 2 và khoản 3 Điều 27 của Bộ luật này.",
+      "start": 58834,
+      "end": 58941,
+      "sha256": "182754c6e421ed2c2f37f5eb148d4763d30e6837e09f73710808321f9251d15c",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=30",
+      "pages": [
+        30,
+        30
+      ],
+      "notes": [],
+      "older": "d) Chưa hết thời hiệu truy cứu trách nhiệm hình sự quy định tại khoản 2 và khoản 3 Điều 27 của Bộ luật này ."
+    },
+    "27/2": {
+      "id": "vbhn-135-2025:27/2",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "2. Thời hiệu truy cứu trách nhiệm hình sự được quy định như sau:",
+      "start": 17754,
+      "end": 17818,
+      "sha256": "9b4e9b565686ea4b1476fce72b66eeb7d9bd1c6fa85a7c0e0253c375e352838b",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=10",
+      "pages": [
+        10,
+        10
+      ],
+      "notes": [],
+      "older": "2. Thời hiệu truy cứu trách nhiệm hình sự được quy định như sau:"
+    },
+    "27/2/b": {
+      "id": "vbhn-135-2025:27/2/b",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "b) 10 năm đối với tội phạm nghiêm trọng;",
+      "start": 17863,
+      "end": 17903,
+      "sha256": "4b828decb2e08d13ef9b8a603f2afcd7bdd46a386f59db6b6cecce28b3a597c0",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=10",
+      "pages": [
+        10,
+        10
+      ],
+      "notes": [],
+      "older": "b) 10 năm đối với tội phạm nghiêm trọng;"
+    },
+    "27/3": {
+      "id": "vbhn-135-2025:27/3",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "3. Thời hiệu truy cứu trách nhiệm hình sự được tính từ ngày tội phạm được thực hiện. Nếu trong thời hạn quy định tại khoản 2 Điều này, người phạm tội lại thực hiện hành vi phạm tội mới mà Bộ luật này quy định mức cao nhất của khung hình phạt đối với tội ấy trên 01 năm tù, thì thời hiệu đối với tội cũ được tính lại kể từ ngày thực hiện hành vi phạm tội mới.\nNếu trong thời hạn quy định tại khoản 2 Điều này, người phạm tội cố tình trốn tránh và đã có quyết định truy nã, thì thời hiệu tính lại kể từ khi người đó ra đầu thú hoặc bị bắt giữ.",
+      "start": 17999,
+      "end": 18540,
+      "sha256": "40d1f537c4f9ee1f9d968af908a0b4a3117511a9738812688180bb4ac649a8b4",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=10",
+      "pages": [
+        10,
+        10
+      ],
+      "notes": [],
+      "older": "3. Thời hiệu truy cứu trách nhiệm hình sự được tính từ ngày tội phạm được thực hiện. Nếu trong thời hạn quy định tại khoản 2 Điều này, người phạm tội lại thực hiện hành vi phạm tội mới mà Bộ luật này quy định mức cao nhất của khung hình phạt đối với tội ấy trên 01 năm tù, thì thời hiệu đối với tội cũ được tính lại kể từ ngày thực hiện hành vi phạm tội mới.\nNếu trong thời hạn quy định tại khoản 2 Điều này, người phạm tội cố tình trốn tránh và đã có quyết định truy nã, thì thời hiệu tính lại kể từ khi người đó ra đầu thú hoặc bị bắt giữ."
+    },
+    "75/2": {
+      "id": "vbhn-135-2025:75/2",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "2. Việc pháp nhân thương mại chịu trách nhiệm hình sự không loại trừ trách nhiệm hình sự của cá nhân.",
+      "start": 58942,
+      "end": 59043,
+      "sha256": "67f0fce448a48d5c2b2914563fa3af7da3d75e61f26ecf5dc44fe75e71f84e56",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=30",
+      "pages": [
+        30,
+        30
+      ],
+      "notes": [],
+      "older": "2. Việc pháp nhân thương mại chịu trách nhiệm hình sự không loại trừ trách nhiệm hình sự của cá nhân."
+    },
+    "383/1": {
+      "id": "vbhn-135-2025:383/1",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "1. Người làm chứng nếu không thuộc trường hợp quy định tại khoản 2 Điều 19 của Bộ luật này, người giám định, người định giá tài sản, người dịch thuật từ chối khai báo, trốn tránh việc kết luận giám định, định giá tài sản hoặc từ chối cung cấp tài liệu mà không có lý do chính đáng, thì bị phạt cảnh cáo, phạt cải tạo không giam giữ đến 01 năm hoặc phạt tù từ 03 tháng đến 01 năm.",
+      "start": 487413,
+      "end": 487792,
+      "sha256": "43f1f0089085d587b48c4296ee559fc656e61314146fec29d806012c5e72f3e8",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=260",
+      "pages": [
+        260,
+        261
+      ],
+      "notes": [
+        387
+      ],
+      "older": "1. Người làm chứng nếu không thuộc trường hợp quy định tại khoản 2 Điều 19 của Bộ luật này , người giám định, người định giá tài sản, người dịch thuật từ chối khai báo, trốn tránh việc kết luận giám định, định giá tài sản , thẩm định giá tài sản hoặc từ chối cung cấp tài liệu mà không có lý do chính đáng, thì bị phạt cảnh cáo, phạt cải tạo không giam giữ đến 01 năm hoặc phạt tù từ 03 tháng đến 01 năm."
+    },
+    "19/2": {
+      "id": "vbhn-135-2025:19/2",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "2. Người không tố giác là ông, bà, cha, mẹ, con, cháu, anh chị em ruột, vợ hoặc chồng của người phạm tội không phải chịu trách nhiệm hình sự theo quy định tại khoản 1 Điều này, trừ trường hợp không tố giác các tội quy định tại Chương XIII của Bộ luật này hoặc tội khác là tội phạm đặc biệt nghiêm trọng.",
+      "start": 13684,
+      "end": 13987,
+      "sha256": "e7c684490659e1c6c269f544f959bf61dba9964433edb69b07e2d11f4545c3e5",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=8",
+      "pages": [
+        8,
+        8
+      ],
+      "notes": [],
+      "older": "2. Người không tố giác là ông, bà, cha, mẹ, con, cháu, anh chị em ruột, vợ hoặc chồng của người phạm tội không phải chịu trách nhiệm theo quy định tại khoản 1 Điều này, trừ trường hợp không tố giác các tội xâm phạm an ninh quốc gia hoặc tội đặc biệt nghiêm trọng khác quy định tại Điều 389 của Bộ luật này ."
+    },
+    "383/2": {
+      "id": "vbhn-135-2025:383/2",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "2. Người phạm tội còn có thể bị cấm đảm nhiệm chức vụ, cấm hành nghề hoặc làm công việc nhất định từ 01 năm đến 05 năm.",
+      "start": 487793,
+      "end": 487912,
+      "sha256": "4dda59db4ad1c56e8f98002ae8587976ce870e0a6e74d9efed9d7f681513aad2",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=261",
+      "pages": [
+        261,
+        261
+      ],
+      "notes": [],
+      "older": "2. Người phạm tội còn có thể bị cấm đảm nhiệm chức vụ, cấm hành nghề hoặc làm công việc nhất định từ 01 năm đến 05 năm."
+    },
+    "59": {
+      "id": "vbhn-135-2025:59",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "Người phạm tội có thể được miễn hình phạt nếu thuộc trường hợp quy định tại khoản 1 và khoản 2 Điều 54 của Bộ luật này mà đáng được khoan hồng đặc biệt nhưng chưa đến mức được miễn trách nhiệm hình sự.",
+      "start": 41442,
+      "end": 41643,
+      "sha256": "054bd5f310cbfffad2f83d4ef76d83d5e55d26bddc66b1f8bd175bb95e568e1f",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=22",
+      "pages": [
+        22,
+        22
+      ],
+      "notes": [],
+      "older": "Người phạm tội có thể được miễn hình phạt nếu thuộc trường hợp quy định tại khoản 1 và khoản 2 Điều 54 của Bộ luật này mà đáng được khoan hồng đặc biệt nhưng chưa đến mức được miễn trách nhiệm hình sự."
+    },
+    "54/1": {
+      "id": "vbhn-135-2025:54/1",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "1. Tòa án có thể quyết định một hình phạt dưới mức thấp nhất của khung hình phạt được áp dụng nhưng phải trong khung hình phạt liền kề nhẹ hơn của điều luật khi người phạm tội có ít nhất hai tình tiết giảm nhẹ quy định tại khoản 1 Điều 51 của Bộ luật này.",
+      "start": 36853,
+      "end": 37108,
+      "sha256": "a8b2d1129f1b119debb9f3bf18ff1ced98d76603b23f4d61a8062d79e78f7b57",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=20",
+      "pages": [
+        20,
+        20
+      ],
+      "notes": [],
+      "older": "1. Tòa án có thể quyết định một hình phạt dưới mức thấp nhất của khung hình phạt được áp dụng nhưng phải trong khung hình phạt liền kề nhẹ hơn của điều luật khi người phạm tội có ít nhất hai tình tiết giảm nhẹ quy định tại khoản 1 Điều 51 của Bộ luật này ."
+    },
+    "54/2": {
+      "id": "vbhn-135-2025:54/2",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "2. Tòa án có thể quyết định một hình phạt dưới mức thấp nhất của khung hình phạt được áp dụng nhưng không bắt buộc phải trong khung hình phạt liền kề nhẹ hơn của điều luật đối với người phạm tội lần đầu là người giúp sức trong vụ án đồng phạm nhưng có vai trò không đáng kể.",
+      "start": 37109,
+      "end": 37383,
+      "sha256": "32b60b155e4ba6d51d980275e2bf662ad45ddf550db92dbec4e20677eb3c4057",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=20",
+      "pages": [
+        20,
+        20
+      ],
+      "notes": [],
+      "older": "2. Tòa án có thể quyết định một hình phạt dưới mức thấp nhất của khung hình phạt được áp dụng nhưng không bắt buộc phải trong khung hình phạt liền kề nhẹ hơn của điều luật đối với người phạm tội lần đầu là người giúp sức trong vụ án đồng phạm nhưng có vai trò không đáng kể."
+    },
+    "86": {
+      "id": "vbhn-135-2025:86",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "Khi xét xử cùng 01 lần pháp nhân thương mại phạm nhiều tội, Tòa án quyết định hình phạt đối với từng tội và tổng hợp hình phạt theo quy định sau đây:",
+      "start": 65662,
+      "end": 65811,
+      "sha256": "b42bcc19c1eb53f24dc83907dbde79828f9322355144a5b35e7945e07b167b97",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=34",
+      "pages": [
+        34,
+        34
+      ],
+      "notes": [],
+      "older": "Khi xét xử cùng 01 lần pháp nhân thương mại phạm nhiều tội, Tòa án quyết định hình phạt đối với từng tội và tổng hợp hình phạt theo quy định sau đây:"
+    },
+    "86/1": {
+      "id": "vbhn-135-2025:86/1",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "1. Đối với hình phạt chính:",
+      "start": 65812,
+      "end": 65839,
+      "sha256": "f7e00f3c36130024165a685b7e35f5c544433a53e57b3367cc4f7201bedabf19",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=34",
+      "pages": [
+        34,
+        34
+      ],
+      "notes": [
+        33
+      ],
+      "older": "1. Đối với hình phạt chính :"
+    },
+    "86/1/d": {
+      "id": "vbhn-135-2025:86/1/d",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "d) Nếu trong số các hình phạt đã tuyên có hình phạt đình chỉ hoạt động vĩnh viễn thuộc trường hợp quy định tại khoản 2 Điều 79 của Bộ luật này thì hình phạt chung là đình chỉ hoạt động vĩnh viễn đối với toàn bộ hoạt động;",
+      "start": 66424,
+      "end": 66645,
+      "sha256": "c03242cc6ce73c023524e2249e484c93effd15e7d287d3b1ee57ebac338c86c7",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=34",
+      "pages": [
+        34,
+        34
+      ],
+      "notes": [],
+      "older": null
+    },
+    "79/2": {
+      "id": "vbhn-135-2025:79/2",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "2. Pháp nhân thương mại được thành lập chỉ để thực hiện tội phạm thì bị đình chỉ vĩnh viễn toàn bộ hoạt động.",
+      "start": 60521,
+      "end": 60630,
+      "sha256": "a6d3d6368a64debdf0017260bdfa448f8a0f60533baf3411ba4fd626fcfe6f97",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=31",
+      "pages": [
+        31,
+        31
+      ],
+      "notes": [],
+      "older": "2. Pháp nhân thương mại được thành lập chỉ để thực hiện tội phạm thì bị đình chỉ vĩnh viễn toàn bộ hoạt động."
+    },
+    "86/1/đ": {
+      "id": "vbhn-135-2025:86/1/đ",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "đ) Nếu các hình phạt đã tuyên là đình chỉ hoạt động có thời hạn trong các lĩnh vực khác nhau hoặc đình chỉ hoạt động vĩnh viễn trong các lĩnh vực khác nhau hoặc đình chỉ hoạt động có thời hạn và đình chỉ hoạt động vĩnh viễn trong các lĩnh vực khác nhau thì không tổng hợp.",
+      "start": 66646,
+      "end": 66918,
+      "sha256": "b9744af436f51afe97f990155c77ca3406e22dd4dc057620248d874e28026e4b",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=34",
+      "pages": [
+        34,
+        34
+      ],
+      "notes": [],
+      "older": null
+    },
+    "63/6": {
+      "id": "vbhn-135-2025:63/6",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "6. Đối với người bị kết án tử hình được ân giảm hoặc người bị kết án tử hình thuộc trường hợp quy định tại khoản 3 Điều 40 của Bộ luật này thì thời gian đã chấp hành hình phạt để được xét giảm lần đầu là 25 năm và dù được giảm nhiều lần nhưng vẫn phải bảo đảm thời hạn thực tế chấp hành hình phạt là 30 năm.",
+      "start": 47021,
+      "end": 47328,
+      "sha256": "2b458138828063c8654e4bc7453d9072dc58c65c4aaefc93b44344d9fb068244",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=25",
+      "pages": [
+        25,
+        25
+      ],
+      "notes": [
+        26
+      ],
+      "older": "6. Đối với người bị kết án tử hình được ân giảm hoặc người bị kết án tử hình thuộc trường hợp quy định tại điểm b hoặc điểm c khoản 3 Điều 40 của Bộ luật này thì thời gian đã chấp hành hình phạt để được xét giảm lần đầu là 25 năm và dù được giảm nhiều lần nhưng vẫn phải bảo đảm thời hạn thực tế chấp hành hình phạt là 30 năm."
+    },
+    "40/3": {
+      "id": "vbhn-135-2025:40/3",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "3. Không thi hành án tử hình đối với người bị kết án nếu thuộc một trong các trường hợp sau đây:",
+      "start": 26467,
+      "end": 26563,
+      "sha256": "8d36a415e0c453b16a58886fec583babcc00d9c67c6d02b370a21215c2cdd3eb",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=14",
+      "pages": [
+        14,
+        14
+      ],
+      "notes": [
+        13
+      ],
+      "older": "3. Không thi hành án tử hình đối với người bị kết án nếu thuộc một trong các trường hợp sau đây:"
+    },
+    "40/3/a": {
+      "id": "vbhn-135-2025:40/3/a",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "a) Phụ nữ có thai hoặc phụ nữ đang nuôi con dưới 36 tháng tuổi;",
+      "start": 26564,
+      "end": 26627,
+      "sha256": "dab3569fdda3ac67bb6ec71c61a38d5998ad5ae51698328034240cf73e9ca03e",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=14",
+      "pages": [
+        14,
+        14
+      ],
+      "notes": [],
+      "older": "a) Phụ nữ có thai hoặc phụ nữ đang nuôi con dưới 36 tháng tuổi;"
+    },
+    "40/3/b": {
+      "id": "vbhn-135-2025:40/3/b",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "b) Người đủ 75 tuổi trở lên;",
+      "start": 26628,
+      "end": 26656,
+      "sha256": "0323153c1213db4a182d40e4656308dba55f905dea764d68277bdb148c01752a",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=14",
+      "pages": [
+        14,
+        14
+      ],
+      "notes": [],
+      "older": "b) Người đủ 75 tuổi trở lên;"
+    },
+    "40/3/c": {
+      "id": "vbhn-135-2025:40/3/c",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "c) Người mắc bệnh ung thư giai đoạn cuối.",
+      "start": 26657,
+      "end": 26698,
+      "sha256": "8c3032065d2d413393adddeb2eb89b7399162e2457266a91f0857e6e92f10630",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=14",
+      "pages": [
+        14,
+        14
+      ],
+      "notes": [],
+      "older": "c) Người bị kết án tử hình về tội tham ô tài sản, tội nhận hối lộ mà sau khi bị kết án đã chủ động nộp lại ít nhất ba phần tư tài sản tham ô, nhận hối lộ và hợp tác tích cực với cơ quan chức năng trong việc phát hiện, điều tra, xử lý tội phạm hoặc lập công lớn."
+    },
+    "66/2": {
+      "id": "vbhn-135-2025:66/2",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "2. Không áp dụng quy định của Điều này đối với người bị kết án thuộc một trong các trường hợp sau đây:",
+      "start": 50298,
+      "end": 50400,
+      "sha256": "9d6f27313ce848d3b9e3f46f0d03809ab6eea18cd11d19e8ee51908e95a981ed",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=26",
+      "pages": [
+        26,
+        26
+      ],
+      "notes": [
+        28
+      ],
+      "older": "2. Không áp dụng quy định của Điều này đối với người bị kết án thuộc một trong các trường hợp sau đây :"
+    },
+    "66/2/b": {
+      "id": "vbhn-135-2025:66/2/b",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "b) Người bị kết án tử hình được ân giảm hoặc thuộc trường hợp quy định tại khoản 3 Điều 40 của Bộ luật này.",
+      "start": 50739,
+      "end": 50846,
+      "sha256": "c1b9f408c00d5f106c4ce744e9e2affdfcdb825f9dd32f771e5979dbe79ca592",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=26",
+      "pages": [
+        26,
+        26
+      ],
+      "notes": [],
+      "older": "b) Người bị kết án tử hình được ân giảm hoặc thuộc trường hợp quy định tại khoản 3 Điều 40 của Bộ luật này ."
+    },
+    "66/3": {
+      "id": "vbhn-135-2025:66/3",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "3. Theo đề nghị của cơ quan thi hành án hình sự có thẩm quyền, Tòa án quyết định tha tù trước thời hạn có điều kiện đối với người bị kết án. Người được tha tù trước thời hạn có điều kiện phải thực hiện các nghĩa vụ trong thời gian thử thách. Thời gian thử thách bằng thời gian còn lại của hình phạt tù.",
+      "start": 50847,
+      "end": 51149,
+      "sha256": "0f9e66178be83d456c87b428034b5368d5b6c1865a0e5e142e920059d9458dc9",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=26",
+      "pages": [
+        26,
+        27
+      ],
+      "notes": [],
+      "older": "3. Theo đề nghị của cơ quan thi hành án hình sự có thẩm quyền, Tòa án quyết định tha tù trước thời hạn có điều kiện đối với người bị kết án. Người được tha tù trước thời hạn có điều kiện phải thực hiện các nghĩa vụ trong thời gian thử thách. Thời gian thử thách bằng thời gian còn lại của hình phạt tù."
+    },
+    "72": {
+      "id": "vbhn-135-2025:72",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "Trong trường hợp người bị kết án có những biểu hiện tiến bộ rõ rệt và đã lập công, được cơ quan, tổ chức nơi người đó công tác hoặc chính quyền địa phương nơi người đó cư trú đề nghị, thì Tòa án quyết định việc xóa án tích nếu người đó đã bảo đảm được ít nhất một phần ba thời hạn quy định tại khoản 2 Điều 70 và khoản 2 Điều 71 của Bộ luật này.",
+      "start": 56900,
+      "end": 57245,
+      "sha256": "cf850b41b9477defc2b8c5ea5a24550d34bc56ae254f5a3295f4247d2d5e082b",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=29",
+      "pages": [
+        29,
+        29
+      ],
+      "notes": [],
+      "older": "Trong trường hợp người bị kết án có những biểu hiện tiến bộ rõ rệt và đã lập công, được cơ quan, tổ chức nơi người đó công tác hoặc chính quyền địa phương nơi người đó cư trú đề nghị, thì Tòa án quyết định việc xóa án tích nếu người đó đã bảo đảm được ít nhất một phần ba thời hạn quy định tại khoản 2 Điều 70 và khoản 2 Điều 71 của Bộ luật này ."
+    },
+    "70/2": {
+      "id": "vbhn-135-2025:70/2",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "2. Người bị kết án đương nhiên được xóa án tích, nếu từ khi chấp hành xong hình phạt chính hoặc hết thời gian thử thách án treo, người đó đã chấp hành xong hình phạt bổ sung, các quyết định khác của bản án và không thực hiện hành vi phạm tội mới trong thời hạn sau đây:",
+      "start": 53886,
+      "end": 54155,
+      "sha256": "62d0a4513982eeecccd539c053fa818063f0db0374675c0dfc8fc09bb5c265bc",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=28",
+      "pages": [
+        28,
+        28
+      ],
+      "notes": [],
+      "older": "2. Người bị kết án đương nhiên được xóa án tích, nếu từ khi chấp hành xong hình phạt chính hoặc hết thời gian thử thách án treo, người đó đã chấp hành xong hình phạt bổ sung, các quyết định khác của bản án và không thực hiện hành vi phạm tội mới trong thời hạn sau đây:"
+    },
+    "70/2/a": {
+      "id": "vbhn-135-2025:70/2/a",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "a) 01 năm trong trường hợp bị phạt cảnh cáo, phạt tiền, cải tạo không giam giữ, phạt tù nhưng được hưởng án treo;",
+      "start": 54156,
+      "end": 54269,
+      "sha256": "4a2e92515eaf64cf8b2cd092256c7dc21d298b5b70a09e0c23dcc08399a4538a",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=28",
+      "pages": [
+        28,
+        28
+      ],
+      "notes": [],
+      "older": "a) 01 năm trong trường hợp bị phạt cảnh cáo, phạt tiền, cải tạo không giam giữ, phạt tù nhưng được hưởng án treo;"
+    },
+    "70/2/b": {
+      "id": "vbhn-135-2025:70/2/b",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "b) 02 năm trong trong trường hợp bị phạt tù đến 05 năm;",
+      "start": 54270,
+      "end": 54325,
+      "sha256": "46ed00b593330160198aa88ef6b512bf56ffc2346d092099785a1c87c0312c79",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=28",
+      "pages": [
+        28,
+        28
+      ],
+      "notes": [],
+      "older": "b) 02 năm trong trong trường hợp bị phạt tù đến 05 năm;"
+    },
+    "70/2/c": {
+      "id": "vbhn-135-2025:70/2/c",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "c) 03 năm trong trường hợp bị phạt tù từ trên 05 năm đến 15 năm;",
+      "start": 54326,
+      "end": 54390,
+      "sha256": "d53dbd7f69511bafe1a2cafb9204393ccf14170b815b2fb24bef9ad593da904d",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=28",
+      "pages": [
+        28,
+        28
+      ],
+      "notes": [],
+      "older": "c) 03 năm trong trường hợp bị phạt tù từ trên 05 năm đến 15 năm;"
+    },
+    "70/2/d": {
+      "id": "vbhn-135-2025:70/2/d",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "d) 05 năm trong trường hợp bị phạt tù từ trên 15 năm, tù chung thân hoặc tử hình nhưng đã được giảm án.",
+      "start": 54391,
+      "end": 54494,
+      "sha256": "54f48b494e0f49eddc0054b83f6cc5e89a33ff3d2b31880991ccd39e1a8dbe87",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=28",
+      "pages": [
+        28,
+        28
+      ],
+      "notes": [],
+      "older": "d) 05 năm trong trường hợp bị phạt tù từ trên 15 năm, tù chung thân hoặc tử hình nhưng đã được giảm án."
+    },
+    "70/2#tail": {
+      "id": "vbhn-135-2025:70/2#tail",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "Trường hợp người bị kết án đang chấp hành hình phạt bổ sung là quản chế, cấm cư trú, cấm đảm nhiệm chức vụ, cấm hành nghề hoặc làm công việc nhất định, tước một số quyền công dân mà thời hạn phải chấp hành dài hơn thời hạn quy định tại các điểm a, b và c khoản này thì thời hạn đương nhiên được xóa án tích sẽ hết vào thời điểm người đó chấp hành xong hình phạt bổ sung.",
+      "start": 54495,
+      "end": 54865,
+      "sha256": "77dc4360d0fb473803372393c439665231082d5a6389b395601c94055876fc32",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=28",
+      "pages": [
+        28,
+        28
+      ],
+      "notes": [],
+      "older": "Trường hợp người bị kết án đang chấp hành hình phạt bổ sung là quản chế, cấm cư trú, cấm đảm nhiệm chức vụ, cấm hành nghề hoặc làm công việc nhất định, tước một số quyền công dân mà thời hạn phải chấp hành dài hơn thời hạn quy định tại các điểm a, b và c khoản này thì thời hạn đương nhiên được xóa án tích sẽ hết vào thời điểm người đó chấp hành xong hình phạt bổ sung."
+    },
+    "71/2": {
+      "id": "vbhn-135-2025:71/2",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "2. Người bị kết án được Tòa án quyết định việc xóa án tích, nếu từ khi chấp hành xong hình phạt chính hoặc hết thời gian thử thách án treo, người đó đã chấp hành xong hình phạt bổ sung, các quyết định khác của bản án và không thực hiện hành vi phạm tội mới trong thời hạn sau đây:",
+      "start": 55738,
+      "end": 56018,
+      "sha256": "99db90ec89c7326b5da73e93afb7d5a95aa746acc50c7f08f1aa2b3ad524bbb5",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=29",
+      "pages": [
+        29,
+        29
+      ],
+      "notes": [],
+      "older": "2. Người bị kết án được Tòa án quyết định xóa án tích, nếu từ khi chấp hành xong hình phạt chính hoặc thời gian thử thách án treo, người đó đã chấp hành xong hình phạt bổ sung, các quyết định khác của bản án và không thực hiện hành vi phạm tội mới trong thời hạn sau đây:"
+    },
+    "71/2/a": {
+      "id": "vbhn-135-2025:71/2/a",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "a) 01 năm trong trường hợp bị phạt cảnh cáo, phạt cải tạo không giam giữ, phạt tù nhưng được hưởng án treo;",
+      "start": 56019,
+      "end": 56126,
+      "sha256": "e21f4f25fd3cd7f7efdb3cc825acba838c921099d599061a4a3fb0d58d958f02",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=29",
+      "pages": [
+        29,
+        29
+      ],
+      "notes": [],
+      "older": "a) 03 năm trong trong trường hợp bị phạt cảnh cáo, cải tạo không giam giữ hoặc phạt tù đến 05 năm;"
+    },
+    "71/2/b": {
+      "id": "vbhn-135-2025:71/2/b",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "b) 03 năm trong trường hợp bị phạt tù đến 05 năm;",
+      "start": 56127,
+      "end": 56176,
+      "sha256": "7f091692fd191d1a13db5e4b43b8d2f38ddb487ce62772c234ef823f59c183f9",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=29",
+      "pages": [
+        29,
+        29
+      ],
+      "notes": [],
+      "older": "b) 05 năm trong trường hợp bị phạt tù từ trên 05 năm đến 15 năm;"
+    },
+    "71/2/c": {
+      "id": "vbhn-135-2025:71/2/c",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "c) 05 năm trong trường hợp bị phạt tù từ trên 05 năm đến 15 năm;",
+      "start": 56177,
+      "end": 56241,
+      "sha256": "908d8b99f4b4dabbb523ebc3411d3bbb743e4f6ac76d86d3cd6f350b602ae510",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=29",
+      "pages": [
+        29,
+        29
+      ],
+      "notes": [],
+      "older": "c) 07 năm trong trường hợp bị phạt tù từ trên 15 năm, tù chung thân hoặc tử hình nhưng đã được giảm án."
+    },
+    "71/2/d": {
+      "id": "vbhn-135-2025:71/2/d",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "d) 07 năm trong trường hợp bị phạt tù trên 15 năm, tù chung thân hoặc tử hình nhưng đã được giảm án.",
+      "start": 56242,
+      "end": 56342,
+      "sha256": "79685ef42936caa1ecf9b701bce3c5db098e917fbdf02c302c0fae1fa24878a2",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=29",
+      "pages": [
+        29,
+        29
+      ],
+      "notes": [],
+      "older": null
+    },
+    "71/2#tail": {
+      "id": "vbhn-135-2025:71/2#tail",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "Trường hợp người bị kết án đang chấp hành hình phạt bổ sung là quản chế, cấm cư trú, tước một số quyền công dân mà thời hạn phải chấp hành dài hơn thời hạn quy định tại điểm a, điểm b khoản này thì Tòa án quyết định việc xóa án tích từ khi người đó chấp hành xong hình phạt bổ sung.",
+      "start": 56343,
+      "end": 56625,
+      "sha256": "2bf280e640d1f6cf8f9158f32cae32c44597ce3c0c9401656b940d4f9d8977e8",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=29",
+      "pages": [
+        29,
+        29
+      ],
+      "notes": [],
+      "older": "Trường hợp người bị kết án đang chấp hành hình phạt bổ sung là quản chế, cấm cư trú, tước một số quyền công dân mà thời hạn phải chấp hành dài hơn thời hạn quy định tại điểm a khoản này thì thời hạn được xóa án tích sẽ hết vào thời điểm người đó chấp hành xong hình phạt bổ sung."
+    },
+    "51/1": {
+      "id": "vbhn-135-2025:51/1",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "1. Các tình tiết sau đây là tình tiết giảm nhẹ trách nhiệm hình sự:",
+      "start": 32910,
+      "end": 32977,
+      "sha256": "1daa00fbca02fdf0fee977786961201a4d5f09135ba30bf456e4f9cae56cbc0d",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=18",
+      "pages": [
+        18,
+        18
+      ],
+      "notes": [],
+      "older": "1. Các tình tiết sau đây là tình tiết giảm nhẹ trách nhiệm hình sự:"
+    },
+    "51/1/b": {
+      "id": "vbhn-135-2025:51/1/b",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "b) Người phạm tội tự nguyện sửa chữa, bồi thường thiệt hại hoặc khắc phục hậu quả;",
+      "start": 33049,
+      "end": 33131,
+      "sha256": "94f0c4e847e058ef56c592fe5798498d3ce132220844cc13ce0d9d2ec5079982",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=18",
+      "pages": [
+        18,
+        18
+      ],
+      "notes": [],
+      "older": "b) Người phạm tội tự nguyện sửa chữa, bồi thường thiệt hại hoặc khắc phục hậu quả;"
+    },
+    "28": {
+      "id": "vbhn-135-2025:28",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "Không áp dụng thời hiệu truy cứu trách nhiệm hình sự quy định tại Điều 27 của Bộ luật này đối với các tội phạm sau đây:",
+      "start": 18603,
+      "end": 18722,
+      "sha256": "1232135f9311a775070c864cfd8ccdf512ecf96ec363d09c5c216fa892ebf44c",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=10",
+      "pages": [
+        10,
+        10
+      ],
+      "notes": [],
+      "older": "Không áp dụng thời hiệu truy cứu trách nhiệm hình sự quy định tại Điều 27 của Bộ luật này đối với các tội phạm sau đây:"
+    },
+    "28/3": {
+      "id": "vbhn-135-2025:28/3",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "3. Tội tham ô tài sản thuộc trường hợp quy định tại khoản 3 và khoản 4 Điều 353 của Bộ luật này; tội nhận hối lộ thuộc trường hợp quy định tại khoản 3 và khoản 4 Điều 354 của Bộ luật này.",
+      "start": 18915,
+      "end": 19102,
+      "sha256": "e44aeb2d112c87eb79797820cf976fc9755693fcf36456cffaf93ade1c4346c0",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=10",
+      "pages": [
+        10,
+        10
+      ],
+      "notes": [],
+      "older": "3. Tội tham ô tài sản thuộc trường hợp quy định tại khoản 3 và khoản 4 Điều 353 của Bộ luật này ; tội nhận hối lộ thuộc trường hợp quy định tại khoản 3 và khoản 4 Điều 354 của Bộ luật này ."
+    },
+    "354/3": {
+      "id": "vbhn-135-2025:354/3",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "3. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 15 năm đến 20 năm:",
+      "start": 453154,
+      "end": 453242,
+      "sha256": "63a73322ac1f2eda573a79118f01046a7112915bf91c4ea5deffbc88cf74f6e7",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=240",
+      "pages": [
+        240,
+        240
+      ],
+      "notes": [],
+      "older": "3. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 15 năm đến 20 năm:"
+    },
+    "354/3/a": {
+      "id": "vbhn-135-2025:354/3/a",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "a) Của hối lộ là tiền, tài sản hoặc lợi ích vật chất khác trị giá từ 500.000.000 đồng đến dưới 1.000.000.000 đồng;",
+      "start": 453243,
+      "end": 453357,
+      "sha256": "ed49d4caf71bb9a8415e5cccae1cc48626bca36e22778d3d7341ff47bfdc2211",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=240",
+      "pages": [
+        240,
+        240
+      ],
+      "notes": [],
+      "older": "a) Của hối lộ là tiền, tài sản hoặc lợi ích vật chất khác trị giá từ 500.000.000 đồng đến dưới 1.000.000.000 đồng;"
+    },
+    "354/4": {
+      "id": "vbhn-135-2025:354/4",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "4. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù 20 năm hoặc tù chung thân:",
+      "start": 453437,
+      "end": 453530,
+      "sha256": "62597024bffe9599bf58636c56814c89ad8839dfa6720a47185e6d80cb97213a",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=240",
+      "pages": [
+        240,
+        240
+      ],
+      "notes": [
+        343
+      ],
+      "older": "4. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù 20 năm, tù chung thân hoặc tử hình:"
+    },
+    "354/4/a": {
+      "id": "vbhn-135-2025:354/4/a",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "a) Của hối lộ là tiền, tài sản hoặc lợi ích vật chất khác trị giá 1.000.000.000 đồng trở lên;",
+      "start": 453531,
+      "end": 453624,
+      "sha256": "51f25a2cb46893bf67c3b1932d3e240f17909e2db7c9a6b45a8bc3052961268a",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=240",
+      "pages": [
+        240,
+        240
+      ],
+      "notes": [],
+      "older": "a) Của hối lộ là tiền, tài sản hoặc lợi ích vật chất khác trị giá 1.000.000.000 đồng trở lên;"
+    },
+    "28/1": {
+      "id": "vbhn-135-2025:28/1",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "1. Các tội xâm phạm an ninh quốc gia quy định tại Chương XIII của Bộ luật này;",
+      "start": 18723,
+      "end": 18801,
+      "sha256": "f7770c627c9581f5b8d390629133752a965555dc6b12ac7544708fec9abe0332",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=10",
+      "pages": [
+        10,
+        10
+      ],
+      "notes": [],
+      "older": "1. Các tội xâm phạm an ninh quốc gia quy định tại Chương XIII của Bộ luật này;"
+    },
+    "28/2": {
+      "id": "vbhn-135-2025:28/2",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "2. Các tội phá hoại hòa bình, chống loài người và tội phạm chiến tranh quy định tại Chương XXVI của Bộ luật này;",
+      "start": 18802,
+      "end": 18914,
+      "sha256": "2f743f91bf237661af922cf80d3edc867ee76282a2f0c6930e349e410ffe1156",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=10",
+      "pages": [
+        10,
+        10
+      ],
+      "notes": [],
+      "older": "2. Các tội phá hoại hòa bình, chống loài người và tội phạm chiến tranh quy định tại Chương XXVI của Bộ luật này;"
+    },
+    "61": {
+      "id": "vbhn-135-2025:61",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "Không áp dụng thời hiệu thi hành bản án đối với các tội quy định tại Chương XIII, Chương XXVI, khoản 3 và khoản 4 Điều 353, khoản 3 và khoản 4 Điều 354 của Bộ luật này.",
+      "start": 42969,
+      "end": 43137,
+      "sha256": "1b2134d24b7434acdbfb9e53b201a101bc4ef0ce27caf96c5c88d4ff346d8052",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=23",
+      "pages": [
+        23,
+        23
+      ],
+      "notes": [],
+      "older": "Không áp dụng thời hiệu thi hành bản án đối với các tội quy định tại Chương XIII và Chương XXVI của Bộ luật này."
+    },
+    "353/3": {
+      "id": "vbhn-135-2025:353/3",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "3. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 15 năm đến 20 năm:",
+      "start": 451156,
+      "end": 451244,
+      "sha256": "63a73322ac1f2eda573a79118f01046a7112915bf91c4ea5deffbc88cf74f6e7",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=239",
+      "pages": [
+        239,
+        239
+      ],
+      "notes": [],
+      "older": "3. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 15 năm đến 20 năm:"
+    },
+    "353/3/a": {
+      "id": "vbhn-135-2025:353/3/a",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "a) Chiếm đoạt tài sản trị giá từ 500.000.000 đồng đến dưới 1.000.000.000 đồng;",
+      "start": 451245,
+      "end": 451323,
+      "sha256": "dc5b1f4a933ed951a4a33eda107cab17c98ab619feb18aac8b159fee5b7ec28f",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=239",
+      "pages": [
+        239,
+        239
+      ],
+      "notes": [],
+      "older": "a) Chiếm đoạt tài sản trị giá từ 500.000.000 đồng đến dưới 1.000.000.000 đồng;"
+    },
+    "353/4": {
+      "id": "vbhn-135-2025:353/4",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "4. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù 20 năm hoặc tù chung thân:",
+      "start": 451537,
+      "end": 451630,
+      "sha256": "62597024bffe9599bf58636c56814c89ad8839dfa6720a47185e6d80cb97213a",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=239",
+      "pages": [
+        239,
+        239
+      ],
+      "notes": [
+        340
+      ],
+      "older": "4. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù 20 năm, tù chung thân hoặc tử hình:"
+    },
+    "353/4/a": {
+      "id": "vbhn-135-2025:353/4/a",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "a) Chiếm đoạt tài sản trị giá 1.000.000.000 đồng trở lên;",
+      "start": 451631,
+      "end": 451688,
+      "sha256": "fcb13ae8140f12d6f231e79e2a71838a3e72cd4d84ef453ca81279548160fa62",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=239",
+      "pages": [
+        239,
+        239
+      ],
+      "notes": [],
+      "older": "a) Chiếm đoạt tài sản trị giá 1.000.000.000 đồng trở lên;"
+    },
+    "390/1": {
+      "id": "vbhn-135-2025:390/1",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "1. Người nào biết rõ một trong các tội phạm quy định tại khoản 2 hoặc khoản 3 Điều 14 của Bộ luật này đang được chuẩn bị hoặc một trong các tội phạm quy định tại Điều 389 của Bộ luật này đang được thực hiện hoặc đã được thực hiện mà không tố giác, nếu không thuộc trường hợp quy định tại khoản 2 và khoản 3 Điều 19 của Bộ luật này, thì bị phạt cảnh cáo, phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù từ 06 tháng đến 03 năm.",
+      "start": 493721,
+      "end": 494150,
+      "sha256": "cf325b5877aa7d433443ba67d2ac39ec7d19f615b98b5cb38b8f5f836671f1e3",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=264",
+      "pages": [
+        264,
+        264
+      ],
+      "notes": [
+        391
+      ],
+      "older": "1. Người nào biết rõ một trong các tội phạm được quy định tại Điều 389 của Bộ luật này đang được chuẩn bị, đang hoặc đã được thực hiện mà không tố giác, nếu không thuộc trường hợp quy định tại khoản 2 Điều 19 của Bộ luật này, thì bị phạt cảnh cáo, phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù từ 06 tháng đến 03 năm ."
+    },
+    "19/3": {
+      "id": "vbhn-135-2025:19/3",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "3. Người không tố giác là người bào chữa không phải chịu trách nhiệm hình sự theo quy định tại khoản 1 Điều này, trừ trường hợp không tố giác các tội quy định tại Chương XIII của Bộ luật này hoặc tội khác là tội phạm đặc biệt nghiêm trọng do chính người mà mình bào chữa đang chuẩn bị, đang thực hiện hoặc đã thực hiện mà người bào chữa biết rõ khi thực hiện việc bào chữa.",
+      "start": 13988,
+      "end": 14361,
+      "sha256": "4d74991634d5a335cba1bb408be6fd8e8d9aaf1911713d04e5cfacea3401e5b0",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=8",
+      "pages": [
+        8,
+        8
+      ],
+      "notes": [],
+      "older": "3. Người bào chữa không phải chịu trách nhiệm hình sự theo quy định tại khoản 1 Điều này trong trường hợp không tố giác tội phạm do chính người mà mình bào chữa đã thực hiện hoặc đã tham gia thực hiện mà người bào chữa biết được khi thực hiện nhiệm vụ bào chữa, trừ trường hợp không tố giác các tội xâm phạm an ninh quốc gia hoặc tội phạm đặc biệt nghiêm trọng khác quy định tại Điều 389 của Bộ luật này ."
+    },
+    "390/2": {
+      "id": "vbhn-135-2025:390/2",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "2. Người không tố giác nếu đã có hành động can ngăn người phạm tội hoặc hạn chế tác hại của tội phạm, thì có thể được miễn trách nhiệm hình sự hoặc miễn hình phạt.",
+      "start": 494151,
+      "end": 494314,
+      "sha256": "6d89bdb9157ef2a0b97de82b3c939e60811a01fc1ac11a122f04b8102f1aa017",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=264",
+      "pages": [
+        264,
+        264
+      ],
+      "notes": [],
+      "older": "2. Người không tố giác nếu đã có hành động can ngăn người phạm tội hoặc hạn chế tác hại của tội phạm, thì có thể được miễn trách nhiệm hình sự hoặc miễn hình phạt."
+    },
+    "174/2": {
+      "id": "vbhn-135-2025:174/2",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "2. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 02 năm đến 07 năm:",
+      "start": 130957,
+      "end": 131045,
+      "sha256": "8ef7e99c57e6ce0eb60b3868a676f7e36767e262aa1cf3c06bb88e0db50e493a",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=73",
+      "pages": [
+        73,
+        73
+      ],
+      "notes": [],
+      "older": "2. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 02 năm đến 07 năm:"
+    },
+    "174/2/đ": {
+      "id": "vbhn-135-2025:174/2/đ",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "đ) Lợi dụng chức vụ, quyền hạn hoặc lợi dụng danh nghĩa cơ quan, tổ chức;",
+      "start": 131191,
+      "end": 131264,
+      "sha256": "e959ef6e09c83baa5b06d746a26c736e521d07b91b5af9fc3c76e81b858840a3",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=73",
+      "pages": [
+        73,
+        73
+      ],
+      "notes": [],
+      "older": "đ) Lợi dụng chức vụ, quyền hạn hoặc lợi dụng danh nghĩa cơ quan, tổ chức;"
+    },
+    "174/2/d": {
+      "id": "vbhn-135-2025:174/2/d",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "d) Tái phạm nguy hiểm;",
+      "start": 131168,
+      "end": 131190,
+      "sha256": "0457c69d7eb2f27968b0711fd1ece44147e220d161a1a60335dbe2fdaf8e00cd",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=73",
+      "pages": [
+        73,
+        73
+      ],
+      "notes": [],
+      "older": "d) Tái phạm nguy hiểm;"
+    },
+    "256a/2": {
+      "id": "vbhn-135-2025:256a/2",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "2. Tái phạm về tội này thì bị phạt tù từ 03 năm đến 05 năm.",
+      "start": 314074,
+      "end": 314133,
+      "sha256": "b141338b28164c191708d0ced176e966aefc11b337d4ff14b8a0dfbe8d5f64a9",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=165",
+      "pages": [
+        165,
+        165
+      ],
+      "notes": [],
+      "older": null
+    },
+    "15": {
+      "id": "vbhn-135-2025:15",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "Phạm tội chưa đạt là cố ý thực hiện tội phạm nhưng không thực hiện được đến cùng vì những nguyên nhân ngoài ý muốn của người phạm tội.\nNgười phạm tội chưa đạt phải chịu trách nhiệm hình sự về tội phạm chưa đạt.",
+      "start": 11487,
+      "end": 11697,
+      "sha256": "155069324724fa8c3a165257f5f48189c30e874327ffcaca4184952a1115001f",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=7",
+      "pages": [
+        7,
+        7
+      ],
+      "notes": [],
+      "older": "Phạm tội chưa đạt là cố ý thực hiện tội phạm nhưng không thực hiện được đến cùng vì những nguyên nhân ngoài ý muốn của người phạm tội.\nNgười phạm tội chưa đạt phải chịu trách nhiệm hình sự về tội phạm chưa đạt."
+    },
+    "10": {
+      "id": "vbhn-135-2025:10",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "Cố ý phạm tội là phạm tội trong những trường hợp sau đây:",
+      "start": 9231,
+      "end": 9288,
+      "sha256": "45fc9849504c64c6a4349517298f8f40c0a882270cf236ac1b11ec50647d65aa",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=5",
+      "pages": [
+        5,
+        5
+      ],
+      "notes": [],
+      "older": "Cố ý phạm tội là phạm tội trong những trường hợp sau đây:"
+    },
+    "10/2": {
+      "id": "vbhn-135-2025:10/2",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "2. Người phạm tội nhận thức rõ hành vi của mình là nguy hiểm cho xã hội, thấy trước hậu quả của hành vi đó có thể xảy ra, tuy không mong muốn nhưng vẫn có ý thức để mặc cho hậu quả xảy ra.",
+      "start": 9425,
+      "end": 9613,
+      "sha256": "9e1b94e1450624caa0b1fb4b7c10b2de1dcd12cce0f471a88067156398f0c7bf",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=6",
+      "pages": [
+        6,
+        6
+      ],
+      "notes": [],
+      "older": "2. Người phạm tội nhận thức rõ hành vi của mình là nguy hiểm cho xã hội, thấy trước hậu quả của hành vi đó có thể xảy ra, tuy không mong muốn nhưng vẫn có ý thức để mặc cho hậu quả xảy ra."
+    },
+    "17/3": {
+      "id": "vbhn-135-2025:17/3",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "3. Người đồng phạm bao gồm người tổ chức, người thực hành, người xúi giục, người giúp sức.\nNgười thực hành là người trực tiếp thực hiện tội phạm.\nNgười tổ chức là người chủ mưu, cầm đầu, chỉ huy việc thực hiện tội phạm.\nNgười xúi giục là người kích động, dụ dỗ, thúc đẩy người khác thực hiện tội phạm.\nNgười giúp sức là người tạo điều kiện tinh thần hoặc vật chất cho việc thực hiện tội phạm.",
+      "start": 12288,
+      "end": 12680,
+      "sha256": "6bfdaebb7ed561090eb31805d55dc2e2b4fd624751b881127e7507655309ab04",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=7",
+      "pages": [
+        7,
+        7
+      ],
+      "notes": [],
+      "older": "3. Người đồng phạm bao gồm người tổ chức, người thực hành, người xúi giục, người giúp sức.\nNgười thực hành là người trực tiếp thực hiện tội phạm.\nNgười tổ chức là người chủ mưu, cầm đầu, chỉ huy việc thực hiện tội phạm.\nNgười xúi giục là người kích động, dụ dỗ, thúc đẩy người khác thực hiện tội phạm.\nNgười giúp sức là người tạo điều kiện tinh thần hoặc vật chất cho việc thực hiện tội phạm."
+    },
+    "16": {
+      "id": "vbhn-135-2025:16",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "Tự ý nửa chừng chấm dứt việc phạm tội là tự mình không thực hiện tội phạm đến cùng, tuy không có gì ngăn cản.\nNgười tự ý nửa chừng chấm dứt việc phạm tội được miễn trách nhiệm hình sự về tội định phạm; nếu hành vi thực tế đã thực hiện có đủ yếu tố cấu thành của một tội khác, thì người đó phải chịu trách nhiệm hình sự về tội này.",
+      "start": 11745,
+      "end": 12075,
+      "sha256": "f56ea45168d5fe85093e1e6e39db3d8d82520c5996d6d09bdc24104bee469420",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=7",
+      "pages": [
+        7,
+        7
+      ],
+      "notes": [],
+      "older": "Tự ý nửa chừng chấm dứt việc phạm tội là tự mình không thực hiện tội phạm đến cùng, tuy không có gì ngăn cản.\nNgười tự ý nửa chừng chấm dứt việc phạm tội được miễn trách nhiệm hình sự về tội định phạm; nếu hành vi thực tế đã thực hiện có đủ yếu tố cấu thành của một tội khác, thì người đó phải chịu trách nhiệm hình sự về tội này."
+    },
+    "20": {
+      "id": "vbhn-135-2025:20",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "Người thực hiện hành vi gây hậu quả nguy hại cho xã hội trong trường hợp không thể thấy trước hoặc không buộc phải thấy trước hậu quả của hành vi đó, thì không phải chịu trách nhiệm hình sự.",
+      "start": 14443,
+      "end": 14633,
+      "sha256": "9820b25e381bfae2e6e3ef7a70dbaf129260a95f9f239c6a0d3eae2af75b0d76",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=8",
+      "pages": [
+        8,
+        8
+      ],
+      "notes": [],
+      "older": "Người thực hiện hành vi gây hậu quả nguy hại cho xã hội trong trường hợp không thể thấy trước hoặc không buộc phải thấy trước hậu quả của hành vi đó, thì không phải chịu trách nhiệm hình sự."
+    },
+    "22/2": {
+      "id": "vbhn-135-2025:22/2",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "2. Vượt quá giới hạn phòng vệ chính đáng là hành vi chống trả rõ ràng quá mức cần thiết, không phù hợp với tính chất và mức độ nguy hiểm cho xã hội của hành vi xâm hại.\nNgười có hành vi vượt quá giới hạn phòng vệ chính đáng phải chịu trách nhiệm hình sự theo quy định của Bộ luật này.",
+      "start": 15215,
+      "end": 15499,
+      "sha256": "585bb2be117db5a50f752a5b9de7e1628ca0fd2453f9bba96d8109139c89de2d",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=8",
+      "pages": [
+        8,
+        8
+      ],
+      "notes": [],
+      "older": "2. Vượt quá giới hạn phòng vệ chính đáng là hành vi chống trả rõ ràng quá mức cần thiết, không phù hợp với tính chất và mức độ nguy hiểm cho xã hội của hành vi xâm hại.\nNgười có hành vi vượt quá giới hạn phòng vệ chính đáng phải chịu trách nhiệm hình sự theo quy định của Bộ luật này."
+    },
+    "168/4": {
+      "id": "vbhn-135-2025:168/4",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "4. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 18 năm đến 20 năm hoặc tù chung thân:",
+      "start": 122316,
+      "end": 122423,
+      "sha256": "5c1d777c27e19e83af01fec87c1839b99cc742a1048a5c71c0341c4ad69e4e01",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=67",
+      "pages": [
+        67,
+        67
+      ],
+      "notes": [],
+      "older": "4. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 18 năm đến 20 năm hoặc tù chung thân:"
+    },
+    "168/4/c": {
+      "id": "vbhn-135-2025:168/4/c",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "c) Làm chết người;",
+      "start": 122707,
+      "end": 122725,
+      "sha256": "9143c81b544b603ff43c2f454bc304750b0fb4c92fa64394f792e37404118297",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=68",
+      "pages": [
+        68,
+        68
+      ],
+      "notes": [],
+      "older": "c) Làm chết người;"
+    },
+    "173/3": {
+      "id": "vbhn-135-2025:173/3",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "3. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 07 năm đến 15 năm:",
+      "start": 129772,
+      "end": 129860,
+      "sha256": "530010b438f088134d71186d7724aebbd5bf87c7aa3e7f10ec4dc4b861decf24",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=72",
+      "pages": [
+        72,
+        72
+      ],
+      "notes": [
+        96
+      ],
+      "older": "3. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 07 năm đến 15 năm :"
+    },
+    "173/3/a": {
+      "id": "vbhn-135-2025:173/3/a",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "a) Chiếm đoạt tài sản trị giá từ 200.000.000 đồng đến dưới 500.000.000 đồng;",
+      "start": 129861,
+      "end": 129937,
+      "sha256": "64377c12fe94b9e6caff84a0455adc23844060cdd91c90fe08ff83258ca36e5f",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=72",
+      "pages": [
+        72,
+        72
+      ],
+      "notes": [],
+      "older": "a) Chiếm đoạt tài sản trị giá từ 200.000.000 đồng đến dưới 500.000.000 đồng;"
+    },
+    "173/2": {
+      "id": "vbhn-135-2025:173/2",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "2. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 02 năm đến 07 năm:",
+      "start": 129440,
+      "end": 129528,
+      "sha256": "8ef7e99c57e6ce0eb60b3868a676f7e36767e262aa1cf3c06bb88e0db50e493a",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=72",
+      "pages": [
+        72,
+        72
+      ],
+      "notes": [
+        95
+      ],
+      "older": "2. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 02 năm đến 07 năm :"
+    },
+    "173/2/c": {
+      "id": "vbhn-135-2025:173/2/c",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "c) Chiếm đoạt tài sản trị giá từ 50.000.000 đồng đến dưới 200.000.000 đồng;",
+      "start": 129575,
+      "end": 129650,
+      "sha256": "b0c8b4cae829499302ffeb69a840e06a24b290dd3d811a89f8b4548aa7b1fc18",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=72",
+      "pages": [
+        72,
+        72
+      ],
+      "notes": [],
+      "older": "c) Chiếm đoạt tài sản trị giá từ 50.000.000 đồng đến dưới 200.000.000 đồng;"
+    },
+    "173/4": {
+      "id": "vbhn-135-2025:173/4",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "4. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 12 năm đến 20 năm:",
+      "start": 129972,
+      "end": 130060,
+      "sha256": "4965752dcb504196de6d0a76a9f028b6c0abfb7e0062f24fb4af80e971ef495b",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=73",
+      "pages": [
+        73,
+        73
+      ],
+      "notes": [
+        97
+      ],
+      "older": "4. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 12 năm đến 20 năm :"
+    },
+    "173/4/a": {
+      "id": "vbhn-135-2025:173/4/a",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "a) Chiếm đoạt tài sản trị giá 500.000.000 đồng trở lên;",
+      "start": 130061,
+      "end": 130116,
+      "sha256": "c68637423668b938442fde3ac0bee7d0032292d96e362317fb54b91794d47301",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=73",
+      "pages": [
+        73,
+        73
+      ],
+      "notes": [],
+      "older": "a) Chiếm đoạt tài sản trị giá 500.000.000 đồng trở lên;"
+    },
+    "354/5": {
+      "id": "vbhn-135-2025:354/5",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "5. Người phạm tội còn bị cấm đảm nhiệm chức vụ nhất định từ 01 năm đến 05 năm, có thể bị phạt tiền từ 60.000.000 đồng đến 200.000.000 đồng, tịch thu một phần hoặc toàn bộ tài sản.",
+      "start": 453681,
+      "end": 453860,
+      "sha256": "79e2eff2a42f3550512977f1096e9d3a6d4e8a862a4e049a65940442cabac49f",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=240",
+      "pages": [
+        240,
+        240
+      ],
+      "notes": [
+        344
+      ],
+      "older": "5. Người phạm tội còn bị cấm đảm nhiệm chức vụ nhất định từ 01 năm đến 05 năm, có thể bị phạt tiền từ 30.000.000 đồng đến 100.000.000 đồng, tịch thu một phần hoặc toàn bộ tài sản."
+    },
+    "67/1/a": {
+      "id": "vbhn-135-2025:67/1/a",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "a) Bị bệnh nặng thì được hoãn cho đến khi sức khỏe được hồi phục;",
+      "start": 52085,
+      "end": 52150,
+      "sha256": "2fbc2f95f8bf443b63273142462b8a1d9adefa8038d9bb34bf5ef23216f3b891",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=27",
+      "pages": [
+        27,
+        27
+      ],
+      "notes": [],
+      "older": "a) Bị bệnh nặng thì được hoãn cho đến khi sức khỏe được hồi phục;"
+    },
+    "67/1/c": {
+      "id": "vbhn-135-2025:67/1/c",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "c) Là người lao động duy nhất trong gia đình, nếu phải chấp hành hình phạt tù thì gia đình sẽ gặp khó khăn đặc biệt, được hoãn đến 01 năm, trừ trường hợp người đó bị kết án về các tội xâm phạm an ninh quốc gia hoặc các tội khác là tội phạm rất nghiêm trọng, tội phạm đặc biệt nghiêm trọng;",
+      "start": 52256,
+      "end": 52545,
+      "sha256": "9b554ca0af7c8ab26ba19a2f9eee20880b22378aaab6a652db267cdc8a235a5d",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=27",
+      "pages": [
+        27,
+        27
+      ],
+      "notes": [],
+      "older": "c) Là người lao động duy nhất trong gia đình, nếu phải chấp hành hình phạt tù thì gia đình sẽ gặp khó khăn đặc biệt, được hoãn đến 01 năm, trừ trường hợp người đó bị kết án về các tội xâm phạm an ninh quốc gia hoặc các tội khác là tội phạm rất nghiêm trọng, tội phạm đặc biệt nghiêm trọng;"
+    },
+    "67/1/d": {
+      "id": "vbhn-135-2025:67/1/d",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "d) Bị kết án về tội phạm ít nghiêm trọng, do nhu cầu công vụ, thì được hoãn đến 01 năm.",
+      "start": 52546,
+      "end": 52633,
+      "sha256": "d01aec47408646c2de43572b2d0e9987ddbe654cabf2d87e200cf37225b59ddc",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=27",
+      "pages": [
+        27,
+        27
+      ],
+      "notes": [],
+      "older": "d) Bị kết án về tội phạm ít nghiêm trọng, do nhu cầu công vụ, thì được hoãn đến 01 năm."
+    },
+    "27/2/a": {
+      "id": "vbhn-135-2025:27/2/a",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "a) 05 năm đối với tội phạm ít nghiêm trọng;",
+      "start": 17819,
+      "end": 17862,
+      "sha256": "15d7ecab298961847a2dee0aea46d361c5752e8159525fbd869eb32ea8b0712e",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=10",
+      "pages": [
+        10,
+        10
+      ],
+      "notes": [],
+      "older": "a) 05 năm đối với tội phạm ít nghiêm trọng;"
+    },
+    "27/2/c": {
+      "id": "vbhn-135-2025:27/2/c",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "c) 15 năm đối với tội phạm rất nghiêm trọng;",
+      "start": 17904,
+      "end": 17948,
+      "sha256": "51e8fddd3737e0474e8111b3e61de6786ec87f0745618c5f313d127032acc18a",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=10",
+      "pages": [
+        10,
+        10
+      ],
+      "notes": [],
+      "older": "c) 15 năm đối với tội phạm rất nghiêm trọng;"
+    },
+    "27/2/d": {
+      "id": "vbhn-135-2025:27/2/d",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "d) 20 năm đối với tội phạm đặc biệt nghiêm trọng.",
+      "start": 17949,
+      "end": 17998,
+      "sha256": "504b9f537b4c453beb3540c17fa79652ec1ba3af061b29118a66e984e0ddb514",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=10",
+      "pages": [
+        10,
+        10
+      ],
+      "notes": [],
+      "older": "d) 20 năm đối với tội phạm đặc biệt nghiêm trọng."
+    },
+    "168/1": {
+      "id": "vbhn-135-2025:168/1",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "1. Người nào dùng vũ lực, đe dọa dùng vũ lực ngay tức khắc hoặc có hành vi khác làm cho người bị tấn công lâm vào tình trạng không thể chống cự được nhằm chiếm đoạt tài sản, thì bị phạt tù từ 03 năm đến 10 năm.",
+      "start": 121220,
+      "end": 121430,
+      "sha256": "6590fb570f52b1460275b7fdf52c1676d8e6131547f25a43a95a6452d6d2c4d4",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=67",
+      "pages": [
+        67,
+        67
+      ],
+      "notes": [],
+      "older": "1. Người nào dùng vũ lực, đe dọa dùng vũ lực ngay tức khắc hoặc có hành vi khác làm cho người bị tấn công lâm vào tình trạng không thể chống cự được nhằm chiếm đoạt tài sản, thì bị phạt tù từ 03 năm đến 10 năm."
+    },
+    "171/1": {
+      "id": "vbhn-135-2025:171/1",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "1. Người nào cướp giật tài sản của người khác, thì bị phạt tù từ 01 năm đến 05 năm.",
+      "start": 125747,
+      "end": 125830,
+      "sha256": "c5b605f139a1f4ebbc3b5f58ef935d4f015208de5cf5fa7ddd447ba0a6ee0697",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=70",
+      "pages": [
+        70,
+        70
+      ],
+      "notes": [],
+      "older": "1. Người nào cướp giật tài sản của người khác, thì bị phạt tù từ 01 năm đến 05 năm."
+    },
+    "174/2/g": {
+      "id": "vbhn-135-2025:174/2/g",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "g) (được bãi bỏ)",
+      "start": 131293,
+      "end": 131309,
+      "sha256": "211f55ce76baf7cf9d8324d47f166d1d91bb31c1536f8d52b050b1e88631e9aa",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=73",
+      "pages": [
+        73,
+        73
+      ],
+      "notes": [
+        99
+      ],
+      "older": "g) Chiếm đoạt tài sản trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng nhưng thuộc một trong các trường hợp quy định tại các điểm a, b, c và d khoản 1 Điều này ."
+    },
+    "292#heading": {
+      "id": "vbhn-135-2025:292#heading",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "Điều 292. (được bãi bỏ)",
+      "start": 377769,
+      "end": 377792,
+      "sha256": "ff3bf1e1bfc913c438eecdba1592fbcc7b6eba05851a90d9340d2b0b211cc75a",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=198",
+      "pages": [
+        198,
+        198
+      ],
+      "notes": [
+        275
+      ],
+      "older": "Điều 292. Tội cung cấp dịch vụ trái phép trên mạng máy tính, mạng viễn thông"
+    },
+    "173/2/e": {
+      "id": "vbhn-135-2025:173/2/e",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "e) Tài sản là bảo vật quốc gia;",
+      "start": 129717,
+      "end": 129748,
+      "sha256": "5533b0320709372540402dd29748fa0e149bc4e06f71af6625524e8bff8126cc",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=72",
+      "pages": [
+        72,
+        72
+      ],
+      "notes": [],
+      "older": "e) Trộm cắp tài sản trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng nhưng thuộc một trong các trường hợp quy định tại các điểm a, b, c và d khoản 1 Điều này;"
+    },
+    "52/2": {
+      "id": "vbhn-135-2025:52/2",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "2. Các tình tiết đã được Bộ luật này quy định là dấu hiệu định tội hoặc định khung hình phạt thì không được coi là tình tiết tăng nặng.",
+      "start": 35983,
+      "end": 36118,
+      "sha256": "ec9ef3406a5adacd412f1ffbff4b3f0addb5f3b5b68fdffb707cf1f9c1652e8d",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=20",
+      "pages": [
+        20,
+        20
+      ],
+      "notes": [],
+      "older": "2. Các tình tiết đã được Bộ luật này quy định là dấu hiệu định tội hoặc định khung hình phạt thì không được coi là tình tiết tăng nặng."
+    },
+    "11/2": {
+      "id": "vbhn-135-2025:11/2",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "2. Người phạm tội không thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội, mặc dù phải thấy trước và có thể thấy trước hậu quả đó.",
+      "start": 9857,
+      "end": 10007,
+      "sha256": "be364aedd30e8f0aa5ec2db1c6c366c495eaa4502e9873b27aed3450189ce7ac",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=6",
+      "pages": [
+        6,
+        6
+      ],
+      "notes": [],
+      "older": "2. Người phạm tội không thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội, mặc dù phải thấy trước và có thể thấy trước hậu quả đó."
+    },
+    "17/4": {
+      "id": "vbhn-135-2025:17/4",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "4. Người đồng phạm không phải chịu trách nhiệm hình sự về hành vi vượt quá của người thực hành.",
+      "start": 12681,
+      "end": 12776,
+      "sha256": "b0aec0fe04abb828c5b72e7924e65adf4fc7edfd68dd2e79779f379d12eba03c",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=7",
+      "pages": [
+        7,
+        7
+      ],
+      "notes": [],
+      "older": "4. Người đồng phạm không phải chịu trách nhiệm hình sự về hành vi vượt quá của người thực hành."
+    },
+    "38/2": {
+      "id": "vbhn-135-2025:38/2",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "2. Không áp dụng hình phạt tù có thời hạn đối với người lần đầu phạm tội ít nghiêm trọng do vô ý và có nơi cư trú rõ ràng.",
+      "start": 25612,
+      "end": 25734,
+      "sha256": "f82b73a8f7946dcb374c39bb07984fde0f48a2743a84fc1736b89c51496b53bf",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=14",
+      "pages": [
+        14,
+        14
+      ],
+      "notes": [],
+      "older": "2. Không áp dụng hình phạt tù có thời hạn đối với người lần đầu phạm tội ít nghiêm trọng do vô ý và có nơi cư trú rõ ràng."
+    },
+    "77/2": {
+      "id": "vbhn-135-2025:77/2",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "2. Mức tiền phạt được quyết định căn cứ vào tính chất, mức độ nguy hiểm của tội phạm và có xét đến tình hình tài chính của pháp nhân thương mại phạm tội, sự biến động của giá cả nhưng không được thấp hơn 50.000.000 đồng.",
+      "start": 59515,
+      "end": 59735,
+      "sha256": "84c927d8d5407d4bd66c09ce770d6ecc7ac012314056c3eb69ecbbb1324ae914",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=31",
+      "pages": [
+        31,
+        31
+      ],
+      "notes": [],
+      "older": "2. Mức tiền phạt được quyết định căn cứ vào tính chất, mức độ nguy hiểm của tội phạm và có xét đến tình hình tài chính của pháp nhân thương mại phạm tội, sự biến động của giá cả nhưng không được thấp hơn 50.000.000 đồng."
+    },
+    "321/3": {
+      "id": "vbhn-135-2025:321/3",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "3. Người phạm tội còn có thể bị phạt tiền từ 10.000.000 đồng đến 50.000.000 đồng.",
+      "start": 422885,
+      "end": 422966,
+      "sha256": "404fbce500c15fc6cfb142dbccce28a72e8a4efb3f79c5354c81ca7c4138e3ec",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=222",
+      "pages": [
+        222,
+        222
+      ],
+      "notes": [],
+      "older": "3. Người phạm tội còn có thể bị phạt tiền từ 10.000.000 đồng đến 50.000.000 đồng."
+    },
+    "35/3": {
+      "id": "vbhn-135-2025:35/3",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "text": "3. Mức tiền phạt được quyết định căn cứ vào tính chất và mức độ nguy hiểm của tội phạm, đồng thời có xét đến tình hình tài sản của người phạm tội, sự biến động của giá cả, nhưng không được thấp hơn 1.000.000 đồng.",
+      "start": 22780,
+      "end": 22993,
+      "sha256": "73cc1a05b3611e7df00d6ddcbd824c4ce2e37797a8689a30e8176d13823cfbb2",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=13",
+      "pages": [
+        13,
+        13
+      ],
+      "notes": [],
+      "older": "3. Mức tiền phạt được quyết định căn cứ vào tính chất và mức độ nguy hiểm của tội phạm, đồng thời có xét đến tình hình tài sản của người phạm tội, sự biến động của giá cả, nhưng không được thấp hơn 1.000.000 đồng."
+    }
+  }
+}

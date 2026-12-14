@@ -1,0 +1,30 @@
+{
+  "version": "1.0",
+  "v1": "04c48f055037ed3b5c3c93f8ba0fc94c4c183f19",
+  "v21": "f8e7bcabdfa1d5897e9d3b954b1e50c7e7186f77",
+  "seed": 1352025,
+  "bootstrap": 5000,
+  "caps": [
+    512,
+    1024
+  ],
+  "channels": [
+    "bm25",
+    "dense",
+    "rrf",
+    "weighted"
+  ],
+  "alternatives": [
+    "links",
+    "unrelated"
+  ],
+  "qa": {
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "temperature": 0,
+    "max_tokens": 512,
+    "stream": false,
+    "max_chunks": 4,
+    "debug": true
+  }
+}

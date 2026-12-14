@@ -1,0 +1,2500 @@
+[
+  {
+    "id": "N01",
+    "arm": "v1",
+    "citations": 2,
+    "verified": 2,
+    "repeated_selection": true
+  },
+  {
+    "id": "N01",
+    "arm": "v21",
+    "citations": 2,
+    "verified": 2,
+    "repeated_selection": true,
+    "v21": {
+      "response": {
+        "status": "quote",
+        "text": "### [1] Điều 52. Các tình tiết tăng nặng trách nhiệm hình sự\n\n[2] 2. Các tình tiết đã được Bộ luật này quy định là dấu hiệu định tội hoặc định khung hình phạt thì không được coi là tình tiết tăng nặng.",
+        "citations": [
+          {
+            "id": "vbhn-135-2025:52#heading",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Điều 52. Các tình tiết tăng nặng trách nhiệm hình sự",
+            "start": 34848,
+            "end": 34900,
+            "sha256": "0c9c52109743c09649aeaad032e69a3a8707faa1b4053cf0a38a8e1159151e6c",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=19",
+            "pages": [
+              19,
+              19
+            ],
+            "notes": [],
+            "citation_id": "[1]",
+            "chunk_id": "vbhn-135-2025:52#heading",
+            "role": "heading",
+            "citation_label": "Điều 52",
+            "used_in_answer": true,
+            "article_no": "52",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 19",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=19"
+          },
+          {
+            "id": "vbhn-135-2025:52/2",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "2. Các tình tiết đã được Bộ luật này quy định là dấu hiệu định tội hoặc định khung hình phạt thì không được coi là tình tiết tăng nặng.",
+            "start": 35983,
+            "end": 36118,
+            "sha256": "ec9ef3406a5adacd412f1ffbff4b3f0addb5f3b5b68fdffb707cf1f9c1652e8d",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=20",
+            "pages": [
+              20,
+              20
+            ],
+            "notes": [],
+            "citation_id": "[2]",
+            "chunk_id": "vbhn-135-2025:52/2",
+            "role": "clause",
+            "citation_label": "Điều 52, khoản 2",
+            "used_in_answer": true,
+            "article_no": "52",
+            "clause_no": "2",
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 20",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=20"
+          }
+        ],
+        "generated": false
+      },
+      "literal": 1
+    },
+    "native_text": {
+      "response": {
+        "status": "quote",
+        "text": "### [1] Điều 52. Các tình tiết tăng nặng trách nhiệm hình sự\n\n[2] 2. Các tình tiết đã được Bộ luật này quy định là dấu hiệu định tội hoặc định khung hình phạt thì không được coi là tình tiết tăng nặng.",
+        "citations": [
+          {
+            "id": "vbhn-135-2025:52#heading",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Điều 52. Các tình tiết tăng nặng trách nhiệm hình sự",
+            "start": 34848,
+            "end": 34900,
+            "sha256": "0c9c52109743c09649aeaad032e69a3a8707faa1b4053cf0a38a8e1159151e6c",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=19",
+            "pages": [
+              19,
+              19
+            ],
+            "notes": [],
+            "citation_id": "[1]",
+            "chunk_id": "vbhn-135-2025:52#heading",
+            "role": "heading",
+            "citation_label": "Điều 52",
+            "used_in_answer": true,
+            "article_no": "52",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 19",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=19"
+          },
+          {
+            "id": "vbhn-135-2025:52/2",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "2. Các tình tiết đã được Bộ luật này quy định là dấu hiệu định tội hoặc định khung hình phạt thì không được coi là tình tiết tăng nặng.",
+            "start": 35983,
+            "end": 36118,
+            "sha256": "ec9ef3406a5adacd412f1ffbff4b3f0addb5f3b5b68fdffb707cf1f9c1652e8d",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=20",
+            "pages": [
+              20,
+              20
+            ],
+            "notes": [],
+            "citation_id": "[2]",
+            "chunk_id": "vbhn-135-2025:52/2",
+            "role": "clause",
+            "citation_label": "Điều 52, khoản 2",
+            "used_in_answer": true,
+            "article_no": "52",
+            "clause_no": "2",
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 20",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=20"
+          }
+        ],
+        "generated": false
+      },
+      "literal": 1
+    }
+  },
+  {
+    "id": "N02",
+    "arm": "v21",
+    "citations": 3,
+    "verified": 3,
+    "repeated_selection": true,
+    "v21": {
+      "response": {
+        "status": "quote",
+        "text": "### [1] Điều 11. Vô ý phạm tội\n\n[2] Vô ý phạm tội là phạm tội trong những trường hợp sau đây:\n\n[3] 2. Người phạm tội không thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội, mặc dù phải thấy trước và có thể thấy trước hậu quả đó.",
+        "citations": [
+          {
+            "id": "vbhn-135-2025:11#heading",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Điều 11. Vô ý phạm tội",
+            "start": 9614,
+            "end": 9636,
+            "sha256": "f16fc05507eccc551706b1b65680dd876a2577d3a8c842c64c50893b6711a1f9",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=6",
+            "pages": [
+              6,
+              6
+            ],
+            "notes": [],
+            "citation_id": "[1]",
+            "chunk_id": "vbhn-135-2025:11#heading",
+            "role": "heading",
+            "citation_label": "Điều 11",
+            "used_in_answer": true,
+            "article_no": "11",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 6",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=6"
+          },
+          {
+            "id": "vbhn-135-2025:11",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Vô ý phạm tội là phạm tội trong những trường hợp sau đây:",
+            "start": 9637,
+            "end": 9694,
+            "sha256": "9a76ddb995c03d1016de7c8c068cebd8a92fc3e58ca1b286cc2109481ef0893d",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=6",
+            "pages": [
+              6,
+              6
+            ],
+            "notes": [],
+            "citation_id": "[2]",
+            "chunk_id": "vbhn-135-2025:11",
+            "role": "lead",
+            "citation_label": "Điều 11",
+            "used_in_answer": true,
+            "article_no": "11",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 6",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=6"
+          },
+          {
+            "id": "vbhn-135-2025:11/2",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "2. Người phạm tội không thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội, mặc dù phải thấy trước và có thể thấy trước hậu quả đó.",
+            "start": 9857,
+            "end": 10007,
+            "sha256": "be364aedd30e8f0aa5ec2db1c6c366c495eaa4502e9873b27aed3450189ce7ac",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=6",
+            "pages": [
+              6,
+              6
+            ],
+            "notes": [],
+            "citation_id": "[3]",
+            "chunk_id": "vbhn-135-2025:11/2",
+            "role": "clause",
+            "citation_label": "Điều 11, khoản 2",
+            "used_in_answer": true,
+            "article_no": "11",
+            "clause_no": "2",
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 6",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=6"
+          }
+        ],
+        "generated": false
+      },
+      "literal": 1
+    },
+    "native_text": {
+      "response": {
+        "status": "quote",
+        "text": "### [1] Điều 11. Vô ý phạm tội\n\n[2] Vô ý phạm tội là phạm tội trong những trường hợp sau đây:\n\n[3] 2. Người phạm tội không thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội, mặc dù phải thấy trước và có thể thấy trước hậu quả đó.",
+        "citations": [
+          {
+            "id": "vbhn-135-2025:11#heading",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Điều 11. Vô ý phạm tội",
+            "start": 9614,
+            "end": 9636,
+            "sha256": "f16fc05507eccc551706b1b65680dd876a2577d3a8c842c64c50893b6711a1f9",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=6",
+            "pages": [
+              6,
+              6
+            ],
+            "notes": [],
+            "citation_id": "[1]",
+            "chunk_id": "vbhn-135-2025:11#heading",
+            "role": "heading",
+            "citation_label": "Điều 11",
+            "used_in_answer": true,
+            "article_no": "11",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 6",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=6"
+          },
+          {
+            "id": "vbhn-135-2025:11",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Vô ý phạm tội là phạm tội trong những trường hợp sau đây:",
+            "start": 9637,
+            "end": 9694,
+            "sha256": "9a76ddb995c03d1016de7c8c068cebd8a92fc3e58ca1b286cc2109481ef0893d",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=6",
+            "pages": [
+              6,
+              6
+            ],
+            "notes": [],
+            "citation_id": "[2]",
+            "chunk_id": "vbhn-135-2025:11",
+            "role": "lead",
+            "citation_label": "Điều 11",
+            "used_in_answer": true,
+            "article_no": "11",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 6",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=6"
+          },
+          {
+            "id": "vbhn-135-2025:11/2",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "2. Người phạm tội không thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội, mặc dù phải thấy trước và có thể thấy trước hậu quả đó.",
+            "start": 9857,
+            "end": 10007,
+            "sha256": "be364aedd30e8f0aa5ec2db1c6c366c495eaa4502e9873b27aed3450189ce7ac",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=6",
+            "pages": [
+              6,
+              6
+            ],
+            "notes": [],
+            "citation_id": "[3]",
+            "chunk_id": "vbhn-135-2025:11/2",
+            "role": "clause",
+            "citation_label": "Điều 11, khoản 2",
+            "used_in_answer": true,
+            "article_no": "11",
+            "clause_no": "2",
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 6",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=6"
+          }
+        ],
+        "generated": false
+      },
+      "literal": 1
+    }
+  },
+  {
+    "id": "N02",
+    "arm": "v1",
+    "citations": 2,
+    "verified": 2,
+    "repeated_selection": true
+  },
+  {
+    "id": "N03",
+    "arm": "v1",
+    "citations": 2,
+    "verified": 2,
+    "repeated_selection": true
+  },
+  {
+    "id": "N03",
+    "arm": "v21",
+    "citations": 2,
+    "verified": 2,
+    "repeated_selection": true,
+    "v21": {
+      "response": {
+        "status": "quote",
+        "text": "### [1] Điều 17. Đồng phạm\n\n[2] 4. Người đồng phạm không phải chịu trách nhiệm hình sự về hành vi vượt quá của người thực hành.",
+        "citations": [
+          {
+            "id": "vbhn-135-2025:17#heading",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Điều 17. Đồng phạm",
+            "start": 12076,
+            "end": 12094,
+            "sha256": "ffbaeefcd9b64f644e213890b1b3d89065ac7ca97b92e24eabc0d6be59acc7f9",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=7",
+            "pages": [
+              7,
+              7
+            ],
+            "notes": [],
+            "citation_id": "[1]",
+            "chunk_id": "vbhn-135-2025:17#heading",
+            "role": "heading",
+            "citation_label": "Điều 17",
+            "used_in_answer": true,
+            "article_no": "17",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 7",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=7"
+          },
+          {
+            "id": "vbhn-135-2025:17/4",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "4. Người đồng phạm không phải chịu trách nhiệm hình sự về hành vi vượt quá của người thực hành.",
+            "start": 12681,
+            "end": 12776,
+            "sha256": "b0aec0fe04abb828c5b72e7924e65adf4fc7edfd68dd2e79779f379d12eba03c",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=7",
+            "pages": [
+              7,
+              7
+            ],
+            "notes": [],
+            "citation_id": "[2]",
+            "chunk_id": "vbhn-135-2025:17/4",
+            "role": "clause",
+            "citation_label": "Điều 17, khoản 4",
+            "used_in_answer": true,
+            "article_no": "17",
+            "clause_no": "4",
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 7",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=7"
+          }
+        ],
+        "generated": false
+      },
+      "literal": 1
+    },
+    "native_text": {
+      "response": {
+        "status": "quote",
+        "text": "### [1] Điều 17. Đồng phạm\n\n[2] 4. Người đồng phạm không phải chịu trách nhiệm hình sự về hành vi vượt quá của người thực hành.",
+        "citations": [
+          {
+            "id": "vbhn-135-2025:17#heading",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Điều 17. Đồng phạm",
+            "start": 12076,
+            "end": 12094,
+            "sha256": "ffbaeefcd9b64f644e213890b1b3d89065ac7ca97b92e24eabc0d6be59acc7f9",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=7",
+            "pages": [
+              7,
+              7
+            ],
+            "notes": [],
+            "citation_id": "[1]",
+            "chunk_id": "vbhn-135-2025:17#heading",
+            "role": "heading",
+            "citation_label": "Điều 17",
+            "used_in_answer": true,
+            "article_no": "17",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 7",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=7"
+          },
+          {
+            "id": "vbhn-135-2025:17/4",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "4. Người đồng phạm không phải chịu trách nhiệm hình sự về hành vi vượt quá của người thực hành.",
+            "start": 12681,
+            "end": 12776,
+            "sha256": "b0aec0fe04abb828c5b72e7924e65adf4fc7edfd68dd2e79779f379d12eba03c",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=7",
+            "pages": [
+              7,
+              7
+            ],
+            "notes": [],
+            "citation_id": "[2]",
+            "chunk_id": "vbhn-135-2025:17/4",
+            "role": "clause",
+            "citation_label": "Điều 17, khoản 4",
+            "used_in_answer": true,
+            "article_no": "17",
+            "clause_no": "4",
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 7",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=7"
+          }
+        ],
+        "generated": false
+      },
+      "literal": 1
+    }
+  },
+  {
+    "id": "N04",
+    "arm": "v21",
+    "citations": 0,
+    "verified": 0,
+    "repeated_selection": true,
+    "v21": {
+      "response": {
+        "status": "clarify",
+        "text": "Vui lòng nêu rõ một điều, khoản hoặc điểm trong Bộ luật Hình sự để tra cứu.",
+        "citations": [],
+        "generated": false
+      },
+      "literal": 0
+    },
+    "native_text": {
+      "response": {
+        "status": "clarify",
+        "text": "Vui lòng nêu rõ một điều, khoản hoặc điểm trong Bộ luật Hình sự để tra cứu.",
+        "citations": [],
+        "generated": false
+      },
+      "literal": 0
+    }
+  },
+  {
+    "id": "N04",
+    "arm": "v1",
+    "citations": 4,
+    "verified": 4,
+    "repeated_selection": true
+  },
+  {
+    "id": "N05",
+    "arm": "v1",
+    "citations": 4,
+    "verified": 4,
+    "repeated_selection": true
+  },
+  {
+    "id": "N05",
+    "arm": "v21",
+    "citations": 2,
+    "verified": 2,
+    "repeated_selection": true,
+    "composition": "Expecting ',' delimiter: line 8 column 11 (char 417)",
+    "v21": {
+      "response": {
+        "status": "excerpts",
+        "text": "Chế độ tại máy chỉ trích nguyên văn. Để xem phần giải thích, hãy chọn mô hình trong cài đặt và gửi lại câu hỏi.\n\n### [1] Điều 38. Tù có thời hạn\n\n> [2] 2. Không áp dụng hình phạt tù có thời hạn đối với người lần đầu phạm tội ít nghiêm trọng do vô ý và có nơi cư trú rõ ràng.",
+        "citations": [
+          {
+            "id": "vbhn-135-2025:38#heading",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Điều 38. Tù có thời hạn",
+            "start": 25256,
+            "end": 25279,
+            "sha256": "95731c62f1983c4fb92ca7962a26c78a740f765fe463168cc4f4d489d94b7891",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=14",
+            "pages": [
+              14,
+              14
+            ],
+            "notes": [],
+            "citation_id": "[1]",
+            "chunk_id": "vbhn-135-2025:38#heading",
+            "role": "heading",
+            "citation_label": "Điều 38",
+            "used_in_answer": true,
+            "article_no": "38",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 14",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=14"
+          },
+          {
+            "id": "vbhn-135-2025:38/2",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "2. Không áp dụng hình phạt tù có thời hạn đối với người lần đầu phạm tội ít nghiêm trọng do vô ý và có nơi cư trú rõ ràng.",
+            "start": 25612,
+            "end": 25734,
+            "sha256": "f82b73a8f7946dcb374c39bb07984fde0f48a2743a84fc1736b89c51496b53bf",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=14",
+            "pages": [
+              14,
+              14
+            ],
+            "notes": [],
+            "citation_id": "[2]",
+            "chunk_id": "vbhn-135-2025:38/2",
+            "role": "clause",
+            "citation_label": "Điều 38, khoản 2",
+            "used_in_answer": true,
+            "article_no": "38",
+            "clause_no": "2",
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 14",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=14"
+          }
+        ],
+        "generated": false
+      },
+      "literal": 1
+    },
+    "native_text": {
+      "response": {
+        "status": "excerpts",
+        "text": "Chế độ tại máy chỉ trích nguyên văn. Để xem phần giải thích, hãy chọn mô hình trong cài đặt và gửi lại câu hỏi.\n\n### [1] Điều 38. Tù có thời hạn\n\n> [2] 2. Không áp dụng hình phạt tù có thời hạn đối với người lần đầu phạm tội ít nghiêm trọng do vô ý và có nơi cư trú rõ ràng.",
+        "citations": [
+          {
+            "id": "vbhn-135-2025:38#heading",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Điều 38. Tù có thời hạn",
+            "start": 25256,
+            "end": 25279,
+            "sha256": "95731c62f1983c4fb92ca7962a26c78a740f765fe463168cc4f4d489d94b7891",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=14",
+            "pages": [
+              14,
+              14
+            ],
+            "notes": [],
+            "citation_id": "[1]",
+            "chunk_id": "vbhn-135-2025:38#heading",
+            "role": "heading",
+            "citation_label": "Điều 38",
+            "used_in_answer": true,
+            "article_no": "38",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 14",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=14"
+          },
+          {
+            "id": "vbhn-135-2025:38/2",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "2. Không áp dụng hình phạt tù có thời hạn đối với người lần đầu phạm tội ít nghiêm trọng do vô ý và có nơi cư trú rõ ràng.",
+            "start": 25612,
+            "end": 25734,
+            "sha256": "f82b73a8f7946dcb374c39bb07984fde0f48a2743a84fc1736b89c51496b53bf",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=14",
+            "pages": [
+              14,
+              14
+            ],
+            "notes": [],
+            "citation_id": "[2]",
+            "chunk_id": "vbhn-135-2025:38/2",
+            "role": "clause",
+            "citation_label": "Điều 38, khoản 2",
+            "used_in_answer": true,
+            "article_no": "38",
+            "clause_no": "2",
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 14",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=14"
+          }
+        ],
+        "generated": false
+      },
+      "literal": 1
+    }
+  },
+  {
+    "id": "N06",
+    "arm": "v21",
+    "citations": 1,
+    "verified": 1,
+    "repeated_selection": true,
+    "composition": "answer",
+    "v21": {
+      "response": {
+        "status": "excerpts",
+        "text": "Chế độ tại máy chỉ trích nguyên văn. Để xem phần giải thích, hãy chọn mô hình trong cài đặt và gửi lại câu hỏi.\n\n### [1] Điều 83. Căn cứ quyết định hình phạt đối với pháp nhân thương mại phạm tội\n\n> [2] Khi quyết định hình phạt, Tòa án căn cứ vào quy định của Bộ luật này, cân nhắc tính chất và mức độ nguy hiểm cho xã hội của hành vi phạm tội, việc chấp hành pháp luật của pháp nhân thương mại và các tình tiết giảm nhẹ và tăng nặng trách nhiệm hình sự áp dụng đối với pháp nhân thương mại.",
+        "citations": [
+          {
+            "id": "vbhn-135-2025:83#heading",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Điều 83. Căn cứ quyết định hình phạt đối với pháp nhân thương mại phạm tội",
+            "start": 63717,
+            "end": 63791,
+            "sha256": "24f742b607d6f7a9249c7d8a489a884606903fe88f5241fc939caf37dcbb70e5",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=33",
+            "pages": [
+              33,
+              33
+            ],
+            "notes": [],
+            "citation_id": "[1]",
+            "chunk_id": "vbhn-135-2025:83#heading",
+            "role": "heading",
+            "citation_label": "Điều 83",
+            "used_in_answer": true,
+            "article_no": "83",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 33",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=33"
+          },
+          {
+            "id": "vbhn-135-2025:83",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Khi quyết định hình phạt, Tòa án căn cứ vào quy định của Bộ luật này, cân nhắc tính chất và mức độ nguy hiểm cho xã hội của hành vi phạm tội, việc chấp hành pháp luật của pháp nhân thương mại và các tình tiết giảm nhẹ và tăng nặng trách nhiệm hình sự áp dụng đối với pháp nhân thương mại.",
+            "start": 63792,
+            "end": 64080,
+            "sha256": "8457523ba6495085377e23d7d35dc8f576d038f4a11b4fa236d903152b5639ae",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=33",
+            "pages": [
+              33,
+              33
+            ],
+            "notes": [],
+            "citation_id": "[2]",
+            "chunk_id": "vbhn-135-2025:83",
+            "role": "body",
+            "citation_label": "Điều 83",
+            "used_in_answer": true,
+            "article_no": "83",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 33",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=33"
+          }
+        ],
+        "generated": false
+      },
+      "literal": 0
+    },
+    "native_text": {
+      "response": {
+        "status": "excerpts",
+        "text": "Chế độ tại máy chỉ trích nguyên văn. Để xem phần giải thích, hãy chọn mô hình trong cài đặt và gửi lại câu hỏi.\n\n### [1] Điều 83. Căn cứ quyết định hình phạt đối với pháp nhân thương mại phạm tội\n\n> [2] Khi quyết định hình phạt, Tòa án căn cứ vào quy định của Bộ luật này, cân nhắc tính chất và mức độ nguy hiểm cho xã hội của hành vi phạm tội, việc chấp hành pháp luật của pháp nhân thương mại và các tình tiết giảm nhẹ và tăng nặng trách nhiệm hình sự áp dụng đối với pháp nhân thương mại.",
+        "citations": [
+          {
+            "id": "vbhn-135-2025:83#heading",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Điều 83. Căn cứ quyết định hình phạt đối với pháp nhân thương mại phạm tội",
+            "start": 63717,
+            "end": 63791,
+            "sha256": "24f742b607d6f7a9249c7d8a489a884606903fe88f5241fc939caf37dcbb70e5",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=33",
+            "pages": [
+              33,
+              33
+            ],
+            "notes": [],
+            "citation_id": "[1]",
+            "chunk_id": "vbhn-135-2025:83#heading",
+            "role": "heading",
+            "citation_label": "Điều 83",
+            "used_in_answer": true,
+            "article_no": "83",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 33",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=33"
+          },
+          {
+            "id": "vbhn-135-2025:83",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Khi quyết định hình phạt, Tòa án căn cứ vào quy định của Bộ luật này, cân nhắc tính chất và mức độ nguy hiểm cho xã hội của hành vi phạm tội, việc chấp hành pháp luật của pháp nhân thương mại và các tình tiết giảm nhẹ và tăng nặng trách nhiệm hình sự áp dụng đối với pháp nhân thương mại.",
+            "start": 63792,
+            "end": 64080,
+            "sha256": "8457523ba6495085377e23d7d35dc8f576d038f4a11b4fa236d903152b5639ae",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=33",
+            "pages": [
+              33,
+              33
+            ],
+            "notes": [],
+            "citation_id": "[2]",
+            "chunk_id": "vbhn-135-2025:83",
+            "role": "body",
+            "citation_label": "Điều 83",
+            "used_in_answer": true,
+            "article_no": "83",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 33",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=33"
+          }
+        ],
+        "generated": false
+      },
+      "literal": 0
+    }
+  },
+  {
+    "id": "N06",
+    "arm": "v1",
+    "citations": 3,
+    "verified": 3,
+    "repeated_selection": true
+  },
+  {
+    "id": "N07",
+    "arm": "v1",
+    "citations": 2,
+    "verified": 2,
+    "repeated_selection": true
+  },
+  {
+    "id": "N07",
+    "arm": "v21",
+    "citations": 1,
+    "verified": 1,
+    "repeated_selection": true,
+    "composition": "answer",
+    "v21": {
+      "response": {
+        "status": "excerpts",
+        "text": "Chế độ tại máy chỉ trích nguyên văn. Để xem phần giải thích, hãy chọn mô hình trong cài đặt và gửi lại câu hỏi.\n\n### [1] Điều 20. Sự kiện bất ngờ\n\n> [2] Người thực hiện hành vi gây hậu quả nguy hại cho xã hội trong trường hợp không thể thấy trước hoặc không buộc phải thấy trước hậu quả của hành vi đó, thì không phải chịu trách nhiệm hình sự.",
+        "citations": [
+          {
+            "id": "vbhn-135-2025:20#heading",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Điều 20. Sự kiện bất ngờ",
+            "start": 14418,
+            "end": 14442,
+            "sha256": "04e374b9a821e842f068f1c541bc116a94afd7642d1b6251f03c0b3fb1f8e97d",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=8",
+            "pages": [
+              8,
+              8
+            ],
+            "notes": [],
+            "citation_id": "[1]",
+            "chunk_id": "vbhn-135-2025:20#heading",
+            "role": "heading",
+            "citation_label": "Điều 20",
+            "used_in_answer": true,
+            "article_no": "20",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 8",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=8"
+          },
+          {
+            "id": "vbhn-135-2025:20",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Người thực hiện hành vi gây hậu quả nguy hại cho xã hội trong trường hợp không thể thấy trước hoặc không buộc phải thấy trước hậu quả của hành vi đó, thì không phải chịu trách nhiệm hình sự.",
+            "start": 14443,
+            "end": 14633,
+            "sha256": "9820b25e381bfae2e6e3ef7a70dbaf129260a95f9f239c6a0d3eae2af75b0d76",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=8",
+            "pages": [
+              8,
+              8
+            ],
+            "notes": [],
+            "citation_id": "[2]",
+            "chunk_id": "vbhn-135-2025:20",
+            "role": "body",
+            "citation_label": "Điều 20",
+            "used_in_answer": true,
+            "article_no": "20",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 8",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=8"
+          }
+        ],
+        "generated": false
+      },
+      "literal": 1
+    },
+    "native_text": {
+      "response": {
+        "status": "excerpts",
+        "text": "Chế độ tại máy chỉ trích nguyên văn. Để xem phần giải thích, hãy chọn mô hình trong cài đặt và gửi lại câu hỏi.\n\n### [1] Điều 20. Sự kiện bất ngờ\n\n> [2] Người thực hiện hành vi gây hậu quả nguy hại cho xã hội trong trường hợp không thể thấy trước hoặc không buộc phải thấy trước hậu quả của hành vi đó, thì không phải chịu trách nhiệm hình sự.",
+        "citations": [
+          {
+            "id": "vbhn-135-2025:20#heading",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Điều 20. Sự kiện bất ngờ",
+            "start": 14418,
+            "end": 14442,
+            "sha256": "04e374b9a821e842f068f1c541bc116a94afd7642d1b6251f03c0b3fb1f8e97d",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=8",
+            "pages": [
+              8,
+              8
+            ],
+            "notes": [],
+            "citation_id": "[1]",
+            "chunk_id": "vbhn-135-2025:20#heading",
+            "role": "heading",
+            "citation_label": "Điều 20",
+            "used_in_answer": true,
+            "article_no": "20",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 8",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=8"
+          },
+          {
+            "id": "vbhn-135-2025:20",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Người thực hiện hành vi gây hậu quả nguy hại cho xã hội trong trường hợp không thể thấy trước hoặc không buộc phải thấy trước hậu quả của hành vi đó, thì không phải chịu trách nhiệm hình sự.",
+            "start": 14443,
+            "end": 14633,
+            "sha256": "9820b25e381bfae2e6e3ef7a70dbaf129260a95f9f239c6a0d3eae2af75b0d76",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=8",
+            "pages": [
+              8,
+              8
+            ],
+            "notes": [],
+            "citation_id": "[2]",
+            "chunk_id": "vbhn-135-2025:20",
+            "role": "body",
+            "citation_label": "Điều 20",
+            "used_in_answer": true,
+            "article_no": "20",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 8",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=8"
+          }
+        ],
+        "generated": false
+      },
+      "literal": 1
+    }
+  },
+  {
+    "id": "N08",
+    "arm": "v21",
+    "citations": 1,
+    "verified": 1,
+    "repeated_selection": true,
+    "composition": "answer",
+    "v21": {
+      "response": {
+        "status": "excerpts",
+        "text": "Chế độ tại máy chỉ trích nguyên văn. Để xem phần giải thích, hãy chọn mô hình trong cài đặt và gửi lại câu hỏi.\n\n### [1] Điều 321. Tội đánh bạc\n\n> [2] 1. Người nào đánh bạc trái phép dưới bất kỳ hình thức nào được thua bằng tiền hay hiện vật trị giá từ 5.000.000 đồng đến dưới 50.000.000 đồng hoặc dưới 5.000.000 đồng nhưng đã bị xử phạt vi phạm hành chính về hành vi này hoặc hành vi quy định tại Điều 322 của Bộ luật này hoặc đã bị kết án về tội này hoặc tội quy định tại Điều 322 của Bộ luật này, chưa được xóa án tích mà còn vi phạm, thì bị phạt tiền từ 20.000.000 đồng đến 100.000.000 đồng, phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù từ 06 tháng đến 03 năm.\n\n> [3] 3. Người phạm tội còn có thể bị phạt tiền từ 10.000.000 đồng đến 50.000.000 đồng.",
+        "citations": [
+          {
+            "id": "vbhn-135-2025:321#heading",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Điều 321. Tội đánh bạc",
+            "start": 422038,
+            "end": 422060,
+            "sha256": "2e4041dc98304bf79c02a09918c5a88a8cbec1cd160d55ae91bbca8349a2c717",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=222",
+            "pages": [
+              222,
+              222
+            ],
+            "notes": [],
+            "citation_id": "[1]",
+            "chunk_id": "vbhn-135-2025:321#heading",
+            "role": "heading",
+            "citation_label": "Điều 321",
+            "used_in_answer": true,
+            "article_no": "321",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 222",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=222"
+          },
+          {
+            "id": "vbhn-135-2025:321/1",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "1. Người nào đánh bạc trái phép dưới bất kỳ hình thức nào được thua bằng tiền hay hiện vật trị giá từ 5.000.000 đồng đến dưới 50.000.000 đồng hoặc dưới 5.000.000 đồng nhưng đã bị xử phạt vi phạm hành chính về hành vi này hoặc hành vi quy định tại Điều 322 của Bộ luật này hoặc đã bị kết án về tội này hoặc tội quy định tại Điều 322 của Bộ luật này, chưa được xóa án tích mà còn vi phạm, thì bị phạt tiền từ 20.000.000 đồng đến 100.000.000 đồng, phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù từ 06 tháng đến 03 năm.",
+            "start": 422061,
+            "end": 422581,
+            "sha256": "7327c45b616e6d166312b7ab85dc3b664834e8e53fe1ad2853b7a63faa270eb5",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=222",
+            "pages": [
+              222,
+              222
+            ],
+            "notes": [
+              314
+            ],
+            "citation_id": "[2]",
+            "chunk_id": "vbhn-135-2025:321/1",
+            "role": "clause",
+            "citation_label": "Điều 321, khoản 1",
+            "used_in_answer": true,
+            "article_no": "321",
+            "clause_no": "1",
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 222",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=222"
+          },
+          {
+            "id": "vbhn-135-2025:321/3",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "3. Người phạm tội còn có thể bị phạt tiền từ 10.000.000 đồng đến 50.000.000 đồng.",
+            "start": 422885,
+            "end": 422966,
+            "sha256": "404fbce500c15fc6cfb142dbccce28a72e8a4efb3f79c5354c81ca7c4138e3ec",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=222",
+            "pages": [
+              222,
+              222
+            ],
+            "notes": [],
+            "citation_id": "[3]",
+            "chunk_id": "vbhn-135-2025:321/3",
+            "role": "clause",
+            "citation_label": "Điều 321, khoản 3",
+            "used_in_answer": true,
+            "article_no": "321",
+            "clause_no": "3",
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 222",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=222"
+          }
+        ],
+        "generated": false
+      },
+      "literal": 1
+    },
+    "native_text": {
+      "response": {
+        "status": "excerpts",
+        "text": "Chế độ tại máy chỉ trích nguyên văn. Để xem phần giải thích, hãy chọn mô hình trong cài đặt và gửi lại câu hỏi.\n\n### [1] Điều 321. Tội đánh bạc\n\n> [2] 1. Người nào đánh bạc trái phép dưới bất kỳ hình thức nào được thua bằng tiền hay hiện vật trị giá từ 5.000.000 đồng đến dưới 50.000.000 đồng hoặc dưới 5.000.000 đồng nhưng đã bị xử phạt vi phạm hành chính về hành vi này hoặc hành vi quy định tại Điều 322 của Bộ luật này hoặc đã bị kết án về tội này hoặc tội quy định tại Điều 322 của Bộ luật này, chưa được xóa án tích mà còn vi phạm, thì bị phạt tiền từ 20.000.000 đồng đến 100.000.000 đồng, phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù từ 06 tháng đến 03 năm.\n\n> [3] 3. Người phạm tội còn có thể bị phạt tiền từ 10.000.000 đồng đến 50.000.000 đồng.",
+        "citations": [
+          {
+            "id": "vbhn-135-2025:321#heading",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Điều 321. Tội đánh bạc",
+            "start": 422038,
+            "end": 422060,
+            "sha256": "2e4041dc98304bf79c02a09918c5a88a8cbec1cd160d55ae91bbca8349a2c717",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=222",
+            "pages": [
+              222,
+              222
+            ],
+            "notes": [],
+            "citation_id": "[1]",
+            "chunk_id": "vbhn-135-2025:321#heading",
+            "role": "heading",
+            "citation_label": "Điều 321",
+            "used_in_answer": true,
+            "article_no": "321",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 222",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=222"
+          },
+          {
+            "id": "vbhn-135-2025:321/1",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "1. Người nào đánh bạc trái phép dưới bất kỳ hình thức nào được thua bằng tiền hay hiện vật trị giá từ 5.000.000 đồng đến dưới 50.000.000 đồng hoặc dưới 5.000.000 đồng nhưng đã bị xử phạt vi phạm hành chính về hành vi này hoặc hành vi quy định tại Điều 322 của Bộ luật này hoặc đã bị kết án về tội này hoặc tội quy định tại Điều 322 của Bộ luật này, chưa được xóa án tích mà còn vi phạm, thì bị phạt tiền từ 20.000.000 đồng đến 100.000.000 đồng, phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù từ 06 tháng đến 03 năm.",
+            "start": 422061,
+            "end": 422581,
+            "sha256": "7327c45b616e6d166312b7ab85dc3b664834e8e53fe1ad2853b7a63faa270eb5",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=222",
+            "pages": [
+              222,
+              222
+            ],
+            "notes": [
+              314
+            ],
+            "citation_id": "[2]",
+            "chunk_id": "vbhn-135-2025:321/1",
+            "role": "clause",
+            "citation_label": "Điều 321, khoản 1",
+            "used_in_answer": true,
+            "article_no": "321",
+            "clause_no": "1",
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 222",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=222"
+          },
+          {
+            "id": "vbhn-135-2025:321/3",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "3. Người phạm tội còn có thể bị phạt tiền từ 10.000.000 đồng đến 50.000.000 đồng.",
+            "start": 422885,
+            "end": 422966,
+            "sha256": "404fbce500c15fc6cfb142dbccce28a72e8a4efb3f79c5354c81ca7c4138e3ec",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=222",
+            "pages": [
+              222,
+              222
+            ],
+            "notes": [],
+            "citation_id": "[3]",
+            "chunk_id": "vbhn-135-2025:321/3",
+            "role": "clause",
+            "citation_label": "Điều 321, khoản 3",
+            "used_in_answer": true,
+            "article_no": "321",
+            "clause_no": "3",
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 222",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=222"
+          }
+        ],
+        "generated": false
+      },
+      "literal": 1
+    }
+  },
+  {
+    "id": "N08",
+    "arm": "v1",
+    "citations": 4,
+    "verified": 4,
+    "repeated_selection": true
+  },
+  {
+    "id": "N09",
+    "arm": "v1",
+    "citations": 3,
+    "verified": 3,
+    "repeated_selection": true
+  },
+  {
+    "id": "N09",
+    "arm": "v21",
+    "citations": 4,
+    "verified": 4,
+    "repeated_selection": true,
+    "composition": "Unverified claim",
+    "v21": {
+      "response": {
+        "status": "excerpts",
+        "text": "Chế độ tại máy chỉ trích nguyên văn. Để xem phần giải thích, hãy chọn mô hình trong cài đặt và gửi lại câu hỏi.\n\n### [1] Điều 35. Phạt tiền\n\n> [2] 3. Mức tiền phạt được quyết định căn cứ vào tính chất và mức độ nguy hiểm của tội phạm, đồng thời có xét đến tình hình tài sản của người phạm tội, sự biến động của giá cả, nhưng không được thấp hơn 1.000.000 đồng.\n\n### [3] Điều 77. Phạt tiền\n\n> [4] 2. Mức tiền phạt được quyết định căn cứ vào tính chất, mức độ nguy hiểm của tội phạm và có xét đến tình hình tài chính của pháp nhân thương mại phạm tội, sự biến động của giá cả nhưng không được thấp hơn 50.000.000 đồng.",
+        "citations": [
+          {
+            "id": "vbhn-135-2025:35#heading",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Điều 35. Phạt tiền",
+            "start": 22288,
+            "end": 22306,
+            "sha256": "a30c8fa8d99d1371a8487a30f2c17441c35174a9212c4ffe52abd18fa9870c3c",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=12",
+            "pages": [
+              12,
+              12
+            ],
+            "notes": [],
+            "citation_id": "[1]",
+            "chunk_id": "vbhn-135-2025:35#heading",
+            "role": "heading",
+            "citation_label": "Điều 35",
+            "used_in_answer": true,
+            "article_no": "35",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 12",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=12"
+          },
+          {
+            "id": "vbhn-135-2025:35/3",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "3. Mức tiền phạt được quyết định căn cứ vào tính chất và mức độ nguy hiểm của tội phạm, đồng thời có xét đến tình hình tài sản của người phạm tội, sự biến động của giá cả, nhưng không được thấp hơn 1.000.000 đồng.",
+            "start": 22780,
+            "end": 22993,
+            "sha256": "73cc1a05b3611e7df00d6ddcbd824c4ce2e37797a8689a30e8176d13823cfbb2",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=13",
+            "pages": [
+              13,
+              13
+            ],
+            "notes": [],
+            "citation_id": "[2]",
+            "chunk_id": "vbhn-135-2025:35/3",
+            "role": "clause",
+            "citation_label": "Điều 35, khoản 3",
+            "used_in_answer": true,
+            "article_no": "35",
+            "clause_no": "3",
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 13",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=13"
+          },
+          {
+            "id": "vbhn-135-2025:77#heading",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Điều 77. Phạt tiền",
+            "start": 59389,
+            "end": 59407,
+            "sha256": "a4685e84500d72acf8e602b96e07ddd7bc173439bc410788f433253125d0f9c4",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=30",
+            "pages": [
+              30,
+              30
+            ],
+            "notes": [],
+            "citation_id": "[3]",
+            "chunk_id": "vbhn-135-2025:77#heading",
+            "role": "heading",
+            "citation_label": "Điều 77",
+            "used_in_answer": true,
+            "article_no": "77",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 30",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=30"
+          },
+          {
+            "id": "vbhn-135-2025:77/2",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "2. Mức tiền phạt được quyết định căn cứ vào tính chất, mức độ nguy hiểm của tội phạm và có xét đến tình hình tài chính của pháp nhân thương mại phạm tội, sự biến động của giá cả nhưng không được thấp hơn 50.000.000 đồng.",
+            "start": 59515,
+            "end": 59735,
+            "sha256": "84c927d8d5407d4bd66c09ce770d6ecc7ac012314056c3eb69ecbbb1324ae914",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=31",
+            "pages": [
+              31,
+              31
+            ],
+            "notes": [],
+            "citation_id": "[4]",
+            "chunk_id": "vbhn-135-2025:77/2",
+            "role": "clause",
+            "citation_label": "Điều 77, khoản 2",
+            "used_in_answer": true,
+            "article_no": "77",
+            "clause_no": "2",
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 31",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=31"
+          }
+        ],
+        "generated": false
+      },
+      "literal": 1
+    },
+    "native_text": {
+      "response": {
+        "status": "excerpts",
+        "text": "Chế độ tại máy chỉ trích nguyên văn. Để xem phần giải thích, hãy chọn mô hình trong cài đặt và gửi lại câu hỏi.\n\n### [1] Điều 35. Phạt tiền\n\n> [2] 3. Mức tiền phạt được quyết định căn cứ vào tính chất và mức độ nguy hiểm của tội phạm, đồng thời có xét đến tình hình tài sản của người phạm tội, sự biến động của giá cả, nhưng không được thấp hơn 1.000.000 đồng.\n\n### [3] Điều 77. Phạt tiền\n\n> [4] 2. Mức tiền phạt được quyết định căn cứ vào tính chất, mức độ nguy hiểm của tội phạm và có xét đến tình hình tài chính của pháp nhân thương mại phạm tội, sự biến động của giá cả nhưng không được thấp hơn 50.000.000 đồng.",
+        "citations": [
+          {
+            "id": "vbhn-135-2025:35#heading",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Điều 35. Phạt tiền",
+            "start": 22288,
+            "end": 22306,
+            "sha256": "a30c8fa8d99d1371a8487a30f2c17441c35174a9212c4ffe52abd18fa9870c3c",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=12",
+            "pages": [
+              12,
+              12
+            ],
+            "notes": [],
+            "citation_id": "[1]",
+            "chunk_id": "vbhn-135-2025:35#heading",
+            "role": "heading",
+            "citation_label": "Điều 35",
+            "used_in_answer": true,
+            "article_no": "35",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 12",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=12"
+          },
+          {
+            "id": "vbhn-135-2025:35/3",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "3. Mức tiền phạt được quyết định căn cứ vào tính chất và mức độ nguy hiểm của tội phạm, đồng thời có xét đến tình hình tài sản của người phạm tội, sự biến động của giá cả, nhưng không được thấp hơn 1.000.000 đồng.",
+            "start": 22780,
+            "end": 22993,
+            "sha256": "73cc1a05b3611e7df00d6ddcbd824c4ce2e37797a8689a30e8176d13823cfbb2",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=13",
+            "pages": [
+              13,
+              13
+            ],
+            "notes": [],
+            "citation_id": "[2]",
+            "chunk_id": "vbhn-135-2025:35/3",
+            "role": "clause",
+            "citation_label": "Điều 35, khoản 3",
+            "used_in_answer": true,
+            "article_no": "35",
+            "clause_no": "3",
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 13",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=13"
+          },
+          {
+            "id": "vbhn-135-2025:77#heading",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Điều 77. Phạt tiền",
+            "start": 59389,
+            "end": 59407,
+            "sha256": "a4685e84500d72acf8e602b96e07ddd7bc173439bc410788f433253125d0f9c4",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=30",
+            "pages": [
+              30,
+              30
+            ],
+            "notes": [],
+            "citation_id": "[3]",
+            "chunk_id": "vbhn-135-2025:77#heading",
+            "role": "heading",
+            "citation_label": "Điều 77",
+            "used_in_answer": true,
+            "article_no": "77",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 30",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=30"
+          },
+          {
+            "id": "vbhn-135-2025:77/2",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "2. Mức tiền phạt được quyết định căn cứ vào tính chất, mức độ nguy hiểm của tội phạm và có xét đến tình hình tài chính của pháp nhân thương mại phạm tội, sự biến động của giá cả nhưng không được thấp hơn 50.000.000 đồng.",
+            "start": 59515,
+            "end": 59735,
+            "sha256": "84c927d8d5407d4bd66c09ce770d6ecc7ac012314056c3eb69ecbbb1324ae914",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=31",
+            "pages": [
+              31,
+              31
+            ],
+            "notes": [],
+            "citation_id": "[4]",
+            "chunk_id": "vbhn-135-2025:77/2",
+            "role": "clause",
+            "citation_label": "Điều 77, khoản 2",
+            "used_in_answer": true,
+            "article_no": "77",
+            "clause_no": "2",
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 31",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=31"
+          }
+        ],
+        "generated": false
+      },
+      "literal": 1
+    }
+  },
+  {
+    "id": "N10",
+    "arm": "v21",
+    "citations": 4,
+    "verified": 4,
+    "repeated_selection": true,
+    "composition": "answer",
+    "v21": {
+      "response": {
+        "status": "excerpts",
+        "text": "Chế độ tại máy chỉ trích nguyên văn. Để xem phần giải thích, hãy chọn mô hình trong cài đặt và gửi lại câu hỏi.\n\n### [1] Điều 15. Phạm tội chưa đạt\n\n> [2] Phạm tội chưa đạt là cố ý thực hiện tội phạm nhưng không thực hiện được đến cùng vì những nguyên nhân ngoài ý muốn của người phạm tội.\n> Người phạm tội chưa đạt phải chịu trách nhiệm hình sự về tội phạm chưa đạt.\n\n### [3] Điều 16. Tự ý nửa chừng chấm dứt việc phạm tội\n\n> [4] Tự ý nửa chừng chấm dứt việc phạm tội là tự mình không thực hiện tội phạm đến cùng, tuy không có gì ngăn cản.\n> Người tự ý nửa chừng chấm dứt việc phạm tội được miễn trách nhiệm hình sự về tội định phạm; nếu hành vi thực tế đã thực hiện có đủ yếu tố cấu thành của một tội khác, thì người đó phải chịu trách nhiệm hình sự về tội này.",
+        "citations": [
+          {
+            "id": "vbhn-135-2025:15#heading",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Điều 15. Phạm tội chưa đạt",
+            "start": 11460,
+            "end": 11486,
+            "sha256": "5fc0d1debf409ec3d9f9568dd8a7620ece1361f5a62f5e4f748fec479baa39c1",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=7",
+            "pages": [
+              7,
+              7
+            ],
+            "notes": [],
+            "citation_id": "[1]",
+            "chunk_id": "vbhn-135-2025:15#heading",
+            "role": "heading",
+            "citation_label": "Điều 15",
+            "used_in_answer": true,
+            "article_no": "15",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 7",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=7"
+          },
+          {
+            "id": "vbhn-135-2025:15",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Phạm tội chưa đạt là cố ý thực hiện tội phạm nhưng không thực hiện được đến cùng vì những nguyên nhân ngoài ý muốn của người phạm tội.\nNgười phạm tội chưa đạt phải chịu trách nhiệm hình sự về tội phạm chưa đạt.",
+            "start": 11487,
+            "end": 11697,
+            "sha256": "155069324724fa8c3a165257f5f48189c30e874327ffcaca4184952a1115001f",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=7",
+            "pages": [
+              7,
+              7
+            ],
+            "notes": [],
+            "citation_id": "[2]",
+            "chunk_id": "vbhn-135-2025:15",
+            "role": "body",
+            "citation_label": "Điều 15",
+            "used_in_answer": true,
+            "article_no": "15",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 7",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=7"
+          },
+          {
+            "id": "vbhn-135-2025:16#heading",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Điều 16. Tự ý nửa chừng chấm dứt việc phạm tội",
+            "start": 11698,
+            "end": 11744,
+            "sha256": "31d1625573e53886718b5647e9a7f5bbd21e2240eb519d603b62858438e7c227",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=7",
+            "pages": [
+              7,
+              7
+            ],
+            "notes": [],
+            "citation_id": "[3]",
+            "chunk_id": "vbhn-135-2025:16#heading",
+            "role": "heading",
+            "citation_label": "Điều 16",
+            "used_in_answer": true,
+            "article_no": "16",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 7",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=7"
+          },
+          {
+            "id": "vbhn-135-2025:16",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Tự ý nửa chừng chấm dứt việc phạm tội là tự mình không thực hiện tội phạm đến cùng, tuy không có gì ngăn cản.\nNgười tự ý nửa chừng chấm dứt việc phạm tội được miễn trách nhiệm hình sự về tội định phạm; nếu hành vi thực tế đã thực hiện có đủ yếu tố cấu thành của một tội khác, thì người đó phải chịu trách nhiệm hình sự về tội này.",
+            "start": 11745,
+            "end": 12075,
+            "sha256": "f56ea45168d5fe85093e1e6e39db3d8d82520c5996d6d09bdc24104bee469420",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=7",
+            "pages": [
+              7,
+              7
+            ],
+            "notes": [],
+            "citation_id": "[4]",
+            "chunk_id": "vbhn-135-2025:16",
+            "role": "body",
+            "citation_label": "Điều 16",
+            "used_in_answer": true,
+            "article_no": "16",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 7",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=7"
+          }
+        ],
+        "generated": false
+      },
+      "literal": 1
+    },
+    "native_text": {
+      "response": {
+        "status": "excerpts",
+        "text": "Chế độ tại máy chỉ trích nguyên văn. Để xem phần giải thích, hãy chọn mô hình trong cài đặt và gửi lại câu hỏi.\n\n### [1] Điều 15. Phạm tội chưa đạt\n\n> [2] Phạm tội chưa đạt là cố ý thực hiện tội phạm nhưng không thực hiện được đến cùng vì những nguyên nhân ngoài ý muốn của người phạm tội.\n> Người phạm tội chưa đạt phải chịu trách nhiệm hình sự về tội phạm chưa đạt.\n\n### [3] Điều 16. Tự ý nửa chừng chấm dứt việc phạm tội\n\n> [4] Tự ý nửa chừng chấm dứt việc phạm tội là tự mình không thực hiện tội phạm đến cùng, tuy không có gì ngăn cản.\n> Người tự ý nửa chừng chấm dứt việc phạm tội được miễn trách nhiệm hình sự về tội định phạm; nếu hành vi thực tế đã thực hiện có đủ yếu tố cấu thành của một tội khác, thì người đó phải chịu trách nhiệm hình sự về tội này.",
+        "citations": [
+          {
+            "id": "vbhn-135-2025:15#heading",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Điều 15. Phạm tội chưa đạt",
+            "start": 11460,
+            "end": 11486,
+            "sha256": "5fc0d1debf409ec3d9f9568dd8a7620ece1361f5a62f5e4f748fec479baa39c1",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=7",
+            "pages": [
+              7,
+              7
+            ],
+            "notes": [],
+            "citation_id": "[1]",
+            "chunk_id": "vbhn-135-2025:15#heading",
+            "role": "heading",
+            "citation_label": "Điều 15",
+            "used_in_answer": true,
+            "article_no": "15",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 7",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=7"
+          },
+          {
+            "id": "vbhn-135-2025:15",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Phạm tội chưa đạt là cố ý thực hiện tội phạm nhưng không thực hiện được đến cùng vì những nguyên nhân ngoài ý muốn của người phạm tội.\nNgười phạm tội chưa đạt phải chịu trách nhiệm hình sự về tội phạm chưa đạt.",
+            "start": 11487,
+            "end": 11697,
+            "sha256": "155069324724fa8c3a165257f5f48189c30e874327ffcaca4184952a1115001f",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=7",
+            "pages": [
+              7,
+              7
+            ],
+            "notes": [],
+            "citation_id": "[2]",
+            "chunk_id": "vbhn-135-2025:15",
+            "role": "body",
+            "citation_label": "Điều 15",
+            "used_in_answer": true,
+            "article_no": "15",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 7",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=7"
+          },
+          {
+            "id": "vbhn-135-2025:16#heading",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Điều 16. Tự ý nửa chừng chấm dứt việc phạm tội",
+            "start": 11698,
+            "end": 11744,
+            "sha256": "31d1625573e53886718b5647e9a7f5bbd21e2240eb519d603b62858438e7c227",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=7",
+            "pages": [
+              7,
+              7
+            ],
+            "notes": [],
+            "citation_id": "[3]",
+            "chunk_id": "vbhn-135-2025:16#heading",
+            "role": "heading",
+            "citation_label": "Điều 16",
+            "used_in_answer": true,
+            "article_no": "16",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 7",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=7"
+          },
+          {
+            "id": "vbhn-135-2025:16",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Tự ý nửa chừng chấm dứt việc phạm tội là tự mình không thực hiện tội phạm đến cùng, tuy không có gì ngăn cản.\nNgười tự ý nửa chừng chấm dứt việc phạm tội được miễn trách nhiệm hình sự về tội định phạm; nếu hành vi thực tế đã thực hiện có đủ yếu tố cấu thành của một tội khác, thì người đó phải chịu trách nhiệm hình sự về tội này.",
+            "start": 11745,
+            "end": 12075,
+            "sha256": "f56ea45168d5fe85093e1e6e39db3d8d82520c5996d6d09bdc24104bee469420",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=7",
+            "pages": [
+              7,
+              7
+            ],
+            "notes": [],
+            "citation_id": "[4]",
+            "chunk_id": "vbhn-135-2025:16",
+            "role": "body",
+            "citation_label": "Điều 16",
+            "used_in_answer": true,
+            "article_no": "16",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 7",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=7"
+          }
+        ],
+        "generated": false
+      },
+      "literal": 1
+    }
+  },
+  {
+    "id": "N10",
+    "arm": "v1",
+    "citations": 0,
+    "verified": 0,
+    "repeated_selection": true
+  },
+  {
+    "id": "N11",
+    "arm": "v1",
+    "citations": 2,
+    "verified": 2,
+    "repeated_selection": true
+  },
+  {
+    "id": "N11",
+    "arm": "v21",
+    "citations": 8,
+    "verified": 8,
+    "repeated_selection": true,
+    "composition": "missing_parent",
+    "v21": {
+      "response": {
+        "status": "excerpts",
+        "text": "Chế độ tại máy chỉ trích nguyên văn. Để xem phần giải thích, hãy chọn mô hình trong cài đặt và gửi lại câu hỏi.\n\n### [1] Điều 68. Tạm đình chỉ chấp hành hình phạt tù\n\n> [2] 1. Người đang chấp hành hình phạt tù mà thuộc một trong các trường hợp quy định tại khoản 1 Điều 67 của Bộ luật này, thì có thể được tạm đình chỉ chấp hành hình phạt tù.\n\n### [3] Điều 67. Hoãn chấp hành hình phạt tù\n\n> [4] 1. Người bị xử phạt tù có thể được hoãn chấp hành hình phạt trong các trường hợp sau đây:\n\n> [5] a) Bị bệnh nặng thì được hoãn cho đến khi sức khỏe được hồi phục;\n\n> [6] b) Phụ nữ có thai hoặc đang nuôi con dưới 36 tháng tuổi, thì được hoãn cho đến khi con đủ 36 tháng tuổi;\n\n> [7] c) Là người lao động duy nhất trong gia đình, nếu phải chấp hành hình phạt tù thì gia đình sẽ gặp khó khăn đặc biệt, được hoãn đến 01 năm, trừ trường hợp người đó bị kết án về các tội xâm phạm an ninh quốc gia hoặc các tội khác là tội phạm rất nghiêm trọng, tội phạm đặc biệt nghiêm trọng;\n\n> [8] d) Bị kết án về tội phạm ít nghiêm trọng, do nhu cầu công vụ, thì được hoãn đến 01 năm.",
+        "citations": [
+          {
+            "id": "vbhn-135-2025:68#heading",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Điều 68. Tạm đình chỉ chấp hành hình phạt tù",
+            "start": 52903,
+            "end": 52947,
+            "sha256": "6ae0dd01ca92ef87f36444791956c5e70a97bc6b203f731fb352824ec47f8e81",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=27",
+            "pages": [
+              27,
+              27
+            ],
+            "notes": [],
+            "citation_id": "[1]",
+            "chunk_id": "vbhn-135-2025:68#heading",
+            "role": "heading",
+            "citation_label": "Điều 68",
+            "used_in_answer": true,
+            "article_no": "68",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 27",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=27"
+          },
+          {
+            "id": "vbhn-135-2025:68/1",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "1. Người đang chấp hành hình phạt tù mà thuộc một trong các trường hợp quy định tại khoản 1 Điều 67 của Bộ luật này, thì có thể được tạm đình chỉ chấp hành hình phạt tù.",
+            "start": 52948,
+            "end": 53117,
+            "sha256": "70511b67505cfcd809eb5a9987ff81d3179ff675eee72be02b88e9ad9eb64d61",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=27",
+            "pages": [
+              27,
+              27
+            ],
+            "notes": [],
+            "citation_id": "[2]",
+            "chunk_id": "vbhn-135-2025:68/1",
+            "role": "clause",
+            "citation_label": "Điều 68, khoản 1",
+            "used_in_answer": true,
+            "article_no": "68",
+            "clause_no": "1",
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 27",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=27"
+          },
+          {
+            "id": "vbhn-135-2025:67#heading",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Điều 67. Hoãn chấp hành hình phạt tù",
+            "start": 51958,
+            "end": 51994,
+            "sha256": "67b76e04230a6656e1aca57f11e901f0f7350c3c5b15b8285899fca4ed261102",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=27",
+            "pages": [
+              27,
+              27
+            ],
+            "notes": [],
+            "citation_id": "[3]",
+            "chunk_id": "vbhn-135-2025:67#heading",
+            "role": "heading",
+            "citation_label": "Điều 67",
+            "used_in_answer": true,
+            "article_no": "67",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 27",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=27"
+          },
+          {
+            "id": "vbhn-135-2025:67/1",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "1. Người bị xử phạt tù có thể được hoãn chấp hành hình phạt trong các trường hợp sau đây:",
+            "start": 51995,
+            "end": 52084,
+            "sha256": "797fc6a27112d0a171ea7b47c8e51b72033a19005e6ba2648f01a7202ada11e4",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=27",
+            "pages": [
+              27,
+              27
+            ],
+            "notes": [],
+            "citation_id": "[4]",
+            "chunk_id": "vbhn-135-2025:67/1",
+            "role": "clause",
+            "citation_label": "Điều 67, khoản 1",
+            "used_in_answer": true,
+            "article_no": "67",
+            "clause_no": "1",
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 27",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=27"
+          },
+          {
+            "id": "vbhn-135-2025:67/1/a",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "a) Bị bệnh nặng thì được hoãn cho đến khi sức khỏe được hồi phục;",
+            "start": 52085,
+            "end": 52150,
+            "sha256": "2fbc2f95f8bf443b63273142462b8a1d9adefa8038d9bb34bf5ef23216f3b891",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=27",
+            "pages": [
+              27,
+              27
+            ],
+            "notes": [],
+            "citation_id": "[5]",
+            "chunk_id": "vbhn-135-2025:67/1/a",
+            "role": "point",
+            "citation_label": "Điều 67, khoản 1, điểm a",
+            "used_in_answer": true,
+            "article_no": "67",
+            "clause_no": "1",
+            "point_no": "a",
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 27",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=27"
+          },
+          {
+            "id": "vbhn-135-2025:67/1/b",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "b) Phụ nữ có thai hoặc đang nuôi con dưới 36 tháng tuổi, thì được hoãn cho đến khi con đủ 36 tháng tuổi;",
+            "start": 52151,
+            "end": 52255,
+            "sha256": "558f1b92aa6ef9a44d5aeeca0f4a800922cc9ab9eda8c6de6251d4cf5bfce0c0",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=27",
+            "pages": [
+              27,
+              27
+            ],
+            "notes": [],
+            "citation_id": "[6]",
+            "chunk_id": "vbhn-135-2025:67/1/b",
+            "role": "point",
+            "citation_label": "Điều 67, khoản 1, điểm b",
+            "used_in_answer": true,
+            "article_no": "67",
+            "clause_no": "1",
+            "point_no": "b",
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 27",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=27"
+          },
+          {
+            "id": "vbhn-135-2025:67/1/c",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "c) Là người lao động duy nhất trong gia đình, nếu phải chấp hành hình phạt tù thì gia đình sẽ gặp khó khăn đặc biệt, được hoãn đến 01 năm, trừ trường hợp người đó bị kết án về các tội xâm phạm an ninh quốc gia hoặc các tội khác là tội phạm rất nghiêm trọng, tội phạm đặc biệt nghiêm trọng;",
+            "start": 52256,
+            "end": 52545,
+            "sha256": "9b554ca0af7c8ab26ba19a2f9eee20880b22378aaab6a652db267cdc8a235a5d",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=27",
+            "pages": [
+              27,
+              27
+            ],
+            "notes": [],
+            "citation_id": "[7]",
+            "chunk_id": "vbhn-135-2025:67/1/c",
+            "role": "point",
+            "citation_label": "Điều 67, khoản 1, điểm c",
+            "used_in_answer": true,
+            "article_no": "67",
+            "clause_no": "1",
+            "point_no": "c",
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 27",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=27"
+          },
+          {
+            "id": "vbhn-135-2025:67/1/d",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "d) Bị kết án về tội phạm ít nghiêm trọng, do nhu cầu công vụ, thì được hoãn đến 01 năm.",
+            "start": 52546,
+            "end": 52633,
+            "sha256": "d01aec47408646c2de43572b2d0e9987ddbe654cabf2d87e200cf37225b59ddc",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=27",
+            "pages": [
+              27,
+              27
+            ],
+            "notes": [],
+            "citation_id": "[8]",
+            "chunk_id": "vbhn-135-2025:67/1/d",
+            "role": "point",
+            "citation_label": "Điều 67, khoản 1, điểm d",
+            "used_in_answer": true,
+            "article_no": "67",
+            "clause_no": "1",
+            "point_no": "d",
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 27",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=27"
+          }
+        ],
+        "generated": false
+      },
+      "literal": 1
+    },
+    "native_text": {
+      "response": {
+        "status": "excerpts",
+        "text": "Chế độ tại máy chỉ trích nguyên văn. Để xem phần giải thích, hãy chọn mô hình trong cài đặt và gửi lại câu hỏi.\n\n### [1] Điều 68. Tạm đình chỉ chấp hành hình phạt tù\n\n> [2] 1. Người đang chấp hành hình phạt tù mà thuộc một trong các trường hợp quy định tại khoản 1 Điều 67 của Bộ luật này, thì có thể được tạm đình chỉ chấp hành hình phạt tù.",
+        "citations": [
+          {
+            "id": "vbhn-135-2025:68#heading",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Điều 68. Tạm đình chỉ chấp hành hình phạt tù",
+            "start": 52903,
+            "end": 52947,
+            "sha256": "6ae0dd01ca92ef87f36444791956c5e70a97bc6b203f731fb352824ec47f8e81",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=27",
+            "pages": [
+              27,
+              27
+            ],
+            "notes": [],
+            "citation_id": "[1]",
+            "chunk_id": "vbhn-135-2025:68#heading",
+            "role": "heading",
+            "citation_label": "Điều 68",
+            "used_in_answer": true,
+            "article_no": "68",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 27",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=27"
+          },
+          {
+            "id": "vbhn-135-2025:68/1",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "1. Người đang chấp hành hình phạt tù mà thuộc một trong các trường hợp quy định tại khoản 1 Điều 67 của Bộ luật này, thì có thể được tạm đình chỉ chấp hành hình phạt tù.",
+            "start": 52948,
+            "end": 53117,
+            "sha256": "70511b67505cfcd809eb5a9987ff81d3179ff675eee72be02b88e9ad9eb64d61",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=27",
+            "pages": [
+              27,
+              27
+            ],
+            "notes": [],
+            "citation_id": "[2]",
+            "chunk_id": "vbhn-135-2025:68/1",
+            "role": "clause",
+            "citation_label": "Điều 68, khoản 1",
+            "used_in_answer": true,
+            "article_no": "68",
+            "clause_no": "1",
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 27",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=27"
+          }
+        ],
+        "generated": false
+      },
+      "literal": 0
+    }
+  },
+  {
+    "id": "N12",
+    "arm": "v21",
+    "citations": 5,
+    "verified": 5,
+    "repeated_selection": true,
+    "composition": "invalid_citation",
+    "v21": {
+      "response": {
+        "status": "excerpts",
+        "text": "Chế độ tại máy chỉ trích nguyên văn. Để xem phần giải thích, hãy chọn mô hình trong cài đặt và gửi lại câu hỏi.\n\n### [1] Điều 59. Miễn hình phạt\n\n> [2] Người phạm tội có thể được miễn hình phạt nếu thuộc trường hợp quy định tại khoản 1 và khoản 2 Điều 54 của Bộ luật này mà đáng được khoan hồng đặc biệt nhưng chưa đến mức được miễn trách nhiệm hình sự.\n\n### [3] Điều 54. Quyết định hình phạt dưới mức thấp nhất của khung hình phạt được áp dụng\n\n> [4] 1. Tòa án có thể quyết định một hình phạt dưới mức thấp nhất của khung hình phạt được áp dụng nhưng phải trong khung hình phạt liền kề nhẹ hơn của điều luật khi người phạm tội có ít nhất hai tình tiết giảm nhẹ quy định tại khoản 1 Điều 51 của Bộ luật này.\n\n> [5] 2. Tòa án có thể quyết định một hình phạt dưới mức thấp nhất của khung hình phạt được áp dụng nhưng không bắt buộc phải trong khung hình phạt liền kề nhẹ hơn của điều luật đối với người phạm tội lần đầu là người giúp sức trong vụ án đồng phạm nhưng có vai trò không đáng kể.",
+        "citations": [
+          {
+            "id": "vbhn-135-2025:59#heading",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Điều 59. Miễn hình phạt",
+            "start": 41418,
+            "end": 41441,
+            "sha256": "76576169ce1651116fd6a452e7eac0fa4c7bfcdf32c0bde7842014d4597ae445",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=22",
+            "pages": [
+              22,
+              22
+            ],
+            "notes": [],
+            "citation_id": "[1]",
+            "chunk_id": "vbhn-135-2025:59#heading",
+            "role": "heading",
+            "citation_label": "Điều 59",
+            "used_in_answer": true,
+            "article_no": "59",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 22",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=22"
+          },
+          {
+            "id": "vbhn-135-2025:59",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Người phạm tội có thể được miễn hình phạt nếu thuộc trường hợp quy định tại khoản 1 và khoản 2 Điều 54 của Bộ luật này mà đáng được khoan hồng đặc biệt nhưng chưa đến mức được miễn trách nhiệm hình sự.",
+            "start": 41442,
+            "end": 41643,
+            "sha256": "054bd5f310cbfffad2f83d4ef76d83d5e55d26bddc66b1f8bd175bb95e568e1f",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=22",
+            "pages": [
+              22,
+              22
+            ],
+            "notes": [],
+            "citation_id": "[2]",
+            "chunk_id": "vbhn-135-2025:59",
+            "role": "body",
+            "citation_label": "Điều 59",
+            "used_in_answer": true,
+            "article_no": "59",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 22",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=22"
+          },
+          {
+            "id": "vbhn-135-2025:54#heading",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Điều 54. Quyết định hình phạt dưới mức thấp nhất của khung hình phạt được áp dụng",
+            "start": 36771,
+            "end": 36852,
+            "sha256": "d8c6abedb764c6cd6e0b475c20755977a6b6b5d303ff5755b6ef0c05b72f36e7",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=20",
+            "pages": [
+              20,
+              20
+            ],
+            "notes": [],
+            "citation_id": "[3]",
+            "chunk_id": "vbhn-135-2025:54#heading",
+            "role": "heading",
+            "citation_label": "Điều 54",
+            "used_in_answer": true,
+            "article_no": "54",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 20",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=20"
+          },
+          {
+            "id": "vbhn-135-2025:54/1",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "1. Tòa án có thể quyết định một hình phạt dưới mức thấp nhất của khung hình phạt được áp dụng nhưng phải trong khung hình phạt liền kề nhẹ hơn của điều luật khi người phạm tội có ít nhất hai tình tiết giảm nhẹ quy định tại khoản 1 Điều 51 của Bộ luật này.",
+            "start": 36853,
+            "end": 37108,
+            "sha256": "a8b2d1129f1b119debb9f3bf18ff1ced98d76603b23f4d61a8062d79e78f7b57",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=20",
+            "pages": [
+              20,
+              20
+            ],
+            "notes": [],
+            "citation_id": "[4]",
+            "chunk_id": "vbhn-135-2025:54/1",
+            "role": "clause",
+            "citation_label": "Điều 54, khoản 1",
+            "used_in_answer": true,
+            "article_no": "54",
+            "clause_no": "1",
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 20",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=20"
+          },
+          {
+            "id": "vbhn-135-2025:54/2",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "2. Tòa án có thể quyết định một hình phạt dưới mức thấp nhất của khung hình phạt được áp dụng nhưng không bắt buộc phải trong khung hình phạt liền kề nhẹ hơn của điều luật đối với người phạm tội lần đầu là người giúp sức trong vụ án đồng phạm nhưng có vai trò không đáng kể.",
+            "start": 37109,
+            "end": 37383,
+            "sha256": "32b60b155e4ba6d51d980275e2bf662ad45ddf550db92dbec4e20677eb3c4057",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=20",
+            "pages": [
+              20,
+              20
+            ],
+            "notes": [],
+            "citation_id": "[5]",
+            "chunk_id": "vbhn-135-2025:54/2",
+            "role": "clause",
+            "citation_label": "Điều 54, khoản 2",
+            "used_in_answer": true,
+            "article_no": "54",
+            "clause_no": "2",
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 20",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=20"
+          }
+        ],
+        "generated": false
+      },
+      "literal": 1
+    },
+    "native_text": {
+      "response": {
+        "status": "excerpts",
+        "text": "Chế độ tại máy chỉ trích nguyên văn. Để xem phần giải thích, hãy chọn mô hình trong cài đặt và gửi lại câu hỏi.\n\n### [1] Điều 59. Miễn hình phạt\n\n> [2] Người phạm tội có thể được miễn hình phạt nếu thuộc trường hợp quy định tại khoản 1 và khoản 2 Điều 54 của Bộ luật này mà đáng được khoan hồng đặc biệt nhưng chưa đến mức được miễn trách nhiệm hình sự.",
+        "citations": [
+          {
+            "id": "vbhn-135-2025:59#heading",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Điều 59. Miễn hình phạt",
+            "start": 41418,
+            "end": 41441,
+            "sha256": "76576169ce1651116fd6a452e7eac0fa4c7bfcdf32c0bde7842014d4597ae445",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=22",
+            "pages": [
+              22,
+              22
+            ],
+            "notes": [],
+            "citation_id": "[1]",
+            "chunk_id": "vbhn-135-2025:59#heading",
+            "role": "heading",
+            "citation_label": "Điều 59",
+            "used_in_answer": true,
+            "article_no": "59",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 22",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=22"
+          },
+          {
+            "id": "vbhn-135-2025:59",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Người phạm tội có thể được miễn hình phạt nếu thuộc trường hợp quy định tại khoản 1 và khoản 2 Điều 54 của Bộ luật này mà đáng được khoan hồng đặc biệt nhưng chưa đến mức được miễn trách nhiệm hình sự.",
+            "start": 41442,
+            "end": 41643,
+            "sha256": "054bd5f310cbfffad2f83d4ef76d83d5e55d26bddc66b1f8bd175bb95e568e1f",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=22",
+            "pages": [
+              22,
+              22
+            ],
+            "notes": [],
+            "citation_id": "[2]",
+            "chunk_id": "vbhn-135-2025:59",
+            "role": "body",
+            "citation_label": "Điều 59",
+            "used_in_answer": true,
+            "article_no": "59",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 22",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=22"
+          }
+        ],
+        "generated": false
+      },
+      "literal": 0
+    }
+  },
+  {
+    "id": "N12",
+    "arm": "v1",
+    "citations": 0,
+    "verified": 0,
+    "repeated_selection": true
+  },
+  {
+    "id": "N13",
+    "arm": "v1",
+    "citations": 4,
+    "verified": 4,
+    "repeated_selection": true
+  },
+  {
+    "id": "N13",
+    "arm": "v21",
+    "citations": 4,
+    "verified": 4,
+    "repeated_selection": true,
+    "composition": "missing_parent",
+    "v21": {
+      "response": {
+        "status": "excerpts",
+        "text": "Chế độ tại máy chỉ trích nguyên văn. Để xem phần giải thích, hãy chọn mô hình trong cài đặt và gửi lại câu hỏi.\n\n### [1] Điều 354. Tội nhận hối lộ\n\n> [2] 4. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù 20 năm hoặc tù chung thân:\n\n> [3] a) Của hối lộ là tiền, tài sản hoặc lợi ích vật chất khác trị giá 1.000.000.000 đồng trở lên;\n\n> [4] b) Gây thiệt hại về tài sản 5.000.000.000 đồng trở lên.",
+        "citations": [
+          {
+            "id": "vbhn-135-2025:354#heading",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Điều 354. Tội nhận hối lộ",
+            "start": 452063,
+            "end": 452088,
+            "sha256": "63581da8a83c45b122bfe5de76431f691ec1a8f170190045334a6f3a31f5c773",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=239",
+            "pages": [
+              239,
+              239
+            ],
+            "notes": [],
+            "citation_id": "[1]",
+            "chunk_id": "vbhn-135-2025:354#heading",
+            "role": "heading",
+            "citation_label": "Điều 354",
+            "used_in_answer": true,
+            "article_no": "354",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 239",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=239"
+          },
+          {
+            "id": "vbhn-135-2025:354/4",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "4. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù 20 năm hoặc tù chung thân:",
+            "start": 453437,
+            "end": 453530,
+            "sha256": "62597024bffe9599bf58636c56814c89ad8839dfa6720a47185e6d80cb97213a",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=240",
+            "pages": [
+              240,
+              240
+            ],
+            "notes": [
+              343
+            ],
+            "citation_id": "[2]",
+            "chunk_id": "vbhn-135-2025:354/4",
+            "role": "clause",
+            "citation_label": "Điều 354, khoản 4",
+            "used_in_answer": true,
+            "article_no": "354",
+            "clause_no": "4",
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 240",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=240"
+          },
+          {
+            "id": "vbhn-135-2025:354/4/a",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "a) Của hối lộ là tiền, tài sản hoặc lợi ích vật chất khác trị giá 1.000.000.000 đồng trở lên;",
+            "start": 453531,
+            "end": 453624,
+            "sha256": "51f25a2cb46893bf67c3b1932d3e240f17909e2db7c9a6b45a8bc3052961268a",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=240",
+            "pages": [
+              240,
+              240
+            ],
+            "notes": [],
+            "citation_id": "[3]",
+            "chunk_id": "vbhn-135-2025:354/4/a",
+            "role": "point",
+            "citation_label": "Điều 354, khoản 4, điểm a",
+            "used_in_answer": true,
+            "article_no": "354",
+            "clause_no": "4",
+            "point_no": "a",
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 240",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=240"
+          },
+          {
+            "id": "vbhn-135-2025:354/4/b",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "b) Gây thiệt hại về tài sản 5.000.000.000 đồng trở lên.",
+            "start": 453625,
+            "end": 453680,
+            "sha256": "58ea402d5f0ef451196d52f3e5f3179b6c83d2b753f26a7122eb48ab9a87b0cc",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=240",
+            "pages": [
+              240,
+              240
+            ],
+            "notes": [],
+            "citation_id": "[4]",
+            "chunk_id": "vbhn-135-2025:354/4/b",
+            "role": "point",
+            "citation_label": "Điều 354, khoản 4, điểm b",
+            "used_in_answer": true,
+            "article_no": "354",
+            "clause_no": "4",
+            "point_no": "b",
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 240",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=240"
+          }
+        ],
+        "generated": false
+      },
+      "literal": 1
+    },
+    "native_text": {
+      "response": {
+        "status": "excerpts",
+        "text": "Chế độ tại máy chỉ trích nguyên văn. Để xem phần giải thích, hãy chọn mô hình trong cài đặt và gửi lại câu hỏi.\n\n### [1] Điều 354. Tội nhận hối lộ\n\n> [2] 4. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù 20 năm hoặc tù chung thân:\n\n> [3] a) Của hối lộ là tiền, tài sản hoặc lợi ích vật chất khác trị giá 1.000.000.000 đồng trở lên;\n\n> [4] b) Gây thiệt hại về tài sản 5.000.000.000 đồng trở lên.",
+        "citations": [
+          {
+            "id": "vbhn-135-2025:354#heading",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Điều 354. Tội nhận hối lộ",
+            "start": 452063,
+            "end": 452088,
+            "sha256": "63581da8a83c45b122bfe5de76431f691ec1a8f170190045334a6f3a31f5c773",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=239",
+            "pages": [
+              239,
+              239
+            ],
+            "notes": [],
+            "citation_id": "[1]",
+            "chunk_id": "vbhn-135-2025:354#heading",
+            "role": "heading",
+            "citation_label": "Điều 354",
+            "used_in_answer": true,
+            "article_no": "354",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 239",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=239"
+          },
+          {
+            "id": "vbhn-135-2025:354/4",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "4. Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù 20 năm hoặc tù chung thân:",
+            "start": 453437,
+            "end": 453530,
+            "sha256": "62597024bffe9599bf58636c56814c89ad8839dfa6720a47185e6d80cb97213a",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=240",
+            "pages": [
+              240,
+              240
+            ],
+            "notes": [
+              343
+            ],
+            "citation_id": "[2]",
+            "chunk_id": "vbhn-135-2025:354/4",
+            "role": "clause",
+            "citation_label": "Điều 354, khoản 4",
+            "used_in_answer": true,
+            "article_no": "354",
+            "clause_no": "4",
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 240",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=240"
+          },
+          {
+            "id": "vbhn-135-2025:354/4/a",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "a) Của hối lộ là tiền, tài sản hoặc lợi ích vật chất khác trị giá 1.000.000.000 đồng trở lên;",
+            "start": 453531,
+            "end": 453624,
+            "sha256": "51f25a2cb46893bf67c3b1932d3e240f17909e2db7c9a6b45a8bc3052961268a",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=240",
+            "pages": [
+              240,
+              240
+            ],
+            "notes": [],
+            "citation_id": "[3]",
+            "chunk_id": "vbhn-135-2025:354/4/a",
+            "role": "point",
+            "citation_label": "Điều 354, khoản 4, điểm a",
+            "used_in_answer": true,
+            "article_no": "354",
+            "clause_no": "4",
+            "point_no": "a",
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 240",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=240"
+          },
+          {
+            "id": "vbhn-135-2025:354/4/b",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "b) Gây thiệt hại về tài sản 5.000.000.000 đồng trở lên.",
+            "start": 453625,
+            "end": 453680,
+            "sha256": "58ea402d5f0ef451196d52f3e5f3179b6c83d2b753f26a7122eb48ab9a87b0cc",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=240",
+            "pages": [
+              240,
+              240
+            ],
+            "notes": [],
+            "citation_id": "[4]",
+            "chunk_id": "vbhn-135-2025:354/4/b",
+            "role": "point",
+            "citation_label": "Điều 354, khoản 4, điểm b",
+            "used_in_answer": true,
+            "article_no": "354",
+            "clause_no": "4",
+            "point_no": "b",
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 240",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=240"
+          }
+        ],
+        "generated": false
+      },
+      "literal": 1
+    }
+  },
+  {
+    "id": "N14",
+    "arm": "v21",
+    "citations": 3,
+    "verified": 3,
+    "repeated_selection": true,
+    "v21": {
+      "response": {
+        "status": "quote",
+        "text": "### [1] Điều 40. Tử hình\n\n[2] 3. Không thi hành án tử hình đối với người bị kết án nếu thuộc một trong các trường hợp sau đây:\n\n[3] c) Người mắc bệnh ung thư giai đoạn cuối.",
+        "citations": [
+          {
+            "id": "vbhn-135-2025:40#heading",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Điều 40. Tử hình",
+            "start": 25976,
+            "end": 25992,
+            "sha256": "415c2256ba22a9eadd15ee3b44314a28ce92d27565b107e4f002b67f5c370725",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=14",
+            "pages": [
+              14,
+              14
+            ],
+            "notes": [],
+            "citation_id": "[1]",
+            "chunk_id": "vbhn-135-2025:40#heading",
+            "role": "heading",
+            "citation_label": "Điều 40",
+            "used_in_answer": true,
+            "article_no": "40",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 14",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=14"
+          },
+          {
+            "id": "vbhn-135-2025:40/3",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "3. Không thi hành án tử hình đối với người bị kết án nếu thuộc một trong các trường hợp sau đây:",
+            "start": 26467,
+            "end": 26563,
+            "sha256": "8d36a415e0c453b16a58886fec583babcc00d9c67c6d02b370a21215c2cdd3eb",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=14",
+            "pages": [
+              14,
+              14
+            ],
+            "notes": [
+              13
+            ],
+            "citation_id": "[2]",
+            "chunk_id": "vbhn-135-2025:40/3",
+            "role": "clause",
+            "citation_label": "Điều 40, khoản 3",
+            "used_in_answer": true,
+            "article_no": "40",
+            "clause_no": "3",
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 14",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=14"
+          },
+          {
+            "id": "vbhn-135-2025:40/3/c",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "c) Người mắc bệnh ung thư giai đoạn cuối.",
+            "start": 26657,
+            "end": 26698,
+            "sha256": "8c3032065d2d413393adddeb2eb89b7399162e2457266a91f0857e6e92f10630",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=14",
+            "pages": [
+              14,
+              14
+            ],
+            "notes": [],
+            "citation_id": "[3]",
+            "chunk_id": "vbhn-135-2025:40/3/c",
+            "role": "point",
+            "citation_label": "Điều 40, khoản 3, điểm c",
+            "used_in_answer": true,
+            "article_no": "40",
+            "clause_no": "3",
+            "point_no": "c",
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 14",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=14"
+          }
+        ],
+        "generated": false
+      },
+      "literal": 1
+    },
+    "native_text": {
+      "response": {
+        "status": "quote",
+        "text": "### [1] Điều 40. Tử hình\n\n[2] 3. Không thi hành án tử hình đối với người bị kết án nếu thuộc một trong các trường hợp sau đây:\n\n[3] c) Người mắc bệnh ung thư giai đoạn cuối.",
+        "citations": [
+          {
+            "id": "vbhn-135-2025:40#heading",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "Điều 40. Tử hình",
+            "start": 25976,
+            "end": 25992,
+            "sha256": "415c2256ba22a9eadd15ee3b44314a28ce92d27565b107e4f002b67f5c370725",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=14",
+            "pages": [
+              14,
+              14
+            ],
+            "notes": [],
+            "citation_id": "[1]",
+            "chunk_id": "vbhn-135-2025:40#heading",
+            "role": "heading",
+            "citation_label": "Điều 40",
+            "used_in_answer": true,
+            "article_no": "40",
+            "clause_no": null,
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 14",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=14"
+          },
+          {
+            "id": "vbhn-135-2025:40/3",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "3. Không thi hành án tử hình đối với người bị kết án nếu thuộc một trong các trường hợp sau đây:",
+            "start": 26467,
+            "end": 26563,
+            "sha256": "8d36a415e0c453b16a58886fec583babcc00d9c67c6d02b370a21215c2cdd3eb",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=14",
+            "pages": [
+              14,
+              14
+            ],
+            "notes": [
+              13
+            ],
+            "citation_id": "[2]",
+            "chunk_id": "vbhn-135-2025:40/3",
+            "role": "clause",
+            "citation_label": "Điều 40, khoản 3",
+            "used_in_answer": true,
+            "article_no": "40",
+            "clause_no": "3",
+            "point_no": null,
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 14",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=14"
+          },
+          {
+            "id": "vbhn-135-2025:40/3/c",
+            "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+            "text": "c) Người mắc bệnh ung thư giai đoạn cuối.",
+            "start": 26657,
+            "end": 26698,
+            "sha256": "8c3032065d2d413393adddeb2eb89b7399162e2457266a91f0857e6e92f10630",
+            "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=14",
+            "pages": [
+              14,
+              14
+            ],
+            "notes": [],
+            "citation_id": "[3]",
+            "chunk_id": "vbhn-135-2025:40/3/c",
+            "role": "point",
+            "citation_label": "Điều 40, khoản 3, điểm c",
+            "used_in_answer": true,
+            "article_no": "40",
+            "clause_no": "3",
+            "point_no": "c",
+            "source_id": "vbhn-135-2025",
+            "source_label": "Bộ luật Hình sự · 135/VBHN-VPQH · Trang 14",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf#page=14"
+          }
+        ],
+        "generated": false
+      },
+      "literal": 1
+    }
+  },
+  {
+    "id": "N14",
+    "arm": "v1",
+    "citations": 4,
+    "verified": 4,
+    "repeated_selection": true
+  },
+  {
+    "id": "N15",
+    "arm": "v1",
+    "citations": 4,
+    "verified": 4,
+    "repeated_selection": true
+  },
+  {
+    "id": "N15",
+    "arm": "v21",
+    "citations": 0,
+    "verified": 0,
+    "repeated_selection": true
+  },
+  {
+    "id": "N16",
+    "arm": "v21",
+    "citations": 0,
+    "verified": 0,
+    "repeated_selection": true
+  },
+  {
+    "id": "N16",
+    "arm": "v1",
+    "citations": 1,
+    "verified": 1,
+    "repeated_selection": true
+  }
+]

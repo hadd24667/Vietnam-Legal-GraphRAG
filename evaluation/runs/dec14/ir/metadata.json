@@ -1,0 +1,79 @@
+{
+  "start": "2026-12-14T16:38:03.259671+00:00",
+  "config": {
+    "version": "1.0",
+    "v1": "04c48f055037ed3b5c3c93f8ba0fc94c4c183f19",
+    "v21": "f8e7bcabdfa1d5897e9d3b954b1e50c7e7186f77",
+    "seed": 1352025,
+    "bootstrap": 5000,
+    "caps": [
+      512,
+      1024
+    ],
+    "channels": [
+      "bm25",
+      "dense",
+      "rrf",
+      "weighted"
+    ],
+    "alternatives": [
+      "links",
+      "unrelated"
+    ],
+    "qa": {
+      "provider": "ollama",
+      "model": "qwen2.5:3b",
+      "temperature": 0,
+      "max_tokens": 512,
+      "stream": false,
+      "max_chunks": 4,
+      "debug": true
+    }
+  },
+  "python": "3.10.20",
+  "os": "Windows-10-10.0.26300-SP0",
+  "cpu": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+  "image": "neo4j@sha256:0b5d3ab6ec1b866890dbfb53bf4fe1cf039f9e03c96165599a403005b7e7bcc3",
+  "bge": "5617a9f61b028005a4858fdac845db406aefb181",
+  "packages": {
+    "torch": "2.11.0",
+    "faiss-cpu": "1.13.2",
+    "sentence-transformers": "2.7.0",
+    "transformers": "4.40.2",
+    "rank-bm25": "0.2.2",
+    "neo4j": "6.2.0",
+    "numpy": "1.26.4",
+    "pydantic": "2.5.0",
+    "requests": "2.33.1"
+  },
+  "files": {
+    "retrieve.py": "49c82f3953dcde63de308bfe9fa5b4ab161b95781f5f0d75040261c2544efd8e",
+    "runtime.py": "273b42cb050558b45e80e4f3e920c66ed58cd59e06515791f056273bc06b027e",
+    "qa-v1.jsonl": "5bcd2d1bb8fa016200c4df9e34d1edc043d8db1fc2f24334eabbc135d1c4d89a",
+    "protocol.json": "868ea11066f5466d2fead4d04eea4416dfada75421983400fd588018b30a77eb"
+  },
+  "setup_to_graph_s": 72.01823380000133,
+  "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+  "setup_s": 87.31828250000399,
+  "benchmark": "64a898d9b8e5f9efcfb3f433bf7dded8ae20c99a0967a261e04e5fdce520b9c8",
+  "older": "76250d3aac19f21657b2243e8e3efedd9634fa10d814a99455d7627faf4c7f61",
+  "indexes": [
+    {
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+      "inputs": "850e71470024f198c061c7be1152cf5d85dda5b44cb1788b68df089eb96f2529",
+      "max_tokens": 2048,
+      "documents": 1364,
+      "model": "BAAI/bge-m3"
+    },
+    {
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "release": "76250d3aac19f21657b2243e8e3efedd9634fa10d814a99455d7627faf4c7f61",
+      "inputs": "9ff418372677ecd47063afb633fb4a9d064a4cedb212bd7a99cde07150244169",
+      "max_tokens": 2048,
+      "documents": 1442,
+      "model": "BAAI/bge-m3"
+    }
+  ],
+  "end": "2026-12-14T16:44:01.574562+00:00"
+}

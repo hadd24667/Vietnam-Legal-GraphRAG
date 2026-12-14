@@ -1,0 +1,18 @@
+{
+  "ir/catalog.json": "07d4fbe5c76cc75dc14153b4ae1ba1e27b8209d46e8f0f7009938ddd4b6f365c",
+  "ir/chunk-import.json": "0939459582b3af16dc2f184cf20944798a3a0a8ee27f491f331ef805b0f9b86e",
+  "ir/import.json": "ce458a46738c945d3c187acbae21d461cc1c1c1d09af94e36bef2cb830328fb4",
+  "ir/metadata.json": "93d63af8121e6a80ea993aaddf26ea030e02dba775d1cddb5d169fa2d0db8de8",
+  "ir/retrieval.jsonl": "3273ee6a4874d0bfa9c3ae45cd5c14ddf146360fdffd472f54c7d94f43f35b6a",
+  "qa/answers.jsonl": "4f3760213fbf6dc6094f4bdd1acf63552818fc638536e0ae98d3978785761a34",
+  "qa/audit.json": "1fa73b6c05e025a2ac546a263429db3dafe68cf7c9164cee9954b2a0d1f3a47b",
+  "qa/chunk-import.json": "0939459582b3af16dc2f184cf20944798a3a0a8ee27f491f331ef805b0f9b86e",
+  "qa/import.json": "708168ea806305c189e964f2fd83915317134cfb543f46dbb1072da3110d440c",
+  "qa/metadata.json": "6b1993fcc41c5d383e6bdaddee608b1bda36fdc45415aaeabf31af3faadd938c",
+  "qa/replay.json": "baff6430314a20e421377cfeb353ca27d4f298dc5b1735da00622e567c699f67",
+  "qa/review.json": "c647cf10b8d7adb05dd0f6370df824d3d7810a333a97cf5e262abf1dfd48ba6b",
+  "scores/cases.jsonl": "2c24f60ab8e3ced9447baf1be3c18d6f985384aa04ea902a74ff69a07091ab2c",
+  "scores/diagnosis.json": "e6b7c77f62feb9cf6895379b8a5b1855c56958b032cb03e90313f192867f2301",
+  "scores/inputs.json": "2a297422acff97e383e1a559db460f8babd074fde078116f64207b1de9586719",
+  "scores/summary.json": "ab77a2f82c43260427897a8888baaf240e0a9bde228420e7844fac98407d23fa"
+}

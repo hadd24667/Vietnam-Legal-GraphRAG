@@ -1,0 +1,115 @@
+{
+  "bm25": {
+    "counts": {
+      "n": 156,
+      "text_hits": 114,
+      "full_hits": 114,
+      "restricted_hits": 114,
+      "promoted_outside_pool": 0,
+      "accepted_outside_pool": 0,
+      "changed_context": 0,
+      "linked_wins_vs_text": 0,
+      "retained_wins": 0,
+      "lost_to_restriction": 0,
+      "gained_by_restriction": 0
+    },
+    "changed_units": {}
+  },
+  "dense": {
+    "counts": {
+      "n": 156,
+      "text_hits": 117,
+      "full_hits": 117,
+      "restricted_hits": 117,
+      "promoted_outside_pool": 1,
+      "accepted_outside_pool": 1,
+      "changed_context": 1,
+      "linked_wins_vs_text": 0,
+      "retained_wins": 0,
+      "lost_to_restriction": 0,
+      "gained_by_restriction": 0
+    },
+    "changed_units": {
+      "V16771": [
+        "14/1",
+        "14/2",
+        "17/1"
+      ]
+    }
+  },
+  "rrf": {
+    "counts": {
+      "n": 156,
+      "text_hits": 120,
+      "full_hits": 119,
+      "restricted_hits": 120,
+      "promoted_outside_pool": 1,
+      "accepted_outside_pool": 1,
+      "changed_context": 1,
+      "linked_wins_vs_text": 0,
+      "retained_wins": 0,
+      "lost_to_restriction": 0,
+      "gained_by_restriction": 1
+    },
+    "changed_units": {
+      "V18354": [
+        "75/1",
+        "75/2",
+        "76/2",
+        "2/2"
+      ]
+    }
+  },
+  "weighted": {
+    "counts": {
+      "n": 156,
+      "text_hits": 123,
+      "full_hits": 122,
+      "restricted_hits": 123,
+      "promoted_outside_pool": 1,
+      "accepted_outside_pool": 1,
+      "changed_context": 1,
+      "linked_wins_vs_text": 0,
+      "retained_wins": 0,
+      "lost_to_restriction": 0,
+      "gained_by_restriction": 1
+    },
+    "changed_units": {
+      "V18354": [
+        "75/1",
+        "75/2",
+        "76/2",
+        "74"
+      ]
+    }
+  },
+  "cross": {
+    "counts": {
+      "n": 156,
+      "text_hits": 128,
+      "full_hits": 128,
+      "restricted_hits": 128,
+      "promoted_outside_pool": 3,
+      "accepted_outside_pool": 2,
+      "changed_context": 2,
+      "linked_wins_vs_text": 0,
+      "retained_wins": 0,
+      "lost_to_restriction": 0,
+      "gained_by_restriction": 0
+    },
+    "changed_units": {
+      "V15817": [
+        "28/3",
+        "28/1",
+        "28/2",
+        "369/3",
+        "27/1",
+        "27/2"
+      ],
+      "V16771": [
+        "14/1",
+        "14/2"
+      ]
+    }
+  }
+}

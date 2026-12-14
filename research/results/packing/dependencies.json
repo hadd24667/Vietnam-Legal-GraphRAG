@@ -1,0 +1,444 @@
+{
+  "code": "bbb1c4a5702cff0bcddab93d5be3ce1f54c1fb12",
+  "parent_sha256": "34bf26686e9a67f597e2cb4de0ef8137355b313acb61552d23e1c3034ef7ed90",
+  "rows_sha256": "997ab5a40d286307ba53e85784ef4731e0e760906db5333c85cf0f402964c49f",
+  "results": {
+    "weighted-text": {
+      "n": 24,
+      "hits": [
+        17,
+        18
+      ],
+      "change": {
+        "families": 8,
+        "gains": 1,
+        "losses": 0,
+        "delta_pp": 4.17,
+        "family_interval_pp": [
+          0.0,
+          12.5
+        ]
+      },
+      "avg_tokens": [
+        488.75,
+        491.42
+      ],
+      "empty": [
+        0,
+        0
+      ],
+      "partial_seed": 0,
+      "any_partial": 12,
+      "omitted_ref": 0,
+      "vs_new_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "won": [
+        "M017"
+      ],
+      "lost": [],
+      "dependency_hits": 6
+    },
+    "weighted-feedback": {
+      "n": 24,
+      "hits": [
+        15,
+        14
+      ],
+      "change": {
+        "families": 8,
+        "gains": 0,
+        "losses": 1,
+        "delta_pp": -4.17,
+        "family_interval_pp": [
+          -15.0,
+          0.0
+        ]
+      },
+      "avg_tokens": [
+        493.42,
+        492.54
+      ],
+      "empty": [
+        0,
+        0
+      ],
+      "partial_seed": 0,
+      "any_partial": 12,
+      "omitted_ref": 0,
+      "vs_new_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 4,
+        "delta_pp": -16.67,
+        "family_interval_pp": [
+          -30.0,
+          -4.17
+        ]
+      },
+      "won": [],
+      "lost": [
+        "M001"
+      ],
+      "dependency_hits": 2
+    },
+    "weighted-links": {
+      "n": 24,
+      "hits": [
+        19,
+        20
+      ],
+      "change": {
+        "families": 8,
+        "gains": 1,
+        "losses": 0,
+        "delta_pp": 4.17,
+        "family_interval_pp": [
+          0.0,
+          12.5
+        ]
+      },
+      "avg_tokens": [
+        488.17,
+        491.12
+      ],
+      "empty": [
+        0,
+        0
+      ],
+      "partial_seed": 0,
+      "any_partial": 13,
+      "omitted_ref": 0,
+      "vs_new_text": {
+        "families": 8,
+        "gains": 2,
+        "losses": 0,
+        "delta_pp": 8.33,
+        "family_interval_pp": [
+          0.0,
+          20.0
+        ]
+      },
+      "won": [
+        "M017"
+      ],
+      "lost": [],
+      "dependency_hits": 8
+    },
+    "weighted-shortlist": {
+      "n": 24,
+      "hits": [
+        20,
+        21
+      ],
+      "change": {
+        "families": 8,
+        "gains": 1,
+        "losses": 0,
+        "delta_pp": 4.17,
+        "family_interval_pp": [
+          0.0,
+          12.5
+        ]
+      },
+      "avg_tokens": [
+        488.58,
+        492.21
+      ],
+      "empty": [
+        0,
+        0
+      ],
+      "partial_seed": 0,
+      "any_partial": 13,
+      "omitted_ref": 0,
+      "vs_new_text": {
+        "families": 8,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 12.5,
+        "family_interval_pp": [
+          3.57,
+          25.0
+        ]
+      },
+      "won": [
+        "M017"
+      ],
+      "lost": [],
+      "dependency_hits": 9
+    },
+    "weighted-unrelated": {
+      "n": 24,
+      "hits": [
+        17,
+        17
+      ],
+      "change": {
+        "families": 8,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "avg_tokens": [
+        486.83,
+        490.96
+      ],
+      "empty": [
+        0,
+        0
+      ],
+      "partial_seed": 0,
+      "any_partial": 10,
+      "omitted_ref": 0,
+      "vs_new_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 1,
+        "delta_pp": -4.17,
+        "family_interval_pp": [
+          -12.5,
+          0.0
+        ]
+      },
+      "won": [],
+      "lost": [],
+      "dependency_hits": 5
+    },
+    "cross-text": {
+      "n": 24,
+      "hits": [
+        18,
+        18
+      ],
+      "change": {
+        "families": 8,
+        "gains": 1,
+        "losses": 1,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          -11.54,
+          11.54
+        ]
+      },
+      "avg_tokens": [
+        489.67,
+        491.79
+      ],
+      "empty": [
+        0,
+        0
+      ],
+      "partial_seed": 0,
+      "any_partial": 11,
+      "omitted_ref": 0,
+      "vs_new_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "won": [
+        "M017"
+      ],
+      "lost": [
+        "M021"
+      ],
+      "dependency_hits": 6
+    },
+    "cross-feedback": {
+      "n": 24,
+      "hits": [
+        16,
+        16
+      ],
+      "change": {
+        "families": 8,
+        "gains": 1,
+        "losses": 1,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          -11.54,
+          11.54
+        ]
+      },
+      "avg_tokens": [
+        489.79,
+        494.92
+      ],
+      "empty": [
+        0,
+        0
+      ],
+      "partial_seed": 0,
+      "any_partial": 10,
+      "omitted_ref": 0,
+      "vs_new_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 2,
+        "delta_pp": -8.33,
+        "family_interval_pp": [
+          -20.0,
+          0.0
+        ]
+      },
+      "won": [
+        "M017"
+      ],
+      "lost": [
+        "M021"
+      ],
+      "dependency_hits": 4
+    },
+    "cross-links": {
+      "n": 24,
+      "hits": [
+        20,
+        20
+      ],
+      "change": {
+        "families": 8,
+        "gains": 1,
+        "losses": 1,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          -11.54,
+          11.54
+        ]
+      },
+      "avg_tokens": [
+        491.75,
+        493.25
+      ],
+      "empty": [
+        0,
+        0
+      ],
+      "partial_seed": 0,
+      "any_partial": 9,
+      "omitted_ref": 0,
+      "vs_new_text": {
+        "families": 8,
+        "gains": 2,
+        "losses": 0,
+        "delta_pp": 8.33,
+        "family_interval_pp": [
+          0.0,
+          20.0
+        ]
+      },
+      "won": [
+        "M017"
+      ],
+      "lost": [
+        "M021"
+      ],
+      "dependency_hits": 8
+    },
+    "cross-shortlist": {
+      "n": 24,
+      "hits": [
+        20,
+        20
+      ],
+      "change": {
+        "families": 8,
+        "gains": 1,
+        "losses": 1,
+        "delta_pp": 0.0,
+        "family_interval_pp": [
+          -11.54,
+          11.54
+        ]
+      },
+      "avg_tokens": [
+        491.71,
+        493.58
+      ],
+      "empty": [
+        0,
+        0
+      ],
+      "partial_seed": 0,
+      "any_partial": 12,
+      "omitted_ref": 0,
+      "vs_new_text": {
+        "families": 8,
+        "gains": 2,
+        "losses": 0,
+        "delta_pp": 8.33,
+        "family_interval_pp": [
+          0.0,
+          20.0
+        ]
+      },
+      "won": [
+        "M017"
+      ],
+      "lost": [
+        "M021"
+      ],
+      "dependency_hits": 8
+    },
+    "cross-unrelated": {
+      "n": 24,
+      "hits": [
+        17,
+        15
+      ],
+      "change": {
+        "families": 8,
+        "gains": 0,
+        "losses": 2,
+        "delta_pp": -8.33,
+        "family_interval_pp": [
+          -16.67,
+          0.0
+        ]
+      },
+      "avg_tokens": [
+        490.29,
+        494.67
+      ],
+      "empty": [
+        0,
+        0
+      ],
+      "partial_seed": 0,
+      "any_partial": 13,
+      "omitted_ref": 0,
+      "vs_new_text": {
+        "families": 8,
+        "gains": 0,
+        "losses": 3,
+        "delta_pp": -12.5,
+        "family_interval_pp": [
+          -23.37,
+          0.0
+        ]
+      },
+      "won": [],
+      "lost": [
+        "M011",
+        "M021"
+      ],
+      "dependency_hits": 3
+    }
+  }
+}

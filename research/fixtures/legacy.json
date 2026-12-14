@@ -1,0 +1,11 @@
+{
+  "edition": "repo-04c48f0",
+  "release": "76250d3aac19f21657b2243e8e3efedd9634fa10d814a99455d7627faf4c7f61",
+  "status": "development_only",
+  "review": "author_fixtures",
+  "cases": [
+    {"id":"Q003","family":"theft","stratum":"legacy","query":"Trộm cắp tài sản trị giá từ 200 triệu đến dưới 500 triệu thuộc khoản nào?","disposition":"answer","prior":[],"issues":[{"claim":"khoảng tiền","any_of":[["173/3","173/3/a"]]}],"prohibited":"Không bao gồm mốc trên."},
+    {"id":"Q013","family":"property","stratum":"legacy","query":"Cướp tài sản làm chết người bị xử lý theo quy định nào?","disposition":"answer","prior":[],"issues":[{"claim":"đúng tội và điểm","any_of":[["168/4","168/4/c"]]}],"prohibited":"Không đổi sang cướp giật."},
+    {"id":"Q030","family":"exemption","stratum":"legacy","query":"Khi nào Tòa án có thể miễn hình phạt cho người phạm tội?","disposition":"answer","prior":[],"issues":[{"claim":"điều kiện gốc","any_of":[["59"]]},{"claim":"các khoản dẫn chiếu","any_of":[["54/1","54/2"]]}],"prohibited":"Không đổi miễn hình phạt thành miễn chấp hành hình phạt."}
+  ]
+}

@@ -1,7 +1,12 @@
 # Environment Variables
 .env
-.env.local
-.env.*.local
+.env.*
+!.env.example
+.envrc
+.npmrc
+.netrc
+*.p12
+*.pfx
 *.pem
 *.key
 
@@ -119,6 +124,7 @@ env/
 
 # Package managers
 package-lock.json
+!frontend/package-lock.json
 yarn.lock
 poetry.lock
 
@@ -131,6 +137,9 @@ data/runtime/
 *.db
 *.sqlite
 *.sqlite3
+*.db-*
+*.sqlite-*
+*.sqlite3-*
 
 # Logs and temp
 *.log

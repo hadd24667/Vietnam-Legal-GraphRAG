@@ -1,0 +1,50 @@
+{
+  "code": "3b419d32a604f3988fc4fc3924657becec86faf4",
+  "scope": "Frozen ranking input, repeated context assembly and point fallback. No repeated inference or provider calls.",
+  "panels": {
+    "dependencies": {
+      "ranks.jsonl": {
+        "lines": 24,
+        "original": "06c5ae938affb4533a3d0c1a4b766988e773dff762dd041715f8b3f45f049da5",
+        "replay": "06c5ae938affb4533a3d0c1a4b766988e773dff762dd041715f8b3f45f049da5"
+      },
+      "selections.jsonl": {
+        "lines": 720,
+        "original": "cd5448c30b6cdd460b331d336e78df8c350a5bfb1de56c49d88dd09acf8ef034",
+        "replay": "cd5448c30b6cdd460b331d336e78df8c350a5bfb1de56c49d88dd09acf8ef034"
+      },
+      "events.jsonl": {
+        "lines": 720,
+        "original": "4f52112f5142f27fb50b7ddcc2d39850f67d8301af04ca624a38c91baefda7ef",
+        "replay": "4f52112f5142f27fb50b7ddcc2d39850f67d8301af04ca624a38c91baefda7ef"
+      },
+      "fallback.jsonl": {
+        "lines": 240,
+        "original": "997ab5a40d286307ba53e85784ef4731e0e760906db5333c85cf0f402964c49f",
+        "replay": "997ab5a40d286307ba53e85784ef4731e0e760906db5333c85cf0f402964c49f"
+      }
+    },
+    "consultations": {
+      "ranks.jsonl": {
+        "lines": 156,
+        "original": "c701a0ed6ba8582f94c20c54e9ac77b55c12744bd89f12cc178c1d7b7a3f7d5d",
+        "replay": "c701a0ed6ba8582f94c20c54e9ac77b55c12744bd89f12cc178c1d7b7a3f7d5d"
+      },
+      "selections.jsonl": {
+        "lines": 780,
+        "original": "6dab0459350674ab23a2c0efe8bfa0631743ba94c902f5685734c0739933149f",
+        "replay": "6dab0459350674ab23a2c0efe8bfa0631743ba94c902f5685734c0739933149f"
+      },
+      "events.jsonl": {
+        "lines": 780,
+        "original": "94cb26cc1876328cf011789ea003043e61658330b31d44ab19ca04a264572d83",
+        "replay": "94cb26cc1876328cf011789ea003043e61658330b31d44ab19ca04a264572d83"
+      },
+      "fallback.jsonl": {
+        "lines": 1560,
+        "original": "2de2b3f3f04b33cbf14f31707544d79ed58901451cfebecd7ed33f29314b56d1",
+        "replay": "2de2b3f3f04b33cbf14f31707544d79ed58901451cfebecd7ed33f29314b56d1"
+      }
+    }
+  }
+}

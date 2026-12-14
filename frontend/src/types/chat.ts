@@ -3,15 +3,17 @@ export interface ChatRequest {
   query: string;
   provider: string;
   model: string;
+  retrieval?: "auto" | "links" | "text";
   max_chunks: number;
   stream: false;
   debug: false;
   temperature: number;
-  max_tokens: number;
+  max_tokens?: number;
 }
 
 export interface Citation {
   id: string;
+  isHeading?: boolean;
   label?: string;
   sourceLabel?: string;
   article?: string;

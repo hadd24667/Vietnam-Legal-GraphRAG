@@ -1,0 +1,20 @@
+# Direct dependencies used for the local run, CPython 3.10.20 (Windows x64 CPU)
+fastapi==0.104.1
+pydantic==2.5.0
+requests==2.33.1
+httpx==0.28.1
+neo4j==6.2.0
+numpy==1.26.4
+scipy==1.15.3
+torch==2.11.0
+transformers==4.40.2
+sentence-transformers==2.7.0
+huggingface-hub==0.36.2
+tokenizers==0.19.1
+sentencepiece==0.2.1
+rank-bm25==0.2.2
+faiss-cpu==1.13.2
+PyMuPDF==1.27.2.3
+PyYAML==6.0.2
+uvicorn==0.24.0
+python-dotenv==1.0.0

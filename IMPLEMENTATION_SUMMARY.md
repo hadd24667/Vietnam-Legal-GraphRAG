@@ -1,3 +1,5 @@
+> **Legacy documentation.** This describes the baseline at `04c48f0`. See the [V2 setup](README.md) and [milestone record](v2/MILESTONE.md) for the integrated workspace.
+
 # BLHS Backend + Frontend Implementation Summary
 
 **Date:** May 14, 2026  

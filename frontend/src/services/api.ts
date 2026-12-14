@@ -12,6 +12,7 @@ const API_BASE_URL = (
 ).replace(/\/$/, "");
 
 interface CitationPayload {
+  id?: string;
   citation_id?: string | number;
   citation_label?: string;
   source_label?: string;
@@ -61,6 +62,7 @@ function mapCitations(payload: CitationPayload[] | null | undefined): Citation[]
       id: marker[1] ?? marker[2],
       label: nonEmpty(item.citation_label),
       sourceLabel: nonEmpty(item.source_label) ?? nonEmpty(item.source_title),
+      isHeading: nonEmpty(item.id)?.endsWith("#heading"),
       article: nonEmpty(item.article_no),
       clause: nonEmpty(item.clause_no),
       point: nonEmpty(item.point_no),

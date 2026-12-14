@@ -5,6 +5,7 @@ import { createContext, memo, useContext, useEffect, useId, useRef, useState } f
 import Markdown, { type Components } from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { remarkLegalAnswer } from "./legalMarkdown";
+import { EvidenceTree } from "./EvidenceTree";
 import type { Message } from "@/types/chat";
 
 interface AnswerPanelProps {
@@ -96,15 +97,8 @@ export const AnswerPanel = memo(function AnswerPanel({ message, activeCitationId
           <div className="answer-prose">
             <Markdown skipHtml remarkPlugins={plugins} components={components}>{message.content}</Markdown>
           </div>
-          {!/\[\d+\]/.test(message.content) && (
-            message.citations.length ? (
-              <div className="related-sources">
-                <p>Đoạn luật liên quan</p>
-                <ul>
-                  {message.citations.map((citation) => <li key={citation.id}><CitationMarker id={citation.id} /></li>)}
-                </ul>
-              </div>
-            ) : <p className="answer-note">Câu trả lời này chưa có trích dẫn để đối chiếu.</p>
+          {message.citations.length > 0 && (
+            <EvidenceTree citations={message.citations} active={activeCitationId} open={(id,opener)=>onCitation(message.id,id,opener)}/>
           )}
         </CitationControls.Provider>
       ) : <p className="answer-note">Chưa có câu trả lời cho lượt này. Bạn có thể nhập lại câu hỏi để thử lại.</p>}

@@ -185,7 +185,45 @@ These [paired selection timings](runs/dec14/ir/metadata.json) use the same Windo
 
 The [QA audit totals](runs/dec14/qa/audit.json) include the first model load and provider caching. On 16 requests nearest-rank p95 is the maximum. Short responses and bypasses lower latency, including unhelpful ones. The first QA graph import and setup to graph readiness took 71.82 s of 91.07 s to combined readiness, including Python imports and startup ([metadata](runs/dec14/qa/metadata.json)). This is an experiment setup cost, not a charge per request. V1 requires Neo4j for this path. Atlas uses in-process links, but retains a dense model, document matrix and PDF preparation. Existing model and vector caches were reused and checked. The measurements cannot estimate full rebuild time, throughput under concurrent load, peak memory, energy or hosted API spending.
 
-## 7. Interpretation, validity and follow-up
+## 7. Why the releases differ
+
+The size of the gap depends on what has to reach the reader. A heading can earn an external article hit. A question about an exception may require the introduction, the exception itself and another provision it invokes. An accurate answer requires a further step, using those passages correctly. The following retrospective breakdown joins the [archived selections](runs/dec14/scores/cases.jsonl) to the [availability checks](runs/dec14/scores/diagnosis.json). Run `python -B -m evaluation.attribution` for the case IDs. It leaves the pre-run endpoints and scores intact.
+
+### Source coverage and indexing granularity
+
+For each case where Atlas alone delivered the full required text, first check whether the target could be assembled from **any** V1 chunks. For cases where it could not, check whether a sufficient set nevertheless has identical normalized wording at the same paths in the older source. Each gain goes into exactly one column.
+
+| Atlas-only full evidence | Different or absent source text, unavailable in V1 chunks | Same source wording, unavailable in V1 chunks | Available in V1 chunks but missed | Total gains |
+|---|---:|---:|---:|---:|
+| Pilot | 3 | 7 | 8 | 18 |
+| Dependency pairs | 8 | 4 | 4 | 16 |
+| New audit | 2 | 3 | 5 | 10 |
+
+**Corpus completeness.** In the dependency panel, 12 of the 16 gains involve text the V1 chunk inventory could never supply under the frozen rule. Eight of those gains also fail the older same-path wording test. D003 requires 256a/2, which has no corresponding old path. N13 and N14 retain a locator across editions while the required wording changes. A perfect ranker over the available V1 text could still fail. The first column also admits extraction, numbering and formatting differences, so its count cannot be attributed entirely to legislative change.
+
+**Indexing granularity.** The other four of those twelve dependency gains concern text present in the older release but absent from eligible chunks. V1 has many units because it indexes overlapping headings, clauses, points and derived descriptions. Atlas groups clauses or standalone rules with the relevant introductory material. More units do not guarantee better coverage. In N10 the first four V1 hits include the headings for both articles 15 and 16, whose bodies exist in the old source. Neither body is recoverable from the original chunk store. Rebuilding the older text into clause and body documents with the offline weighted method at 1,024 tokens recovers both. This shows that changing editions was unnecessary for that recovery. The reconstruction also changes ranking and packing, so it cannot isolate a numerical chunking effect.
+
+### Retrieval, evidence selection and the budget
+
+**Retrieval.** Among the 37 external questions gained by Atlas, the target had already appeared in V1's first four chunks on **29**. A retrospective check of the [actual five seeds](runs/dec14/ir/retrieval.jsonl) finds four more at position five (V8143, V14256, V16771 and V18354). Thus **33 of 37** gains involved an article V1 supplied to graph grounding. On only four was that article absent from all five. This extra check concerns the original input to grounding. The predeclared four-chunk baseline remains unchanged. A seed can be a heading or a derived description.
+
+The matched text controls in section 4 have dense and weighted search tied at 121 external hits at 1,024 tokens, with RRF at 119 and BM25 at 118. These controls test rankers on the common clause inventory. They cannot explain the product gap by a change in fusion alone.
+
+**Selection.** Relative to its first four chunks, V1 dropped 36 previously present labels, including 19 that were first in its search results. Atlas recovered 29 of those 36 and missed seven. Its eight other gains and 15 losses complete the accounting for the net 22 additional external hits. Five losses ended in clarification, five in an out-of-scope response and five in a different selection. These counts measure article availability even if withholding an answer was appropriate. V1's focus filter, graph expansion and chunk prioritization run together. Their individual contributions cannot be recovered by subtracting the two V1 scores.
+
+**Evidence budget.** With the newer corpus, ranking and text-only packer held fixed, doubling the ceiling from 512 to 1,024 gave 12 external gains with no losses. On the implicit subset, this same change gave one additional complete text context. For native retrieval Atlas spent 639 versus 367 mean body tokens on external questions, where its advantage falls from 22 to five cases when scoring only the first article. Extra space can accommodate competing articles. The fixed-budget intervention shows sensitivity to space, but the difference between the products also includes their document units, filters and routing. Subtracting 12 from the release gain would be unjustified.
+
+### Traversal, generation and validation
+
+**Traversal.** For implicit dependencies at 1,024 tokens, weighted text found 6/12 complete sets, unrelated insertions also found 6/12, and direct links found 10/12. All four rescued destination units were already candidates. In the native product only M003 changed from incomplete to complete on this subset. Routing and the selected starting clause determine whether the relevant edge is even considered. On external questions neither the controlled nor the native link switch added an article hit. In particular, it cannot explain the 22-hit release gain.
+
+**Generation.** V1 delivered complete evidence on four audit prompts yet passed none of them. It even cited the requested passages on N04 while answering a different substantive question. Atlas had 13 complete contexts but only seven strict passes. Under the same local model and decoding settings, one of the four Atlas responses that displayed generated prose passed. The sample also changes what reaches the model, what instructions it sees and which drafts survive. There is no isolated estimate of a generator improvement.
+
+**Validation and rendering.** Four Atlas passes came from direct quotations without a model call. Two came from the five fallbacks after a draft failed validation. The [composition replay](runs/dec14/qa/replay.json) identifies malformed JSON on N05, an unverified claim on N09, missing parent support on N11 and N13, and an invalid citation on N12. These are reasons the system withheld drafts. They do not establish that each draft was substantively wrong or that every fallback helped. N07 passed validation despite an unsupported explanation. The [review notes](runs/dec14/qa/review.json) score what the reader saw. A causal estimate for validation would require grading the same drafts with and without the filter.
+
+The columns above partition observed retrieval gains. The later comparisons overlap those cases and use different controls. They cannot be added as independent contributions.
+
+### Interpretation and validity
 
 For someone checking source passages, the evidence favors Atlas over the final V1 workflow on each aggregate panel. For shortlisting likely article numbers, V1's initial ranking deserves preservation as a baseline. For synthesis, the benefit observed here comes mainly from quoting defensibly and declining unsupported requests. The 15 external losses, a new quote regression and a substantive error surviving Atlas verification rule out a blanket claim of superiority. The next high-value comparison is diversified versus single-article selection on the same V1 seeds, plus a separate audit of false scope rejections in Atlas.
 

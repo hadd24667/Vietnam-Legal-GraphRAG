@@ -643,7 +643,57 @@ table{width:100%;border-collapse:collapse;text-align:left;font-size:14px;font-va
 </tbody>
 </table>
 <p>The <strong>QA audit totals</strong> include the first model load and provider caching. On 16 requests nearest-rank p95 is the maximum. Short responses and bypasses lower latency, including unhelpful ones. The first QA graph import and setup to graph readiness took 71.82 s of 91.07 s to combined readiness, including Python imports and startup (<strong>metadata</strong>). This is an experiment setup cost, not a charge per request. V1 requires Neo4j for this path. Atlas uses in-process links, but retains a dense model, document matrix and PDF preparation. Existing model and vector caches were reused and checked. The measurements cannot estimate full rebuild time, throughput under concurrent load, peak memory, energy or hosted API spending.</p>
-<h2>7. Interpretation, validity and follow-up</h2>
+<h2>7. Why the releases differ</h2>
+<p>The size of the gap depends on what has to reach the reader. A heading can earn an external article hit. A question about an exception may require the introduction, the exception itself and another provision it invokes. An accurate answer requires a further step, using those passages correctly. The following retrospective breakdown joins the <strong>archived selections</strong> to the <strong>availability checks</strong>. Run <code>python -B -m evaluation.attribution</code> for the case IDs. It leaves the pre-run endpoints and scores intact.</p>
+<h3>Source coverage and indexing granularity</h3>
+<p>For each case where Atlas alone delivered the full required text, first check whether the target could be assembled from <strong>any</strong> V1 chunks. For cases where it could not, check whether a sufficient set nevertheless has identical normalized wording at the same paths in the older source. Each gain goes into exactly one column.</p>
+<table>
+<thead>
+<tr>
+<th>Atlas-only full evidence</th>
+<th style="text-align:right">Different or absent source text, unavailable in V1 chunks</th>
+<th style="text-align:right">Same source wording, unavailable in V1 chunks</th>
+<th style="text-align:right">Available in V1 chunks but missed</th>
+<th style="text-align:right">Total gains</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pilot</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">7</td>
+<td style="text-align:right">8</td>
+<td style="text-align:right">18</td>
+</tr>
+<tr>
+<td>Dependency pairs</td>
+<td style="text-align:right">8</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">16</td>
+</tr>
+<tr>
+<td>New audit</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">10</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Corpus completeness.</strong> In the dependency panel, 12 of the 16 gains involve text the V1 chunk inventory could never supply under the frozen rule. Eight of those gains also fail the older same-path wording test. D003 requires 256a/2, which has no corresponding old path. N13 and N14 retain a locator across editions while the required wording changes. A perfect ranker over the available V1 text could still fail. The first column also admits extraction, numbering and formatting differences, so its count cannot be attributed entirely to legislative change.</p>
+<p><strong>Indexing granularity.</strong> The other four of those twelve dependency gains concern text present in the older release but absent from eligible chunks. V1 has many units because it indexes overlapping headings, clauses, points and derived descriptions. Atlas groups clauses or standalone rules with the relevant introductory material. More units do not guarantee better coverage. In N10 the first four V1 hits include the headings for both articles 15 and 16, whose bodies exist in the old source. Neither body is recoverable from the original chunk store. Rebuilding the older text into clause and body documents with the offline weighted method at 1,024 tokens recovers both. This shows that changing editions was unnecessary for that recovery. The reconstruction also changes ranking and packing, so it cannot isolate a numerical chunking effect.</p>
+<h3>Retrieval, evidence selection and the budget</h3>
+<p><strong>Retrieval.</strong> Among the 37 external questions gained by Atlas, the target had already appeared in V1's first four chunks on <strong>29</strong>. A retrospective check of the <strong>actual five seeds</strong> finds four more at position five (V8143, V14256, V16771 and V18354). Thus <strong>33 of 37</strong> gains involved an article V1 supplied to graph grounding. On only four was that article absent from all five. This extra check concerns the original input to grounding. The predeclared four-chunk baseline remains unchanged. A seed can be a heading or a derived description.</p>
+<p>The matched text controls in section 4 have dense and weighted search tied at 121 external hits at 1,024 tokens, with RRF at 119 and BM25 at 118. These controls test rankers on the common clause inventory. They cannot explain the product gap by a change in fusion alone.</p>
+<p><strong>Selection.</strong> Relative to its first four chunks, V1 dropped 36 previously present labels, including 19 that were first in its search results. Atlas recovered 29 of those 36 and missed seven. Its eight other gains and 15 losses complete the accounting for the net 22 additional external hits. Five losses ended in clarification, five in an out-of-scope response and five in a different selection. These counts measure article availability even if withholding an answer was appropriate. V1's focus filter, graph expansion and chunk prioritization run together. Their individual contributions cannot be recovered by subtracting the two V1 scores.</p>
+<p><strong>Evidence budget.</strong> With the newer corpus, ranking and text-only packer held fixed, doubling the ceiling from 512 to 1,024 gave 12 external gains with no losses. On the implicit subset, this same change gave one additional complete text context. For native retrieval Atlas spent 639 versus 367 mean body tokens on external questions, where its advantage falls from 22 to five cases when scoring only the first article. Extra space can accommodate competing articles. The fixed-budget intervention shows sensitivity to space, but the difference between the products also includes their document units, filters and routing. Subtracting 12 from the release gain would be unjustified.</p>
+<h3>Traversal, generation and validation</h3>
+<p><strong>Traversal.</strong> For implicit dependencies at 1,024 tokens, weighted text found 6/12 complete sets, unrelated insertions also found 6/12, and direct links found 10/12. All four rescued destination units were already candidates. In the native product only M003 changed from incomplete to complete on this subset. Routing and the selected starting clause determine whether the relevant edge is even considered. On external questions neither the controlled nor the native link switch added an article hit. In particular, it cannot explain the 22-hit release gain.</p>
+<p><strong>Generation.</strong> V1 delivered complete evidence on four audit prompts yet passed none of them. It even cited the requested passages on N04 while answering a different substantive question. Atlas had 13 complete contexts but only seven strict passes. Under the same local model and decoding settings, one of the four Atlas responses that displayed generated prose passed. The sample also changes what reaches the model, what instructions it sees and which drafts survive. There is no isolated estimate of a generator improvement.</p>
+<p><strong>Validation and rendering.</strong> Four Atlas passes came from direct quotations without a model call. Two came from the five fallbacks after a draft failed validation. The <strong>composition replay</strong> identifies malformed JSON on N05, an unverified claim on N09, missing parent support on N11 and N13, and an invalid citation on N12. These are reasons the system withheld drafts. They do not establish that each draft was substantively wrong or that every fallback helped. N07 passed validation despite an unsupported explanation. The <strong>review notes</strong> score what the reader saw. A causal estimate for validation would require grading the same drafts with and without the filter.</p>
+<p>The columns above partition observed retrieval gains. The later comparisons overlap those cases and use different controls. They cannot be added as independent contributions.</p>
+<h3>Interpretation and validity</h3>
 <p>For someone checking source passages, the evidence favors Atlas over the final V1 workflow on each aggregate panel. For shortlisting likely article numbers, V1's initial ranking deserves preservation as a baseline. For synthesis, the benefit observed here comes mainly from quoting defensibly and declining unsupported requests. The 15 external losses, a new quote regression and a substantive error surviving Atlas verification rule out a blanket claim of superiority. The next high-value comparison is diversified versus single-article selection on the same V1 seeds, plus a separate audit of false scope rejections in Atlas.</p>
 <p><strong>Construct validity.</strong> An article tag may be incomplete or point to an earlier text. A heading or semantic chunk can count as a hit without giving a usable rule. A strict literal check can miss equivalent meaning or find the same phrase elsewhere in an article. The denominator for the pilot and implicit cases was originally authored against the newer release, favoring its segmentation. Separate full, identical-text and recoverable subsets reduce some ambiguities without removing them. Both the source compiler and the test labels can share mistakes. No opinion about the law in force follows from matching the 2025 PDF.</p>
 <p><strong>Internal validity.</strong> These are the services with their actual chunking and selection rules. V1's comparison to four seeds simultaneously changes expansion, focus and selection. Native Atlas auto can change the cap, sibling selection and refusal behavior. Only the offline direct-link comparison holds the ranker and ceiling fixed, and its graph, breadth and query routing are specific to this implementation. The <strong>historical coverage audit</strong> found only 19 consolidation units with recognized edges and 34 distinct direct edges. A zero difference often means no exposure to a usable edge. Even a positive effect could be implemented by parsing references at query time.</p>
@@ -681,6 +731,7 @@ table{width:100%;border-collapse:collapse;text-align:left;font-size:14px;font-va
 </ol>
 <p>All panels are public or authored development evidence. Rankers receive question text alone. No tuning, provider selection by scores, test data or private conversations. Pin code, source manifests, IDs, rubrics and model. New releases must use fresh output paths.</p>
 </article></details><details><summary>How to reproduce</summary><article><h1>Vietnam Legal GraphRAG evaluation</h1>
+<p>This is the official evaluation foundation for Vietnam Legal GraphRAG. <a href="https://github.com/hadd24667/Vietnam-Legal-GraphRAG/tree/evaluation-v1.0/evaluation">evaluation-v1.0</a> fixes the first benchmark, protocol and completed comparison. The evaluated systems remain V1 at <code>04c48f0</code> and V2.1 at <code>f8e7bca</code>. The milestone commit contains the study and documentation.</p>
 <p>Start with the <strong>study</strong>, <strong>offline explorer</strong>, <strong>research review</strong> and <strong>pre-run protocol</strong>. The applications never import this directory. Run the following from the repository root in PowerShell. Use short checkout paths on Windows.</p>
 <h2>Recalculate the published scores without any model</h2>
 <p>Python 3.10 is sufficient for scoring. The HTML builder alone uses markdown-it-py 4.2.0. The checked-in run is <strong>dec14</strong>. Use new paths for every experiment and derived result.</p>
@@ -688,12 +739,13 @@ table{width:100%;border-collapse:collapse;text-align:left;font-size:14px;font-va
 python -B -m unittest evaluation.test_score
 python -B -m evaluation.score data/runtime/check01 evaluation/runs/dec14/ir
 python -B -m evaluation.verify evaluation/runs/dec14
+python -B -m evaluation.attribution
 python -m pip install markdown-it-py==4.2.0
 python -B -m evaluation.publish evaluation/runs/dec14 data/runtime/check01/report.html
 </code></pre>
-<p>Verification regenerates the paired estimates, per-case scores, review tallies and error analysis in a temporary folder. It also checks the local file manifest. This reuses the archived judgments. It does not reproduce model sampling. The narrative and template introduce the December study. Revise those when publishing a different study. The supplementary <strong>rendering replay</strong> uses the prepared corpus and tokenizer. Run <code>python -B -m evaluation.replay data/runtime/run02</code> after both raw runs to regenerate that file on new outputs.</p>
+<p>Verification checks the frozen benchmark, protocol, configuration and run manifest against their original SHA-256 digests. It regenerates paired estimates, per-case scores, review tallies and error analysis in a temporary folder using the archived judgments. This does not repeat model sampling. <strong>Attribution</strong> lists the IDs behind the retrospective breakdown in section 7. The publisher is specific to this study. Keep its historical narrative separate from later comparisons. The supplementary <strong>rendering replay</strong> uses the prepared corpus and tokenizer. Run <code>python -B -m evaluation.replay data/runtime/run02</code> after both raw runs to regenerate that file on new outputs.</p>
 <h2>Re-run the pinned snapshots</h2>
-<p>Use the evaluation branch, which contains both code paths. The adapter checks the original backend, scripts, ontology and tracked data against V1 and the research and application code against V2.1. Keep both git objects available. Use the repository's Windows CPython 3.10 lock and run Docker Desktop with Linux containers and local Ollama. The closed local graph is created, validated and stopped by <strong>research.baseline</strong>. The setup downloads public sources and models. The run itself uses local inference and no API keys.</p>
+<p>For historical inference, use a full clone at <code>evaluation-v1.0</code> with both ancestral commits available. The adapter checks the original backend, scripts, ontology and tracked data against V1 and the research and application code against V2.1. Use the repository's Windows CPython 3.10 lock and run Docker Desktop with Linux containers and local Ollama. The isolated local graph is created, validated and stopped by <strong>research.baseline</strong>. The setup downloads public sources and models. The run itself uses local inference and no API keys.</p>
 <pre><code class="language-powershell">python -m pip install --only-binary=:all: --require-hashes -r v2/requirements-win-py310.lock
 docker pull neo4j@sha256:0b5d3ab6ec1b866890dbfb53bf4fe1cf039f9e03c96165599a403005b7e7bcc3
 ollama pull qwen2.5:3b
@@ -711,6 +763,7 @@ python -B -m evaluation.score data/runtime/run02/scores data/runtime/run02/ir
 </code></pre>
 <p>The BGE-M3 default cache reference must resolve to 5617a9f61b028005a4858fdac845db406aefb181 because V1 loads by name. See <strong>baseline setup</strong> for the snapshot download. The local Ollama digest must equal the one in <strong>metadata</strong>. Floating tags can change. Reuse a matching cache or start a new named configuration if a dependency changes. The published run reused verified caches. Setup from an empty cache was not tested. When an adapter aborts, keep its partial directory for diagnosis and use a fresh name. Delete no history.</p>
 <h2>Evaluate another version</h2>
+<p>Run the candidate separately and score its files from the milestone checkout. Keep the candidate adapter outside the historical code paths. Use the same questions, edition, denominators and measurement boundaries. Record any differences in corpus, context budget, provider or decoding as part of the comparison. Store the results in a fresh directory and leave <code>bench/</code>, <code>PROTOCOL.md</code>, <code>protocol.json</code> and <code>runs/dec14/</code> unchanged.</p>
 <ol>
 <li>Keep <strong>bench/v1.json</strong> immutable. It includes case IDs, query fingerprints, issue sets and reference texts. The external queries remain local. With the pinned development file downloaded, run <code>python -B -m evaluation.benchmark data/runtime/rebuilt.json data/runtime/questions.json</code>. The second file maps IDs to prompts. Send only prompts to the candidate, with no labels, histories, previous results or network inference for consultations. The existing integration scripts are examples. A new adapter needs no imports from them.</li>
 <li>Create a fresh directory. Put a JSON object in <code>metadata.json</code> with <code>benchmark</code> set to <code>evaluation.score.digest(Path(&quot;evaluation/bench/v1.json&quot;))</code> (SHA-256, CRLF normalized to LF). Record the immutable system commit, model and index revisions, corpus, budgets, settings, machine and timestamps. In <code>catalog.json</code> map unique item IDs to objects containing <code>article</code> as a string and <code>text</code> as the full selected evidence. Optionally include canonical <code>path</code> when aligned to the named edition.</li>
@@ -719,9 +772,19 @@ python -B -m evaluation.score data/runtime/run02/scores data/runtime/run02/ir
 <pre><code class="language-json">{&quot;id&quot;:&quot;N01&quot;,&quot;arm&quot;:&quot;candidate&quot;,&quot;items&quot;:[&quot;item-id&quot;],&quot;status&quot;:&quot;search&quot;,&quot;tokens&quot;:123,&quot;ms&quot;:123.4}
 </code></pre>
 <ol start="4">
-<li>Run <code>python -B -m evaluation.score data/runtime/comparison03 evaluation/runs/dec14/ir@v21 data/runtime/candidate --pair v21 candidate</code>. The tool rejects mismatched fingerprints, duplicate IDs and unpaired runs. Read the wins and losses arrays under each pair in summary.json. Check the affected IDs in cases.jsonl and original catalogs. Investigate regressions by reading the passage and looking for a policy rejection or edition mismatch. New datasets or judgment revisions require a new benchmark file and protocol version, with historical scores retained.</li>
-<li>For new answers preserve the <strong>QA contract</strong> on N01–N16 including presented text, status, seconds, numbered citation IDs, article numbers, texts and raw provider details. Review each new response using the frozen rubrics, record fresh notes and four binary flags in order of correctness, completeness, support and usefulness, or a scope flag. Use <strong>review.json</strong> as the schema and bind it to the new answers digest. Run <code>python -B -m evaluation.audit data/runtime/run02/qa</code>. Never copy a verdict to a changed answer. For the original two-arm layout run <code>python -B -m evaluation.diagnose data/runtime/run02</code> after scoring both stages.</li>
+<li>
+<p>Run the command below to compare one candidate against both historical systems. The tool rejects mismatched benchmark fingerprints, duplicate IDs and unpaired runs. Read the wins and losses arrays under each pair in summary.json. Check the affected IDs in cases.jsonl and original catalogs. Investigate regressions by reading the passage and looking for a policy rejection or edition mismatch. New datasets or judgment revisions require a new benchmark file and protocol version, with historical scores retained.</p>
+<pre><code class="language-powershell">python -B -m evaluation.score data/runtime/comparison03 evaluation/runs/dec14/ir@v1 evaluation/runs/dec14/ir@v21 data/runtime/candidate --pair v1 candidate --pair v21 candidate
+</code></pre>
+</li>
+<li>
+<p>For new answers preserve the <strong>QA contract</strong> on N01–N16 including presented text, status, seconds, numbered citation IDs, article numbers, texts and raw provider details. Review each new response using the frozen rubrics, record fresh notes and four binary flags in order of correctness, completeness, support and usefulness, or a scope flag. Use <strong>review.json</strong> as the schema and bind it to the new answers digest. Run <code>python -B -m evaluation.audit data/runtime/run02/qa</code>. Never copy a verdict to a changed answer. For the original two-arm layout run <code>python -B -m evaluation.diagnose data/runtime/run02</code> after scoring both stages.</p>
+</li>
 </ol>
+<p>For a direct QA comparison, include the same <code>benchmark</code> digest in the candidate QA directory's <code>metadata.json</code>. Use a new arm name. The following read-only commands recalculate both sides from the answers and their bound review notes. They print per-criterion counts and IDs of gains and losses, keeping the two scope probes separate. The comparisons depend on consistent reviewer standards.</p>
+<pre><code class="language-powershell">python -B -m evaluation.audit data/runtime/run02/qa --against v1
+python -B -m evaluation.audit data/runtime/run02/qa --against v21
+</code></pre>
 <h2>Files and interpretation</h2>
 <ul>
 <li><strong>Benchmark loader</strong> reuses the <strong>pinned external filter</strong>, <strong>pilot</strong>, <strong>dependency pairs</strong>, <strong>legacy prompts</strong> and <strong>new questions</strong>. The external file and real user histories are excluded from the release.</li>

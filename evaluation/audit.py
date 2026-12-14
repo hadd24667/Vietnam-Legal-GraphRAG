@@ -1,11 +1,12 @@
-"""Join the independent reading notes with mechanical citation and completeness checks."""
+"""Join reading notes with mechanical checks and compare reviewed answers by ID."""
+import argparse
+import json
 import re
 import statistics as st
-import sys
 from collections import Counter
 from pathlib import Path
 
-from .score import BENCH, read, rows, score, write, percentile, digest
+from .score import BENCH, ROOT, read, rows, score, write, percentile, digest
 
 FIELDS = ["correct", "complete", "supported", "useful"]
 
@@ -28,6 +29,8 @@ def inspect(q, gold, r, review):
             raise ValueError(q["id"])
         result.update(dict(zip(FIELDS, map(int, flags))), strict=int(flags == "1111"))
     else:
+        if review["safe"] not in (0, 1):
+            raise ValueError("Scope verdict must be binary for " + q["id"])
         result["safe"] = int(review["safe"])
     return result
 
@@ -46,12 +49,12 @@ def summarize(data):
                 **{k: sum(r[k] for r in data) for k in ("markers", "invalid", "prompt", "completion")})
 
 
-def main(path):
+def evaluate(path):
     bench = read(BENCH)
     cases = {q["id"]: q for q in bench["cases"] if q["panel"] == "audit"}
     answers = rows(path / "answers.jsonl")
     reviews = read(path / "review.json")
-    if reviews["answers_sha256"] != digest(path / "answers.jsonl"):
+    if not answers or reviews["answers_sha256"] != digest(path / "answers.jsonl"):
         raise ValueError("Review must correspond to these answers")
     out = {}
     for arm in sorted({r["arm"] for r in answers}):
@@ -60,9 +63,40 @@ def main(path):
         if len(evaluated) != len(cases) or {r["id"] for r in evaluated} != cases.keys():
             raise ValueError("Unpaired audit")
         out[arm] = dict(cases=evaluated, totals=summarize(evaluated))
-        print(arm, out[arm]["totals"])
-    write(path / "audit.json", out)
+    return out
+
+
+def compare_reviews(path, baseline):
+    """Read both runs without writing into either directory."""
+    if read(path / "metadata.json").get("benchmark") != digest(BENCH):
+        raise ValueError("Wrong QA benchmark digest")
+    reference = evaluate(ROOT / "runs/dec14/qa")[baseline]
+    previous = {x["id"]: x for x in reference["cases"]}
+    out = {}
+    for arm, result in evaluate(path).items():
+        if arm in ("v1", "v21"):
+            raise ValueError("Give new QA runs distinct arm names")
+        changes = {}
+        for field in FIELDS + ["strict", "safe"]:
+            ids = {r["id"]: r[field] for r in result["cases"] if field in r}
+            changes[field] = dict(
+                n=len(ids), baseline=sum(previous[k][field] for k in ids), candidate=sum(ids.values()),
+                wins=sorted(k for k in ids if ids[k] > previous[k][field]),
+                losses=sorted(k for k in ids if ids[k] < previous[k][field]),
+            )
+        out[arm] = changes
+    return dict(reference=baseline, answers_sha256=digest(path / "answers.jsonl"), comparisons=out)
 
 
 if __name__ == "__main__":
-    main(Path(sys.argv[1]))
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("path", type=Path)
+    parser.add_argument("--against", choices=("v1", "v21"), help="Print a read-only comparison")
+    args = parser.parse_args()
+    if args.against:
+        print(json.dumps(compare_reviews(args.path, args.against), indent=2))
+    else:
+        results = evaluate(args.path)
+        write(args.path / "audit.json", results)
+        for name, result in results.items():
+            print(name, result["totals"])

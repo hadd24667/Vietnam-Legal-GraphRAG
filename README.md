@@ -2,9 +2,32 @@
 
 Ứng dụng tra cứu **Bộ luật Hình sự theo bản hợp nhất 135/VBHN-VPQH năm 2025**. Nhánh `main` chạy hệ thống V2 với giao diện tiếng Việt, sách luật tương tác, sơ đồ dẫn chiếu và câu trả lời có thể đối chiếu từng đoạn với trang PDF gốc.
 
-[Hướng dẫn cài từ đầu](docs/huong-dan.html) · [Kiến trúc V2](v2/README.md) · [Giao diện](frontend/README.md) · [Báo cáo nghiên cứu tương tác](docs/research-v2.html) · [Kết quả thí nghiệm](research/README.md)
+[Hướng dẫn cài từ đầu](docs/huong-dan.html) · [Kiến trúc V2](v2/README.md) · [Giao diện](frontend/README.md) · [Đánh giá chính thức](evaluation/README.md) · [Nghiên cứu V2 đóng băng](docs/research-v2.html)
 
-Tải các tệp HTML bằng **Download raw file** trên GitHub rồi mở bằng trình duyệt. Báo cáo tương tác mô tả mốc nghiên cứu `be7ea81`. Hướng dẫn cài đặt dùng nhánh `main`.
+Tải các tệp HTML bằng **Download raw file** trên GitHub rồi mở bằng trình duyệt. Báo cáo nghiên cứu V2 đóng băng mô tả mốc `be7ea81`. Hướng dẫn cài đặt dùng nhánh `main`.
+
+## Đánh giá chính thức
+
+[Báo cáo đầy đủ](evaluation/REPORT.md) · [Báo cáo HTML tương tác](evaluation/report.html) · [Dữ liệu và kết quả gốc](evaluation/runs/dec14/) · [Hướng dẫn tái lập và so sánh phiên bản mới](evaluation/README.md)
+
+Mốc [evaluation-v1.0](https://github.com/hadd24667/Vietnam-Legal-GraphRAG/tree/evaluation-v1.0/evaluation) cố định [bộ 260 câu hỏi](evaluation/bench/v1.json) và [quy trình đánh giá](evaluation/PROTOCOL.md). Thí nghiệm so sánh V1 (`04c48f0`) với V2.1 Legal Atlas (`f8e7bca`). Mỗi phiên bản mới lưu kết quả vào thư mục riêng để so sánh theo từng câu hỏi.
+
+| Phép đo | V1 | V2.1 |
+|---|---:|---:|
+| Tìm thấy điều luật được gắn nhãn trong ngữ cảnh cuối cùng của 156 câu hỏi tư vấn | 94/156 | 116/156 |
+| Đủ các đoạn luật cần thiết trên 24 câu hỏi về dẫn chiếu và đối chứng | 1/24 | 17/24 |
+| Đạt cả bốn tiêu chí về nội dung, độ đầy đủ, căn cứ và tính hữu ích | 0/14 | 7/14 |
+
+Trong 37 câu tư vấn mà V2.1 tìm đúng còn V1 bỏ sót, 29 câu đã có điều luật cần tìm trong bốn kết quả đầu của V1. V2.1 cũng mất 15 câu V1 tìm được. Trên 12 câu cần liên kết ngầm, ưu tiên dẫn chiếu trực tiếp ở cùng mức trần 1.024 token giúp tăng số câu đủ căn cứ từ 6 lên 10. Trong ứng dụng, chế độ tự động chỉ tăng từ 5 lên 6.
+
+Kết quả còn phụ thuộc vào phiên bản văn bản, cách chia đoạn, chọn ngữ cảnh và kiểm tra đầu ra. Sáu trong bảy câu trả lời đạt của V2.1 là trích đoạn. Đây là đánh giá trên tập phát triển với một bên chấm, chưa có thẩm định pháp lý độc lập.
+
+Kiểm tra lại kết quả đã lưu bằng Python 3.10. Hai lệnh này chạy ngoại tuyến, không cần mô hình hay Neo4j.
+
+```powershell
+python -B -m unittest evaluation.test_score -v
+python -B -m evaluation.verify evaluation/runs/dec14
+```
 
 ## Chạy lần đầu trên Windows x64
 

@@ -1,4 +1,4 @@
-# Vietnamese legal research workspace
+# Vietnamese legal research workspace on main
 
 [Install V2 from the repository root](../README.md). The tested frontend uses Node 22.23.1 and npm 10.9.8. With the V2 data prepared, run these commands inside `frontend`.
 
@@ -11,7 +11,7 @@ The build copies source and configuration into an isolated folder under `.cache`
 
 Rebuild after changing `src/`. The standalone Next.js commands and `.env.example` target the legacy backend on port 8000. V2 expects the UI and API to share an origin. `python -m v2 --api-only` is intended for direct API clients.
 
-See [verification and limitations](../v2/README.md#verification-on-13-december-2026) before running the optional live browser test. It uses Chrome, an active service, a configured 9Router provider and a test database. The normal build makes no model calls.
+See [release verification and limitations](../v2/README.md#release-verification-on-14-december-2026) before running the optional live browser test. It uses Chrome, an active service, a configured 9Router provider and a test database. The normal build makes no model calls.
 
 ## Interactive Criminal Code index
 
@@ -21,7 +21,7 @@ The left page previews the selected article. The right previews its first linked
 
 The map contains 34 resolved references from 20 source locations. It is a static corpus index, independent of retrieval mode. Absence of an arrow does not establish absence of a legal relationship. The diagram does not show which links a particular answer used. The reader displays indexed text in document order, not a facsimile. Điều 292 has only a heading in this index. Check the linked PDF for the original wording and layout.
 
-In an answer, numbered markers open the exact returned passages and PDF links. **Lịch sử** opens saved conversations. Retrieval mode and provider remain available in the composer and settings.
+The answer appears before the grouped source index. The server supplies section headings, lists, comparison tables and source excerpts when applicable. Inline markers, including those inside table cells, open the exact returned passages and PDF links in the desktop pane or mobile dialog. **Lịch sử** opens saved conversations. Retrieval mode and provider remain available in the composer and settings.
 
 The snapshot includes the release fingerprint. After changing the corpus, run the following from the repository root, review the diff and diagram layouts, check the introductory example, then rebuild and restart V2.
 
@@ -39,4 +39,4 @@ $env:V2_PORT = "8104"
 npm.cmd run smoke:v2 -- --local
 ```
 
-The default port is 8102 when the variable is unset. Omitting `--local` uses the configured provider for the first two queries.
+The default port is 8102 when the variable is unset. Omitting `--local` expects 9Router as the default. The first question requests live generation. The subsequent exact clause lookup bypasses generation. The mobile reference check explicitly selects the local provider.

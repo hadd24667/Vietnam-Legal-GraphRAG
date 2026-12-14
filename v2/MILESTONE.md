@@ -1,5 +1,7 @@
 # V2 experimental milestone · 13 December 2026
 
+> **Archived configuration.** This record describes tag [`v2-research-frozen`](https://github.com/hadd24667/Vietnam-Legal-GraphRAG/tree/v2-research-frozen) at `be7ea81`. For the current workspace, see the [main setup](../README.md) and [current answer pipeline](README.md#what-runs-on-main).
+
 This snapshot freezes the application and the evidence behind its design. Use a full Git clone and record the output of `git rev-parse HEAD` when citing it. To return to this exact tree later, use `git switch --detach <recorded-commit>` in a clean clone. The branch name can move.
 
 | Checkpoint | What to use it for |
@@ -10,7 +12,17 @@ This snapshot freezes the application and the evidence behind its design. Use a 
 
 ## Recreate the application
 
-Follow the [PowerShell setup](../README.md) in a fresh environment. The [wheel lock](requirements-win-py310.lock) covers 52 distributions including setuptools on CPython 3.10.20, Windows x64. The [direct pins](../research/requirements.txt) match the study environment. Transitive pins capture the clean installation at freeze time. They cannot reconstruct every package present on the original development machine. Use [npm ci](../frontend/README.md) with the committed [npm lock](../frontend/package-lock.json).
+Clone the tag in a separate directory, then follow the environment and build steps in the [frozen README](https://github.com/hadd24667/Vietnam-Legal-GraphRAG/blob/be7ea814c741f45db3ba7e50c3cf0614704ca678/README.md). Skip its clone and directory change commands. Use the files from the checked-out tag for all comparisons.
+
+```powershell
+git clone --branch v2-research-frozen https://github.com/hadd24667/Vietnam-Legal-GraphRAG.git blhs-frozen
+Set-Location blhs-frozen
+git rev-parse HEAD
+```
+
+For the original system, clone `v1-baseline` into a different directory and follow its own instructions. Both tags identify source snapshots. Runtime databases, downloaded models and raw provider responses are separate.
+
+The [wheel lock](requirements-win-py310.lock) covers 52 distributions including setuptools on CPython 3.10.20, Windows x64. The [direct pins](../research/requirements.txt) match the study environment. Transitive pins capture the clean installation at freeze time. They cannot reconstruct every package present on the original development machine. Use [npm ci](../frontend/README.md) with the committed [npm lock](../frontend/package-lock.json).
 
 The first preparation uses the two [SHA-256 pinned PDFs](../research/sources.py) and BGE-M3 revision `5617a9f61b028005a4858fdac845db406aefb181`. The model cache follows Hugging Face settings. The source cache, compiled spans and local matrix live under `data/runtime/research/`. Keep a private copy of these inputs if future upstream availability is a concern. The [corpus manifest](../research/results/corpora/vbhn-135-2025.json) is the expected release. On a default launch, [health](http://127.0.0.1:8102/api/health) should return the following fields.
 
@@ -24,7 +36,7 @@ The first preparation uses the two [SHA-256 pinned PDFs](../research/sources.py)
 }
 ```
 
-The server runs on loopback with local history. The [operating guide](README.md) covers provider configuration, linked-worktree settings, privacy and source-only use. V2 resolves explicit locations first. Open queries use BM25 and BGE-M3 with optional one-hop reference priority. A 1,024-token evidence budget may expand to 2,048 for mandatory text. The cross-encoder is an offline study control. The former graph service is unnecessary for V2.
+The server runs on loopback with local history. The [frozen operating guide](https://github.com/hadd24667/Vietnam-Legal-GraphRAG/blob/be7ea814c741f45db3ba7e50c3cf0614704ca678/v2/README.md) covers provider configuration, linked-worktree settings, privacy and source-only use. V2 resolves explicit locations first. Open queries use BM25 and BGE-M3 with optional one-hop reference priority. A 1,024-token evidence budget may expand to 2,048 for mandatory text. The cross-encoder is an offline study control. The former graph service is unnecessary for V2.
 
 ## Inspect the evidence without rerunning inference
 

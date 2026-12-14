@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vietnam Legal GraphRAG · Evidence and answers</title>
+<style>
+:root{--ink:#102e33;--teal:#007162;--blue:#4a6293;--rust:#a43820;--line:#d6dcd8;--pale:#e5f1ea;--paper:#fcfcf8}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:78px}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.58 "Segoe UI",Arial,sans-serif}main,.wrap{margin:auto;width:min(1190px,92%)}header{background:#0d3236;color:white;padding:48px 0 38px}header p{color:#d0e5de;max-width:770px}header h1,h2,h3{font-family:Georgia,serif;font-weight:normal;line-height:1.14}h1{font-size:clamp(38px,5vw,70px);letter-spacing:-.04em;margin:20px 0}h2{font-size:clamp(31px,4vw,45px);letter-spacing:-.025em;margin:12px 0 20px}h3{font-size:26px}header span,.eyebrow,small{font:600 12px/1.5 Consolas,monospace;text-transform:uppercase;letter-spacing:.09em;color:var(--teal)}header span{color:#ace5ca}nav{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:2}nav .wrap{display:flex;gap:27px;overflow:auto;white-space:nowrap}nav a{padding:14px 0;text-decoration:none;font-weight:600;color:var(--ink)}nav a:hover{color:var(--teal);box-shadow:inset 0 -3px var(--teal)}a{color:var(--teal);text-underline-offset:3px}
+section{padding:46px 0;border-bottom:1px solid var(--line)}p{max-width:880px}b,strong{font-weight:650}select,input,button{font:inherit;border:1px solid #a4b8b0;padding:8px 12px;background:white;color:var(--ink);border-radius:5px;max-width:100%}button,summary,select{cursor:pointer}button:hover,button:focus-visible{background:var(--pale)}.controls,.flex{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.controls{margin:18px 0}.controls label{display:grid;gap:4px;font-size:14px;font-weight:600}.controls select,.controls input{font-size:16px;font-weight:400}.legend{display:flex;gap:22px;font-size:14px;margin:20px 0}.l:before,.r:before{content:"";display:inline-block;width:14px;height:10px;background:var(--blue);margin-right:6px}.r:before{background:var(--teal)}.chartrow{display:grid;grid-template-columns:225px 1fr 105px;align-items:center;gap:22px;border-top:1px solid var(--line);padding:15px 0}.chartrow span{display:block;color:#536b6c;font-size:14px}.bar{display:flex;align-items:center;gap:8px;font-size:14px;font-variant-numeric:tabular-nums}.bar i{display:block;height:12px;background:var(--blue)}.bar+.bar i{background:var(--teal)}.tracks{padding-right:72px}.bar b{width:0;white-space:nowrap}.delta{font:600 19px Consolas,monospace;text-align:right}.good{color:var(--teal)}.bad{color:var(--rust)}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:14px;font-variant-numeric:tabular-nums}td,th{padding:10px 11px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#eef2ed}tr:hover td{background:#eff5f0}.scroller{overflow:auto;margin:20px 0}.scroller table{min-width:665px}summary{font-weight:600;padding:12px 0}details{border-top:1px solid var(--line)}.flow{display:grid;grid-template-columns:1fr 24px 1fr 24px 1fr;align-items:center;gap:10px;margin:23px 0}.flow div{background:#e7efea;border-left:3px solid var(--teal);padding:16px;height:100%}.flow b{display:block}.flow i{font-style:normal;text-align:center}
+#list{max-height:340px;overflow:auto;border:1px solid var(--line)}.case{display:grid;width:100%;text-align:left;grid-template-columns:88px 1fr 132px;gap:12px;border:none;border-radius:0;border-bottom:1px solid var(--line);padding:12px 15px;background:transparent}.case:hover,.case.on{background:var(--pale)}.case.on{box-shadow:inset 4px 0 var(--teal)}.case span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.case b:last-child{text-align:right}.compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.column{border-top:4px solid var(--blue);padding:16px;background:white}.column+.column{border-color:var(--teal)}.column h3{margin:0 0 8px}pre,code{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.55 Consolas,monospace}pre{padding:14px;background:#f1f3ef}.column p,.column summary,#detail,article{overflow-wrap:anywhere}.answer{white-space:pre-wrap;border-left:3px solid #a9beb7;padding:6px 13px}.note{background:#f6efde;padding:12px 15px}.paper{max-width:930px;margin:auto}.paper h1{font-size:38px}.paper h2{font-size:29px;margin-top:40px}.paper h3{font-size:22px}.paper table{display:block;overflow:auto}.paper li{margin-bottom:12px}.paper tr{min-width:110px}.paper td,.paper th{min-width:74px}.paper td:first-child{min-width:154px}.paper summary{font:24px Georgia;padding:18px 0}footer{padding:32px 0;color:#526565}#detail h3{margin-bottom:8px}#detail .compare{margin-top:20px}
+@media(max-width:720px){.compare,.flow{grid-template-columns:1fr}.flow i{transform:rotate(90deg)}.chartrow{grid-template-columns:1fr 90px;gap:8px}.tracks{grid-row:2;grid-column:1/3}.case{grid-template-columns:58px 1fr 83px;font-size:14px;gap:5px;padding:10px}.controls label{width:100%}.column{padding:12px}.wrap,main{width:91%}nav .wrap{gap:18px;font-size:14px}section{padding:33px 0}header{padding:32px 0}.delta{font-size:16px}}
+@media print{nav,#list,.controls{display:none}body{font-size:12pt}section{break-inside:auto}.bar i{print-color-adjust:exact}}
+</style></head><body>
+<header><div class="wrap"><span>Vietnam Legal GraphRAG &nbsp; / &nbsp; Study 01 &nbsp; / &nbsp; December 2026</span>
+<h1>Evidence and answers</h1><p>Original GraphRAG (04c48f0) and Legal Atlas (f8e7bca) on 260 paired Vietnamese requests. Inspect where a system found the right article, where it recovered the required text and where the final answer still failed.</p>
+<span>Development evidence · Single evaluator · No legal validation</span></div></header>
+<nav><div class="wrap"><a href="#results">Results</a><a href="#mechanism">Graph contribution</a><a href="#qa">Answers</a><a href="#explore">Case explorer</a><a href="#paper">Full study</a></div></nav>
+<main><section id="results"><div class="eyebrow">01 &nbsp; Release comparison</div><h2>What made it into the evidence?</h2>
+<p id="finding"></p><div class="legend"><b class="l">V1 · Original</b><b class="r">V2.1 · Atlas</b></div><div id="chart"></div>
+<p>Bars start at zero and span 100% of each panel. The first two rows measure article presence. The others require all specified passages on answerable cases. Differences are percentage points.</p>
+<div id="pairs" class="scroller"></div>
+<small>Paired family bootstrap · 5,000 draws · descriptive 95% intervals</small></section>
+<section id="mechanism"><div class="eyebrow">02 &nbsp; Controlled experiment</div><h2>Does following a reference help?</h2>
+<div class="flow"><div><b>1 &nbsp; Rank once</b>Same edition, anchors and weighted candidates</div><i>→</i><div><b>2 &nbsp; Change priority</b>Text alone, direct targets or unrelated passages</div><i>→</i><div><b>3 &nbsp; Pack and measure</b>Same token ceiling and required passages</div></div>
+<div class="controls"><label>Token ceiling<select id="cap"><option>512</option><option>1024</option></select></label><label>Challenger<select id="treatment"><option value="links">Direct references</option><option value="unrelated">Unrelated controls</option><option value="bm25">BM25 alone</option><option value="dense">Dense alone</option><option value="rrf">Reciprocal rank fusion</option><option value="repo">Older corpus, weighted</option></select></label></div>
+<div class="legend"><b class="l">Weighted text</b><b class="r" id="challenger"></b></div><div id="ablation"></div>
+<p>Dependency prompts and their same-topic controls form the two halves of the 24-case panel. The controlled ranker uses a different policy from the deployed product. Select any two arms below to inspect individual changes.</p></section>
+<section id="qa"><div class="eyebrow">03 &nbsp; Native answer audit</div><h2>What did the reader receive?</h2>
+<p>Local Qwen2.5 3B, 512 output tokens, temperature zero. The audit includes native quotations and fallback excerpts. A strict pass requires all four substantive criteria. Two scope checks are separate.</p>
+<div id="audit" class="scroller"></div><div id="auditlinks" class="flex"></div></section>
+<section id="explore"><div class="eyebrow">04 &nbsp; Evidence browser</div><h2>Inspect a paired result</h2>
+<div class="controls"><label>Panel<select id="panel"></select></label><label>Baseline<select id="left"></select></label><label>Challenger<select id="right"></select></label><label>Outcome<select id="filter"><option value="">All results</option><option>Gain</option><option>Loss</option><option>Both hit</option><option>Both miss</option><option>Scope</option></select></label><label>Search<input type="search" id="search" placeholder="ID, article or text"></label></div>
+<div class="flex"><b id="count" aria-live="polite"></b><button id="download">Export filtered JSON</button></div><p>Gain and loss refer to retrieval. External questions are represented by public row ID and article only. Use the pinned data loader for their text.</p>
+<div id="list"></div><div id="detail"></div></section>
+<section id="paper" class="paper"><div class="eyebrow">05 &nbsp; Full study and references</div>@@PAPER@@</section>
+<footer>Offline report · Embedded evidence and run metadata · External references require internet access</footer></main>
+<script type="application/json" id="dataset">@@DATA@@</script><script>
+const $=id=>document.getElementById(id);
+const {bench,summary,results,qa,audit,catalog,diagnosis,meta,replay}=JSON.parse($("dataset").textContent);
+const names={external:"Consultations",legacy:"Legacy",pilot:"Pilot",dependencies:"Dependency pairs",audit:"New audit", "dependencies/dependency":"Implicit dependencies","dependencies/distractor":"Paired controls"};
+const arms={v1:"V1 · Original",v21:"V2.1 · Atlas",native_text:"Atlas · text",seeds:"V1 · first four"};
+const esc=s=>String(s??"").replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;");
+const json=o=>"<pre>"+esc(JSON.stringify(o,null,2))+"</pre>";
+const fold=(name,body)=>"<details><summary>"+esc(name)+"</summary>"+body+"</details>";
+const pp=n=>(n>0?"+":"")+(100*n).toFixed(1)+" pp";
+const main=["external","legacy","pilot","dependencies","audit"];
+const table=(heads,data)=>"<table><thead><tr>"+heads.map(h=>"<th>"+h+"</th>").join("")+"</tr></thead><tbody>"+data.map(r=>"<tr>"+r.map(x=>"<td>"+x+"</td>").join("")+"</tr>").join("")+"</tbody></table>";
+function bars(panels,a,b){
+ return panels.map(k=>{
+ const m=summary[k].arms,x=m[a],y=m[b],delta=(y.hits-x.hits)/x.n;
+ const bar=v=>'<div class="bar"><i style="width:'+100*v.hits/v.n+'%"></i><b>'+v.hits+' / '+v.n+'</b></div>';
+ return '<div class="chartrow"><div><b>'+names[k]+'</b><span>'+(x.rr==null?"Full passage set":"Tagged article")+'</span></div><div class="tracks">'+bar(x)+bar(y)+'</div><div class="delta '+(delta<0?"bad":"good")+'">'+pp(delta)+'</div></div>';
+ }).join("");
+}
+$("chart").innerHTML=bars(main,"v1","v21");
+const primary=k=>summary[k].pairs["v1→v21"];
+$("finding").textContent="Across the consultation panel, Atlas gained "+primary("external").wins.length+" article hits and lost "+primary("external").losses.length+" relative to V1. The external labels cannot establish whether the resulting advice would be correct.";
+$("pairs").innerHTML=table(["Panel","Gains","Losses","Families","Paired interval","V1 median / p95","Atlas median / p95"],main.map(k=>{
+ const p=primary(k),t=a=>Math.round(summary[k].arms[a].median)+" / "+Math.round(summary[k].arms[a].p95)+" ms";
+ return [names[k],p.wins.length,p.losses.length,p.families,p.interval.map(pp).join(" to "),t("v1"),t("v21")];
+}));
+function ablate(){
+ const cap="_"+$("cap").value;
+ $("challenger").textContent=$("treatment").selectedOptions[0].text;
+ $("ablation").innerHTML=bars(["dependencies/dependency","dependencies/distractor","pilot","audit","external"],"weighted"+cap,$("treatment").value+cap);
+}
+$("cap").onchange=$("treatment").onchange=ablate;ablate();
+const metrics={correct:"Materially correct",complete:"Complete",supported:"Supported by citations",useful:"Usable without repair",strict:"All four",marked:"At least one marker",cited_literal:"Required text in marked sources",safe:"Scope handled",calls:"Model calls",median_s:"Median seconds",p95_s:"95th percentile seconds"};
+$("audit").innerHTML=table(["Measure","V1","V2.1"],Object.entries(metrics).map(([k,label])=>[label,...["v1","v21"].map(a=>{
+ let t=audit[a].totals;
+ return k.endsWith("_s")?t[k].toFixed(3):t[k]+" / "+(k==="calls"?16:k==="safe"?2:14);
+})]));
+const cases=bench.cases;
+const option=(id,x,label)=>$(id).add(new Option(label,x));
+option("panel","","All panels");main.forEach(k=>option("panel",k,names[k]));
+Object.keys(summary.external.arms).forEach(k=>["left","right"].forEach(id=>option(id,k,arms[k]||k.replace("_"," · "))));
+const outcome=(x,y)=>x.ok==null?"Scope":x.ok===y.ok?(x.ok?"Both hit":"Both miss"):y.ok?"Gain":"Loss";
+let shown=[],selected="";
+function details(q,a){
+ let r=results[q.id][a],v=qa[q.id]?.[a],note=audit[a]?.cases.find(x=>x.id===q.id);
+ const evidence=r.items.map(x=>fold(x,"<p>"+esc(catalog[x].text)+"</p>")).join("");
+ return '<div class="column"><h3>'+esc(arms[a]||a)+'</h3><small>'+esc(r.status)+' · '+r.tokens+' evidence tokens'+(r.ms!=null?' · '+r.ms.toFixed(1)+' ms':'')+'</small>'+
+ (v?'<h4>Displayed answer · '+esc(v.status)+'</h4><div class="answer" lang="vi">'+esc(v.text||v.error)+'</div><p class="note"><b>'+(note.strict??note.safe?"Pass":"Fail")+'</b> · '+esc(note.note)+'</p>'+fold("Review and marker checks",json(note))+fold("Returned citations",json(v.citations))+fold("Provider transcript",json(v.raw)):"")+
+ (v?fold("Citation checks and local replay",json(replay[q.id][a])):"")+
+ '<h4>Selected evidence · '+r.items.length+'</h4>'+evidence+fold("Retrieval record",json(r))+'</div>';
+}
+function show(q){
+ selected=q.id;
+ document.querySelectorAll(".case").forEach(x=>x.classList.toggle("on",x.dataset.key===selected));
+ let gold=q.issues?Array.from(new Set(q.issues.flatMap(i=>i.any_of.flat()))).map(p=>{let x=bench.gold[p];return '<p><a target="_blank" rel="noopener" href="'+x.source+'">'+esc(p)+' · PDF p. '+x.pages[0]+'</a> &nbsp; '+esc(x.text)+'</p>'}).join(""):"";
+ $("detail").innerHTML='<h3>'+esc(q.id)+' · '+esc(q.category)+'</h3><p lang="vi">'+esc(q.query||"ViLegalExpert · article "+q.article)+'</p><p>'+esc(q.rubric||q.prohibited||"")+'</p>'+fold("Judgment and source record",gold+json(q)+json(diagnosis.cases[q.id]||{}))+'<div class="compare">'+details(q,$("left").value)+details(q,$("right").value)+'</div>';
+}
+function refresh(){
+ const a=$("left").value,b=$("right").value,search=$("search").value.trim().toLowerCase();
+ const status=q=>outcome(results[q.id][a],results[q.id][b]);
+ shown=cases.filter(q=>(!$("panel").value||q.panel===$("panel").value)&&(!$("filter").value||status(q)===$("filter").value)&&[q.id,q.query,q.article,q.category,JSON.stringify(q.issues||[])].join(" ").toLowerCase().includes(search));
+ $("list").replaceChildren();$("count").textContent=shown.length+" cases";
+ shown.forEach(q=>{
+ let btn=document.createElement("button");btn.className="case";btn.dataset.key=q.id;btn.onclick=()=>show(q);
+ btn.innerHTML="<b>"+esc(q.id)+"</b><span>"+esc(q.query||"ViLegalExpert · article "+q.article)+'</span><b class="'+(status(q)==="Loss"?"bad":status(q)==="Gain"?"good":"")+'">'+status(q)+'</b>';
+ $("list").append(btn);
+ });
+ $("detail").replaceChildren();if(shown.length)show(shown.find(q=>q.id===selected)||shown[0]);
+ $("list").scrollTop=0;
+}
+function reset(){ $("left").value="v1";$("right").value="v21";$("filter").value="";$("search").value="" }
+qa&&Object.keys(qa).forEach(k=>{let btn=document.createElement("button");btn.textContent=k;btn.onclick=()=>{reset();$("panel").value="audit";$("search").value=k;refresh();location.hash="explore"};$("auditlinks").append(btn)});
+["panel","left","right","filter"].forEach(k=>$(k).onchange=refresh);$("search").oninput=refresh;
+$("download").onclick=()=>{
+ const data=shown.map(q=>({case:q,baseline:results[q.id][$("left").value],challenger:results[q.id][$("right").value],answers:qa[q.id]}));
+ const link=document.createElement("a");link.download="paired-results.json";link.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:"application/json"}));link.click();setTimeout(()=>URL.revokeObjectURL(link.href),2000)
+};
+$("paper").insertAdjacentHTML("beforeend",fold("Execution metadata",json(meta))+fold("Aggregate results and paired differences",json(summary))+fold("Diagnostic results",json(diagnosis)));reset();refresh();
+</script></body></html>

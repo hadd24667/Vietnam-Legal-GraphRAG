@@ -5,6 +5,35 @@ from pathlib import Path
 from .score import BENCH, article, issue_hits, matched, needs, read, rows, write
 
 
+def locator_checks(bench, scored, catalog, chunks):
+    """Sensitivity to metadata-only hits, order and non-equivalent evidence budgets."""
+    checks = defaultdict(dict)
+    for q in bench["cases"]:
+        if q["panel"] != "external":
+            continue
+        for arm in ("v1", "v21", "native_text", "seeds", "weighted_512", "repo_512"):
+            row = scored[q["id"]][arm]
+            bodies, clauses = [], []
+            for item in row["items"]:
+                x = catalog[item]
+                if x["article"] != q["article"]:
+                    continue
+                if "path" in x:
+                    clause = (x["path"].split("#")[0].split("/") + [None])[1]
+                    body = not x["path"].endswith("#heading")
+                else:
+                    clause = chunks[item]["clause_no"]
+                    body = x["kind"] != "article"
+                if body:
+                    bodies.append(item)
+                if q["clause"] and q["clause"] == clause:
+                    clauses.append(item)
+            checks[arm][q["id"]] = dict(first=int(row["rank"] == 1), body=int(bool(bodies)),
+                                         clause=int(bool(clauses)) if q["clause"] else None)
+    return {arm: {field: [k for k, x in records.items() if x[field]]
+                  for field in ("first", "body", "clause")} for arm, records in checks.items()}
+
+
 def classify(q, gold, chunks, scores):
     available = [x for a in set(map(article, needs(q))) for x in chunks[a]]
     found = matched(q, gold, available)
@@ -30,12 +59,14 @@ def classify(q, gold, chunks, scores):
 def main(path):
     data = read(BENCH)
     chunks = defaultdict(list)
-    for x in rows(Path("data/processed/chunks/blhs_chunks_all.jsonl")):
+    original = rows(Path("data/processed/chunks/blhs_chunks_all.jsonl"))
+    for x in original:
         chunks[x["article_no"]].append(dict(article=x["article_no"], text=x["text"]))
     scored = defaultdict(dict)
     for row in rows(path / "scores/cases.jsonl"):
         scored[row["id"]][row["arm"]] = row
     catalog = read(path / "ir/catalog.json")
+    locators = locator_checks(data, scored, catalog, {x["chunk_id"]: x for x in original})
     audit = read(path / "qa/audit.json")
     cases, counts = {}, {}
     for q in data["cases"]:
@@ -66,7 +97,7 @@ def main(path):
                             seed_changes=sum(scored[k]["v1"]["items"] != scored[k]["seeds"]["items"] for k in ids),
                             fixed_changes={str(cap): sum(scored[k][f"weighted_{cap}"]["items"] !=
                                                        scored[k][f"links_{cap}"]["items"] for k in ids) for cap in [512, 1024]})
-    write(path / "scores/diagnosis.json", dict(cases=cases, counts=counts, qa=qa, panels=extra,
+    write(path / "scores/diagnosis.json", dict(cases=cases, counts=counts, qa=qa, panels=extra, locators=locators,
                                                longest=max(len(x["text"]) for k,x in catalog.items() if k.startswith("CHUNK_"))))
     print(counts, qa, extra)
 

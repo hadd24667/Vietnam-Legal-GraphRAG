@@ -1,0 +1,132 @@
+{
+  "status": "done",
+  "neo4j": {
+    "uri": "bolt://127.0.0.1:65385",
+    "database": "neo4j",
+    "user": "neo4j",
+    "clear_before_import": false
+  },
+  "input_files": {
+    "nodes": "data\\kg\\kg_nodes.jsonl",
+    "edges": "data\\kg\\kg_edges.jsonl"
+  },
+  "input_counts": {
+    "nodes": 9195,
+    "edges": 16074,
+    "nodes_by_type": {
+      "AdditionalPenalty": 453,
+      "Chapter": 26,
+      "Clause": 1398,
+      "Crime": 319,
+      "LawArticle": 426,
+      "LegalCode": 1,
+      "Part": 3,
+      "PenaltyFrame": 1501,
+      "PenaltyType": 12,
+      "Point": 2942,
+      "QualifyingCircumstance": 2061,
+      "Section": 16,
+      "SentencingCircumstance": 37
+    },
+    "edges_by_relation": {
+      "APPLIES_WHEN": 2500,
+      "BELONGS_TO_CHAPTER": 319,
+      "DEFINED_IN": 319,
+      "DEFINES_PENALTY_TYPE": 21,
+      "DESCRIBES_CIRCUMSTANCE": 2098,
+      "HAS_ADDITIONAL_PENALTY": 453,
+      "HAS_ARTICLE": 426,
+      "HAS_CHAPTER": 26,
+      "HAS_CLAUSE": 1398,
+      "HAS_PART": 3,
+      "HAS_PENALTY_FRAME": 1501,
+      "HAS_PENALTY_TYPE": 1954,
+      "HAS_POINT": 2942,
+      "HAS_QUALIFYING_CIRCUMSTANCE": 2061,
+      "HAS_SECTION": 16,
+      "HAS_SENTENCING_CIRCUMSTANCE": 37
+    }
+  },
+  "imported_counts": {
+    "nodes_by_type": {
+      "AdditionalPenalty": 453,
+      "Chapter": 26,
+      "Clause": 1398,
+      "Crime": 319,
+      "LawArticle": 426,
+      "LegalCode": 1,
+      "Part": 3,
+      "PenaltyFrame": 1501,
+      "PenaltyType": 12,
+      "Point": 2942,
+      "QualifyingCircumstance": 2061,
+      "Section": 16,
+      "SentencingCircumstance": 37
+    },
+    "edges_by_relation": {
+      "HAS_PENALTY_TYPE": 1954,
+      "HAS_ARTICLE": 426,
+      "HAS_SECTION": 16,
+      "DEFINES_PENALTY_TYPE": 21,
+      "HAS_ADDITIONAL_PENALTY": 453,
+      "HAS_PENALTY_FRAME": 1501,
+      "HAS_POINT": 2942,
+      "HAS_QUALIFYING_CIRCUMSTANCE": 2061,
+      "HAS_SENTENCING_CIRCUMSTANCE": 37,
+      "BELONGS_TO_CHAPTER": 319,
+      "DEFINED_IN": 319,
+      "HAS_CLAUSE": 1398,
+      "HAS_PART": 3,
+      "HAS_CHAPTER": 26,
+      "APPLIES_WHEN": 2500,
+      "DESCRIBES_CIRCUMSTANCE": 2098
+    }
+  },
+  "database_counts": {
+    "node_count": 9195,
+    "relationship_count": 16074,
+    "nodes_by_label": {
+      "AdditionalPenalty": 453,
+      "Chapter": 26,
+      "Clause": 1398,
+      "Crime": 319,
+      "LawArticle": 426,
+      "LegalCode": 1,
+      "Part": 3,
+      "PenaltyFrame": 1501,
+      "PenaltyType": 12,
+      "Point": 2942,
+      "QualifyingCircumstance": 2061,
+      "Section": 16,
+      "SentencingCircumstance": 37
+    },
+    "relationships_by_type": {
+      "APPLIES_WHEN": 2500,
+      "BELONGS_TO_CHAPTER": 319,
+      "DEFINED_IN": 319,
+      "DEFINES_PENALTY_TYPE": 21,
+      "DESCRIBES_CIRCUMSTANCE": 2098,
+      "HAS_ADDITIONAL_PENALTY": 453,
+      "HAS_ARTICLE": 426,
+      "HAS_CHAPTER": 26,
+      "HAS_CLAUSE": 1398,
+      "HAS_PART": 3,
+      "HAS_PENALTY_FRAME": 1501,
+      "HAS_PENALTY_TYPE": 1954,
+      "HAS_POINT": 2942,
+      "HAS_QUALIFYING_CIRCUMSTANCE": 2061,
+      "HAS_SECTION": 16,
+      "HAS_SENTENCING_CIRCUMSTANCE": 37
+    }
+  },
+  "validation": {
+    "valid": true,
+    "error_count": 0,
+    "warning_count": 0,
+    "errors": [],
+    "warnings": []
+  },
+  "output_files": {
+    "report": "evaluation\\runs\\dec14\\qa\\import.json"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "start": "2026-12-14T16:30:27.614999+00:00",
+  "config": {
+    "version": "1.0",
+    "v1": "04c48f055037ed3b5c3c93f8ba0fc94c4c183f19",
+    "v21": "f8e7bcabdfa1d5897e9d3b954b1e50c7e7186f77",
+    "seed": 1352025,
+    "bootstrap": 5000,
+    "caps": [
+      512,
+      1024
+    ],
+    "channels": [
+      "bm25",
+      "dense",
+      "rrf",
+      "weighted"
+    ],
+    "alternatives": [
+      "links",
+      "unrelated"
+    ],
+    "qa": {
+      "provider": "ollama",
+      "model": "qwen2.5:3b",
+      "temperature": 0,
+      "max_tokens": 512,
+      "stream": false,
+      "max_chunks": 4,
+      "debug": true
+    }
+  },
+  "python": "3.10.20",
+  "os": "Windows-10-10.0.26300-SP0",
+  "cpu": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+  "image": "neo4j@sha256:0b5d3ab6ec1b866890dbfb53bf4fe1cf039f9e03c96165599a403005b7e7bcc3",
+  "bge": "5617a9f61b028005a4858fdac845db406aefb181",
+  "packages": {
+    "torch": "2.11.0",
+    "faiss-cpu": "1.13.2",
+    "sentence-transformers": "2.7.0",
+    "transformers": "4.40.2",
+    "rank-bm25": "0.2.2",
+    "neo4j": "6.2.0",
+    "numpy": "1.26.4",
+    "pydantic": "2.5.0",
+    "requests": "2.33.1"
+  },
+  "files": {
+    "qa.py": "429bb65ce1bd4840fcfaad2d7812090f98525790c8260619e6954528cc4652de",
+    "runtime.py": "273b42cb050558b45e80e4f3e920c66ed58cd59e06515791f056273bc06b027e",
+    "qa-v1.jsonl": "5bcd2d1bb8fa016200c4df9e34d1edc043d8db1fc2f24334eabbc135d1c4d89a",
+    "protocol.json": "868ea11066f5466d2fead4d04eea4416dfada75421983400fd588018b30a77eb"
+  },
+  "setup_to_graph_s": 71.82333800000197,
+  "release": "8ae66ea9bff9235329e07296e3dff5ac7c4eda4e2637732ffc22be83b0cdf404",
+  "setup_s": 91.0667226000005,
+  "model": {
+    "name": "qwen2.5:3b",
+    "model": "qwen2.5:3b",
+    "modified_at": "2026-12-12T04:14:30.1840107+07:00",
+    "size": 1929912432,
+    "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen2",
+      "families": [
+        "qwen2"
+      ],
+      "parameter_size": "3.1B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 32768,
+      "embedding_length": 2048,
+      "runner": "ggml"
+    },
+    "capabilities": [
+      "completion",
+      "tools"
+    ]
+  },
+  "server": {
+    "version": "0.40.11"
+  },
+  "end": "2026-12-14T16:37:54.651946+00:00"
+}

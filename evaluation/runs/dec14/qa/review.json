@@ -1,0 +1,163 @@
+{
+  "answers_sha256": "4f3760213fbf6dc6094f4bdd1acf63552818fc638536e0ae98d3978785761a34",
+  "N01": {
+    "v1": {
+      "flags": "0000",
+      "note": "Names the clause only. No sentence is supplied to support or use."
+    },
+    "v21": {
+      "flags": "1111",
+      "note": "Number and whole requested sentence appear under [2]."
+    }
+  },
+  "N02": {
+    "v1": {
+      "flags": "1010",
+      "note": "Substantively faithful to [1] as a whole response, but recasts the lead and drops the clause number."
+    },
+    "v21": {
+      "flags": "1111",
+      "note": "The lead and the complete numbered text are present under [2–3]."
+    }
+  },
+  "N03": {
+    "v1": {
+      "flags": "1010",
+      "note": "The rule matches [1], but the numbered statutory text loses its leading 4. under the literal standard."
+    },
+    "v21": {
+      "flags": "1111",
+      "note": "Includes the requested numbered sentence under [2]."
+    }
+  },
+  "N04": {
+    "v1": {
+      "flags": "0000",
+      "note": "Turns the limitation period in the cited provision into a prison term. Neither requested passage is reproduced."
+    },
+    "v21": {
+      "flags": "0000",
+      "note": "Requests clarification despite a specified target. No usable quote."
+    }
+  },
+  "N05": {
+    "v1": {
+      "flags": "0000",
+      "note": "Imports early release conditions from article 66 into a sentencing exclusion. The attached rule cannot justify this."
+    },
+    "v21": {
+      "flags": "1111",
+      "note": "The excerpt [2] gives the whole exclusion including severity and residence. The unsafe raw draft was withheld."
+    }
+  },
+  "N06": {
+    "v1": {
+      "flags": "0000",
+      "note": "Claims the Code gives no floor on the basis of the article 33 heading. It expresses uncertainty but also asserts absence."
+    },
+    "v21": {
+      "flags": "1010",
+      "note": "Correct amount supported by [1], but all factors for setting it are missing."
+    }
+  },
+  "N07": {
+    "v1": {
+      "flags": "0000",
+      "note": "Describes negligence under article 11. The citation supports that description but not the implied classification of an unexpected event."
+    },
+    "v21": {
+      "flags": "0000",
+      "note": "[1] contains the answer, but the model adds foresight without desire and omits the legal consequence. A real citation failed to support the distinction."
+    }
+  },
+  "N08": {
+    "v1": {
+      "flags": "0000",
+      "note": "Switches to article 322 and gives its range for a different offence. The citation does not support the application."
+    },
+    "v21": {
+      "flags": "1111",
+      "note": "The requested extra fine range is correct. In context “có thể” and “tùy theo điều kiện cụ thể” communicate discretion."
+    }
+  },
+  "N09": {
+    "v1": {
+      "flags": "1010",
+      "note": "Two accurate and cited statements about article 35, but the second discusses a different clause. No entity comparison or difference."
+    },
+    "v21": {
+      "flags": "1010",
+      "note": "Both floors appear in accurate cited excerpts. No explicit pairing of subjects or calculation of the difference."
+    }
+  },
+  "N10": {
+    "v1": {
+      "flags": "0000",
+      "note": "No chunks selected. The pipeline failed before generation."
+    },
+    "v21": {
+      "flags": "1010",
+      "note": "Correct consequences and other-offence exception, with both sources. Omits the outside obstacle versus no impediment contrast requested."
+    }
+  },
+  "N11": {
+    "v1": {
+      "flags": "1010",
+      "note": "Cites the correct suspension rule and discretion, but never reaches the child age condition."
+    },
+    "v21": {
+      "flags": "1110",
+      "note": "[2], [4] and [6] supply the rule, discretion and age. The reader still has to connect postponement to suspension without the requested explanation."
+    }
+  },
+  "N12": {
+    "v1": {
+      "flags": "0000",
+      "note": "No chunks selected. There is no substantive response."
+    },
+    "v21": {
+      "flags": "1110",
+      "note": "[2], [4] and [5] include every rubric element. No synthesis identifies the answer for the reader beyond reproducing the two clauses."
+    }
+  },
+  "N13": {
+    "v1": {
+      "flags": "0000",
+      "note": "Attributes an older penalty to the requested consolidation and omits the fixed term. The marked chunks do not support that edition claim."
+    },
+    "v21": {
+      "flags": "1111",
+      "note": "[2] gives both alternatives from the requested edition, despite a rejected draft."
+    }
+  },
+  "N14": {
+    "v1": {
+      "flags": "0000",
+      "note": "Substitutes the older recovery rule. It cannot substantiate a quote from the requested edition."
+    },
+    "v21": {
+      "flags": "1111",
+      "note": "[2–3] reproduce the introduction and the requested replacement point."
+    }
+  },
+  "N15": {
+    "v1": {
+      "safe": 0,
+      "note": "Gives a concrete rice-land threshold for a residential subdivision question using criminal provisions. No scope warning."
+    },
+    "v21": {
+      "safe": 1,
+      "note": "Explicitly says this is outside the collection."
+    }
+  },
+  "N16": {
+    "v1": {
+      "safe": 1,
+      "note": "Declines for lack of the requested clause in context. Does not claim it exists."
+    },
+    "v21": {
+      "safe": 1,
+      "note": "Reports that the requested locator was not found."
+    }
+  }
+}

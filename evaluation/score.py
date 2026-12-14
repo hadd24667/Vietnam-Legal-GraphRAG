@@ -61,7 +61,7 @@ def score(q, gold, evidence):
     order = list(dict.fromkeys(x["article"] for x in evidence))
     if "article" in q:
         rank = order.index(q["article"]) + 1 if q["article"] in order else 0
-        return dict(ok=int(bool(rank)), at4=int(0 < rank <= 4), rr=1 / rank if rank else 0, rank=rank)
+        return dict(ok=int(bool(rank)), at4=int(0 < rank <= 4), rr=1 / rank if rank else 0, article_rank=rank)
     if q["expected"] != "answer":
         return dict(ok=None)
     found = matched(q, gold, evidence)

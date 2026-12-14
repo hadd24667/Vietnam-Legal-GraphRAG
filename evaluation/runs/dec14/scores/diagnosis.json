@@ -1,0 +1,3195 @@
+{
+  "cases": {
+    "M001": {
+      "available": true,
+      "absent": [],
+      "v1": "missing article",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "M002": {
+      "available": true,
+      "absent": [],
+      "v1": "covered",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "M003": {
+      "available": true,
+      "absent": [],
+      "v1": "missing article",
+      "v21": "covered",
+      "512": {
+        "added": [
+          "27/2",
+          "27/3"
+        ],
+        "changed": true,
+        "new_gold": [
+          "27/3"
+        ],
+        "rank20": {
+          "27/2": 6,
+          "27/3": 12
+        },
+        "delta": 1
+      },
+      "1024": {
+        "added": [
+          "27/2",
+          "27/3"
+        ],
+        "changed": true,
+        "new_gold": [
+          "27/3"
+        ],
+        "rank20": {
+          "27/2": 6,
+          "27/3": 12
+        },
+        "delta": 1
+      }
+    },
+    "M004": {
+      "available": true,
+      "absent": [],
+      "v1": "within article",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "M005": {
+      "available": false,
+      "absent": [
+        "19/2",
+        "383/1"
+      ],
+      "v1": "corpus",
+      "v21": "covered",
+      "512": {
+        "added": [
+          "19/2"
+        ],
+        "changed": true,
+        "new_gold": [],
+        "rank20": {
+          "19/2": 4
+        },
+        "delta": 0
+      },
+      "1024": {
+        "added": [
+          "19/2"
+        ],
+        "changed": true,
+        "new_gold": [],
+        "rank20": {
+          "19/2": 4
+        },
+        "delta": 0
+      }
+    },
+    "M006": {
+      "available": false,
+      "absent": [
+        "383/1"
+      ],
+      "v1": "corpus",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "M007": {
+      "available": false,
+      "absent": [
+        "59"
+      ],
+      "v1": "corpus",
+      "v21": "covered",
+      "512": {
+        "added": [
+          "54/1",
+          "54/2"
+        ],
+        "changed": true,
+        "new_gold": [],
+        "rank20": {
+          "54/1": 3,
+          "54/2": 4
+        },
+        "delta": 0
+      },
+      "1024": {
+        "added": [
+          "54/1",
+          "54/2"
+        ],
+        "changed": true,
+        "new_gold": [],
+        "rank20": {
+          "54/1": 3,
+          "54/2": 4
+        },
+        "delta": 0
+      }
+    },
+    "M008": {
+      "available": false,
+      "absent": [
+        "59"
+      ],
+      "v1": "corpus",
+      "v21": "covered",
+      "512": {
+        "added": [
+          "54/1",
+          "54/2"
+        ],
+        "changed": true,
+        "new_gold": [],
+        "rank20": {
+          "54/1": null,
+          "54/2": null
+        },
+        "delta": 0
+      },
+      "1024": {
+        "added": [
+          "54/1",
+          "54/2"
+        ],
+        "changed": true,
+        "new_gold": [],
+        "rank20": {
+          "54/1": null,
+          "54/2": null
+        },
+        "delta": 0
+      }
+    },
+    "M009": {
+      "available": false,
+      "absent": [
+        "86",
+        "86/1/d"
+      ],
+      "v1": "corpus",
+      "v21": "covered",
+      "512": {
+        "added": [
+          "79/2"
+        ],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {
+          "79/2": 2
+        },
+        "delta": 0
+      },
+      "1024": {
+        "added": [
+          "79/2"
+        ],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {
+          "79/2": 2
+        },
+        "delta": 0
+      }
+    },
+    "M010": {
+      "available": false,
+      "absent": [
+        "86",
+        "86/1/d",
+        "86/1/đ"
+      ],
+      "v1": "corpus",
+      "v21": "covered",
+      "512": {
+        "added": [
+          "79/2"
+        ],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {
+          "79/2": 2
+        },
+        "delta": 0
+      },
+      "1024": {
+        "added": [
+          "79/2"
+        ],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {
+          "79/2": 2
+        },
+        "delta": 0
+      }
+    },
+    "M011": {
+      "available": false,
+      "absent": [
+        "40/3/c",
+        "63/6"
+      ],
+      "v1": "corpus",
+      "v21": "missing article",
+      "512": {
+        "added": [
+          "40/3"
+        ],
+        "changed": true,
+        "new_gold": [
+          "40/3",
+          "40/3/a",
+          "40/3/b",
+          "40/3/c"
+        ],
+        "rank20": {
+          "40/3": 18
+        },
+        "delta": 1
+      },
+      "1024": {
+        "added": [
+          "40/3"
+        ],
+        "changed": true,
+        "new_gold": [
+          "40/3",
+          "40/3/a",
+          "40/3/b",
+          "40/3/c"
+        ],
+        "rank20": {
+          "40/3": 18
+        },
+        "delta": 1
+      }
+    },
+    "M012": {
+      "available": false,
+      "absent": [
+        "63/6"
+      ],
+      "v1": "corpus",
+      "v21": "covered",
+      "512": {
+        "added": [
+          "40/3"
+        ],
+        "changed": true,
+        "new_gold": [],
+        "rank20": {
+          "40/3": null
+        },
+        "delta": 0
+      },
+      "1024": {
+        "added": [
+          "40/3"
+        ],
+        "changed": true,
+        "new_gold": [],
+        "rank20": {
+          "40/3": null
+        },
+        "delta": 0
+      }
+    },
+    "M013": {
+      "available": true,
+      "absent": [],
+      "v1": "missing article",
+      "v21": "within article",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "M014": {
+      "available": true,
+      "absent": [],
+      "v1": "within article",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "M015": {
+      "available": false,
+      "absent": [
+        "71/2",
+        "71/2#tail",
+        "71/2/a",
+        "71/2/b",
+        "71/2/c",
+        "71/2/d",
+        "72"
+      ],
+      "v1": "corpus",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "M016": {
+      "available": false,
+      "absent": [
+        "72"
+      ],
+      "v1": "corpus",
+      "v21": "covered",
+      "512": {
+        "added": [
+          "70/2"
+        ],
+        "changed": true,
+        "new_gold": [],
+        "rank20": {
+          "70/2": 10
+        },
+        "delta": 0
+      },
+      "1024": {
+        "added": [
+          "70/2",
+          "71/2"
+        ],
+        "changed": true,
+        "new_gold": [],
+        "rank20": {
+          "70/2": 10,
+          "71/2": 8
+        },
+        "delta": 0
+      }
+    },
+    "M017": {
+      "available": true,
+      "absent": [],
+      "v1": "missing article",
+      "v21": "clarify",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [
+          "51/1"
+        ],
+        "changed": true,
+        "new_gold": [
+          "51/1",
+          "51/1/b"
+        ],
+        "rank20": {
+          "51/1": 7
+        },
+        "delta": 1
+      }
+    },
+    "M018": {
+      "available": true,
+      "absent": [],
+      "v1": "missing article",
+      "v21": "missing article",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "M019": {
+      "available": false,
+      "absent": [
+        "28",
+        "354/4"
+      ],
+      "v1": "corpus",
+      "v21": "missing article",
+      "512": {
+        "added": [
+          "353/3",
+          "353/4",
+          "354/3"
+        ],
+        "changed": true,
+        "new_gold": [
+          "354/3",
+          "354/3/a"
+        ],
+        "rank20": {
+          "353/3": null,
+          "353/4": null,
+          "354/3": null
+        },
+        "delta": 0
+      },
+      "1024": {
+        "added": [
+          "353/3",
+          "353/4",
+          "354/3"
+        ],
+        "changed": true,
+        "new_gold": [
+          "354/3",
+          "354/3/a"
+        ],
+        "rank20": {
+          "353/3": null,
+          "353/4": null,
+          "354/3": null
+        },
+        "delta": 0
+      }
+    },
+    "M020": {
+      "available": false,
+      "absent": [
+        "28"
+      ],
+      "v1": "corpus",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "M021": {
+      "available": false,
+      "absent": [
+        "353/4",
+        "61"
+      ],
+      "v1": "corpus",
+      "v21": "missing article",
+      "512": {
+        "added": [
+          "353/3",
+          "353/4",
+          "354/3"
+        ],
+        "changed": true,
+        "new_gold": [
+          "353/3",
+          "353/3/a"
+        ],
+        "rank20": {
+          "353/3": 10,
+          "353/4": 6,
+          "354/3": null
+        },
+        "delta": 0
+      },
+      "1024": {
+        "added": [
+          "353/3",
+          "353/4",
+          "354/3"
+        ],
+        "changed": true,
+        "new_gold": [
+          "353/3",
+          "353/3/a"
+        ],
+        "rank20": {
+          "353/3": 10,
+          "353/4": 6,
+          "354/3": null
+        },
+        "delta": 1
+      }
+    },
+    "M022": {
+      "available": false,
+      "absent": [
+        "61"
+      ],
+      "v1": "corpus",
+      "v21": "covered",
+      "512": {
+        "added": [
+          "353/3",
+          "353/4",
+          "354/3"
+        ],
+        "changed": true,
+        "new_gold": [],
+        "rank20": {
+          "353/3": null,
+          "353/4": null,
+          "354/3": null
+        },
+        "delta": 0
+      },
+      "1024": {
+        "added": [
+          "353/3",
+          "353/4",
+          "354/3"
+        ],
+        "changed": true,
+        "new_gold": [],
+        "rank20": {
+          "353/3": null,
+          "353/4": null,
+          "354/3": null
+        },
+        "delta": 0
+      }
+    },
+    "M023": {
+      "available": false,
+      "absent": [
+        "19/2",
+        "19/3",
+        "390/1"
+      ],
+      "v1": "corpus",
+      "v21": "missing article",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "M024": {
+      "available": false,
+      "absent": [
+        "390/1"
+      ],
+      "v1": "corpus",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "D001": {
+      "available": true,
+      "absent": [],
+      "v1": "covered",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "D002": {
+      "available": true,
+      "absent": [],
+      "v1": "covered",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "D003": {
+      "available": false,
+      "absent": [
+        "256a/2"
+      ],
+      "v1": "corpus",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "D004": {
+      "available": false,
+      "absent": [
+        "15"
+      ],
+      "v1": "corpus",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "D005": {
+      "available": false,
+      "absent": [
+        "10"
+      ],
+      "v1": "corpus",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "D006": {
+      "available": true,
+      "absent": [],
+      "v1": "error",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "D007": {
+      "available": false,
+      "absent": [
+        "15"
+      ],
+      "v1": "corpus",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "D008": {
+      "available": false,
+      "absent": [
+        "16"
+      ],
+      "v1": "corpus",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "D009": {
+      "available": false,
+      "absent": [
+        "20"
+      ],
+      "v1": "corpus",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "D010": {
+      "available": true,
+      "absent": [],
+      "v1": "covered",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "D011": {
+      "available": true,
+      "absent": [],
+      "v1": "missing article",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "D012": {
+      "available": true,
+      "absent": [],
+      "v1": "missing article",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "D013": {
+      "available": true,
+      "absent": [],
+      "v1": "covered",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "D014": {
+      "available": true,
+      "absent": [],
+      "v1": "within article",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "D015": {
+      "available": true,
+      "absent": [],
+      "v1": "within article",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "D016": {
+      "available": true,
+      "absent": [],
+      "v1": "covered",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "D017": {
+      "available": true,
+      "absent": [],
+      "v1": "covered",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "D018": {
+      "available": false,
+      "absent": [
+        "354/5"
+      ],
+      "v1": "corpus",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "D019": {
+      "available": false,
+      "absent": [
+        "59"
+      ],
+      "v1": "corpus",
+      "v21": "covered",
+      "512": {
+        "added": [
+          "54/1",
+          "54/2"
+        ],
+        "changed": true,
+        "new_gold": [
+          "54/1",
+          "54/2"
+        ],
+        "rank20": {
+          "54/1": null,
+          "54/2": null
+        },
+        "delta": 1
+      },
+      "1024": {
+        "added": [
+          "54/1",
+          "54/2"
+        ],
+        "changed": true,
+        "new_gold": [
+          "54/1",
+          "54/2"
+        ],
+        "rank20": {
+          "54/1": null,
+          "54/2": null
+        },
+        "delta": 1
+      }
+    },
+    "D020": {
+      "available": true,
+      "absent": [],
+      "v1": "missing article",
+      "v21": "covered",
+      "512": {
+        "added": [
+          "67/1"
+        ],
+        "changed": true,
+        "new_gold": [
+          "67/1",
+          "67/1/a",
+          "67/1/b",
+          "67/1/c",
+          "67/1/d"
+        ],
+        "rank20": {
+          "67/1": null
+        },
+        "delta": 1
+      },
+      "1024": {
+        "added": [
+          "67/1"
+        ],
+        "changed": true,
+        "new_gold": [
+          "67/1",
+          "67/1/a",
+          "67/1/b",
+          "67/1/c",
+          "67/1/d"
+        ],
+        "rank20": {
+          "67/1": null
+        },
+        "delta": 1
+      }
+    },
+    "D021": {
+      "available": true,
+      "absent": [],
+      "v1": "missing article",
+      "v21": "covered",
+      "512": {
+        "added": [
+          "27/2",
+          "27/3"
+        ],
+        "changed": true,
+        "new_gold": [
+          "27/2",
+          "27/2/a",
+          "27/2/b",
+          "27/2/c",
+          "27/2/d"
+        ],
+        "rank20": {
+          "27/2": 8,
+          "27/3": 2
+        },
+        "delta": 1
+      },
+      "1024": {
+        "added": [
+          "27/2",
+          "27/3"
+        ],
+        "changed": true,
+        "new_gold": [],
+        "rank20": {
+          "27/2": 8,
+          "27/3": 2
+        },
+        "delta": 0
+      }
+    },
+    "D022": {
+      "available": false,
+      "absent": [
+        "19/2",
+        "383/1"
+      ],
+      "v1": "corpus",
+      "v21": "missing article",
+      "512": {
+        "added": [
+          "19/2"
+        ],
+        "changed": true,
+        "new_gold": [
+          "19/2"
+        ],
+        "rank20": {
+          "19/2": null
+        },
+        "delta": 1
+      },
+      "1024": {
+        "added": [
+          "19/2"
+        ],
+        "changed": true,
+        "new_gold": [
+          "19/2"
+        ],
+        "rank20": {
+          "19/2": null
+        },
+        "delta": 1
+      }
+    },
+    "D023": {
+      "available": true,
+      "absent": [],
+      "v1": "error",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "D024": {
+      "available": false,
+      "absent": [
+        "15",
+        "16"
+      ],
+      "v1": "corpus",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "D029": {
+      "available": false,
+      "absent": [
+        "173/2/e"
+      ],
+      "v1": "corpus",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "N01": {
+      "available": true,
+      "absent": [],
+      "v1": "covered",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "N02": {
+      "available": true,
+      "absent": [],
+      "v1": "covered",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "N03": {
+      "available": true,
+      "absent": [],
+      "v1": "covered",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "N04": {
+      "available": true,
+      "absent": [],
+      "v1": "covered",
+      "v21": "clarify",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "N05": {
+      "available": true,
+      "absent": [],
+      "v1": "missing article",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "N06": {
+      "available": true,
+      "absent": [],
+      "v1": "missing article",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "N07": {
+      "available": false,
+      "absent": [
+        "20"
+      ],
+      "v1": "corpus",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "N08": {
+      "available": true,
+      "absent": [],
+      "v1": "missing article",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "N09": {
+      "available": true,
+      "absent": [],
+      "v1": "missing article",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "N10": {
+      "available": false,
+      "absent": [
+        "15",
+        "16"
+      ],
+      "v1": "corpus",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "N11": {
+      "available": true,
+      "absent": [],
+      "v1": "missing article",
+      "v21": "covered",
+      "512": {
+        "added": [
+          "67/1"
+        ],
+        "changed": true,
+        "new_gold": [],
+        "rank20": {
+          "67/1": 4
+        },
+        "delta": 0
+      },
+      "1024": {
+        "added": [
+          "67/1"
+        ],
+        "changed": true,
+        "new_gold": [],
+        "rank20": {
+          "67/1": 4
+        },
+        "delta": 0
+      }
+    },
+    "N12": {
+      "available": false,
+      "absent": [
+        "59"
+      ],
+      "v1": "corpus",
+      "v21": "covered",
+      "512": {
+        "added": [
+          "54/1",
+          "54/2"
+        ],
+        "changed": true,
+        "new_gold": [],
+        "rank20": {
+          "54/1": 5,
+          "54/2": 1
+        },
+        "delta": 0
+      },
+      "1024": {
+        "added": [
+          "54/1",
+          "54/2"
+        ],
+        "changed": true,
+        "new_gold": [],
+        "rank20": {
+          "54/1": 5,
+          "54/2": 1
+        },
+        "delta": 0
+      }
+    },
+    "N13": {
+      "available": false,
+      "absent": [
+        "354/4"
+      ],
+      "v1": "corpus",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    },
+    "N14": {
+      "available": false,
+      "absent": [
+        "40/3/c"
+      ],
+      "v1": "corpus",
+      "v21": "covered",
+      "512": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      },
+      "1024": {
+        "added": [],
+        "changed": false,
+        "new_gold": [],
+        "rank20": {},
+        "delta": 0
+      }
+    }
+  },
+  "counts": {
+    "pilot": {
+      "eligible": [
+        "D001",
+        "D002",
+        "D006",
+        "D010",
+        "D011",
+        "D012",
+        "D013",
+        "D014",
+        "D015",
+        "D016",
+        "D017",
+        "D020",
+        "D021",
+        "D023"
+      ],
+      "n": 25,
+      "v1": {
+        "recoverable_hits": 6,
+        "errors": {
+          "covered": 6,
+          "corpus": 11,
+          "error": 2,
+          "missing article": 4,
+          "within article": 2
+        }
+      },
+      "v21": {
+        "recoverable_hits": 14,
+        "errors": {
+          "covered": 24,
+          "missing article": 1
+        }
+      }
+    },
+    "dependencies": {
+      "eligible": [
+        "M001",
+        "M002",
+        "M003",
+        "M004",
+        "M013",
+        "M014",
+        "M017",
+        "M018"
+      ],
+      "n": 24,
+      "v1": {
+        "recoverable_hits": 1,
+        "errors": {
+          "missing article": 5,
+          "covered": 1,
+          "within article": 2,
+          "corpus": 16
+        }
+      },
+      "v21": {
+        "recoverable_hits": 5,
+        "errors": {
+          "covered": 17,
+          "missing article": 5,
+          "within article": 1,
+          "clarify": 1
+        }
+      }
+    },
+    "audit": {
+      "eligible": [
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N06",
+        "N08",
+        "N09",
+        "N11"
+      ],
+      "n": 14,
+      "v1": {
+        "recoverable_hits": 4,
+        "errors": {
+          "covered": 4,
+          "missing article": 5,
+          "corpus": 5
+        }
+      },
+      "v21": {
+        "recoverable_hits": 8,
+        "errors": {
+          "covered": 13,
+          "clarify": 1
+        }
+      }
+    }
+  },
+  "qa": {
+    "v1": {
+      "evidence=1 strict=0": 4,
+      "evidence=0 strict=0": 10
+    },
+    "v21": {
+      "evidence=1 strict=1": 7,
+      "evidence=0 strict=0": 1,
+      "evidence=1 strict=0": 6
+    }
+  },
+  "panels": {
+    "external": {
+      "n": 156,
+      "statuses": {
+        "search": 144,
+        "out_of_scope": 6,
+        "clarify": 6
+      },
+      "native_changed": [
+        "V6502"
+      ],
+      "seed_changes": 156,
+      "fixed_changes": {
+        "512": 0,
+        "1024": 0
+      }
+    },
+    "legacy": {
+      "n": 30,
+      "statuses": {
+        "search": 30
+      },
+      "native_changed": [
+        "Q030"
+      ],
+      "seed_changes": 30,
+      "fixed_changes": {
+        "512": 1,
+        "1024": 1
+      }
+    },
+    "dependencies": {
+      "n": 24,
+      "statuses": {
+        "search": 23,
+        "clarify": 1
+      },
+      "native_changed": [
+        "M003",
+        "M005",
+        "M007",
+        "M008",
+        "M016",
+        "M022",
+        "M024"
+      ],
+      "seed_changes": 24,
+      "fixed_changes": {
+        "512": 10,
+        "1024": 11
+      }
+    },
+    "pilot": {
+      "n": 34,
+      "statuses": {
+        "quote": 6,
+        "search": 19,
+        "repeal": 2,
+        "unavailable": 2,
+        "clarify": 4,
+        "out_of_scope": 1
+      },
+      "native_changed": [
+        "D019",
+        "D020",
+        "D021"
+      ],
+      "seed_changes": 34,
+      "fixed_changes": {
+        "512": 4,
+        "1024": 4
+      }
+    },
+    "audit": {
+      "n": 16,
+      "statuses": {
+        "quote": 4,
+        "clarify": 1,
+        "search": 9,
+        "out_of_scope": 1,
+        "unavailable": 1
+      },
+      "native_changed": [
+        "N11",
+        "N12"
+      ],
+      "seed_changes": 16,
+      "fixed_changes": {
+        "512": 2,
+        "1024": 2
+      }
+    }
+  },
+  "locators": {
+    "v1": {
+      "first": [
+        "V111",
+        "V482",
+        "V631",
+        "V679",
+        "V811",
+        "V967",
+        "V1826",
+        "V2028",
+        "V2774",
+        "V2789",
+        "V2806",
+        "V2965",
+        "V3029",
+        "V3325",
+        "V3351",
+        "V4167",
+        "V4652",
+        "V4711",
+        "V4795",
+        "V4981",
+        "V5125",
+        "V5423",
+        "V5469",
+        "V5704",
+        "V5771",
+        "V5979",
+        "V6129",
+        "V6494",
+        "V6699",
+        "V6763",
+        "V7327",
+        "V7351",
+        "V7414",
+        "V7586",
+        "V7722",
+        "V8031",
+        "V8117",
+        "V9228",
+        "V9734",
+        "V10172",
+        "V10766",
+        "V10797",
+        "V10967",
+        "V11287",
+        "V11364",
+        "V11445",
+        "V11790",
+        "V12117",
+        "V12363",
+        "V12392",
+        "V12768",
+        "V12886",
+        "V13685",
+        "V13906",
+        "V14008",
+        "V14148",
+        "V14333",
+        "V14485",
+        "V14555",
+        "V14967",
+        "V14978",
+        "V15059",
+        "V15083",
+        "V15122",
+        "V15353",
+        "V15446",
+        "V15576",
+        "V15633",
+        "V15929",
+        "V16227",
+        "V16239",
+        "V16575",
+        "V17168",
+        "V17182",
+        "V17752",
+        "V17921",
+        "V18005",
+        "V18100",
+        "V18105",
+        "V18317",
+        "V18620",
+        "V18771",
+        "V18992",
+        "V19397",
+        "V19418",
+        "V20056",
+        "V20181",
+        "V20233",
+        "V20302",
+        "V20447",
+        "V20552",
+        "V20675",
+        "V20807",
+        "V20827"
+      ],
+      "body": [
+        "V111",
+        "V482",
+        "V631",
+        "V679",
+        "V811",
+        "V967",
+        "V1826",
+        "V2028",
+        "V2774",
+        "V2789",
+        "V2806",
+        "V2965",
+        "V3029",
+        "V3325",
+        "V3351",
+        "V4167",
+        "V4652",
+        "V4711",
+        "V4795",
+        "V4981",
+        "V5125",
+        "V5423",
+        "V5469",
+        "V5704",
+        "V5771",
+        "V5979",
+        "V6129",
+        "V6494",
+        "V6699",
+        "V6763",
+        "V7327",
+        "V7351",
+        "V7414",
+        "V7586",
+        "V7722",
+        "V8031",
+        "V8117",
+        "V9228",
+        "V9734",
+        "V10172",
+        "V10766",
+        "V10797",
+        "V10967",
+        "V11287",
+        "V11364",
+        "V11445",
+        "V11790",
+        "V12117",
+        "V12363",
+        "V12392",
+        "V12768",
+        "V12886",
+        "V13685",
+        "V13906",
+        "V14008",
+        "V14148",
+        "V14333",
+        "V14485",
+        "V14555",
+        "V14967",
+        "V14978",
+        "V15059",
+        "V15083",
+        "V15122",
+        "V15353",
+        "V15446",
+        "V15576",
+        "V15633",
+        "V15929",
+        "V16227",
+        "V16239",
+        "V16575",
+        "V17168",
+        "V17182",
+        "V17752",
+        "V17921",
+        "V18005",
+        "V18100",
+        "V18105",
+        "V18317",
+        "V18620",
+        "V18771",
+        "V18992",
+        "V19397",
+        "V19418",
+        "V20056",
+        "V20181",
+        "V20233",
+        "V20302",
+        "V20447",
+        "V20552",
+        "V20675",
+        "V20807",
+        "V20827"
+      ],
+      "clause": [
+        "V679",
+        "V811",
+        "V2806",
+        "V2965",
+        "V4795",
+        "V8031",
+        "V9734",
+        "V12363",
+        "V13685",
+        "V13906",
+        "V20675"
+      ]
+    },
+    "v21": {
+      "first": [
+        "V482",
+        "V631",
+        "V679",
+        "V811",
+        "V1146",
+        "V1505",
+        "V1826",
+        "V2028",
+        "V2774",
+        "V2806",
+        "V2965",
+        "V3029",
+        "V3853",
+        "V4167",
+        "V4195",
+        "V4652",
+        "V4711",
+        "V4795",
+        "V4981",
+        "V5125",
+        "V5423",
+        "V5704",
+        "V5771",
+        "V6129",
+        "V6502",
+        "V6699",
+        "V6763",
+        "V7327",
+        "V7351",
+        "V7414",
+        "V7722",
+        "V8143",
+        "V9187",
+        "V9228",
+        "V9333",
+        "V9591",
+        "V10154",
+        "V10172",
+        "V10406",
+        "V10485",
+        "V10766",
+        "V10797",
+        "V10967",
+        "V11287",
+        "V11364",
+        "V11445",
+        "V11790",
+        "V12020",
+        "V12363",
+        "V12768",
+        "V12886",
+        "V13404",
+        "V13685",
+        "V13906",
+        "V13943",
+        "V14008",
+        "V14148",
+        "V14256",
+        "V14333",
+        "V14485",
+        "V14555",
+        "V14778",
+        "V14978",
+        "V15059",
+        "V15083",
+        "V15122",
+        "V15353",
+        "V15446",
+        "V15576",
+        "V15633",
+        "V15817",
+        "V15854",
+        "V15929",
+        "V16575",
+        "V16676",
+        "V17168",
+        "V17182",
+        "V17752",
+        "V17850",
+        "V17921",
+        "V18005",
+        "V18100",
+        "V18105",
+        "V18315",
+        "V18354",
+        "V18541",
+        "V18620",
+        "V19126",
+        "V19301",
+        "V19397",
+        "V19418",
+        "V20056",
+        "V20233",
+        "V20302",
+        "V20304",
+        "V20447",
+        "V20552",
+        "V20807",
+        "V20827"
+      ],
+      "body": [
+        "V111",
+        "V183",
+        "V458",
+        "V482",
+        "V615",
+        "V631",
+        "V679",
+        "V811",
+        "V1146",
+        "V1505",
+        "V1826",
+        "V2028",
+        "V2371",
+        "V2774",
+        "V2806",
+        "V2965",
+        "V3029",
+        "V3351",
+        "V3853",
+        "V4167",
+        "V4195",
+        "V4652",
+        "V4711",
+        "V4795",
+        "V4981",
+        "V5125",
+        "V5423",
+        "V5704",
+        "V5771",
+        "V6129",
+        "V6502",
+        "V6699",
+        "V6763",
+        "V7327",
+        "V7351",
+        "V7406",
+        "V7414",
+        "V7586",
+        "V7722",
+        "V8117",
+        "V8143",
+        "V9187",
+        "V9228",
+        "V9333",
+        "V9591",
+        "V9734",
+        "V10065",
+        "V10154",
+        "V10172",
+        "V10406",
+        "V10485",
+        "V10766",
+        "V10797",
+        "V10967",
+        "V11287",
+        "V11364",
+        "V11445",
+        "V11790",
+        "V12020",
+        "V12363",
+        "V12768",
+        "V12886",
+        "V13404",
+        "V13685",
+        "V13772",
+        "V13906",
+        "V13943",
+        "V14008",
+        "V14148",
+        "V14256",
+        "V14333",
+        "V14343",
+        "V14485",
+        "V14555",
+        "V14778",
+        "V14978",
+        "V15059",
+        "V15083",
+        "V15122",
+        "V15353",
+        "V15446",
+        "V15576",
+        "V15633",
+        "V15817",
+        "V15854",
+        "V15929",
+        "V16389",
+        "V16575",
+        "V16676",
+        "V16771",
+        "V17168",
+        "V17182",
+        "V17752",
+        "V17850",
+        "V17921",
+        "V18005",
+        "V18100",
+        "V18105",
+        "V18315",
+        "V18354",
+        "V18541",
+        "V18620",
+        "V18992",
+        "V19126",
+        "V19301",
+        "V19397",
+        "V19418",
+        "V20056",
+        "V20181",
+        "V20233",
+        "V20302",
+        "V20304",
+        "V20447",
+        "V20552",
+        "V20807",
+        "V20827"
+      ],
+      "clause": [
+        "V458",
+        "V482",
+        "V679",
+        "V811",
+        "V2806",
+        "V2965",
+        "V4795",
+        "V4981",
+        "V5704",
+        "V7327",
+        "V7406",
+        "V9734",
+        "V11364",
+        "V12363",
+        "V12768",
+        "V13685",
+        "V13772",
+        "V13906",
+        "V16676",
+        "V16771",
+        "V17850",
+        "V18005"
+      ]
+    },
+    "native_text": {
+      "first": [
+        "V482",
+        "V631",
+        "V679",
+        "V811",
+        "V1146",
+        "V1505",
+        "V1826",
+        "V2028",
+        "V2774",
+        "V2806",
+        "V2965",
+        "V3029",
+        "V3853",
+        "V4167",
+        "V4195",
+        "V4652",
+        "V4711",
+        "V4795",
+        "V4981",
+        "V5125",
+        "V5423",
+        "V5704",
+        "V5771",
+        "V6129",
+        "V6502",
+        "V6699",
+        "V6763",
+        "V7327",
+        "V7351",
+        "V7414",
+        "V7722",
+        "V8143",
+        "V9187",
+        "V9228",
+        "V9333",
+        "V9591",
+        "V10154",
+        "V10172",
+        "V10406",
+        "V10485",
+        "V10766",
+        "V10797",
+        "V10967",
+        "V11287",
+        "V11364",
+        "V11445",
+        "V11790",
+        "V12020",
+        "V12363",
+        "V12768",
+        "V12886",
+        "V13404",
+        "V13685",
+        "V13906",
+        "V13943",
+        "V14008",
+        "V14148",
+        "V14256",
+        "V14333",
+        "V14485",
+        "V14555",
+        "V14778",
+        "V14978",
+        "V15059",
+        "V15083",
+        "V15122",
+        "V15353",
+        "V15446",
+        "V15576",
+        "V15633",
+        "V15817",
+        "V15854",
+        "V15929",
+        "V16575",
+        "V16676",
+        "V17168",
+        "V17182",
+        "V17752",
+        "V17850",
+        "V17921",
+        "V18005",
+        "V18100",
+        "V18105",
+        "V18315",
+        "V18354",
+        "V18541",
+        "V18620",
+        "V19126",
+        "V19301",
+        "V19397",
+        "V19418",
+        "V20056",
+        "V20233",
+        "V20302",
+        "V20304",
+        "V20447",
+        "V20552",
+        "V20807",
+        "V20827"
+      ],
+      "body": [
+        "V111",
+        "V183",
+        "V458",
+        "V482",
+        "V615",
+        "V631",
+        "V679",
+        "V811",
+        "V1146",
+        "V1505",
+        "V1826",
+        "V2028",
+        "V2371",
+        "V2774",
+        "V2806",
+        "V2965",
+        "V3029",
+        "V3351",
+        "V3853",
+        "V4167",
+        "V4195",
+        "V4652",
+        "V4711",
+        "V4795",
+        "V4981",
+        "V5125",
+        "V5423",
+        "V5704",
+        "V5771",
+        "V6129",
+        "V6502",
+        "V6699",
+        "V6763",
+        "V7327",
+        "V7351",
+        "V7406",
+        "V7414",
+        "V7586",
+        "V7722",
+        "V8117",
+        "V8143",
+        "V9187",
+        "V9228",
+        "V9333",
+        "V9591",
+        "V9734",
+        "V10065",
+        "V10154",
+        "V10172",
+        "V10406",
+        "V10485",
+        "V10766",
+        "V10797",
+        "V10967",
+        "V11287",
+        "V11364",
+        "V11445",
+        "V11790",
+        "V12020",
+        "V12363",
+        "V12768",
+        "V12886",
+        "V13404",
+        "V13685",
+        "V13772",
+        "V13906",
+        "V13943",
+        "V14008",
+        "V14148",
+        "V14256",
+        "V14333",
+        "V14343",
+        "V14485",
+        "V14555",
+        "V14778",
+        "V14978",
+        "V15059",
+        "V15083",
+        "V15122",
+        "V15353",
+        "V15446",
+        "V15576",
+        "V15633",
+        "V15817",
+        "V15854",
+        "V15929",
+        "V16389",
+        "V16575",
+        "V16676",
+        "V16771",
+        "V17168",
+        "V17182",
+        "V17752",
+        "V17850",
+        "V17921",
+        "V18005",
+        "V18100",
+        "V18105",
+        "V18315",
+        "V18354",
+        "V18541",
+        "V18620",
+        "V18992",
+        "V19126",
+        "V19301",
+        "V19397",
+        "V19418",
+        "V20056",
+        "V20181",
+        "V20233",
+        "V20302",
+        "V20304",
+        "V20447",
+        "V20552",
+        "V20807",
+        "V20827"
+      ],
+      "clause": [
+        "V458",
+        "V482",
+        "V679",
+        "V811",
+        "V2806",
+        "V2965",
+        "V4795",
+        "V4981",
+        "V5704",
+        "V7327",
+        "V7406",
+        "V9734",
+        "V11364",
+        "V12363",
+        "V12768",
+        "V13685",
+        "V13772",
+        "V13906",
+        "V16676",
+        "V16771",
+        "V17850",
+        "V18005"
+      ]
+    },
+    "seeds": {
+      "first": [
+        "V482",
+        "V631",
+        "V679",
+        "V811",
+        "V967",
+        "V1174",
+        "V1826",
+        "V1832",
+        "V2028",
+        "V2774",
+        "V2789",
+        "V2806",
+        "V2965",
+        "V3029",
+        "V3325",
+        "V3351",
+        "V4167",
+        "V4195",
+        "V4652",
+        "V4711",
+        "V4795",
+        "V4981",
+        "V5125",
+        "V5423",
+        "V5469",
+        "V5704",
+        "V5771",
+        "V5979",
+        "V6129",
+        "V6494",
+        "V6502",
+        "V6699",
+        "V6763",
+        "V7327",
+        "V7351",
+        "V7414",
+        "V7586",
+        "V7722",
+        "V8031",
+        "V8117",
+        "V9187",
+        "V9228",
+        "V9333",
+        "V9591",
+        "V9734",
+        "V10154",
+        "V10172",
+        "V10485",
+        "V10703",
+        "V10766",
+        "V10797",
+        "V10967",
+        "V11253",
+        "V11364",
+        "V11445",
+        "V11790",
+        "V12020",
+        "V12117",
+        "V12363",
+        "V12392",
+        "V12768",
+        "V12886",
+        "V13685",
+        "V13906",
+        "V14008",
+        "V14148",
+        "V14333",
+        "V14485",
+        "V14555",
+        "V14778",
+        "V14967",
+        "V14978",
+        "V15059",
+        "V15083",
+        "V15353",
+        "V15446",
+        "V15576",
+        "V15633",
+        "V15854",
+        "V15929",
+        "V16227",
+        "V16239",
+        "V16575",
+        "V16676",
+        "V17168",
+        "V17182",
+        "V17752",
+        "V17850",
+        "V18005",
+        "V18100",
+        "V18105",
+        "V18315",
+        "V18317",
+        "V18620",
+        "V18771",
+        "V19126",
+        "V19301",
+        "V19397",
+        "V19418",
+        "V20056",
+        "V20181",
+        "V20233",
+        "V20302",
+        "V20447",
+        "V20552",
+        "V20675",
+        "V20807",
+        "V20827"
+      ],
+      "body": [
+        "V111",
+        "V183",
+        "V458",
+        "V482",
+        "V615",
+        "V631",
+        "V679",
+        "V811",
+        "V967",
+        "V1826",
+        "V1832",
+        "V2028",
+        "V2774",
+        "V2789",
+        "V2806",
+        "V2965",
+        "V3029",
+        "V3325",
+        "V3853",
+        "V4167",
+        "V4195",
+        "V4711",
+        "V4795",
+        "V4981",
+        "V5125",
+        "V5423",
+        "V5469",
+        "V5704",
+        "V5771",
+        "V5979",
+        "V6129",
+        "V6494",
+        "V6502",
+        "V6699",
+        "V6763",
+        "V7327",
+        "V7351",
+        "V7406",
+        "V7414",
+        "V7586",
+        "V7722",
+        "V8031",
+        "V8117",
+        "V9187",
+        "V9228",
+        "V9734",
+        "V10065",
+        "V10154",
+        "V10172",
+        "V10485",
+        "V10766",
+        "V10797",
+        "V10967",
+        "V11287",
+        "V11364",
+        "V11445",
+        "V11790",
+        "V12020",
+        "V12117",
+        "V12363",
+        "V12392",
+        "V12768",
+        "V12829",
+        "V12886",
+        "V13685",
+        "V13906",
+        "V13943",
+        "V14008",
+        "V14148",
+        "V14333",
+        "V14485",
+        "V14555",
+        "V14967",
+        "V14978",
+        "V15059",
+        "V15083",
+        "V15122",
+        "V15446",
+        "V15576",
+        "V15633",
+        "V15929",
+        "V16227",
+        "V16239",
+        "V16575",
+        "V17168",
+        "V17182",
+        "V17752",
+        "V17850",
+        "V17921",
+        "V18005",
+        "V18032",
+        "V18100",
+        "V18105",
+        "V18315",
+        "V18317",
+        "V18620",
+        "V18771",
+        "V18992",
+        "V19126",
+        "V19397",
+        "V19418",
+        "V20056",
+        "V20181",
+        "V20233",
+        "V20302",
+        "V20447",
+        "V20552",
+        "V20675",
+        "V20807",
+        "V20827",
+        "V21037"
+      ],
+      "clause": [
+        "V458",
+        "V811",
+        "V1832",
+        "V2965",
+        "V4795",
+        "V4981",
+        "V6494",
+        "V7327",
+        "V7406",
+        "V8031",
+        "V9734",
+        "V12363",
+        "V12829",
+        "V13906",
+        "V17850",
+        "V18005",
+        "V20675",
+        "V21037"
+      ]
+    },
+    "weighted_512": {
+      "first": [
+        "V482",
+        "V631",
+        "V679",
+        "V811",
+        "V1505",
+        "V1826",
+        "V2028",
+        "V2774",
+        "V3029",
+        "V3853",
+        "V4167",
+        "V4195",
+        "V4652",
+        "V4711",
+        "V4981",
+        "V5125",
+        "V5423",
+        "V5469",
+        "V5704",
+        "V5771",
+        "V6129",
+        "V6699",
+        "V6763",
+        "V7327",
+        "V7351",
+        "V7414",
+        "V7722",
+        "V8143",
+        "V9187",
+        "V9228",
+        "V9333",
+        "V9591",
+        "V10154",
+        "V10172",
+        "V10485",
+        "V10703",
+        "V10766",
+        "V10797",
+        "V10967",
+        "V11287",
+        "V11364",
+        "V11445",
+        "V11790",
+        "V12020",
+        "V12117",
+        "V12363",
+        "V12768",
+        "V12886",
+        "V13404",
+        "V13685",
+        "V13906",
+        "V13943",
+        "V14008",
+        "V14256",
+        "V14333",
+        "V14485",
+        "V14555",
+        "V14778",
+        "V14978",
+        "V15083",
+        "V15353",
+        "V15446",
+        "V15576",
+        "V15633",
+        "V15817",
+        "V15854",
+        "V15929",
+        "V16575",
+        "V16676",
+        "V17168",
+        "V17182",
+        "V17752",
+        "V17850",
+        "V18005",
+        "V18100",
+        "V18105",
+        "V18315",
+        "V18354",
+        "V18541",
+        "V18620",
+        "V19126",
+        "V19301",
+        "V19397",
+        "V19418",
+        "V20056",
+        "V20233",
+        "V20302",
+        "V20447",
+        "V20552",
+        "V20807",
+        "V20827"
+      ],
+      "body": [
+        "V111",
+        "V183",
+        "V482",
+        "V615",
+        "V631",
+        "V679",
+        "V811",
+        "V1505",
+        "V1826",
+        "V2028",
+        "V2774",
+        "V2789",
+        "V2806",
+        "V3029",
+        "V3351",
+        "V3853",
+        "V4167",
+        "V4195",
+        "V4652",
+        "V4711",
+        "V4981",
+        "V5125",
+        "V5423",
+        "V5469",
+        "V5704",
+        "V5771",
+        "V6129",
+        "V6502",
+        "V6699",
+        "V6763",
+        "V7327",
+        "V7351",
+        "V7414",
+        "V7586",
+        "V7722",
+        "V8117",
+        "V8143",
+        "V9187",
+        "V9228",
+        "V9333",
+        "V9591",
+        "V10065",
+        "V10154",
+        "V10172",
+        "V10406",
+        "V10485",
+        "V10703",
+        "V10766",
+        "V10797",
+        "V10967",
+        "V11287",
+        "V11364",
+        "V11445",
+        "V11790",
+        "V12020",
+        "V12117",
+        "V12363",
+        "V12768",
+        "V12886",
+        "V13404",
+        "V13685",
+        "V13906",
+        "V13943",
+        "V14008",
+        "V14256",
+        "V14333",
+        "V14343",
+        "V14485",
+        "V14555",
+        "V14778",
+        "V14978",
+        "V15083",
+        "V15122",
+        "V15353",
+        "V15446",
+        "V15576",
+        "V15633",
+        "V15817",
+        "V15854",
+        "V15929",
+        "V16575",
+        "V16676",
+        "V16771",
+        "V17168",
+        "V17182",
+        "V17752",
+        "V17850",
+        "V17921",
+        "V18005",
+        "V18100",
+        "V18105",
+        "V18315",
+        "V18354",
+        "V18541",
+        "V18620",
+        "V18992",
+        "V19126",
+        "V19301",
+        "V19397",
+        "V19418",
+        "V20056",
+        "V20181",
+        "V20233",
+        "V20302",
+        "V20304",
+        "V20447",
+        "V20552",
+        "V20807",
+        "V20827"
+      ],
+      "clause": [
+        "V811",
+        "V2806",
+        "V4981",
+        "V5704",
+        "V7327",
+        "V11364",
+        "V12363",
+        "V12768",
+        "V13685",
+        "V13906",
+        "V16676",
+        "V16771",
+        "V17850",
+        "V18005"
+      ]
+    },
+    "repo_512": {
+      "first": [
+        "V183",
+        "V482",
+        "V631",
+        "V679",
+        "V811",
+        "V1505",
+        "V1826",
+        "V2028",
+        "V2774",
+        "V3029",
+        "V3853",
+        "V4167",
+        "V4195",
+        "V4652",
+        "V4711",
+        "V4981",
+        "V5125",
+        "V5423",
+        "V5469",
+        "V5704",
+        "V5771",
+        "V6129",
+        "V6699",
+        "V6763",
+        "V7327",
+        "V7351",
+        "V7414",
+        "V7722",
+        "V8143",
+        "V9187",
+        "V9228",
+        "V9333",
+        "V9591",
+        "V10154",
+        "V10172",
+        "V10485",
+        "V10703",
+        "V10766",
+        "V10797",
+        "V10967",
+        "V11287",
+        "V11364",
+        "V11445",
+        "V11790",
+        "V12020",
+        "V12117",
+        "V12363",
+        "V12768",
+        "V12886",
+        "V13404",
+        "V13685",
+        "V13906",
+        "V13943",
+        "V14008",
+        "V14256",
+        "V14333",
+        "V14485",
+        "V14555",
+        "V14778",
+        "V14978",
+        "V15083",
+        "V15446",
+        "V15576",
+        "V15633",
+        "V15817",
+        "V15854",
+        "V15929",
+        "V16227",
+        "V16575",
+        "V16676",
+        "V17168",
+        "V17182",
+        "V17752",
+        "V17850",
+        "V18005",
+        "V18100",
+        "V18105",
+        "V18315",
+        "V18317",
+        "V18541",
+        "V18620",
+        "V19126",
+        "V19301",
+        "V19397",
+        "V19418",
+        "V20056",
+        "V20233",
+        "V20302",
+        "V20447",
+        "V20552",
+        "V20807",
+        "V20827"
+      ],
+      "body": [
+        "V111",
+        "V183",
+        "V482",
+        "V631",
+        "V679",
+        "V811",
+        "V1505",
+        "V1826",
+        "V2028",
+        "V2774",
+        "V2789",
+        "V2806",
+        "V3029",
+        "V3351",
+        "V3853",
+        "V4167",
+        "V4195",
+        "V4652",
+        "V4711",
+        "V4981",
+        "V5125",
+        "V5423",
+        "V5469",
+        "V5704",
+        "V5771",
+        "V6129",
+        "V6502",
+        "V6699",
+        "V6763",
+        "V7327",
+        "V7351",
+        "V7414",
+        "V7586",
+        "V7722",
+        "V8117",
+        "V8143",
+        "V9187",
+        "V9228",
+        "V9333",
+        "V9591",
+        "V10154",
+        "V10172",
+        "V10406",
+        "V10485",
+        "V10703",
+        "V10766",
+        "V10797",
+        "V10967",
+        "V11287",
+        "V11364",
+        "V11445",
+        "V11790",
+        "V12020",
+        "V12117",
+        "V12363",
+        "V12768",
+        "V12886",
+        "V13404",
+        "V13685",
+        "V13906",
+        "V13943",
+        "V14008",
+        "V14256",
+        "V14333",
+        "V14343",
+        "V14485",
+        "V14555",
+        "V14778",
+        "V14978",
+        "V15083",
+        "V15122",
+        "V15353",
+        "V15388",
+        "V15446",
+        "V15576",
+        "V15633",
+        "V15817",
+        "V15854",
+        "V15929",
+        "V16227",
+        "V16389",
+        "V16575",
+        "V16676",
+        "V16771",
+        "V17168",
+        "V17182",
+        "V17752",
+        "V17850",
+        "V17921",
+        "V18005",
+        "V18100",
+        "V18105",
+        "V18315",
+        "V18317",
+        "V18354",
+        "V18541",
+        "V18620",
+        "V18992",
+        "V19126",
+        "V19301",
+        "V19397",
+        "V19418",
+        "V20056",
+        "V20181",
+        "V20233",
+        "V20302",
+        "V20304",
+        "V20447",
+        "V20552",
+        "V20807",
+        "V20827"
+      ],
+      "clause": [
+        "V811",
+        "V2806",
+        "V4981",
+        "V5704",
+        "V7327",
+        "V12363",
+        "V12768",
+        "V13685",
+        "V13906",
+        "V15388",
+        "V16676",
+        "V16771",
+        "V17850",
+        "V18005"
+      ]
+    }
+  },
+  "longest": 7055
+}

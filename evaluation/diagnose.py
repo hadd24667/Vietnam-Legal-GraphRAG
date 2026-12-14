@@ -28,7 +28,7 @@ def locator_checks(bench, scored, catalog, chunks):
                     bodies.append(item)
                 if q["clause"] and q["clause"] == clause:
                     clauses.append(item)
-            checks[arm][q["id"]] = dict(first=int(row["rank"] == 1), body=int(bool(bodies)),
+            checks[arm][q["id"]] = dict(first=int(row["article_rank"] == 1), body=int(bool(bodies)),
                                          clause=int(bool(clauses)) if q["clause"] else None)
     return {arm: {field: [k for k, x in records.items() if x[field]]
                   for field in ("first", "body", "clause")} for arm, records in checks.items()}

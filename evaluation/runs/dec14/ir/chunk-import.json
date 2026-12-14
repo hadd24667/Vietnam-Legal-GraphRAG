@@ -1,0 +1,51 @@
+{
+  "chunks_by_type": [
+    {
+      "chunk_type": "point",
+      "total": 2942
+    },
+    {
+      "chunk_type": "semantic_qualifying_circumstance",
+      "total": 2061
+    },
+    {
+      "chunk_type": "semantic_penalty_frame",
+      "total": 1501
+    },
+    {
+      "chunk_type": "clause",
+      "total": 1398
+    },
+    {
+      "chunk_type": "semantic_additional_penalty",
+      "total": 453
+    },
+    {
+      "chunk_type": "article",
+      "total": 426
+    },
+    {
+      "chunk_type": "semantic_crime",
+      "total": 319
+    },
+    {
+      "chunk_type": "semantic_sentencing_circumstance",
+      "total": 37
+    }
+  ],
+  "chunk_edges_by_type": [
+    {
+      "relation_type": "MENTIONS",
+      "total": 17938
+    },
+    {
+      "relation_type": "REPRESENTS",
+      "total": 9137
+    }
+  ],
+  "chunks_missing_citation": 0,
+  "canonical_chunks_without_represents": 0,
+  "all_chunks_without_represents": 0,
+  "clause_chunks_missing_penaltyframe_mentions": 0,
+  "point_chunks_missing_circumstance_mentions": 0
+}

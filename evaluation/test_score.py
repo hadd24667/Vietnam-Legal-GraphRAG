@@ -23,6 +23,8 @@ class MetricTests(unittest.TestCase):
         q = {"article": "12"}
         self.assertEqual(score(q, {}, [{"article": x} for x in ["1", "1", "12"]])["rr"], .5)
         self.assertEqual(score(q, {}, [])["ok"], 0)
+        row = dict(rank=["12/1"], **score(q, {}, [{"article": "12"}]))
+        self.assertEqual((row["rank"], row["article_rank"]), (["12/1"], 1))
 
     def test_all_named_issues(self):
         gold = BENCHMARK["gold"]
